@@ -1,0 +1,32 @@
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+!**/.env.example
+*-adminsdk-*.json
+*service-account*.json
+*.pem
+*.key
+.aws/
+.agents/
+.codex/
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+# Private data and processing artifacts
+.firebase/
+firebase-debug.log*
+*-debug.log*
+*.log
+uploads/
+tmp/
+emulator-data/
+backups/
+playwright-report/
+test-results/
+__pycache__/
+*.pyc
+.DS_Store
