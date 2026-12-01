@@ -32,12 +32,16 @@ Draft PR #2 targets develop. Remote main now contains the earlier foundation via
 PR #3 merge a4932fbb0b7c2a954b7814ec9b966778a50b7c35; develop stays at bootstrap.
 Preserve that independently advanced main history; do not duplicate the repository.
 
-Remaining M00 blocker: branch-protection read still returns integration 403 (KI-008).
-Branch metadata presently reports both main/develop unprotected with enforcement off.
-Owner is configuring the documented PR/foundation-CI/admin-enforcement rules; verify
-the saved settings and do not bypass protection. Then
-satisfy merge and annotated remote completion tag gates. No complete milestone/tag yet;
-M01 must wait. No cloud/billing/production deployment or real student data is authorized.
+Repository policy gate is resolved: both main/develop protected, required foundation
+check enforced for everyone (GitHub Actions app ID 15368). Additional settings are
+owner-confirmed, not independently read via restricted administration endpoint. See
+M00_REPOSITORY_POLICY report. Use protected PR merges; no bypass/direct main/develop
+ref update. Complete closure CI and integration before the milestone tag.
+
+Tag transport blocker KI-009: local gh is unauthenticated and connected tools expose no
+annotated-tag creation. Owner was asked to sign in using gh auth login then gh auth
+setup-git. Do not ask for tokens in chat, create fake completion refs or start M01 before
+the annotated remote milestone-00-complete tag and required CI/merge are verified.
 
 System/database/API/security plans and five ADRs remain the design baseline. Future
 workers need actual egress/metadata/process/file isolation and license/quality proof.

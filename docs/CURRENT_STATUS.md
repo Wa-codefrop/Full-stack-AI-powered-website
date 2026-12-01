@@ -23,14 +23,15 @@ local HEAD with a clean tree. Push CI 46738447513 and PR CI 46738466159 passed.
 Issue #1 is closed as completed. This subsequent evidence commit records those verified
 results without embedding its own SHA. Local checks passed 2,217 assertions and 13 guards.
 
-Remaining blocker: M00-REPO-POLICY / KI-008. Fresh main branch-protection read still
-returns integration 403; read-only branch metadata additionally reports main/develop
-unprotected with status-check enforcement off. Owner is saving/verifying the rules.
-Merge/tag gates remain pending. No M01 work, runtime feature, paid resource or deployment.
+Repository policy is now verified: main/develop both protected, foundation required from
+GitHub Actions for everyone. Owner reports the requested rule settings saved. Detailed
+API-vs-owner evidence: docs/test-reports/M00_REPOSITORY_POLICY.md. KI-008 is resolved.
 
-Observed remote main advanced to a4932fbb0b7c2a954b7814ec9b966778a50b7c35 through
-PR #3, merging the earlier foundation. That history is preserved. Develop remains on
-the bootstrap; source review remains on the milestone branch/PR #2.
+Current work: final closure documentation, CI and protected PR integration. Source issue
+#1 is resolved. Remaining transport blocker M00-TAG-AUTH / KI-009: gh CLI is not signed
+in and connected tools cannot create annotated tags. Owner was asked to run gh auth login
+and gh auth setup-git; no token/password is requested in chat or stored in the repository.
 
-Next action: owner saves/verifies repository policy, then satisfy M00 integration/merge
-and annotated remote tag gates before M01. Source review requires no further upload.
+Remote main contains earlier foundation merge a4932fb (PR #3); preserve it. Draft PR #2
+currently targets develop. No completion tag or M01 work yet. Next: complete protected
+PR/CI steps, publish and verify annotated completion tag, then begin M01.

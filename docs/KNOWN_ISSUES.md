@@ -14,7 +14,11 @@ No existing functionality was removed. No dependencies were added. Open design d
 are tracked rather than concealed as implementation. Deferred secondary requirements
 remain assigned in the matrix; there is no implicit scope deletion.
 
-KI-008 — Open: repository branch-protection read returned integration 403. App content
-writes do not grant repository administration. No protected-branch configuration was
-changed or bypassed. Owner-side main/develop CI and review policy verification is needed
-before merge; do not assume metadata admin:true proves the app can administer settings.
+KI-008 — Resolved: owner confirmed saved rules and fresh branch metadata independently
+reports main/develop protected with foundation CI enforced for everyone. Full admin
+settings remain integration-restricted; detailed evidence is in M00_REPOSITORY_POLICY.
+
+KI-009 — Open tag transport: local gh is not authenticated; connected GitHub tools have
+no annotated-tag creation operation. Owner was asked for browser-based local CLI login
+and git credential setup. Ordinary commits/PR merges remain available through connector;
+completion tag publication/verification is mandatory before M01. No secrets in chat.

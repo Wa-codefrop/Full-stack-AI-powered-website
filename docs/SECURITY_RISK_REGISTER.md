@@ -11,7 +11,7 @@
 | R-07 | Source authenticity/amendments | Supplied-scan review resolved: 149 topics/all weights, notice date/CBT/100 MCQs/tentative dates cited; independent issuance authentication and later amendments not established | Product / source updates |
 | R-08 | PDF-to-DOCX quality and licensing | Open; representative corpus and license decision before activation; keep original | Product/security / M08 |
 | R-09 | Cloud Run alone does not prove converter egress isolation | Open; denied-egress configuration plus actual isolation tests required | Operations / M08 |
-| R-10 | Branch policy, merge and milestone tag unverified | Foundation branch SHA and CI verified at d6da24c; supplied-source review resolved; branch-policy read still returns integration 403 | Engineering/owner / M00 |
+| R-10 | Branch policy, merge and milestone tag unverified | Foundation source/policy verified; both branches enforce foundation for everyone; protected integration and authenticated annotated-tag publication pending | Engineering/owner / M00 |
 | R-11 | Data residency, minor-user policy and legal terms undecided | Open; region and provider data terms require review before student data | Owner / production |
 | R-12 | Mastery/retention predictions mislead students | Open; versioned evidence formula, low-data state and estimated labels | Education / M03,M05 |
 

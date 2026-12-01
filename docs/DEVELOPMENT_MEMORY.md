@@ -105,3 +105,14 @@ off; administrative protection endpoint still returns integration 403. Guided ow
 through saving classic protection rules with PRs, foundation checks, up-to-date branches,
 resolved conversations, administrator enforcement, force pushes/deletions disabled.
 Owner verification remains pending; no tag/M01 or extra merge was performed.
+
+## Repository-policy gate resolved — 2026-12-02
+
+After owner saved both rules, read-only GitHub branch API independently confirmed main
+and develop protected=true, foundation context required from app ID 15368 and enforcement
+level everyone. Recorded owner-attested additional settings separately from API facts in
+M00_REPOSITORY_POLICY. KI-008 resolved; source comparison already resolved. Prior
+790a56f push/PR runs rechecked as success. Completing closure docs and protected PR
+integration; no completion tag/M01 yet. Discovered tag transport gap: local gh is unsigned-in
+and connector has no annotated-tag creation tool. Asked owner to run gh auth login and
+gh auth setup-git without supplying credentials in chat. KI-009 records this blocker.

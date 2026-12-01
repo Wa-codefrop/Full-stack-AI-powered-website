@@ -41,3 +41,9 @@ and passing push/PR CI; source issue #1 closed. Main independently advanced thro
 metadata reports both main/develop unprotected and status enforcement off; owner is
 saving classic rules. Full protection endpoint is still integration-restricted. Preserve
 remote history; verify saved policy before remaining integration and completion-tag gates.
+
+Repository-policy checkpoint: owner confirmed saved settings; fresh main/develop branch
+reads show protected=true, foundation required from GitHub Actions for everyone. Full
+admin endpoints remain restricted; additional settings are owner-attested. Use ordinary
+protected PR merges. Final annotated tag publication needs local gh login because the
+connector has no tag-create operation; owner was asked to configure it securely.

@@ -15,15 +15,17 @@
     "M00-VERIFY",
     "M00-PUBLISH",
     "M00-SOURCE",
-    "M00-SOURCE-PUBLISH"
+    "M00-SOURCE-PUBLISH",
+    "M00-REPO-POLICY"
   ],
-  "inProgressTaskIds": [],
+  "inProgressTaskIds": [
+    "M00-CLOSE"
+  ],
   "pendingTaskIds": [
-    "M00-CLOSE",
     "M01-FOUNDATION"
   ],
   "blockedTaskIds": [
-    "M00-REPO-POLICY"
+    "M00-TAG-AUTH"
   ],
   "latestLocalTestStatus": {
     "status": "passed",
@@ -33,14 +35,13 @@
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "9678b493cbdf8486c99e1e16a20b54b95ffa76eb",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46738466159",
-    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46738447513",
-    "scope": "static planning/source transcription integrity and 13 negative guards"
+    "commit": "790a56fb67d6408ccf970fceefa1528bf251a8c9",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46739119140",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46739106631"
   },
-  "previousVerifiedCommit": "9678b493cbdf8486c99e1e16a20b54b95ffa76eb",
+  "previousVerifiedCommit": "790a56fb67d6408ccf970fceefa1528bf251a8c9",
   "latestVerifiedMilestoneTag": null,
-  "githubSynchronizationStatus": "source-review commit verified; subsequent evidence update records prior results",
+  "githubSynchronizationStatus": "verified through prior commit; closure documentation pending publication",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -54,16 +55,19 @@
     "KI-005",
     "KI-006",
     "KI-007",
-    "KI-008"
+    "KI-009"
   ],
-  "recommendedNextAction": "Owner saves/verifies main/develop PR and foundation-CI protection rules; then complete M00 integration/tag gates. Source review is resolved and issue #1 closed.",
-  "lastUpdateTimestamp": "2026-12-01T20:32:44.425354+00:00",
+  "recommendedNextAction": "Verify closure CI and merge through protected PRs; publish/verify annotated milestone-00-complete after owner CLI login, then begin M01.",
+  "lastUpdateTimestamp": "2026-12-01T20:42:34.396074+00:00",
   "featuresImplemented": [],
   "repositoryPolicySnapshot": {
-    "checkedAt": "2026-12-01T20:32:44.425329+00:00",
-    "mainProtected": false,
-    "developProtected": false,
-    "administrationEndpointStatus": "403 integration restriction",
-    "mainObservedCommit": "a4932fbb0b7c2a954b7814ec9b966778a50b7c35"
+    "checkedAt": "2026-12-01T20:42:34.396022+00:00",
+    "mainProtected": true,
+    "developProtected": true,
+    "requiredCheck": "foundation",
+    "checkAppId": 15368,
+    "enforcementLevel": "everyone",
+    "additionalRuleSettings": "owner-confirmed; full administration read remains restricted",
+    "report": "docs/test-reports/M00_REPOSITORY_POLICY.md"
   }
 }
