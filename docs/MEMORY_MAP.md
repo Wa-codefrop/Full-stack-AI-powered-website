@@ -23,7 +23,7 @@ flowchart TB
   M0 --> Cloud[PENDING M11: Hosting / Cloud Run / Secrets / monitoring]
   M0 --> Source[DOC: supplied scan read and 149 topics compared]
   M0 --> RepoPolicy[DOC: protected branches and required CI verified]
-  M0 --> Remote[DOC: foundation published; CI passed; PR ready; independent approval pending]
+  M0 --> Remote[DOC: foundation published; CI passed; PR ready; approved solo policy]
   Worker --> Risk[OPEN RISK: egress, native licenses and quality]
   Data --> Restore[PENDING: retention / backup / restoration proof]
 ```

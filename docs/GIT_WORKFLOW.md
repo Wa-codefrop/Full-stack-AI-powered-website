@@ -47,3 +47,8 @@ reads show protected=true, foundation required from GitHub Actions for everyone.
 admin endpoints remain restricted; additional settings are owner-attested. Use ordinary
 protected PR merges. Final annotated tag publication needs local gh login because the
 connector has no tag-create operation; owner was asked to configure it securely.
+
+Current approved policy: ADR-006 allows zero external approvals on main/develop.
+Required PR/CI/admin enforcement retained; all other protection fields compared unchanged.
+Native gh/Git authentication works outside sandbox for ordinary annotated-tag publication.
+No self-approval, direct protected-branch push or bypass is authorized.

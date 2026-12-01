@@ -127,3 +127,13 @@ head merge into develop; GitHub returned 405 requiring one write-access approvin
 review. No merge happened. KI-010 / M00-PR-REVIEW require independent collaborator
 approval; no policy bypass/self-approval attempted. Local gh sign-in remains pending
 for annotated-tag publication (KI-009). No tag/M01 work; asked owner to arrange review.
+
+## Approved solo-maintainer policy — 2026-12-02
+
+Owner explicitly authorized required approving reviews 1→0 on main/develop. Snapshotted
+complete settings; narrow PATCH/readback comparisons proved only that count changed.
+ADR-006 and repository-policy.json record authorization/evidence. Required PR/CI/provider,
+admin enforcement, force/deletion blocks and strictness retained. No independent review
+fabricated. gh works outside network sandbox; prior sandbox invalid-token output was
+not a valid credential diagnosis. KI-009/KI-010 resolved. Completing protected PR/CI/tag
+workflow; no M01 before verified tag.

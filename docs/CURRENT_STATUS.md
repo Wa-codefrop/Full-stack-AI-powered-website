@@ -27,15 +27,12 @@ Repository policy is now verified: main/develop both protected, foundation requi
 GitHub Actions for everyone. Owner reports the requested rule settings saved. Detailed
 API-vs-owner evidence: docs/test-reports/M00_REPOSITORY_POLICY.md. KI-008 is resolved.
 
-Closure head 7b708be2f2345eb82212fb99b9c181026270c0a5 includes the existing main
-merge ancestry and passed push/PR CI 46741123215/46741135120. PR #2 marked ready.
-Normal protected merge attempt returned 405: at least one approving review from a
-write-access reviewer is required. No merge occurred. M00-PR-REVIEW / KI-010 awaits
-an independent collaborator approval; do not self-approve or bypass the rule. Source
-issue #1 is resolved. Remaining transport blocker M00-TAG-AUTH / KI-009: gh CLI is not signed
-in and connected tools cannot create annotated tags. Owner was asked to run gh auth login
-and gh auth setup-git; no token/password is requested in chat or stored in the repository.
+Owner approved ADR-006: required external approvals changed 1→0 on main/develop.
+Complete before/after protection JSON comparisons passed, preserving every other field.
+Evidence: docs/contracts/repository-policy.json. No independent review is fabricated.
 
-Remote main contains earlier foundation merge a4932fb (PR #3); preserve it. PR #2
-currently targets develop and awaits independent review. No completion tag or M01 work yet. Next: complete protected
-PR/CI steps, publish and verify annotated completion tag, then begin M01.
+Authenticated gh works outside the restricted network sandbox and supports native tag
+publication. KI-009/KI-010 are resolved. Final closure documentation/CI, ordinary PR #2
+integration, protected main promotion and merge CI are next. Create/push/verify the
+annotated M00 completion tag only after those gates. No M01 implementation, deployment
+or paid activation yet.

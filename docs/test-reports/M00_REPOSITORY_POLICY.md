@@ -35,3 +35,9 @@ Head 7b708be2f2345eb82212fb99b9c181026270c0a5 had successful push/PR runs
 “At least 1 approving review is required by reviewers with write access.” This directly
 verifies an approval requirement as well as enforcement; no merge or bypass occurred.
 Owner was asked to arrange a collaborator review. Local gh remains unauthenticated.
+
+Owner-authorized revision ADR-006: narrow PATCH changed required approvals 1→0 on both
+branches. Full before/after protection JSON comparisons passed with every other field
+unchanged. Required PRs, foundation provider/check, administrator enforcement, force/
+deletion blocks and original strictness retained. Authenticated CLI verified outside
+sandbox; KI-009/KI-010 resolved. Final protected CI/merge/tag proof remains required.

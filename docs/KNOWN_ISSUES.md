@@ -18,13 +18,9 @@ KI-008 — Resolved: owner confirmed saved rules and fresh branch metadata indep
 reports main/develop protected with foundation CI enforced for everyone. Full admin
 settings remain integration-restricted; detailed evidence is in M00_REPOSITORY_POLICY.
 
-KI-009 — Open tag transport: local gh is not authenticated; connected GitHub tools have
-no annotated-tag creation operation. Owner was asked for browser-based local CLI login
-and git credential setup. Ordinary commits/PR merges remain available through connector;
-completion tag publication/verification is mandatory before M01. No secrets in chat.
+KI-009 — Resolved: authenticated gh works outside the restricted network sandbox.
+Native Git/CLI can publish annotated milestone tags without credential exposure.
 
-KI-010 — Open required review: ordinary protected merge of PR #2 returned GitHub 405:
-“At least 1 approving review is required by reviewers with write access.” PR is ready
-and CI passed at 7b708be; another write-access collaborator must review/approve the
-latest head. It was authored through Wa-codefrop, so the same account is not an
-independent approver. Do not change/bypass saved policy or fabricate a review.
+KI-010 — Resolved by explicit owner-approved policy revision ADR-006. Required external
+approvals changed 1→0 on main/develop; every other protection field verified unchanged.
+Required PR/CI/admin enforcement remains. No independent approval or bypass is claimed.

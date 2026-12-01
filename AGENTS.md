@@ -53,6 +53,10 @@ releases. The first repository commit may bootstrap the M00 branch because the r
 is empty. After access is restored, establish main/develop and a reviewed PR without
 bypassing protections. Do not automatically deploy on push.
 
+ADR-006 records the owner-approved solo-maintainer policy: zero required external
+approvals on main/develop, with protected PRs, required CI and administrator enforcement
+retained. Use normal protected merges; never fabricate an independent approval.
+
 Plan → implement → relevant functional/security/regression checks → update docs,
 memory, traceability and report → review staged diff/secrets → commit → push → verify
 exact remote SHA and required CI → PR/merge as applicable → annotated completion tag

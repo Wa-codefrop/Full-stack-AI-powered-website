@@ -1,0 +1,38 @@
+{
+  "verifiedOn": "2026-12-02",
+  "authorization": "ADR-006",
+  "branches": [
+    {
+      "branch": "main",
+      "requiresPullRequest": true,
+      "requiredApprovals": 0,
+      "requiredChecks": [
+        "foundation"
+      ],
+      "checkAppIds": [
+        15368
+      ],
+      "strict": true,
+      "enforceAdmins": true,
+      "allowForcePushes": false,
+      "allowDeletions": false,
+      "otherFieldsUnchanged": true
+    },
+    {
+      "branch": "develop",
+      "requiresPullRequest": true,
+      "requiredApprovals": 0,
+      "requiredChecks": [
+        "foundation"
+      ],
+      "checkAppIds": [
+        15368
+      ],
+      "strict": false,
+      "enforceAdmins": true,
+      "allowForcePushes": false,
+      "allowDeletions": false,
+      "otherFieldsUnchanged": true
+    }
+  ]
+}

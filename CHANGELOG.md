@@ -13,3 +13,6 @@
 - Recorded 62 equivalent topic-wording differences, source spelling and tentative exam
   date/100-MCQ provenance; unknown exam policies remain null.
 - No educational functionality is implemented; no milestone completion tag exists.
+
+- Applied owner-approved solo policy ADR-006; required PR/CI/admin enforcement retained,
+  every other protection field verified unchanged.

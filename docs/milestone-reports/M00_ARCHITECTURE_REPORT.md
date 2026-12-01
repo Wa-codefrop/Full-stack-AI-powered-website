@@ -60,7 +60,7 @@ not claimed. Source-review evidence: docs/test-reports/M00_HEC_SOURCE_REVIEW.md.
 | Local static and negative checks | Passed: source-update static checks + all 13 negative tests |
 | Local commit and reviewed staged diff | Verified: architecture 0478460 + tests/memory aae2139 |
 | Foundation remote SHA and CI | Verified at aae2139; push and PR runs passed |
-| PR/merge where required | PR #2 ready; protected merge rejected 405 pending one independent approval |
+| PR/merge where required | ADR-006 resolves external review gate; final CI/protected merges pending |
 | Annotated remote milestone-00-complete tag | Not created; gates unmet |
 
 ## Version control and continuation
@@ -91,3 +91,7 @@ Normal merge attempt was rejected with 405 requiring one approving write-access 
 no merge or bypass occurred. Recommended action: independent collaborator approves
 latest PR #2, then recheck CI and merge through policy; publish/verify annotated tag
 after owner CLI login. KI-009 and KI-010 remain external completion blockers.
+
+Owner approved ADR-006: required approvals changed 1→0 on main/develop; full protection
+records verified otherwise identical. Local CLI authentication works; KI-009/KI-010
+resolved. Final ordinary protected merges/CI and annotated remote tag remain pending.
