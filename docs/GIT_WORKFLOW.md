@@ -1,0 +1,31 @@
+# Git and GitHub workflow
+
+Designated remote: https://github.com/Wa-codefrop/Full-stack-AI-powered-website.git.
+Discovery found an initialized repository with no commits, no source or uncommitted
+user work. Owner made the remote public and subsequently configured connector access.
+An initial integration 403 is resolved: bootstrap .gitignore commit was accepted and
+fetched. gh is not signed in; connector writes and public Git fetch are available.
+Fetch and verify current remote branch state before publishing additional commits.
+
+Authorization from brief §29 permits ordinary project commits/pushes. It excludes public
+repository creation, force-push, destructive operations, student data exposure and
+production deployment. Do not repeatedly request approval for already-authorized work.
+
+Branches: main stable verified versions; develop integration; milestone/NN-name for
+milestone work; feature/*, fix/* and security/* from current integration as needed.
+M00 starts on milestone/00-architecture because history is unborn. Once remote access
+works, inspect/fetch existing refs, preserve new remote work, establish bootstrap base
+without fabricating an approved milestone, then use a PR into develop. Require CI before
+merge and review/protection where supported. Never bypass protection or self-approve a
+mandatory independent review. Main is promoted only from verified integration commits.
+
+Completion: review actual/staged diff; tests and secret review; update docs/state;
+Conventional Commit; non-force push; compare exact remote SHA; inspect required check
+conclusions; complete PR/merge; verify merge; annotated milestone-NN-complete tag;
+push and verify both tag object and peeled commit. A partial documentation push is not
+milestone completion. CI missing or inaccessible is not equivalent to CI passing.
+
+GitHub app setup: owner installs/configures ChatGPT Codex Connector for this repository,
+including requested content/workflow permissions. Public visibility does not grant the
+app write access. Local alternative is owner-managed gh auth login; never ask for tokens
+in chat/files. Record actual failures and stop completion at the failing gate.

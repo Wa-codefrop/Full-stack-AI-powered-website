@@ -1,0 +1,898 @@
+{
+  "schemaVersion": 1,
+  "id": "hec-nsct",
+  "version": "provisional-v1",
+  "publicationStatus": "draft-unverified",
+  "source": "docs/source/MASTER_DEVELOPMENT_PROMPT.txt",
+  "officialSourceVerified": false,
+  "subjects": [
+    {
+      "id": "hec-area-01",
+      "name": "Problem Solving and Analytical Skills",
+      "weightPercent": 20,
+      "topics": [
+        {
+          "id": "hec-01-01",
+          "name": "Introduction to Problem Solving",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-02",
+          "name": "Problem Understanding and Analysis",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-03",
+          "name": "Logical Reasoning Fundamentals",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-04",
+          "name": "Algorithms and Flow Control",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-05",
+          "name": "Data Representation and Abstraction",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-06",
+          "name": "Pattern Recognition and Generalization",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-07",
+          "name": "Mathematical and Quantitative Reasoning",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-08",
+          "name": "Algorithmic Thinking",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-09",
+          "name": "Critical Thinking and Decision Making",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-10",
+          "name": "Debugging and Error Analysis",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-11",
+          "name": "Complexity and Efficiency Awareness",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-12",
+          "name": "Problem Solving Using Programming",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-13",
+          "name": "Data-Driven Problem Solving",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-14",
+          "name": "Creative and Innovative Thinking",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-15",
+          "name": "Real-World Problem Solving",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-01-16",
+          "name": "Communication and Documentation of Solutions",
+          "provenance": "user-brief-awaiting-official-comparison"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-02",
+      "name": "Programming (C++/Java/Python)",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-02-01",
+          "name": "Programming Fundamentals",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-02",
+          "name": "Data Types and Variables",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-03",
+          "name": "Operators and Expressions",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-04",
+          "name": "Control Structures",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-05",
+          "name": "Functions and Methods",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-06",
+          "name": "Input/Output Handling",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-07",
+          "name": "Strings and Text Processing",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-08",
+          "name": "Arrays and Collections",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-09",
+          "name": "Object-Oriented Programming",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-10",
+          "name": "Memory Management Concepts",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-11",
+          "name": "Exception and Error Handling",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-12",
+          "name": "Modules, Packages and Libraries",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-13",
+          "name": "Advanced Programming Concepts",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-14",
+          "name": "Introductory Concurrency and Parallelism",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-15",
+          "name": "Debugging, Testing and Optimization",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-02-16",
+          "name": "Software Development Practices",
+          "provenance": "user-brief-awaiting-official-comparison"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-03",
+      "name": "Data Structures and Algorithms",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-03-01",
+          "name": "Foundations of Data Structures and Algorithms",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-02",
+          "name": "Linear Data Structures",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-03",
+          "name": "Non-Linear Data Structures",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-04",
+          "name": "Searching Algorithms",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-05",
+          "name": "Sorting Algorithms",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-06",
+          "name": "Hashing",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-07",
+          "name": "Tree Algorithms",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-08",
+          "name": "Graph Algorithms",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-09",
+          "name": "Algorithm Design Techniques",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-10",
+          "name": "Advanced Data Structures",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-11",
+          "name": "String Algorithms",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-03-12",
+          "name": "Complexity and Optimization",
+          "provenance": "user-brief-awaiting-official-comparison"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-04",
+      "name": "Databases",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-04-01",
+          "name": "Introduction to Database Systems",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-02",
+          "name": "Database System Architecture",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-03",
+          "name": "Data Models",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-04",
+          "name": "Relational Database Concepts",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-05",
+          "name": "Relational Algebra and Calculus",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-06",
+          "name": "SQL",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-07",
+          "name": "Advanced SQL",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-08",
+          "name": "Database Design and Normalization",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-09",
+          "name": "Transaction Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-10",
+          "name": "Concurrency Control",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-11",
+          "name": "Recovery Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-12",
+          "name": "Indexing and File Organization",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-13",
+          "name": "Query Processing and Optimization",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-14",
+          "name": "Database Security",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-15",
+          "name": "Distributed Databases",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-16",
+          "name": "NoSQL and Modern Databases",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-04-17",
+          "name": "Introductory Data Warehousing and Data Mining",
+          "provenance": "user-brief-awaiting-official-comparison"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-05",
+      "name": "Web Development",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-05-01",
+          "name": "Introduction to Web Development",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-02",
+          "name": "Web Architecture and Protocols",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-03",
+          "name": "HTML Fundamentals",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-04",
+          "name": "CSS Fundamentals",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-05",
+          "name": "Advanced CSS and Responsive Design",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-06",
+          "name": "JavaScript Fundamentals",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-07",
+          "name": "Advanced JavaScript",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-08",
+          "name": "Frontend Frameworks and Libraries",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-09",
+          "name": "Backend Development Fundamentals",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-10",
+          "name": "Server-Side Programming",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-11",
+          "name": "Databases for Web Applications",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-12",
+          "name": "Web Security",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-13",
+          "name": "Web Performance and Optimization",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-14",
+          "name": "Web Testing and Debugging",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-15",
+          "name": "Deployment and Hosting",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-16",
+          "name": "Web APIs and Integration",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-05-17",
+          "name": "Modern Web Development Practices",
+          "provenance": "user-brief-awaiting-official-comparison"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-06",
+      "name": "Computer Networks and Cloud Computing",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-06-01",
+          "name": "Data Communication",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-06-02",
+          "name": "Computer Networks",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-06-03",
+          "name": "Data Link Layer",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-06-04",
+          "name": "Network Layer",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-06-05",
+          "name": "Transport Layer",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-06-06",
+          "name": "Application Layer",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-06-07",
+          "name": "Wireless Networks",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-06-08",
+          "name": "Cloud Computing",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-06-09",
+          "name": "Network Security from the Networks Perspective",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-06-10",
+          "name": "Next Generation Networks",
+          "provenance": "user-brief-awaiting-official-comparison"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-07",
+      "name": "Software Engineering",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-07-01",
+          "name": "Introduction to Software Engineering",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-02",
+          "name": "Software Process Models",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-03",
+          "name": "Agile Software Development",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-04",
+          "name": "Software Requirements Engineering",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-05",
+          "name": "Software Project Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-06",
+          "name": "Software Design",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-07",
+          "name": "Software Architecture",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-08",
+          "name": "User Interface Design",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-09",
+          "name": "Software Implementation and Coding",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-10",
+          "name": "Software Testing",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-11",
+          "name": "Software Maintenance and Evolution",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-12",
+          "name": "Software Quality Assurance",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-13",
+          "name": "Software Metrics and Measurement",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-14",
+          "name": "Software Configuration Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-15",
+          "name": "Software Risk Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-07-16",
+          "name": "Software Security Engineering",
+          "provenance": "user-brief-awaiting-official-comparison"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-08",
+      "name": "AI, Machine Learning and Data Analytics",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-08-01",
+          "name": "Introduction to AI, ML and Data Analytics",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-02",
+          "name": "Mathematical Foundations",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-03",
+          "name": "Python for AI and Data Analytics",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-04",
+          "name": "Data Collection and Preprocessing",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-05",
+          "name": "Exploratory Data Analysis",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-06",
+          "name": "Supervised Learning",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-07",
+          "name": "Ensemble Learning",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-08",
+          "name": "Unsupervised Learning",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-09",
+          "name": "Model Evaluation and Validation",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-10",
+          "name": "Feature Engineering and Selection",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-11",
+          "name": "Deep Learning Fundamentals",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-12",
+          "name": "Advanced Deep Learning",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-13",
+          "name": "Natural Language Processing",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-14",
+          "name": "Computer Vision",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-15",
+          "name": "Introductory Big Data Analytics",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-16",
+          "name": "Model Deployment and MLOps Basics",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-08-17",
+          "name": "AI Ethics, Security and Privacy",
+          "provenance": "user-brief-awaiting-official-comparison"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-09",
+      "name": "Operating Systems",
+      "weightPercent": 5,
+      "topics": [
+        {
+          "id": "hec-09-01",
+          "name": "Introduction to Operating Systems",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-02",
+          "name": "Operating System Structures",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-03",
+          "name": "Process Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-04",
+          "name": "CPU Scheduling",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-05",
+          "name": "Thread Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-06",
+          "name": "Concurrency and Synchronization",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-07",
+          "name": "Deadlocks",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-08",
+          "name": "Memory Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-09",
+          "name": "File System Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-10",
+          "name": "Secondary Storage Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-11",
+          "name": "Input/Output Systems",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-09-12",
+          "name": "Protection and Security",
+          "provenance": "user-brief-awaiting-official-comparison"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-10",
+      "name": "Cyber Security",
+      "weightPercent": 5,
+      "topics": [
+        {
+          "id": "hec-10-01",
+          "name": "Introduction to Cyber Security",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-02",
+          "name": "Security Fundamentals and Principles",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-03",
+          "name": "Cryptography Basics",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-04",
+          "name": "Network Security",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-05",
+          "name": "Operating System Security",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-06",
+          "name": "Web Application Security",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-07",
+          "name": "Malware and Attack Techniques",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-08",
+          "name": "Authentication and Access Control",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-09",
+          "name": "Secure Software Development",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-10",
+          "name": "Wireless and Mobile Security",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-11",
+          "name": "Cloud and Virtualization Security",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-12",
+          "name": "Digital Forensics",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-13",
+          "name": "Incident Response and Management",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-14",
+          "name": "Security Monitoring and Auditing",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-15",
+          "name": "Cyber Laws and Ethics",
+          "provenance": "user-brief-awaiting-official-comparison"
+        },
+        {
+          "id": "hec-10-16",
+          "name": "Emerging Trends in Cyber Security",
+          "provenance": "user-brief-awaiting-official-comparison"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "questionCount": 100,
+    "tentativeDates": [
+      "2027-01-23",
+      "2027-01-24"
+    ],
+    "dateStatus": "tentative-user-supplied",
+    "durationMinutes": null,
+    "passingScore": null,
+    "negativeMarking": null
+  },
+  "template": {
+    "days": 53,
+    "originalStart": "2026-12-01",
+    "originalEnd": "2027-01-22",
+    "allocations": [
+      {
+        "startDay": 1,
+        "endDay": 9,
+        "areaId": "hec-area-01"
+      },
+      {
+        "startDay": 10,
+        "endDay": 14,
+        "areaId": "hec-area-02"
+      },
+      {
+        "startDay": 15,
+        "endDay": 19,
+        "areaId": "hec-area-03"
+      },
+      {
+        "startDay": 20,
+        "endDay": 24,
+        "areaId": "hec-area-04"
+      },
+      {
+        "startDay": 25,
+        "endDay": 29,
+        "areaId": "hec-area-05"
+      },
+      {
+        "startDay": 30,
+        "endDay": 34,
+        "areaId": "hec-area-06"
+      },
+      {
+        "startDay": 35,
+        "endDay": 39,
+        "areaId": "hec-area-07"
+      },
+      {
+        "startDay": 40,
+        "endDay": 44,
+        "areaId": "hec-area-08"
+      },
+      {
+        "startDay": 45,
+        "endDay": 47,
+        "areaId": "hec-area-09"
+      },
+      {
+        "startDay": 48,
+        "endDay": 50,
+        "areaId": "hec-area-10"
+      },
+      {
+        "startDay": 51,
+        "endDay": 53,
+        "purpose": "Full Mock Tests, Revision and Placement Preparation"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "reviewedOn": "2026-12-02",
+  "currency": "USD",
+  "requestsPerStudentPerDay": 8,
+  "activeDaysPerMonth": 22,
+  "inputTokensPerRequest": 4000,
+  "billedOutputTokensPerRequest": 1000,
+  "pricesPerMillionTokens": {
+    "flashLite35": { "input": 0.3, "output": 2.5 },
+    "flash38December2026": { "input": 0.75, "output": 3.75 },
+    "flash38January2027": { "input": 1.5, "output": 7.5 }
+  },
+  "scenarios": [
+    { "activeStudents": 100, "requests": 17600, "expectedAiUsd": { "flashLite35": 65.12, "flash38December2026": 118.8, "flash38January2027": 237.6 } },
+    { "activeStudents": 1000, "requests": 176000, "expectedAiUsd": { "flashLite35": 651.2, "flash38December2026": 1188, "flash38January2027": 2376 } }
+  ],
+  "cloudRunReference": {
+    "region": "us-central1",
+    "billing": "request-based",
+    "requests": 30000,
+    "allocatedSecondsPerRequest": 2,
+    "vcpu": 1,
+    "memoryGiB": 0.5,
+    "usdPerVcpuSecond": 0.000024,
+    "usdPerGiBSecond": 0.0000025,
+    "usdPerMillionRequests": 0.4,
+    "expectedGrossUsd": 1.527
+  },
+  "pricingSource": "https://aistudio.google.com/docs/pricing",
+  "exclusions": ["tax", "region differences", "multimodal", "grounding", "OCR", "transcription", "embeddings", "provider cache storage", "retries", "file workers"]
+}

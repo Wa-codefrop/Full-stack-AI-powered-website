@@ -1,0 +1,29 @@
+# Milestones and acceptance gates
+
+M00 is in progress; M01–M12 are Not Started. No completion tag exists. Source §30 defines full scope; summaries below never waive those requirements. Every milestone depends on the previous verified completion.
+
+Shared completion gate: applicable functional/integration/E2E/security/regression checks, builds/type/lint/format/scans where code exists; docs/memory/state/matrix/report; reviewed Git commit; verified non-force GitHub push; required CI and PR/merge; annotated remote tag. Unavailable checks stay unverified and stop progression.
+
+| Milestone | Scope and acceptance | Status |
+|---|---|---|
+| M00: Discovery, architecture and planning | All required artifacts exist; every source section is assigned; schema/API/security/cost feasibility reviewed; official syllabus read and compared; GitHub identity/permissions and remote content verified. | In Progress |
+| M01: Project foundation and authentication | Auth lifecycle, verified-email gates, roles, two-user isolation, denied Firestore/Storage rules, environment guards, structured errors/logs and responsive accessible foundation pass emulator/API/UI/build/CI checks. | Not Started |
+| M02: Curriculum and personalized roadmap engine | All official topics and weights validated; manual/hybrid/template roadmaps persist; calendar/timeline/all requested views/exports, rest days, timezone, impossible schedules, prerequisites and approved rescheduling preserve evidence. | Not Started |
+| M03: Student memory map and learning progress | Graph and accessible list expose evidence-driven mastery/status/history; DAG/filter/export/deletion and two-user isolation tests pass; no client score setter. | Not Started |
+| M04: AI mentor integration | Five-stage mentor, bounded owner context/private cache, model/prompt schemas, quota reservations, injection tests, outage fallback and provider usage accounting pass with authorized provider evaluation. | Not Started |
+| M05: Assessments and mock examination engine | Versioned question/rubric bank; >=80% objective checkpoint plus rubric gates; deterministic grading, immutable submission, server timer/race handling and exact weighted 100-question mocks pass. MVP staging eligibility only. | Not Started |
+| M06: Revision, placement and student analytics | Spaced repetition, flashcards, notes, mistakes, placement coaching, personal analytics and timezone-safe deduplicated in-app reminders pass meaningful fixtures and privacy tests. | Not Started |
+| M07: Student digital library | Each enabled document/image/audio/video format passes signature/MIME/size/quota/resume/private download/delete tests; consented extraction/OCR/transcription/grounding cites real source anchors. | Not Started |
+| M08: File conversion and compression toolkit | Requested file operations are implemented or explicitly unresolved (never silently waived); accuracy and license review pass; sandbox egress/metadata/filesystem/process/time/memory limits and cleanup proven. | Not Started |
+| M09: Traffic analytics, leads and administration | Consented allowlisted traffic events, idempotent aggregates/funnels, lead consent/unsubscribe, scoped admin/export/audit/usage controls pass negative and fixture tests. | Not Started |
+| M10: Comprehensive security hardening | Threat model, Auth/API/rules/storage/AI/workers/cloud/CI/privacy/supply chain reviewed; authorized security tests and backup restore executed; exploitable critical/high issues resolved. | Not Started |
+| M11: Performance, deployment and production readiness | Measured performance, responsive/accessibility/browser journeys, monitoring/cost controls, immutable authorized staging deploy, backup restore and rollback verified; production requires explicit approval. | Not Started |
+| M12: Final verification and handover | Full traceability audit, source/docs consistency, all milestone evidence/CI/commits/tags, handover and replacement-agent resume drill verified; release limitations and cost plan are accurate. | Not Started |
+
+## M00 specific verification
+
+Required architecture covers UI, operational database, API policies, ownership, private storage, processing isolation, AI context, learning graph, analytics/lead privacy, environment separation and recovery. Documentation must support a clean agent handover. Cost assumptions use current official references and distinguish calculated estimates from unknown regional costs. Preserve all user topics. The direct official syllabus source remains unavailable; search-index evidence is supporting context, not an archived authoritative attachment. Do not mark M00 complete on the strength of provisional data.
+
+## Practical release sequence
+
+Educational MVP is M01–M05. Review authorized staging readiness at that point; enable later modules only when their actual capability and security tests pass. M06–M09 extend the platform. M10–M11 establish production release evidence; M12 performs complete handover. Actual production deployment and paid activation remain separate approvals. A successful push has no deployment side effect.

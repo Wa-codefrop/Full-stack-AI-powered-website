@@ -1,0 +1,49 @@
+# AI context, persistent learning memory and knowledge graph
+
+Keep six namespaces: recent conversational turns, structured long-term memory,
+versioned official curriculum, consented uploaded-document chunks, immutable assessment
+history and student-authored notes. All private data has uid and resource scope; public
+curriculum explanations may be shared only when no personalized data enters the prompt.
+
+Pipeline: authenticate → authorize topic/session/file → reserve daily token budget →
+retrieve bounded owner-scoped records → check consent → construct versioned prompt →
+provider adapter → schema/source validation → store safe response → reconcile usage.
+Use a context budget (proposed max 8k input tokens/2k billed output tokens per request,
+including reasoning where provider controls allow). Revalidate provider semantics and
+reserve conservatively when reasoning usage cannot be exactly capped. Expire leases;
+ambiguous provider timeouts retain a conservative usage charge until reconciliation.
+
+Private cache key includes uid, curriculum/version, topic, learning mode, prompt/model
+version, consent revision and relevant memory/document revisions. Deletion or consent
+withdrawal invalidates cache and derived chunks. No personalized shared CDN cache.
+Summaries preserve misconceptions/source references and never fabricate assessment
+evidence. Summaries are generated content, not authoritative progress records.
+
+Guided teaching is a server-owned state machine: simple everyday explanation →
+technical breakdown → examination radar → placement interview angle → checkpoint.
+Each checkpoint has 3–5 scenario MCQs and at least one practical/interview question.
+Answer keys remain separate from the pre-submission response. Failed checkpoints
+request a different explanation and new questions; guided unlocking requires server
+evidence. Flexible/revision/exam/interview modes preserve honest mastery status.
+
+Proposed mastery policy v1: objective accuracy 50%, practical rubric 30%, recent revision
+20%, only over eligible scored evidence; absent required evidence yields insufficient
+evidence, not a redistributed perfect score. Default checkpoint MCQs >=80% plus required
+practical rubric criteria gate advancement. Consistency/misconceptions are separately
+shown and may cap a mastered state under a documented versioned rule. Retention is an
+estimate calculated separately from days since success, never a measured cognitive fact.
+Policy parameters require curriculum administrator approval and fixture tests at M03/M05.
+
+Graph topology comes from immutable curriculum nodes/dependencies. User node state is
+a projection of evidence (not a duplicated authoritative score). Validate DAGs, topic
+references and version migrations; related-concept edges may be cyclic but prerequisite
+edges must not. Expose history, weak areas, revision, prerequisites and next action with
+an accessible list alternative. Students may edit/delete optional notes and confidence;
+attempt history follows the published account deletion policy.
+
+Provider is Gemini through a backend interface. Model is required configuration,
+rechecked for support and evaluated at M04, never a permanent source-code constant.
+M00 candidates and pricing appear in TECHNOLOGY_REVIEW/COST_MANAGEMENT. No live call
+has occurred. External AI/file analysis remains disabled without consent and authorized
+provider/billing setup. Saved lessons, roadmaps, notes, prior assessments and memory
+remain available during outages; no fabricated replacement lesson is displayed.
