@@ -1,0 +1,29 @@
+# Data retention and deletion — proposed, requires policy review
+
+| Class | Proposed retention | Deletion and recovery behavior |
+|---|---|---|
+| Profile/preferences/learning/notes | Account lifetime; deletion target <=30 days | Immediately disable account, queue recursive deletion, revoke sessions |
+| Uploaded originals | Until owner deletion/account deletion | Tombstone then remove all generations, previews, chunks and provider copies where supported |
+| Temporary outputs/input staging | <=24 h | Lifecycle plus sweeper; monitor failure; do not promise immediate provider TTL |
+| Quarantine rejected objects | <=24 h absent investigation authorization | Restricted access; no AI or previews |
+| Tutor private conversations/cache | Default 90 days / cache 24 h | User clear/delete; deletion invalidates summaries and derived indexes |
+| Raw traffic/session identifiers | 30 days | TTL and consent-based purge; aggregate only non-identifying summaries |
+| Aggregated business metrics | 13 months | Suppress small sensitive cohorts; document anonymization limitations |
+| Unconverted leads | 180 days after last authorized contact | Purge or renew consent; minimal unsubscribe suppression record |
+| AI usage/idempotency | 90 days / 24 h idempotency window | No content; reconcile reservations before purge |
+| Audit/security events | 180 days | Restricted append-only store/export; no private content |
+| Operational logs | 30 days | Redaction and restricted access; explicit extension approval |
+| Daily backups | 30 days rolling | Expire backups; reapply deletion ledger before restored environment serves users |
+
+Server timestamps are UTC; schedule dates retain IANA timezone and local calendar date.
+Firestore TTL is asynchronous. Application queries exclude expired/tombstoned data;
+sweepers report actual deletion completion. Retention is configurable by environment
+and policy version, not hardcoded legal compliance. Student minors, residency and
+provider terms require owner/legal review before launch.
+
+Deletion job enumerates subcollections (Firestore parent deletion is not recursive),
+storage versions, jobs, cached responses, chunks/embeddings, consent links and external
+provider resources. Stop in-flight publication using deletion epoch/tombstone. Maintain
+minimal deletion ledger sufficient to avoid resurrection during restoration. Export
+requires recent authentication, owner-bound asynchronous job, expiring download and
+redaction of other users/internal secrets. No legal hold is invented without a basis.

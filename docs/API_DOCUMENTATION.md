@@ -1,0 +1,98 @@
+# REST API architecture — planned inventory
+
+No endpoint is currently implemented. contracts/api-inventory.json defines the complete planned route inventory. Authentication registration/login/Google/email verification/recovery use Firebase Auth SDK, not proxy password endpoints. Firebase ID tokens accompany protected API requests. The API verifies identity and resource/capability policy independently.
+
+Common request: Authorization: Bearer <Firebase ID token>; X-Request-Id optional validated UUID; Idempotency-Key required for expensive/irreversible POST operations. Correlate sanitized server request IDs. Success body {data, requestId, nextCursor?}; errors {error:{code,message,details?},requestId}. Never return private stack traces or authorization internals. List limits 1–50 and owner-bound opaque cursor. Unknown IDs use a consistent 404 after policy checks. 400 schema, 401 identity, 403 policy, 409 version/idempotency race, 413 size, 422 domain infeasibility, 429 quota, 503 dependency failure.
+
+| Method / path (prefix /api/v1) | Auth | Owner/capability rule | DTO contract | Rate limit | Audit |
+|---|---|---|---|---|---|
+| GET /health | public | none | HealthResponse → HealthResponse | 30/min | none |
+| POST /auth/revoke-sessions | student recent-auth | self | RevokeSessions → RevokeSessionsResponse | 5/min per uid | audit |
+| GET /me | student | self | ProfileResponse → ProfileResponse | 120/min per uid | none |
+| PATCH /me | student | self | ProfilePatch → ProfilePatchResponse | 30/min per uid | profile change |
+| GET /me/preferences | student | self | PreferencesResponse → PreferencesResponse | 120/min per uid | none |
+| PUT /me/preferences | student | self | PreferencesInput → PreferencesInputResponse | 30/min per uid | none |
+| POST /me/export | student recent-auth | self | ExportRequest → ExportRequestResponse | 10/day per uid, max 2 concurrent | audit |
+| DELETE /me | student recent-auth | self | DeletionRequest → DeletionRequestResponse | 5/min per uid or signed subject | audit |
+| GET /curricula | student | published only | CurriculumPage → CurriculumPage | 120/min per uid | none |
+| GET /curricula/{id}/versions/{version} | student | published only | CurriculumVersion → CurriculumVersionResponse | 120/min per uid | none |
+| POST /roadmaps | student | self | RoadmapCreate → RoadmapCreateResponse | 30/min per uid | creation |
+| GET /roadmaps | student | self | RoadmapPage → RoadmapPage | 120/min per uid | none |
+| GET /roadmaps/{id} | student | self | RoadmapResponse → RoadmapResponse | 120/min per uid | none |
+| PATCH /roadmaps/{id} | student | self + revision | RoadmapPatch → RoadmapPatchResponse | 30/min per uid | change |
+| POST /roadmaps/{id}/reschedule-proposals | student | self | RescheduleInput → RescheduleInputResponse | 30/min per uid | proposal |
+| POST /roadmaps/{id}/reschedule-proposals/{proposal}/approve | student | self + base revision | ApproveProposal → ApproveProposalResponse | 30/min per uid | approval |
+| POST /roadmaps/{id}/duplicate | student | self | DuplicateInput → DuplicateInputResponse | 30/min per uid | creation |
+| PATCH /roadmaps/{id}/items/{item} | student | self + revision | TaskPatch → TaskPatchResponse | 30/min per uid | change |
+| POST /learning-sessions | student | self/topic scope | SessionInput → SessionInputResponse | 30/min per uid | none |
+| POST /learning-sessions/{id}/close | student | self | CloseSession → CloseSessionResponse | 30/min per uid | none |
+| GET /memory-map | student | self + curriculum version | GraphResponse → GraphResponse | 120/min per uid | none |
+| GET /memory/topics/{topic} | student | self | TopicMemoryResponse → TopicMemoryResponse | 120/min per uid | none |
+| PATCH /memory/{id} | student | self optional fields | OptionalMemoryPatch → OptionalMemoryPatchResponse | 30/min per uid | change |
+| DELETE /memory/{id} | student | self optional fields | DeletionResponse → DeletionResponse | 30/min per uid | deletion |
+| POST /tutor/conversations | verified student | self + topic + quota | ConversationCreate → ConversationCreateResponse | 5/min per uid plus atomic token budget | content-free usage |
+| POST /tutor/conversations/{id}/messages | verified student | self + stage + quota | TutorMessageInput → TutorMessageInputResponse | 5/min per uid plus atomic token budget | content-free usage |
+| GET /tutor/conversations/{id}/messages | student | self | MessagePage → MessagePage | 120/min per uid | none |
+| POST /assessments/{id}/attempts | student | self + definition eligibility | AttemptStart → AttemptStartResponse | 30/min per uid | issuance |
+| PUT /assessment-attempts/{id}/answers | student | self + active attempt | AnswerDraft → AnswerDraftResponse | 30/min per uid | none |
+| POST /assessment-attempts/{id}/submit | student | self + active attempt | AttemptSubmission → AttemptSubmissionResponse | 30/min per uid | finalization |
+| GET /assessment-attempts/{id}/result | student | self + finalized | AttemptResult → AttemptResult | 120/min per uid | none |
+| POST /mocks/{id}/attempts | student | self + question availability | MockStart → MockStartResponse | 30/min per uid | issuance |
+| PUT /mock-attempts/{id}/answers | student | self + server deadline | AnswerDraft → AnswerDraftResponse | 30/min per uid | none |
+| POST /mock-attempts/{id}/submit | student | self + deadline/finalization | MockSubmission → MockSubmissionResponse | 30/min per uid | finalization |
+| GET /mock-attempts/{id} | student | self | MockAttemptResponse → MockAttemptResponse | 120/min per uid | none |
+| GET /revision | student | self | RevisionQueue → RevisionQueue | 120/min per uid | none |
+| POST /revision/{id}/review | student | self | RevisionReview → RevisionReviewResponse | 30/min per uid | evidence |
+| GET /flashcards | student | self | FlashcardPage → FlashcardPage | 120/min per uid | none |
+| POST /flashcards | student | self | FlashcardInput → FlashcardInputResponse | 30/min per uid | none |
+| PATCH /flashcards/{id} | student | self | FlashcardPatch → FlashcardPatchResponse | 30/min per uid | none |
+| DELETE /flashcards/{id} | student | self | DeletionResponse → DeletionResponse | 30/min per uid | deletion |
+| GET /notes | student | self | NotePage → NotePage | 120/min per uid | none |
+| POST /notes | student | self | NoteInput → NoteInputResponse | 30/min per uid | none |
+| PATCH /notes/{id} | student | self | NotePatch → NotePatchResponse | 30/min per uid | none |
+| DELETE /notes/{id} | student | self | DeletionResponse → DeletionResponse | 30/min per uid | deletion |
+| GET /mistakes | student | self | MistakePage → MistakePage | 120/min per uid | none |
+| POST /placement/interviews | student | self + quota | InterviewInput → InterviewInputResponse | 5/min per uid plus atomic token budget | usage |
+| GET /analytics/me | student | self | StudentAnalytics → StudentAnalyticsResponse | 120/min per uid | none |
+| GET /notifications | student | self | NotificationPage → NotificationPage | 120/min per uid | none |
+| PATCH /notifications/{id} | student | self | NotificationRead → NotificationReadResponse | 30/min per uid | none |
+| POST /files/upload-intents | verified student | self + quota reservation | UploadIntentInput → UploadIntentInputResponse | 10/hour per uid plus byte reservation | usage |
+| POST /files/{id}/complete | verified student | self + reserved object generation | UploadComplete → UploadCompleteResponse | 10/hour per uid plus byte reservation | scan queued |
+| GET /files | student | self | FilePage → FilePage | 120/min per uid | none |
+| PATCH /files/{id} | student | self safe metadata | FilePatch → FilePatchResponse | 30/min per uid | none |
+| POST /files/{id}/download | student | self + available | DownloadRequest → DownloadRequestResponse | 5/min per uid or signed subject | download |
+| DELETE /files/{id} | student | self | DeletionResponse → DeletionResponse | 30/min per uid | deletion |
+| POST /library/folders | student | self + acyclic hierarchy | FolderInput → FolderInputResponse | 30/min per uid | none |
+| PATCH /library/folders/{id} | student | self | FolderPatch → FolderPatchResponse | 30/min per uid | none |
+| DELETE /library/folders/{id} | student | self + empty/move policy | DeletionResponse → DeletionResponse | 30/min per uid | deletion |
+| POST /files/{id}/ai-consent | verified student | self + purpose consent | FileConsentInput → FileConsentInputResponse | 5/min per uid or signed subject | consent |
+| POST /files/{id}/questions | verified student | self + current consent + quota | DocumentQuestion → DocumentQuestionResponse | 5/min per uid plus atomic token budget | usage |
+| POST /file-jobs | verified student | self + available input + operation quota | FileJobInput → FileJobInputResponse | 10/day per uid, max 2 concurrent | usage |
+| GET /file-jobs/{id} | student | self | FileJobResponse → FileJobResponse | 120/min per uid | none |
+| POST /file-jobs/{id}/cancel | student | self | CancelJob → CancelJobResponse | 30/min per uid | cancellation |
+| POST /outputs/{id}/save | student | self + validated output + quota | SaveOutput → SaveOutputResponse | 30/min per uid | usage |
+| DELETE /outputs/{id} | student | self | DeletionResponse → DeletionResponse | 30/min per uid | deletion |
+| POST /events | consented visitor or student | consent + allowlisted metadata | AnalyticsEvent → AnalyticsEventResponse | 60/min per consented session | none |
+| POST /leads | public purpose consent | form abuse policy | LeadInput → LeadInputResponse | 5/hour per abuse key | consent |
+| POST /consent/withdraw | verified subject or signed expiring link | purpose/subject token | ConsentWithdrawal → ConsentWithdrawalResponse | 5/min per uid or signed subject | withdrawal |
+| GET /admin/analytics | business analyst capability | aggregate-only | BusinessAnalytics → BusinessAnalyticsResponse | 30/min per privileged uid | read |
+| GET /admin/leads | lead manager capability | lead scope | LeadPage → LeadPage | 30/min per privileged uid | read |
+| PATCH /admin/leads/{id} | lead manager capability | lead scope | LeadPatch → LeadPatchResponse | 30/min per privileged uid | change |
+| POST /admin/leads/export | lead export capability | authorized filters | LeadExport → LeadExportResponse | 5/min per uid or signed subject | export |
+| POST /admin/curricula/{id}/versions | curriculum editor capability | draft scope | CurriculumDraft → CurriculumDraftResponse | 30/min per privileged uid | change |
+| POST /admin/curricula/{id}/versions/{version}/publish | curriculum publish capability | reviewed complete provenance + DAG | PublishCurriculum → PublishCurriculumResponse | 30/min per privileged uid | publish |
+| POST /admin/questions | content editor capability | validated draft | QuestionDraft → QuestionDraftResponse | 30/min per privileged uid | change |
+| POST /admin/reports/{id}/resolve | content reviewer capability | reported content | ReportResolution → ReportResolutionResponse | 30/min per privileged uid | review |
+| PATCH /admin/flags/{id} | operations capability | environment scope | FlagPatch → FlagPatchResponse | 5/min per uid or signed subject | change |
+| POST /admin/access-grants | security operator recent-auth | scope + no self escalation | AccessGrantInput → AccessGrantInputResponse | 5/min per uid or signed subject | grant |
+| GET /admin/audit | security auditor capability | permitted metadata | AuditPage → AuditPage | 30/min per privileged uid | read |
+
+## Contract decisions
+
+All named DTOs above are planned schema names, not implemented or complete OpenAPI schemas. M01 introduces the OpenAPI document for actual Auth/profile/health routes and strict shared Zod DTOs; subsequent modules extend it with concrete request/response/error examples before exposure. Do not generate permissive object schemas and call them validated. Default body limit 64 KiB, explicit endpoint exceptions; file bytes use authorized object storage upload, never JSON base64 on the API.
+
+RoadmapCreate includes mode, optional curriculum/version, start/target dates, timezone, bounded availability/rest/commitments and objective. It returns deterministic items, infeasibility details and revision. RoadmapPatch/ApproveProposal require baseRevision; conflicts return 409. User actions cannot mutate past evidence. TutorMessageInput contains bounded text/topic/mode/stage reference; response excludes answer keys before submission. AttemptSubmission carries issued question IDs and typed answers; scores/uid/policy are never accepted. Finalized results are immutable; subjective feedback is labeled AI-assisted.
+
+UploadIntentInput includes filename, declared bytes/MIME and safe association IDs; server derives object ID/owner/quota reservation. Completion verifies actual generation/signature/size. FileJobInput selects an allowlisted operation and bounded settings over owned available file IDs; no command/path/URL fields. AnalyticsEvent metadata is a discriminated allowlist; LeadInput consent is purpose-specific. Admin DTOs reject roles/keys or private records outside their capability. User score/mastery setters and unrestricted AI/tool-execution routes deliberately do not exist.
+
+Backend rate limits must be shared across replicas, configured per environment and tested for races. Idempotency binds uid+operation+request hash, lasts at least the retry window (proposed 24 h) and returns 409 on changed payload. Requests reserve quota before provider/job work. Server timestamps/deadlines govern exams. Audit is content-free and append-only. OpenAPI examples use synthetic data only.

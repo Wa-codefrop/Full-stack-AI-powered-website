@@ -1,0 +1,3804 @@
+{
+  "schemaVersion": 1,
+  "source": "docs/source/MASTER_DEVELOPMENT_PROMPT.txt",
+  "requirements": [
+    {
+      "id": "SR-01",
+      "title": "SECTION 1 — ROLE AND RESPONSIBILITIES",
+      "sourceSection": "1",
+      "sourceLine": 6,
+      "milestones": [
+        0
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-02",
+      "title": "SECTION 2 — PROJECT VISION",
+      "sourceSection": "2",
+      "sourceLine": 36,
+      "milestones": [
+        0
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-03",
+      "title": "SECTION 3 — NON-NEGOTIABLE DEVELOPMENT RULES",
+      "sourceSection": "3",
+      "sourceLine": 76,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-04",
+      "title": "SECTION 4 — TECHNOLOGY STACK",
+      "sourceSection": "4",
+      "sourceLine": 113,
+      "milestones": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-4.1",
+      "title": "4.1 Frontend",
+      "sourceSection": "4.1",
+      "sourceLine": 119,
+      "milestones": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §4.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-4.2",
+      "title": "4.2 Backend",
+      "sourceSection": "4.2",
+      "sourceLine": 135,
+      "milestones": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §4.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-4.3",
+      "title": "4.3 Authentication",
+      "sourceSection": "4.3",
+      "sourceLine": 149,
+      "milestones": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §4.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-4.4",
+      "title": "4.4 Database",
+      "sourceSection": "4.4",
+      "sourceLine": 165,
+      "milestones": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §4.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-4.5",
+      "title": "4.5 File Storage",
+      "sourceSection": "4.5",
+      "sourceLine": 182,
+      "milestones": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §4.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-4.6",
+      "title": "4.6 Artificial Intelligence",
+      "sourceSection": "4.6",
+      "sourceLine": 197,
+      "milestones": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §4.6; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-4.7",
+      "title": "4.7 Google Cloud and Deployment",
+      "sourceSection": "4.7",
+      "sourceLine": 220,
+      "milestones": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §4.7; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-4.8",
+      "title": "4.8 Testing Frameworks",
+      "sourceSection": "4.8",
+      "sourceLine": 236,
+      "milestones": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §4.8; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-4.9",
+      "title": "4.9 Version Control",
+      "sourceSection": "4.9",
+      "sourceLine": 250,
+      "milestones": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §4.9; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-05",
+      "title": "SECTION 5 — STUDENT REGISTRATION AND ONBOARDING",
+      "sourceSection": "5",
+      "sourceLine": 268,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-06",
+      "title": "SECTION 6 — OFFICIAL HEC COMPETENCY TEST CURRICULUM",
+      "sourceSection": "6",
+      "sourceLine": 307,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.1",
+      "title": "6.1 Problem Solving and Analytical Skills — 20%",
+      "sourceSection": "6.1",
+      "sourceLine": 313,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.2",
+      "title": "6.2 Programming (C++/Java/Python) — 10%",
+      "sourceSection": "6.2",
+      "sourceLine": 334,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.3",
+      "title": "6.3 Data Structures and Algorithms — 10%",
+      "sourceSection": "6.3",
+      "sourceLine": 355,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.4",
+      "title": "6.4 Databases — 10%",
+      "sourceSection": "6.4",
+      "sourceLine": 372,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.5",
+      "title": "6.5 Web Development — 10%",
+      "sourceSection": "6.5",
+      "sourceLine": 394,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.6",
+      "title": "6.6 Computer Networks and Cloud Computing — 10%",
+      "sourceSection": "6.6",
+      "sourceLine": 416,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.6; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.7",
+      "title": "6.7 Software Engineering — 10%",
+      "sourceSection": "6.7",
+      "sourceLine": 431,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.7; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.8",
+      "title": "6.8 AI, Machine Learning and Data Analytics — 10%",
+      "sourceSection": "6.8",
+      "sourceLine": 452,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.8; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.9",
+      "title": "6.9 Operating Systems — 5%",
+      "sourceSection": "6.9",
+      "sourceLine": 474,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.9; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.10",
+      "title": "6.10 Cyber Security — 5%",
+      "sourceSection": "6.10",
+      "sourceLine": 491,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.10; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-6.11",
+      "title": "6.11 Curriculum Management Requirements",
+      "sourceSection": "6.11",
+      "sourceLine": 512,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §6.11; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-07",
+      "title": "SECTION 7 — PERSONALIZED AND CUSTOMIZABLE LEARNING ROADMAPS",
+      "sourceSection": "7",
+      "sourceLine": 543,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §7; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-7.1",
+      "title": "7.1 Roadmap Creation Modes",
+      "sourceSection": "7.1",
+      "sourceLine": 551,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §7.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-7.2",
+      "title": "7.2 Default HEC Preparation Template",
+      "sourceSection": "7.2",
+      "sourceLine": 591,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §7.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-7.3",
+      "title": "7.3 Roadmap Customization",
+      "sourceSection": "7.3",
+      "sourceLine": 615,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §7.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-7.4",
+      "title": "7.4 Intelligent Roadmap Rescheduling",
+      "sourceSection": "7.4",
+      "sourceLine": 644,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §7.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-7.5",
+      "title": "7.5 Roadmap Visualization",
+      "sourceSection": "7.5",
+      "sourceLine": 664,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §7.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-08",
+      "title": "SECTION 8 — STUDENT MEMORY MAP AND KNOWLEDGE GRAPH",
+      "sourceSection": "8",
+      "sourceLine": 684,
+      "milestones": [
+        3
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §8; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-8.1",
+      "title": "8.1 Interactive Knowledge Graph",
+      "sourceSection": "8.1",
+      "sourceLine": 705,
+      "milestones": [
+        3
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §8.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-8.2",
+      "title": "8.2 Knowledge States",
+      "sourceSection": "8.2",
+      "sourceLine": 731,
+      "milestones": [
+        3
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §8.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-8.3",
+      "title": "8.3 Topic Node Details",
+      "sourceSection": "8.3",
+      "sourceLine": 746,
+      "milestones": [
+        3
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §8.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-8.4",
+      "title": "8.4 Persistent Learning Memory",
+      "sourceSection": "8.4",
+      "sourceLine": 769,
+      "milestones": [
+        3
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §8.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-8.5",
+      "title": "8.5 Mastery Calculation",
+      "sourceSection": "8.5",
+      "sourceLine": 796,
+      "milestones": [
+        3
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §8.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-8.6",
+      "title": "8.6 Student Memory Map Features",
+      "sourceSection": "8.6",
+      "sourceLine": 815,
+      "milestones": [
+        3
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §8.6; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-09",
+      "title": "SECTION 9 — AI-POWERED PERSONAL MENTOR",
+      "sourceSection": "9",
+      "sourceLine": 836,
+      "milestones": [
+        4,
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §9; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-9.1",
+      "title": "9.1 Sixth-Grade Explanation Rule",
+      "sourceSection": "9.1",
+      "sourceLine": 849,
+      "milestones": [
+        4,
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §9.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-9.2",
+      "title": "9.2 Mandatory Five-Stage Teaching Loop",
+      "sourceSection": "9.2",
+      "sourceLine": 868,
+      "milestones": [
+        4,
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §9.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-9.3",
+      "title": "9.3 Learning Modes",
+      "sourceSection": "9.3",
+      "sourceLine": 938,
+      "milestones": [
+        4,
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §9.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-9.4",
+      "title": "9.4 Additional AI Mentor Features",
+      "sourceSection": "9.4",
+      "sourceLine": 962,
+      "milestones": [
+        4,
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §9.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-9.5",
+      "title": "9.5 AI Reliability",
+      "sourceSection": "9.5",
+      "sourceLine": 983,
+      "milestones": [
+        4,
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §9.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-10",
+      "title": "SECTION 10 — AI CONTEXT AND PERSISTENT STUDENT MEMORY",
+      "sourceSection": "10",
+      "sourceLine": 997,
+      "milestones": [
+        4
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §10; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-11",
+      "title": "SECTION 11 — ASSESSMENT AND QUIZ ENGINE",
+      "sourceSection": "11",
+      "sourceLine": 1057,
+      "milestones": [
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §11; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-11.1",
+      "title": "11.1 Mandatory Mastery Checkpoints",
+      "sourceSection": "11.1",
+      "sourceLine": 1074,
+      "milestones": [
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §11.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-11.2",
+      "title": "11.2 Grading Integrity",
+      "sourceSection": "11.2",
+      "sourceLine": 1086,
+      "milestones": [
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §11.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-11.3",
+      "title": "11.3 Programming Exercise Security",
+      "sourceSection": "11.3",
+      "sourceLine": 1102,
+      "milestones": [
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §11.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-12",
+      "title": "SECTION 12 — FULL-LENGTH MOCK EXAMINATION SYSTEM",
+      "sourceSection": "12",
+      "sourceLine": 1121,
+      "milestones": [
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §12; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-13",
+      "title": "SECTION 13 — REVISION, FLASHCARDS AND MISTAKE NOTEBOOK",
+      "sourceSection": "13",
+      "sourceLine": 1174,
+      "milestones": [
+        6
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §13; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-14",
+      "title": "SECTION 14 — PLACEMENT AND TECHNICAL INTERVIEW PREPARATION",
+      "sourceSection": "14",
+      "sourceLine": 1215,
+      "milestones": [
+        6
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §14; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-15",
+      "title": "SECTION 15 — PERSONAL DIGITAL LIBRARY",
+      "sourceSection": "15",
+      "sourceLine": 1272,
+      "milestones": [
+        7
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §15; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-15.1",
+      "title": "15.1 Supported Files",
+      "sourceSection": "15.1",
+      "sourceLine": 1278,
+      "milestones": [
+        7
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §15.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-15.2",
+      "title": "15.2 Digital Library Features",
+      "sourceSection": "15.2",
+      "sourceLine": 1311,
+      "milestones": [
+        7
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §15.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-15.3",
+      "title": "15.3 AI Integration with Uploaded Files",
+      "sourceSection": "15.3",
+      "sourceLine": 1344,
+      "milestones": [
+        7
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §15.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-15.4",
+      "title": "15.4 File Privacy",
+      "sourceSection": "15.4",
+      "sourceLine": 1374,
+      "milestones": [
+        7
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §15.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-15.5",
+      "title": "15.5 Storage Management",
+      "sourceSection": "15.5",
+      "sourceLine": 1386,
+      "milestones": [
+        7
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §15.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-16",
+      "title": "SECTION 16 — FILE COMPRESSION AND CONVERSION TOOLKIT",
+      "sourceSection": "16",
+      "sourceLine": 1402,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §16; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-16.1",
+      "title": "16.1 PDF Tools",
+      "sourceSection": "16.1",
+      "sourceLine": 1408,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §16.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-16.2",
+      "title": "16.2 Word Document Tools",
+      "sourceSection": "16.2",
+      "sourceLine": 1424,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §16.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-16.3",
+      "title": "16.3 Image Tools",
+      "sourceSection": "16.3",
+      "sourceLine": 1434,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §16.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-16.4",
+      "title": "16.4 Additional Tools",
+      "sourceSection": "16.4",
+      "sourceLine": 1445,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §16.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-16.5",
+      "title": "16.5 Compression Options",
+      "sourceSection": "16.5",
+      "sourceLine": 1456,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §16.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-16.6",
+      "title": "16.6 Conversion Accuracy",
+      "sourceSection": "16.6",
+      "sourceLine": 1476,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §16.6; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-16.7",
+      "title": "16.7 Processing Architecture",
+      "sourceSection": "16.7",
+      "sourceLine": 1492,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §16.7; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-16.8",
+      "title": "16.8 File Processing Security",
+      "sourceSection": "16.8",
+      "sourceLine": 1520,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §16.8; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-16.9",
+      "title": "16.9 Processed Files",
+      "sourceSection": "16.9",
+      "sourceLine": 1543,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §16.9; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-17",
+      "title": "SECTION 17 — STUDENT PERFORMANCE ANALYTICS",
+      "sourceSection": "17",
+      "sourceLine": 1557,
+      "milestones": [
+        6
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §17; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-18",
+      "title": "SECTION 18 — NOTIFICATIONS AND REMINDERS",
+      "sourceSection": "18",
+      "sourceLine": 1598,
+      "milestones": [
+        6
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §18; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-19",
+      "title": "SECTION 19 — TRAFFIC ANALYTICS DATABASE",
+      "sourceSection": "19",
+      "sourceLine": 1630,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §19; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-19.1",
+      "title": "19.1 Track Relevant Events",
+      "sourceSection": "19.1",
+      "sourceLine": 1640,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §19.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-19.2",
+      "title": "19.2 Event Data Model",
+      "sourceSection": "19.2",
+      "sourceLine": 1665,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §19.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-19.3",
+      "title": "19.3 Traffic Privacy",
+      "sourceSection": "19.3",
+      "sourceLine": 1686,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §19.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-19.4",
+      "title": "19.4 Conversion Funnel",
+      "sourceSection": "19.4",
+      "sourceLine": 1705,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §19.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-19.5",
+      "title": "19.5 Business Analytics Dashboard",
+      "sourceSection": "19.5",
+      "sourceLine": 1722,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §19.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-20",
+      "title": "SECTION 20 — LEAD TRACKING AND LEAD MANAGEMENT DATABASE",
+      "sourceSection": "20",
+      "sourceLine": 1752,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §20; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-20.1",
+      "title": "20.1 Lead Records",
+      "sourceSection": "20.1",
+      "sourceLine": 1767,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §20.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-20.2",
+      "title": "20.2 Lead Statuses",
+      "sourceSection": "20.2",
+      "sourceLine": 1786,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §20.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-20.3",
+      "title": "20.3 Lead Management Features",
+      "sourceSection": "20.3",
+      "sourceLine": 1797,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §20.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-20.4",
+      "title": "20.4 Lead Privacy and Security",
+      "sourceSection": "20.4",
+      "sourceLine": 1812,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §20.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-21",
+      "title": "SECTION 21 — ADMINISTRATIVE PORTAL",
+      "sourceSection": "21",
+      "sourceLine": 1833,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §21; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-22",
+      "title": "SECTION 22 — USER INTERFACE AND USER EXPERIENCE",
+      "sourceSection": "22",
+      "sourceLine": 1883,
+      "milestones": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "designArtifact": "docs/UI_DESIGN.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §22; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-22.1",
+      "title": "22.1 Design Direction",
+      "sourceSection": "22.1",
+      "sourceLine": 1897,
+      "milestones": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "designArtifact": "docs/UI_DESIGN.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §22.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-22.2",
+      "title": "22.2 Student Navigation",
+      "sourceSection": "22.2",
+      "sourceLine": 1917,
+      "milestones": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "designArtifact": "docs/UI_DESIGN.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §22.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-22.3",
+      "title": "22.3 Dashboard Requirements",
+      "sourceSection": "22.3",
+      "sourceLine": 1939,
+      "milestones": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "designArtifact": "docs/UI_DESIGN.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §22.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-22.4",
+      "title": "22.4 Accessibility",
+      "sourceSection": "22.4",
+      "sourceLine": 1959,
+      "milestones": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "designArtifact": "docs/UI_DESIGN.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §22.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-23",
+      "title": "SECTION 23 — DATABASE ARCHITECTURE",
+      "sourceSection": "23",
+      "sourceLine": 1979,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "designArtifact": "docs/DATABASE_SCHEMA.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §23; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-24",
+      "title": "SECTION 24 — API ARCHITECTURE",
+      "sourceSection": "24",
+      "sourceLine": 2065,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "designArtifact": "docs/API_DOCUMENTATION.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §24; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-25",
+      "title": "SECTION 25 — AI USAGE AND INFRASTRUCTURE COST MANAGEMENT",
+      "sourceSection": "25",
+      "sourceLine": 2113,
+      "milestones": [
+        0,
+        4,
+        7,
+        8,
+        9,
+        11
+      ],
+      "designArtifact": "docs/COST_MANAGEMENT.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §25; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26",
+      "title": "SECTION 26 — MANDATORY SECURITY ARCHITECTURE",
+      "sourceSection": "26",
+      "sourceLine": 2171,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.1",
+      "title": "26.1 Authentication Security",
+      "sourceSection": "26.1",
+      "sourceLine": 2195,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.2",
+      "title": "26.2 Authorization Security",
+      "sourceSection": "26.2",
+      "sourceLine": 2208,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.3",
+      "title": "26.3 API Security",
+      "sourceSection": "26.3",
+      "sourceLine": 2221,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.4",
+      "title": "26.4 Frontend Security",
+      "sourceSection": "26.4",
+      "sourceLine": 2241,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.5",
+      "title": "26.5 Firestore Security",
+      "sourceSection": "26.5",
+      "sourceLine": 2259,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.6",
+      "title": "26.6 Cloud Storage Security",
+      "sourceSection": "26.6",
+      "sourceLine": 2279,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.6; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.7",
+      "title": "26.7 AI-Specific Security",
+      "sourceSection": "26.7",
+      "sourceLine": 2299,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.7; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.8",
+      "title": "26.8 File Processing Security",
+      "sourceSection": "26.8",
+      "sourceLine": 2320,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.8; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.9",
+      "title": "26.9 Cloud Infrastructure Security",
+      "sourceSection": "26.9",
+      "sourceLine": 2338,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.9; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.10",
+      "title": "26.10 Logging and Audit Security",
+      "sourceSection": "26.10",
+      "sourceLine": 2358,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.10; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.11",
+      "title": "26.11 Supply Chain Security",
+      "sourceSection": "26.11",
+      "sourceLine": 2380,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.11; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.12",
+      "title": "26.12 Security Testing",
+      "sourceSection": "26.12",
+      "sourceLine": 2396,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.12; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-26.13",
+      "title": "26.13 Security Release Gates",
+      "sourceSection": "26.13",
+      "sourceLine": 2419,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §26.13; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-27",
+      "title": "SECTION 27 — PRIVACY AND DATA GOVERNANCE",
+      "sourceSection": "27",
+      "sourceLine": 2441,
+      "milestones": [
+        1,
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "designArtifact": "docs/DATA_RETENTION.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §27; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28",
+      "title": "SECTION 28 — PERSISTENT DEVELOPMENT MEMORY MAP",
+      "sourceSection": "28",
+      "sourceLine": 2477,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.1",
+      "title": "28.1 Required Repository Documentation",
+      "sourceSection": "28.1",
+      "sourceLine": 2491,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.2",
+      "title": "28.2 AGENTS.md",
+      "sourceSection": "28.2",
+      "sourceLine": 2536,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.3",
+      "title": "28.3 DEVELOPMENT_MEMORY.md",
+      "sourceSection": "28.3",
+      "sourceLine": 2559,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.4",
+      "title": "28.4 MEMORY_MAP.md",
+      "sourceSection": "28.4",
+      "sourceLine": 2583,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.5",
+      "title": "28.5 CURRENT_STATUS.md",
+      "sourceSection": "28.5",
+      "sourceLine": 2612,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.6",
+      "title": "28.6 NEXT_ACTIONS.md",
+      "sourceSection": "28.6",
+      "sourceLine": 2628,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.6; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.7",
+      "title": "28.7 HANDOVER.md",
+      "sourceSection": "28.7",
+      "sourceLine": 2644,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.7; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.8",
+      "title": "28.8 Architecture Decision Records",
+      "sourceSection": "28.8",
+      "sourceLine": 2665,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.8; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.9",
+      "title": "28.9 Machine-Readable Project State",
+      "sourceSection": "28.9",
+      "sourceLine": 2685,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.9; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.10",
+      "title": "28.10 Development Memory Update Protocol",
+      "sourceSection": "28.10",
+      "sourceLine": 2716,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.10; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-28.11",
+      "title": "28.11 AI Agent Continuation Protocol",
+      "sourceSection": "28.11",
+      "sourceLine": 2741,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §28.11; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29",
+      "title": "SECTION 29 — MANDATORY GIT AND GITHUB STRATEGY",
+      "sourceSection": "29",
+      "sourceLine": 2778,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.1",
+      "title": "29.1 Repository Initialization",
+      "sourceSection": "29.1",
+      "sourceLine": 2790,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.2",
+      "title": "29.2 Branching Strategy",
+      "sourceSection": "29.2",
+      "sourceLine": 2817,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.3",
+      "title": "29.3 Git Commit Standards",
+      "sourceSection": "29.3",
+      "sourceLine": 2843,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.4",
+      "title": "29.4 Mandatory GitHub Push After Every Milestone",
+      "sourceSection": "29.4",
+      "sourceLine": 2867,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.5",
+      "title": "29.5 Milestone Git Tags",
+      "sourceSection": "29.5",
+      "sourceLine": 2920,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.6",
+      "title": "29.6 GitHub Actions",
+      "sourceSection": "29.6",
+      "sourceLine": 2950,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.6; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.7",
+      "title": "29.7 GitHub Issues and Project Management",
+      "sourceSection": "29.7",
+      "sourceLine": 2980,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.7; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.8",
+      "title": "29.8 Git Repository Security",
+      "sourceSection": "29.8",
+      "sourceLine": 3013,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.8; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.9",
+      "title": "29.9 Accidental Secret Exposure",
+      "sourceSection": "29.9",
+      "sourceLine": 3044,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.9; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.10",
+      "title": "29.10 GitHub Push Failure Handling",
+      "sourceSection": "29.10",
+      "sourceLine": 3060,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.10; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.11",
+      "title": "29.11 GitHub as the Authoritative Development Record",
+      "sourceSection": "29.11",
+      "sourceLine": 3094,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.11; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-29.12",
+      "title": "29.12 Mandatory Pre-Milestone Git Verification",
+      "sourceSection": "29.12",
+      "sourceLine": 3120,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §29.12; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-30",
+      "title": "SECTION 30 — DEVELOPMENT MILESTONES",
+      "sourceSection": "30",
+      "sourceLine": 3144,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/MILESTONES.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §30; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-31",
+      "title": "SECTION 31 — MANDATORY TESTING AFTER EVERY MILESTONE",
+      "sourceSection": "31",
+      "sourceLine": 3704,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §31; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-31.1",
+      "title": "31.1 Code Quality",
+      "sourceSection": "31.1",
+      "sourceLine": 3708,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §31.1; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-31.2",
+      "title": "31.2 Unit Testing",
+      "sourceSection": "31.2",
+      "sourceLine": 3718,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §31.2; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-31.3",
+      "title": "31.3 Integration Testing",
+      "sourceSection": "31.3",
+      "sourceLine": 3732,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §31.3; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-31.4",
+      "title": "31.4 End-to-End Testing",
+      "sourceSection": "31.4",
+      "sourceLine": 3744,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §31.4; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-31.5",
+      "title": "31.5 Negative and Boundary Testing",
+      "sourceSection": "31.5",
+      "sourceLine": 3757,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §31.5; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-31.6",
+      "title": "31.6 Security Testing",
+      "sourceSection": "31.6",
+      "sourceLine": 3773,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §31.6; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-31.7",
+      "title": "31.7 Regression Testing",
+      "sourceSection": "31.7",
+      "sourceLine": 3789,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §31.7; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-31.8",
+      "title": "31.8 Manual Verification",
+      "sourceSection": "31.8",
+      "sourceLine": 3797,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §31.8; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-31.9",
+      "title": "31.9 Test Coverage",
+      "sourceSection": "31.9",
+      "sourceLine": 3812,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §31.9; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-32",
+      "title": "SECTION 32 — MANDATORY MILESTONE COMPLETION GATE",
+      "sourceSection": "32",
+      "sourceLine": 3824,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/MILESTONES.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §32; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-33",
+      "title": "SECTION 33 — MANDATORY MILESTONE REPORT",
+      "sourceSection": "33",
+      "sourceLine": 3871,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/MILESTONES.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §33; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-34",
+      "title": "SECTION 34 — REQUIREMENTS TRACEABILITY MATRIX",
+      "sourceSection": "34",
+      "sourceLine": 3937,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/REQUIREMENTS_TRACEABILITY.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §34; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-35",
+      "title": "SECTION 35 — SCALABILITY AND PERFORMANCE",
+      "sourceSection": "35",
+      "sourceLine": 3989,
+      "milestones": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §35; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-36",
+      "title": "SECTION 36 — BACKUP AND DISASTER RECOVERY",
+      "sourceSection": "36",
+      "sourceLine": 4023,
+      "milestones": [
+        0,
+        10,
+        11
+      ],
+      "designArtifact": "docs/DEPLOYMENT_GUIDE.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §36; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-37",
+      "title": "SECTION 37 — FUTURE MONETIZATION READINESS",
+      "sourceSection": "37",
+      "sourceLine": 4053,
+      "milestones": [
+        0,
+        9
+      ],
+      "designArtifact": "docs/COST_MANAGEMENT.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §37; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-38",
+      "title": "SECTION 38 — MVP PRIORITIES AND DEVELOPMENT TIME MANAGEMENT",
+      "sourceSection": "38",
+      "sourceLine": 4084,
+      "milestones": [
+        0,
+        5,
+        12
+      ],
+      "designArtifact": "docs/MILESTONES.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §38; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-39",
+      "title": "SECTION 39 — FINAL ACCEPTANCE CRITERIA",
+      "sourceSection": "39",
+      "sourceLine": 4123,
+      "milestones": [
+        12
+      ],
+      "designArtifact": "docs/MILESTONES.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §39; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "SR-40",
+      "title": "SECTION 40 — YOUR FIRST TASK",
+      "sourceSection": "40",
+      "sourceLine": 4171,
+      "milestones": [
+        0
+      ],
+      "designArtifact": "docs/MILESTONES.md",
+      "implementation": null,
+      "requiredTest": "Scenario coverage of every clause in brief §40; see TEST_STRATEGY and milestone gate",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-001",
+      "title": "Student registration and onboarding",
+      "sourceSection": "5",
+      "sourceLine": 268,
+      "milestones": [
+        1,
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for student registration and onboarding",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-002",
+      "title": "Firebase authentication and session lifecycle",
+      "sourceSection": "4.3",
+      "sourceLine": 149,
+      "milestones": [
+        1
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for firebase authentication and session lifecycle",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-003",
+      "title": "Personalized deterministic roadmap generation",
+      "sourceSection": "7.1",
+      "sourceLine": 551,
+      "milestones": [
+        2,
+        4
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for personalized deterministic roadmap generation",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-004",
+      "title": "Manual and hybrid customization",
+      "sourceSection": "7.3",
+      "sourceLine": 615,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for manual and hybrid customization",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-005",
+      "title": "Student-approved intelligent rescheduling",
+      "sourceSection": "7.4",
+      "sourceLine": 644,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for student-approved intelligent rescheduling",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-006",
+      "title": "Interactive evidence-based memory map",
+      "sourceSection": "8",
+      "sourceLine": 684,
+      "milestones": [
+        3
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for interactive evidence-based memory map",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-007",
+      "title": "Persistent learning memory and privacy controls",
+      "sourceSection": "8.4",
+      "sourceLine": 769,
+      "milestones": [
+        3,
+        4
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for persistent learning memory and privacy controls",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-008",
+      "title": "Five-stage AI mentor and learning modes",
+      "sourceSection": "9",
+      "sourceLine": 836,
+      "milestones": [
+        4,
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for five-stage ai mentor and learning modes",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-009",
+      "title": "Versioned assessments and deterministic grading",
+      "sourceSection": "11",
+      "sourceLine": 1057,
+      "milestones": [
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for versioned assessments and deterministic grading",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-010",
+      "title": "Weighted timed full mock examinations",
+      "sourceSection": "12",
+      "sourceLine": 1121,
+      "milestones": [
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for weighted timed full mock examinations",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-011",
+      "title": "Revision flashcards notes and mistake notebook",
+      "sourceSection": "13",
+      "sourceLine": 1174,
+      "milestones": [
+        6
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for revision flashcards notes and mistake notebook",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-012",
+      "title": "Placement and technical interview coaching",
+      "sourceSection": "14",
+      "sourceLine": 1215,
+      "milestones": [
+        6
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for placement and technical interview coaching",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-013",
+      "title": "Private searchable digital library",
+      "sourceSection": "15.2",
+      "sourceLine": 1311,
+      "milestones": [
+        7
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for private searchable digital library",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-014",
+      "title": "Safe document/image/audio uploads",
+      "sourceSection": "15.1",
+      "sourceLine": 1278,
+      "milestones": [
+        7
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for safe document/image/audio uploads",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-015",
+      "title": "Resumable private video uploads",
+      "sourceSection": "15.1",
+      "sourceLine": 1278,
+      "milestones": [
+        7
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for resumable private video uploads",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-016",
+      "title": "Document/image conversion toolkit",
+      "sourceSection": "16",
+      "sourceLine": 1402,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for document/image conversion toolkit",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-017",
+      "title": "Bounded compression and honest quality warnings",
+      "sourceSection": "16.5",
+      "sourceLine": 1456,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for bounded compression and honest quality warnings",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-018",
+      "title": "First-party traffic analytics and funnels",
+      "sourceSection": "19",
+      "sourceLine": 1630,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for first-party traffic analytics and funnels",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-019",
+      "title": "Consent-based lead lifecycle and unsubscribe",
+      "sourceSection": "20",
+      "sourceLine": 1752,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for consent-based lead lifecycle and unsubscribe",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-020",
+      "title": "Capability-scoped administrative portal",
+      "sourceSection": "21",
+      "sourceLine": 1833,
+      "milestones": [
+        9
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for capability-scoped administrative portal",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-021",
+      "title": "Versioned generic curricula and official provenance",
+      "sourceSection": "6.11",
+      "sourceLine": 512,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "data/curricula/hec-provisional-v1.json",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for versioned generic curricula and official provenance",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-022",
+      "title": "Optional diagnostic and adjustable preferences",
+      "sourceSection": "5",
+      "sourceLine": 268,
+      "milestones": [
+        2,
+        5
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for optional diagnostic and adjustable preferences",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-023",
+      "title": "53-day adjustable HEC template",
+      "sourceSection": "7.2",
+      "sourceLine": 591,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for 53-day adjustable hec template",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-024",
+      "title": "All roadmap visualizations/exports/multiple objectives",
+      "sourceSection": "7.5",
+      "sourceLine": 664,
+      "milestones": [
+        2
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for all roadmap visualizations/exports/multiple objectives",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-025",
+      "title": "Graph search/filter/history/list alternative/export",
+      "sourceSection": "8.6",
+      "sourceLine": 815,
+      "milestones": [
+        3
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for graph search/filter/history/list alternative/export",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-026",
+      "title": "Transparent mastery separate from retention",
+      "sourceSection": "8.5",
+      "sourceLine": 796,
+      "milestones": [
+        3,
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for transparent mastery separate from retention",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-027",
+      "title": "Private AI retrieval/summaries/cache/usage",
+      "sourceSection": "10",
+      "sourceLine": 997,
+      "milestones": [
+        4,
+        7
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for private ai retrieval/summaries/cache/usage",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-028",
+      "title": "Checkpoint 80% plus practical rubric gates",
+      "sourceSection": "11.1",
+      "sourceLine": 1074,
+      "milestones": [
+        5
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for checkpoint 80% plus practical rubric gates",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-029",
+      "title": "Secure live code execution only after isolation proof",
+      "sourceSection": "11.3",
+      "sourceLine": 1102,
+      "milestones": [
+        5,
+        10
+      ],
+      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for secure live code execution only after isolation proof",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-030",
+      "title": "Grounded document Q&A/OCR/transcription with consent",
+      "sourceSection": "15.3",
+      "sourceLine": 1344,
+      "milestones": [
+        7
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for grounded document q&a/ocr/transcription with consent",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-031",
+      "title": "Timezone-aware deduplicated configurable notifications",
+      "sourceSection": "18",
+      "sourceLine": 1598,
+      "milestones": [
+        6
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for timezone-aware deduplicated configurable notifications",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-032",
+      "title": "Student analytics with tested formulas",
+      "sourceSection": "17",
+      "sourceLine": 1557,
+      "milestones": [
+        6
+      ],
+      "designArtifact": "docs/ANALYTICS_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for student analytics with tested formulas",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-033",
+      "title": "Private upload/download quotas and cleanup",
+      "sourceSection": "15.5",
+      "sourceLine": 1386,
+      "milestones": [
+        7,
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for private upload/download quotas and cleanup",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-034",
+      "title": "Processed output previews/save/retry/delete",
+      "sourceSection": "16.9",
+      "sourceLine": 1543,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for processed output previews/save/retry/delete",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-035",
+      "title": "Later spreadsheet/presentation/media conversion feasibility",
+      "sourceSection": "16.4",
+      "sourceLine": 1445,
+      "milestones": [
+        8
+      ],
+      "designArtifact": "docs/FILE_PROCESSING_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for later spreadsheet/presentation/media conversion feasibility",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-036",
+      "title": "Light/dark responsive accessible next-action dashboard",
+      "sourceSection": "22",
+      "sourceLine": 1883,
+      "milestones": [
+        1,
+        2,
+        3
+      ],
+      "designArtifact": "docs/UI_DESIGN.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for light/dark responsive accessible next-action dashboard",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-037",
+      "title": "Account export/deletion/optional memory correction",
+      "sourceSection": "27",
+      "sourceLine": 2441,
+      "milestones": [
+        1,
+        3,
+        7,
+        9,
+        11
+      ],
+      "designArtifact": "docs/DATA_RETENTION.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for account export/deletion/optional memory correction",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "FR-038",
+      "title": "Feature flags and configurable future entitlements; no payments",
+      "sourceSection": "37",
+      "sourceLine": 4053,
+      "milestones": [
+        1,
+        9
+      ],
+      "designArtifact": "docs/COST_MANAGEMENT.md",
+      "implementation": null,
+      "requiredTest": "Positive, boundary, failure and owner-isolation tests for feature flags and configurable future entitlements; no payments",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-001",
+      "title": "Security and deny-by-default policies",
+      "sourceSection": "26",
+      "sourceLine": 2171,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for security and deny-by-default policies",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-002",
+      "title": "Privacy/consent/minimized data",
+      "sourceSection": "27",
+      "sourceLine": 2441,
+      "milestones": [
+        1,
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "designArtifact": "docs/DATA_RETENTION.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for privacy/consent/minimized data",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-003",
+      "title": "Measured performance targets",
+      "sourceSection": "35",
+      "sourceLine": 3989,
+      "milestones": [
+        0,
+        2,
+        3,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for measured performance targets",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-004",
+      "title": "Verified WCAG 2.2 AA practices",
+      "sourceSection": "22",
+      "sourceLine": 1883,
+      "milestones": [
+        1,
+        2,
+        3,
+        11
+      ],
+      "designArtifact": "docs/UI_DESIGN.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for verified wcag 2.2 aa practices",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-005",
+      "title": "Scalability without premature microservices",
+      "sourceSection": "35",
+      "sourceLine": 3989,
+      "milestones": [
+        0,
+        11
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for scalability without premature microservices",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-006",
+      "title": "Reliability and graceful provider failure",
+      "sourceSection": "25",
+      "sourceLine": 2113,
+      "milestones": [
+        4,
+        11
+      ],
+      "designArtifact": "docs/COST_MANAGEMENT.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for reliability and graceful provider failure",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-007",
+      "title": "Persistent development memory",
+      "sourceSection": "28",
+      "sourceLine": 2477,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for persistent development memory",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-008",
+      "title": "Meaningful milestone testing",
+      "sourceSection": "31",
+      "sourceLine": 3704,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/TEST_STRATEGY.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for meaningful milestone testing",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-009",
+      "title": "Git history and staged secret review",
+      "sourceSection": "29",
+      "sourceLine": 2778,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for git history and staged secret review",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-010",
+      "title": "Mandatory verified GitHub/CI/tags",
+      "sourceSection": "29",
+      "sourceLine": 2778,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/GIT_WORKFLOW.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for mandatory verified github/ci/tags",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-011",
+      "title": "Replacement-agent handover",
+      "sourceSection": "28",
+      "sourceLine": 2477,
+      "milestones": [
+        0,
+        12
+      ],
+      "designArtifact": "docs/HANDOVER.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for replacement-agent handover",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-012",
+      "title": "Cost controls and estimates",
+      "sourceSection": "25",
+      "sourceLine": 2113,
+      "milestones": [
+        0,
+        4,
+        7,
+        8,
+        11
+      ],
+      "designArtifact": "docs/COST_MANAGEMENT.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for cost controls and estimates",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-013",
+      "title": "Isolated file workers and disabled unsafe code",
+      "sourceSection": "26",
+      "sourceLine": 2171,
+      "milestones": [
+        5,
+        7,
+        8,
+        10
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for isolated file workers and disabled unsafe code",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-014",
+      "title": "Separate environments and managed identity",
+      "sourceSection": "26",
+      "sourceLine": 2171,
+      "milestones": [
+        1,
+        11
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for separate environments and managed identity",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-015",
+      "title": "Backups with proven restoration and rollback",
+      "sourceSection": "36",
+      "sourceLine": 4023,
+      "milestones": [
+        10,
+        11
+      ],
+      "designArtifact": "docs/DEPLOYMENT_GUIDE.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for backups with proven restoration and rollback",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-016",
+      "title": "Supply-chain lock/pin/license review",
+      "sourceSection": "26",
+      "sourceLine": 2171,
+      "milestones": [
+        1,
+        8,
+        10,
+        11
+      ],
+      "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for supply-chain lock/pin/license review",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-017",
+      "title": "No paid activation/public deploy without approval",
+      "sourceSection": "3",
+      "sourceLine": 76,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for no paid activation/public deploy without approval",
+      "testEvidence": null,
+      "status": "Planned"
+    },
+    {
+      "id": "NFR-018",
+      "title": "No placeholders or fabricated verification",
+      "sourceSection": "3",
+      "sourceLine": 76,
+      "milestones": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
+      "implementation": null,
+      "requiredTest": "Milestone evidence and release review for no placeholders or fabricated verification",
+      "testEvidence": null,
+      "status": "Planned"
+    }
+  ]
+}
