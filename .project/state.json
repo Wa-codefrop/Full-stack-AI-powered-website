@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "projectVersion": "0.0.0",
+  "projectName": "CompetencyPrep AI",
+  "repositoryUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website",
+  "currentBranch": "milestone/00-architecture",
+  "currentMilestone": 0,
+  "milestoneStatus": "In Progress",
+  "lastVerifiedMilestone": null,
+  "completedTaskIds": [
+    "M00-DISCOVERY",
+    "M00-DESIGN",
+    "M00-REGISTER",
+    "M00-ACCESS",
+    "M00-VERIFY"
+  ],
+  "inProgressTaskIds": [
+    "M00-PUBLISH"
+  ],
+  "pendingTaskIds": [
+    "M00-CLOSE",
+    "M01-FOUNDATION"
+  ],
+  "blockedTaskIds": [
+    "M00-SOURCE"
+  ],
+  "latestLocalTestStatus": {
+    "status": "passed",
+    "report": "docs/test-reports/M00_FOUNDATION_CHECKS.md",
+    "negativeTestsPassed": 7,
+    "scope": "static planning integrity only"
+  },
+  "latestAvailableCiStatus": {
+    "status": "not-run",
+    "runUrl": null
+  },
+  "previousVerifiedCommit": "0478460ce91887740ffa82e9c01502a4e8b8c3f4",
+  "latestVerifiedMilestoneTag": null,
+  "githubSynchronizationStatus": "architecture-commit-verified-verification-artifacts-pending",
+  "issueReferences": [
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
+  ],
+  "pullRequestReferences": [
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/2"
+  ],
+  "latestMilestoneReportPath": "docs/milestone-reports/M00_ARCHITECTURE_REPORT.md",
+  "knownIssueReferences": [
+    "KI-002",
+    "KI-003",
+    "KI-004",
+    "KI-005",
+    "KI-006",
+    "KI-007"
+  ],
+  "recommendedNextAction": "Run foundation verification, publish reviewed M00 work, retrieve official syllabus and finish M00 gates before M01.",
+  "lastUpdateTimestamp": "2026-12-01T19:44:56.353668+00:00",
+  "featuresImplemented": []
+}
