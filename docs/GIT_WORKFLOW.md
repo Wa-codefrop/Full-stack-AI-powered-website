@@ -34,3 +34,21 @@ Verified M00 evidence: architecture commit 0478460, verification commit aae2139;
 PR #2 into develop; push/PR foundation CI passed at aae2139. Main/develop remain at the
 bootstrap. Branch-protection inspection returned integration 403, so configured CI/review
 policy is unverified and must be checked by the owner before merge. No completion tag.
+
+Source-update checkpoint: commit 9678b49 published/fetched with matching local/remote SHA
+and passing push/PR CI; source issue #1 closed. Main independently advanced through PR
+#3 merge a4932fb (earlier foundation); develop remains on bootstrap. Read-only branch
+metadata reports both main/develop unprotected and status enforcement off; owner is
+saving classic rules. Full protection endpoint is still integration-restricted. Preserve
+remote history; verify saved policy before remaining integration and completion-tag gates.
+
+Repository-policy checkpoint: owner confirmed saved settings; fresh main/develop branch
+reads show protected=true, foundation required from GitHub Actions for everyone. Full
+admin endpoints remain restricted; additional settings are owner-attested. Use ordinary
+protected PR merges. Final annotated tag publication needs local gh login because the
+connector has no tag-create operation; owner was asked to configure it securely.
+
+Current approved policy: ADR-006 allows zero external approvals on main/develop.
+Required PR/CI/admin enforcement retained; all other protection fields compared unchanged.
+Native gh/Git authentication works outside sandbox for ordinary annotated-tag publication.
+No self-approval, direct protected-branch push or bypass is authorized.

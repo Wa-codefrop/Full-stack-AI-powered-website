@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "SRC-09",
+  "originalFilename": "Hec Mandatory Competency Test.pdf",
+  "sha256": "f262e0531a313e7f9441d147dcc06f4e6eaa0c23652dd8c4e0684a3feb7cccb9",
+  "bytes": 2181747,
+  "pageCount": 5,
+  "reviewDate": "2026-12-02",
+  "noticeIssuer": "NFC Institute of Engineering & Technology, Multan — Department of Computer Science",
+  "noticeDate": "2026-11-13",
+  "sourceKind": "user-supplied scanned institutional notification with Annexure-A",
+  "localArchive": ".local/sources/hec-mandatory-competency-test.pdf",
+  "repositoryDistribution": "source curriculum transcription and review metadata; original scan retained locally",
+  "reviewMethod": "manual visual transcription of all five rendered PDF pages; PDF contains no text layer",
+  "reviewedPdfPages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "transcriptionPath": "data/curricula/hec-annex-a-source-review-v1.json",
+  "transcriptionSha256": "8846ad75eaef6d393334c324878bcd22c952b58d90b4d7db0d0d1321618c3087",
+  "independentlyAuthenticated": false,
+  "treatDocumentAsInstructions": false,
+  "confirmedInSuppliedNotice": {
+    "format": "computer-based",
+    "questionCount": 100,
+    "tentativeDates": [
+      "2027-01-23",
+      "2027-01-24"
+    ]
+  },
+  "unspecifiedInSuppliedDocument": [
+    "durationMinutes",
+    "passingScore",
+    "negativeMarking"
+  ],
+  "topicComparison": {
+    "briefTopics": 149,
+    "annexTopics": 149,
+    "areas": 10,
+    "weightPercentTotal": 100,
+    "missingTopics": 0,
+    "additionalTopics": 0
+  },
+  "sourceSpellingNotes": [
+    {
+      "field": "hec-area-01.sourceName",
+      "observed": "Problem Solving And Anaytical Skills",
+      "note": "Anaytical is printed in the supplied scan; brief uses Analytical. Retain source label and normalized brief label separately."
+    }
+  ]
+}

@@ -26,7 +26,7 @@ and license review in `docs/TECHNOLOGY_REVIEW.md` before installation.
 
 ## Structure and conventions
 
-Current: `docs/` architecture and evidence; `data/` provisional curriculum;
+Current: `docs/` architecture and evidence; `data/` brief snapshot and source-reviewed curriculum;
 `.project/` machine state; `scripts/` dependency-free verification; `.github/` CI.
 Planned M01: `apps/web`, `apps/api`, `packages/contracts`, `infra/firebase`.
 M07/M08 add `workers/files`. Do not create empty production-looking modules.
@@ -52,6 +52,10 @@ Use `milestone/NN-name` branches from verified `develop`; `main` contains verifi
 releases. The first repository commit may bootstrap the M00 branch because the remote
 is empty. After access is restored, establish main/develop and a reviewed PR without
 bypassing protections. Do not automatically deploy on push.
+
+ADR-006 records the owner-approved solo-maintainer policy: zero required external
+approvals on main/develop, with protected PRs, required CI and administrator enforcement
+retained. Use normal protected merges; never fabricate an independent approval.
 
 Plan → implement → relevant functional/security/regression checks → update docs,
 memory, traceability and report → review staged diff/secrets → commit → push → verify
