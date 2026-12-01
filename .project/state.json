@@ -5,24 +5,24 @@
   "repositoryUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website",
   "currentBranch": "milestone/00-architecture",
   "currentMilestone": 0,
-  "milestoneStatus": "In Progress",
+  "milestoneStatus": "Implemented — Awaiting Verification",
   "lastVerifiedMilestone": null,
   "completedTaskIds": [
     "M00-DISCOVERY",
     "M00-DESIGN",
     "M00-REGISTER",
     "M00-ACCESS",
-    "M00-VERIFY"
-  ],
-  "inProgressTaskIds": [
+    "M00-VERIFY",
     "M00-PUBLISH"
   ],
+  "inProgressTaskIds": [],
   "pendingTaskIds": [
     "M00-CLOSE",
     "M01-FOUNDATION"
   ],
   "blockedTaskIds": [
-    "M00-SOURCE"
+    "M00-SOURCE",
+    "M00-REPO-POLICY"
   ],
   "latestLocalTestStatus": {
     "status": "passed",
@@ -31,12 +31,15 @@
     "scope": "static planning integrity only"
   },
   "latestAvailableCiStatus": {
-    "status": "not-run",
-    "runUrl": null
+    "status": "passed",
+    "commit": "aae2139ff4139cbf34171d37ce74287f44e0f7c5",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730033199",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730029411",
+    "scope": "foundation static and negative guards"
   },
-  "previousVerifiedCommit": "0478460ce91887740ffa82e9c01502a4e8b8c3f4",
+  "previousVerifiedCommit": "aae2139ff4139cbf34171d37ce74287f44e0f7c5",
   "latestVerifiedMilestoneTag": null,
-  "githubSynchronizationStatus": "architecture-commit-verified-verification-artifacts-pending",
+  "githubSynchronizationStatus": "verified-through-previous-commit; current evidence update requires remote verification",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -50,9 +53,10 @@
     "KI-004",
     "KI-005",
     "KI-006",
-    "KI-007"
+    "KI-007",
+    "KI-008"
   ],
-  "recommendedNextAction": "Run foundation verification, publish reviewed M00 work, retrieve official syllabus and finish M00 gates before M01.",
-  "lastUpdateTimestamp": "2026-12-01T19:44:56.353668+00:00",
+  "recommendedNextAction": "Retrieve official syllabus artifact (issue #1), verify main/develop branch policy with owner, then satisfy merge/tag gates before M01.",
+  "lastUpdateTimestamp": "2026-12-01T19:47:44.518522+00:00",
   "featuresImplemented": []
 }

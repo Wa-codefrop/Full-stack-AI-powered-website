@@ -1,31 +1,30 @@
 # Current status — 2026-12-02
 
-Milestone: M00 Discovery, architecture and planning — In Progress.
-Branch: milestone/00-architecture. Last verified complete milestone/tag: none.
+Milestone: M00 Discovery, architecture and planning — Implemented — Awaiting Verification.
+Branch: milestone/00-architecture. Latest verified complete milestone/tag: none.
 
-Last completed task: inspected empty project; preserved master brief; drafted architecture,
-207 requirement mappings, 41 entity contracts, 80 API policy contracts and provisional
-149-topic curriculum. Bootstrap remote .gitignore commit 59b98d0ce89c38a650e475ff00b6bb5fa1c9a162
-was created via connector and verified by Git fetch after owner granted app access.
+Foundation artifacts are published in draft PR #2 into develop. Verified commit:
+aae2139ff4139cbf34171d37ce74287f44e0f7c5 (tree aa703f37153c5b5f048e9f52723212c3d1606957).
+Public Git fetch confirmed identical local/remote branch SHAs and a clean working tree.
+Push CI run 46730029411 and PR CI run 46730033199 both completed successfully for that
+commit; the foundation job's checkout, integrity, negative guards and whitespace steps
+were individually verified. This subsequent evidence-only commit records those results;
+its own SHA/checks are intentionally not embedded in itself.
 
-Current task: verify foundation artifacts, review staged diff, commit/publish remaining
-M00 work and inspect CI. Source comparison remains an M00 gate. All runtime functionality
-is Not Started; no build, application test or deployed environment exists.
+Implemented: architecture/continuation artifacts, 207 requirement mappings, 41 entity
+contracts, 80 API policy contracts, provisional 149-topic curriculum, local checker and
+7 negative tests. All 1,725 current-tree static checks and all 7 negative tests passed.
+No frontend/backend/student feature, deployed rules, cloud environment or provider call.
 
-Source blocker: separately referenced official PDF not attached. HEC-hosted PDF and
-HTML page were located, and official-domain search indexing reproduces the topic list,
-but direct fetches timed out/DNS failed. Exact source archive/terminology and 2027 rule
-verification are still open. Tentative dates and unknown rules are not promoted to fact.
+Open gates: issue #1 requires actual official syllabus artifact/archive and original-term
+comparison; direct PDF/HTML retrieval failed. Indexed official-page context supports the
+list but is not substituted for the required artifact. Official 2027 unknowns stay null.
+Branch-protection inspection returned integration 403 (KI-008); owner-side policy must
+be verified before integration/merge. No completion tag or next milestone has started.
 
-GitHub writes were initially blocked (403), then restored after owner configuration;
-do not repeat the stale access request. CLI gh remains unauthenticated, but connector
-writes and public Git fetch work. Architecture commit 0478460ce91887740ffa82e9c01502a4e8b8c3f4 matches the local tree and is on the
-remote milestone branch. Draft PR #2 targets develop. Verification artifacts and CI
-are pending publication; official source gate is tracked in issue #1.
-Latest local tests: foundation integrity checks passed; all 7 negative gate tests passed.
-See test-reports/M00_FOUNDATION_CHECKS.md for executed evidence and limitations.
+GitHub write access is resolved. gh is not authenticated, but connector writes and public
+Git fetch work. main/develop currently contain only the verified bootstrap; this draft
+has deliberately not been merged. Runtime and security tests remain future gates.
 
-Risks: public repository secret hygiene; unimplemented policy/worker boundaries;
-official provenance; region/provider terms; pending runtime compatibility and cost tests.
-Recommended next action: finish local verification and publish M00 work; retrieve official
-syllabus artifact and resolve source gate before completion tag or M01 work.
+Next action: retrieve source and verify branch policy, resolve remaining M00 acceptance,
+then PR/merge and annotated remote completion tag. See NEXT_ACTIONS and HANDOVER.

@@ -29,3 +29,8 @@ GitHub app setup: owner installs/configures ChatGPT Codex Connector for this rep
 including requested content/workflow permissions. Public visibility does not grant the
 app write access. Local alternative is owner-managed gh auth login; never ask for tokens
 in chat/files. Record actual failures and stop completion at the failing gate.
+
+Verified M00 evidence: architecture commit 0478460, verification commit aae2139; draft
+PR #2 into develop; push/PR foundation CI passed at aae2139. Main/develop remain at the
+bootstrap. Branch-protection inspection returned integration 403, so configured CI/review
+policy is unverified and must be checked by the owner before merge. No completion tag.

@@ -54,3 +54,16 @@ files. Established develop from the bootstrap commit; opened draft PR #2 into de
 Issue #1 tracks the official-source acceptance gate. Ordinary GitHub app APIs performed
 commit/ref publication because local gh is not authenticated; no credentials were copied.
 Verification/continuation artifacts are the next logical commit.
+
+## Verified foundation synchronization and CI
+
+Published/fetched verification commit aae2139ff4139cbf34171d37ce74287f44e0f7c5, tree
+aa703f37153c5b5f048e9f52723212c3d1606957. Local and origin/milestone/00-architecture
+matched; working tree was clean. Set the correct upstream. Local current-tree checker
+passed 1,725 assertions and all 7 negative tests passed. Push run 46730029411 and PR
+run 46730033199 both completed success; each PR job step was verified.
+
+Branch-protection inspection returned integration 403; KI-008 records that policy is
+not verified or configured by this agent. Draft PR #2 remains unmerged due to official
+source gate (#1) and branch-policy verification. No completion tag; no M01 work.
+This evidence update references the prior verified commit, avoiding self-SHA circularity.

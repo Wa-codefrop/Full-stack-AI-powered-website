@@ -22,7 +22,7 @@ flowchart TB
   Events --> Leads[PENDING: scoped lead management + consent]
   M0 --> Cloud[PENDING M11: Hosting / Cloud Run / Secrets / monitoring]
   M0 --> Source[BLOCKED: direct official syllabus archive/comparison]
-  M0 --> Remote[IN PROGRESS: architecture published; verification artifacts/CI pending]
+  M0 --> Remote[DOC: foundation published; CI passed; draft PR open]
   Worker --> Risk[OPEN RISK: egress, native licenses and quality]
   Data --> Restore[PENDING: retention / backup / restoration proof]
 ```
@@ -31,4 +31,5 @@ Implemented files: source and provisional curriculum; requirements registry/matr
 architecture/database/API/threat/cost contracts; agent entry point and continuation
 memory; local checker and CI definition. Code dependencies, cloud resources and all
 student features are pending. GitHub bootstrap .gitignore write was verified by fetch;
-remaining commit/CI/tag status must be checked against actual Git metadata.
+foundation commit aae2139 has passing push/PR CI. Source and branch-policy gates remain
+open; no merge or completion tag. Check latest evidence-update SHA against Git metadata.

@@ -1,7 +1,7 @@
 # M00 — Discovery, architecture and planning
 
 Status: **Implemented — Awaiting Verification**. Date: 2026-12-02.
-Source/provenance and remote CI/merge gates remain open; milestone is not Complete.
+Source/provenance, branch-policy and merge/tag gates remain open; milestone is not Complete.
 
 ## Objectives and implementation
 
@@ -57,8 +57,8 @@ list but does not provide the required source archive/terminology comparison.
 | Agent memory/state/milestone definitions | Verified locally (planning scope) |
 | Official syllabus read/archive/term comparison | Blocked: direct source unavailable |
 | Local static and negative checks | Passed: static checks + 7 negative tests |
-| Local commit and reviewed staged diff | Pending |
-| Foundation remote SHA and CI | Pending |
+| Local commit and reviewed staged diff | Verified: architecture 0478460 + tests/memory aae2139 |
+| Foundation remote SHA and CI | Verified at aae2139; push and PR runs passed |
 | PR/merge where required | Pending |
 | Annotated remote milestone-00-complete tag | Not created; gates unmet |
 
@@ -69,7 +69,10 @@ Branch: milestone/00-architecture. Verified bootstrap commit:
 59b98d0ce89c38a650e475ff00b6bb5fa1c9a162 (.gitignore on remote main, fetched locally).
 Architecture commit: 0478460ce91887740ffa82e9c01502a4e8b8c3f4, tree verified locally and remote branch created.
 Draft PR: https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/2. Source gate: issue #1.
-Verification artifacts/CI/final tag are pending; no completion claim. GitHub app writes now work; gh CLI remains unauthenticated.
+Verification commit: aae2139ff4139cbf34171d37ce74287f44e0f7c5, fetched and matched against remote with a clean tree.
+CI: [PR run 46730033199](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730033199) and push run 46730029411 passed.
+Branch-policy read returned integration 403 (KI-008); source, policy, merge and tag gates
+remain open. This evidence-update commit records prior verified SHAs/checks. GitHub app writes now work; gh CLI remains unauthenticated.
 
 Estimated current resource cost impact: $0 cloud/AI spend (no activation or API calls).
 Future illustrative operating costs appear in COST_MANAGEMENT.md; they are not prices
@@ -77,5 +80,5 @@ offered to students or an approved budget. Known risks/limitations are in the ri
 issues registers. No screenshots: there is no UI to capture.
 
 Next milestone: M01 Foundation and authentication, only after every M00 gate passes.
-Recommended action: run checks, review/publish this foundation, retrieve/compare official
-source, inspect CI/PR/merge, then create and verify the annotated completion tag.
+Recommended action: retrieve/compare official source and verify owner-side branch policy,
+then satisfy remaining PR/merge gates and create/verify the annotated completion tag.

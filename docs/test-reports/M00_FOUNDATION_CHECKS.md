@@ -25,6 +25,15 @@ preserved. Direct official PDF/HTML retrieval failed, so the actual official art
 and original-term comparison are not verified. Indexed official-page content is supporting
 evidence only. Do not label provisional curriculum an official import.
 
-Remote foundation publication/CI/PR/tag: pending at this report's initial creation;
-record verified identities after publication. No completion tag is authorized by current
-acceptance evidence.
+Subsequent executed verification: current-tree static run passed 1,725/1,725 checks,
+7/7 negative tests passed and staged whitespace review passed. Published/fetched commit
+aae2139ff4139cbf34171d37ce74287f44e0f7c5 matched origin/milestone/00-architecture exactly
+with a clean worktree. [PR CI run 46730033199](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730033199) and
+[push CI run 46730029411](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730029411)
+both concluded success for that commit. Individually verified PR job steps: checkout,
+planning integrity/baseline scan, negative tests, whitespace and job completion.
+
+Draft PR #2 remains open/unmerged. Branch protection read returned integration 403,
+so owner-side policy remains unverified (KI-008). No completion tag is created because
+source/policy/merge acceptance remains open. This subsequent evidence commit records
+prior verified CI; its own final check result is authoritative in GitHub metadata.

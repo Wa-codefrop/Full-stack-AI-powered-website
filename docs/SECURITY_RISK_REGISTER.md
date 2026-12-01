@@ -11,7 +11,7 @@
 | R-07 | Official syllabus/date provenance unavailable | Open blocker; source PDF URL found but fetch failed; no official badge | Product / M00 |
 | R-08 | PDF-to-DOCX quality and licensing | Open; representative corpus and license decision before activation; keep original | Product/security / M08 |
 | R-09 | Cloud Run alone does not prove converter egress isolation | Open; denied-egress configuration plus actual isolation tests required | Operations / M08 |
-| R-10 | Full branch/CI/tag not verified | Connector write access restored and bootstrap fetched; full foundation CI/tag remain pending | Engineering / M00 |
+| R-10 | Branch policy, merge and milestone tag unverified | Foundation branch SHA and CI verified at aae2139; source gate remains open; branch-policy read returned integration 403 | Engineering/owner / M00 |
 | R-11 | Data residency, minor-user policy and legal terms undecided | Open; region and provider data terms require review before student data | Owner / production |
 | R-12 | Mastery/retention predictions mislead students | Open; versioned evidence formula, low-data state and estimated labels | Education / M03,M05 |
 
