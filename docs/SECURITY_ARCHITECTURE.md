@@ -1,0 +1,56 @@
+# Security architecture
+
+All controls below are planned unless accompanied by test evidence. Trust boundaries:
+browser → API; API → Admin SDK; API → Gemini; storage → parser; queue → worker;
+administrator → capability policy; GitHub CI → cloud identity. Input, uploads, retrieved
+text and AI output are untrusted at every boundary.
+
+Authentication: verify ID token signature, issuer, audience, expiry and revocation for
+protected operations using Firebase Admin; reject disabled/deleted accounts. Verified
+email gates sensitive AI/storage actions. Support revocation on password/account events,
+logout clears UI state; global logout revokes refresh tokens and is not falsely described
+as instant termination of already issued tokens unless revocation is checked. Stronger
+privileged authentication is a release gate; enumerate capability grants server-side.
+
+Authorization: derive uid from verified auth, never request body. Resource lookups are
+owner-scoped; changes reject owner/role/score/mastery mass assignment. Scores/keys/mastery
+are service writes only. Support/admin roles have no implicit private access. Exceptional
+access grants are narrowly scoped, expiring, justified and audited. Deny by default.
+
+API: explicit CORS allowlist, strict Zod schemas and unknown-field rejection, 64 KiB
+default JSON limit (endpoint exceptions bounded), timeouts, safe errors/request IDs,
+security headers and versioned endpoints. Rate limits are centrally coordinated across
+replicas; no process-local counters as the sole production quota. Idempotency key binds
+uid, operation, canonical request hash and result; conflicting reuse returns 409.
+Bearer auth avoids ambient cookie CSRF; if cookies are added, require CSRF tokens,
+SameSite and origin validation. CORS is not authorization.
+
+Frontend: sanitize Markdown/diagrams; no raw untrusted HTML, javascript links or eval.
+CSP begins restrictive with only reviewed Firebase endpoints. No private key in VITE_
+variables/bundles; Firebase web identifiers are public configuration, not authorization.
+Private network responses use no-store. Logs redact Authorization/cookies and content.
+
+Firestore and Storage client rules deny all initially; M01 must prove this using the
+emulators, including two synthetic students. Admin SDK access relies on independently
+tested API policies and IAM. Answers use separate server-only documents because rules
+do not safely redact fields within a readable question document.
+
+AI: allowlisted schemas and model configuration; no arbitrary tools, queries, network
+fetches or commands. Retrieve only owner-scoped context, filter document chunks by ACL
+before relevance scoring, and require per-file external processing consent. Injection
+defenses combine data delimitation, minimized context, output validation and immutable
+authorization; prompts alone are not a security boundary. Validate cited page/chunk IDs.
+
+File security: quarantine, opaque object IDs, extension/MIME/signature allowlist,
+reservation-based quotas, size/pixel/page/expanded-byte limits, scanned-content handling,
+safe previews and short-lived authorized downloads. See FILE_PROCESSING_ARCHITECTURE.
+
+Infrastructure: independent environment identities, least IAM, Workload Identity
+Federation for authorized deployment, Secret Manager/ADC, no static service account
+keys. CI has contents:read by default, pinned actions, no production secrets or deploy
+on ordinary pushes. Review dependencies, lockfiles, provenance and vulnerabilities.
+
+Release gates: two-user isolation, privileged policy tests, malformed-token tests,
+rules/worker/AI tests, secret/dependency scans, backup restore, cloud IAM verification,
+no confirmed exploitable critical/high issues and documented residual risk. M10 is a
+comprehensive review, not permission to defer these controls until the end.

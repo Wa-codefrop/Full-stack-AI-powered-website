@@ -1,0 +1,44 @@
+# Testing strategy and measurable gates
+
+M00: dependency-free static checks verify required documents, local links, source hash,
+full section assignment, requirement IDs/evidence slots, exact user-brief topic coverage,
+weight sum, unknown official settings, JSON state, database entity coverage, endpoint
+policy inventory and cost arithmetic. Review architecture/security boundaries manually.
+These checks validate the supplied-scan transcription/hash and mappings; they do not
+automatically read scanned pixels, authenticate issuance or verify runtime code.
+
+M01 onward: Vitest/Testing Library for UI/domain; Supertest for API; Firebase Emulator
+Suite for Auth/Firestore/Storage integration; Playwright for full journeys and axe;
+typecheck, ESLint, formatting, frontend/backend builds, dependency and secret scanners.
+Pin compatible versions and commit lockfiles before reproducible CI. Never connect CI
+to production. Use two synthetic accounts plus anonymous and capability-scoped admins.
+
+Business/security coverage target: >=90% branches for scheduling/date, grading,
+mastery, authorization, validation and quota modules; >=80% for other business logic.
+These are planned thresholds once code exists, not measured coverage. Do not game
+coverage with pass-through tests. Every critical abuse scenario gets an explicit test
+even when coverage meets its number. Do not disable legitimate failures.
+
+| Milestone | Functional/boundary proof | Security/regression proof |
+|---|---|---|
+| 1 | Register/login/Google/logout/verify/reset, protected routes, env failures/builds | Invalid/expired/revoked tokens, roles, two-user access, denied rules, log redaction |
+| 2 | All topics/weights, leap days/DST/date ranges, rest/commitments, impossible deadlines, manual/hybrid edits | Owner checks, optimistic races, completed-task/history preservation, official exclusion warning |
+| 3 | Evidence/mastery/confidence distinction, DAG cycles, graph/list states, deletion/history | No client score changes, two-user memory access, accessibility |
+| 4 | Five stages, bad JSON, timeouts, outage saved-data access, token/quota races | Injection, cross-user retrieval/cache, no answer/key leakage, provider secrets |
+| 5 | Exact 20/10/10/10/10/10/10/10/5/5 distribution, deterministic grading, rubrics, timer/reconnect/submit races | Pre-submit key protection, immutable attempts, gated unlocks, unauthorized scores |
+| 6 | Revision 1/3/7/14/30/adaptation, timezone, dedup reminders, analytics fixtures, interview feedback | Note isolation, label estimates/AI, regression through previous journeys |
+| 7 | Every enabled format, upload resume/quota reservation, extraction/OCR/transcription consent, delete | Signature/MIME/size mismatch, two-user downloads, quarantine, document injection |
+| 8 | Format/visual accuracy corpus, target-size honesty, retry/output validation/expiry | Egress/metadata denial, filesystem/process/CPU/memory limits, bombs/traversal/command injection |
+| 9 | Dedup events, consent withdrawal, funnel zero denominator/cohort fixture, leads/unsubscribe/export | Capability escalation, sensitive metadata rejection, spam/rate limits, audited exports |
+| 10 | Full authorized local/staging security regression and backup restoration | Threat-model/rules/IAM/dependency/secret review; resolve exploitable high/critical |
+| 11 | Student/admin E2E, responsive/browser/keyboard/screen reader, measured load, rollback/restore | No auto-production deployment, approved identity/environment, cost safeguards |
+| 12 | Requirements/evidence/tag/remote audit and clean-agent resume drill | Release gates/limitations agree with actual artifacts |
+
+Manual evidence records browser/device/profile, test data, steps and observed outcome.
+Screenshots are useful evidence but not proof of functionality by themselves. Authorized
+ZAP/load scans target only local or explicitly approved staging services with bounded
+rates. Never test another system because it is reachable.
+
+Production gates additionally require deployed configuration/IAM/rules checks, backup
+restoration, rollback drill, privacy/terms review, monitoring/alert verification and explicit
+deployment approval. Not-run checks remain Unverified with reasons in milestone reports.

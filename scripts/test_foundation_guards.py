@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Negative checks prove incomplete or corrupted planning cannot silently pass."""
+import importlib.util
+import json
+from pathlib import Path
+import shutil
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('foundation', ROOT / 'scripts/verify_foundation.py')
+foundation = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(foundation)
+
+
+class GuardTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory(prefix='competencyprep-guard-')
+        self.root = Path(self.temp.name)
+        for folder in ('docs', 'data', '.project', '.github', 'scripts'):
+            shutil.copytree(ROOT / folder, self.root / folder, ignore=shutil.ignore_patterns('__pycache__'))
+        for name in ('README.md', 'AGENTS.md', 'CHANGELOG.md', '.env.example', '.gitignore'):
+            shutil.copy2(ROOT / name, self.root / name)
+
+    def tearDown(self):
+        self.temp.cleanup()
+
+    def edit_json(self, path, change):
+        p = self.root / path
+        data = json.loads(p.read_text())
+        change(data)
+        p.write_text(json.dumps(data))
+
+    def assert_rejected(self, expected):
+        errors = foundation.verify(self.root).errors
+        self.assertTrue(any(expected in e for e in errors), errors)
+
+    def test_missing_topic_is_rejected(self):
+        self.edit_json('data/curricula/hec-provisional-v1.json', lambda d: d['subjects'][0]['topics'].pop())
+        self.assert_rejected('Curriculum differs')
+
+    def test_invented_official_rule_is_rejected(self):
+        self.edit_json('data/curricula/hec-provisional-v1.json', lambda d: d['exam'].update(passingScore=50))
+        self.assert_rejected('Unverified official exam rules')
+
+    def test_requirement_without_milestone_is_rejected(self):
+        self.edit_json('docs/contracts/requirements.json', lambda d: d['requirements'][0].update(milestones=[]))
+        self.assert_rejected('Invalid milestone assignment')
+
+    def test_unverified_completion_is_rejected(self):
+        self.edit_json('.project/state.json', lambda d: d.update(milestoneStatus='Complete'))
+        self.assert_rejected('Unsupported completion tag/status')
+
+    def test_broken_handover_link_is_rejected(self):
+        with (self.root / 'README.md').open('a') as f:
+            f.write('\n[Handover](docs/DOES_NOT_EXIST.md)\n')
+        self.assert_rejected('Broken local link')
+
+    def test_unbounded_endpoint_policy_is_rejected(self):
+        self.edit_json('docs/contracts/api-inventory.json', lambda d: d['routes'][0].update(rateLimit=''))
+        self.assert_rejected('Missing API policy')
+
+    def test_changed_source_is_rejected(self):
+        with (self.root / 'docs/source/MASTER_DEVELOPMENT_PROMPT.txt').open('a') as f:
+            f.write('\nChanged source\n')
+        self.assert_rejected('Source brief checksum mismatch')
+
+    def test_reviewed_transcription_tamper_is_rejected(self):
+        self.edit_json('data/curricula/hec-annex-a-source-review-v1.json',
+                       lambda d: d['subjects'][0]['topics'][0].update(sourceName='Changed'))
+        self.assert_rejected('Reviewed syllabus transcription checksum mismatch')
+
+    def test_reviewed_topic_omission_is_rejected(self):
+        self.edit_json('data/curricula/hec-annex-a-source-review-v1.json',
+                       lambda d: d['subjects'][0]['topics'].pop())
+        self.assert_rejected('Source review missing/duplicate topic mapping')
+
+    def test_reviewed_subject_weight_is_rejected(self):
+        self.edit_json('data/curricula/hec-annex-a-source-review-v1.json',
+                       lambda d: d['subjects'][0].update(weightPercent=20))
+        self.assert_rejected('Source review weight/name mismatch')
+
+    def test_reviewed_exam_rule_is_rejected(self):
+        self.edit_json('data/curricula/hec-annex-a-source-review-v1.json',
+                       lambda d: d['exam'].update(durationMinutes=120))
+        self.assert_rejected('Source review invented unsupported exam rule')
+
+    def test_invalid_source_page_is_rejected(self):
+        self.edit_json('data/curricula/hec-annex-a-source-review-v1.json',
+                       lambda d: d['subjects'][0]['topics'][0].update(pdfPage=99))
+        self.assert_rejected('Source review citation invalid')
+
+    def test_false_independent_authentication_is_rejected(self):
+        self.edit_json('docs/source/hec-supplied-document.json',
+                       lambda d: d.update(independentlyAuthenticated=True))
+        self.assert_rejected('Unsupported document authentication/publication claim')
+
+
+if __name__ == '__main__':
+    unittest.main(verbosity=2)

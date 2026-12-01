@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "projectVersion": "0.0.0",
+  "projectName": "CompetencyPrep AI",
+  "repositoryUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website",
+  "currentBranch": "milestone/00-architecture",
+  "currentMilestone": 0,
+  "milestoneStatus": "Implemented — Awaiting Verification",
+  "lastVerifiedMilestone": null,
+  "completedTaskIds": [
+    "M00-DISCOVERY",
+    "M00-DESIGN",
+    "M00-REGISTER",
+    "M00-ACCESS",
+    "M00-VERIFY",
+    "M00-PUBLISH",
+    "M00-SOURCE",
+    "M00-SOURCE-PUBLISH",
+    "M00-REPO-POLICY",
+    "M00-SOLO-POLICY",
+    "M00-TAG-AUTH"
+  ],
+  "inProgressTaskIds": [
+    "M00-CLOSE"
+  ],
+  "pendingTaskIds": [
+    "M01-FOUNDATION"
+  ],
+  "blockedTaskIds": [],
+  "latestLocalTestStatus": {
+    "status": "passed",
+    "negativeTestsPassed": 13,
+    "report": "docs/test-reports/M00_HEC_SOURCE_REVIEW.md",
+    "scope": "static planning/source transcription integrity; manual PDF visual review"
+  },
+  "latestAvailableCiStatus": {
+    "status": "passed",
+    "commit": "d9db2e7879f5f386d68bf04eb2998a73257a4975",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46741653580",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46741643192"
+  },
+  "previousVerifiedCommit": "d9db2e7879f5f386d68bf04eb2998a73257a4975",
+  "latestVerifiedMilestoneTag": null,
+  "githubSynchronizationStatus": "prior commit verified; final approved policy documentation pending publication",
+  "issueReferences": [
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
+  ],
+  "pullRequestReferences": [
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/2"
+  ],
+  "latestMilestoneReportPath": "docs/milestone-reports/M00_ARCHITECTURE_REPORT.md",
+  "knownIssueReferences": [
+    "KI-003",
+    "KI-004",
+    "KI-005",
+    "KI-006",
+    "KI-007"
+  ],
+  "recommendedNextAction": "Verify final closure CI, merge PR #2 to develop and protected promotion to main, verify merge CI, then create/push/verify annotated milestone-00-complete before M01.",
+  "lastUpdateTimestamp": "2026-12-01T21:04:41.023834+00:00",
+  "featuresImplemented": [],
+  "repositoryPolicySnapshot": {
+    "checkedAt": "2026-12-01T21:04:41.023809+00:00",
+    "mainProtected": true,
+    "developProtected": true,
+    "requiredApprovals": 0,
+    "enforceAdmins": true,
+    "requiredCheck": "foundation",
+    "policy": "ADR-006 owner-approved solo-maintainer policy",
+    "report": "docs/contracts/repository-policy.json"
+  }
+}
