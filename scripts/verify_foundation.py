@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import math
+import os
 from pathlib import Path
 import re
 import sys
@@ -38,6 +39,15 @@ class Checks:
         self.count += 1
         if not condition:
             self.errors.append(description)
+
+
+def repository_files(root):
+    excluded = {'.git', '.aws', '.codex', '.agents', '.local', '__pycache__',
+                'node_modules', 'dist', 'coverage', 'playwright-report', 'test-results'}
+    for directory, children, filenames in os.walk(root):
+        children[:] = sorted(d for d in children if d not in excluded)
+        for filename in sorted(filenames):
+            yield Path(directory) / filename
 
 
 def verify(root):
@@ -202,16 +212,33 @@ def verify(root):
     c.check(all(k in state for k in required_state), 'Missing continuation state fields')
     task_sets = [set(state[k]) for k in ('completedTaskIds', 'inProgressTaskIds', 'pendingTaskIds', 'blockedTaskIds')]
     c.check(sum(map(len, task_sets)) == len(set().union(*task_sets)), 'Task status sets overlap')
-    c.check(state['currentMilestone'] == 0 and state['lastVerifiedMilestone'] is None,
-            'Unsupported completed milestone claim')
-    c.check(state['latestVerifiedMilestoneTag'] is None and state['milestoneStatus'] != 'Complete',
-            'Unsupported completion tag/status')
+    current = state['currentMilestone']
+    last = state['lastVerifiedMilestone']
+    c.check(type(current) is int and 0 <= current <= 12, 'Invalid current milestone')
+    if last is None:
+        c.check(state['latestVerifiedMilestoneTag'] is None and state['milestoneStatus'] != 'Complete',
+                'Unsupported completion tag/status')
+    else:
+        c.check(type(last) is int and 0 <= last <= current, 'Unsupported completed milestone claim')
+        evidence = json.loads((root / '.project/verified-milestones.json').read_text())['milestones']
+        record = next((r for r in evidence if r['milestone'] == last), {})
+        c.check(record.get('remoteVerified') is True and record.get('annotated') is True
+                and record.get('status') == 'Complete'
+                and record.get('tag') == state['latestVerifiedMilestoneTag'] == f'milestone-{last:02d}-complete'
+                and all(re.fullmatch(r'[0-9a-f]{40}', record.get(k, ''))
+                        for k in ('tagObjectSha', 'commitSha', 'treeSha')),
+                'Milestone remote tag proof missing')
+        c.check(bool(record.get('ci')) and all(r.get('conclusion') == 'success' for r in record['ci'])
+                and any(r.get('commitSha') == record.get('commitSha') for r in record['ci'])
+                and bool(record.get('mergedPullRequests')),
+                'Milestone CI evidence incomplete')
+        c.check(state['milestoneStatus'] != 'Complete' or current == last,
+                'Unsupported completion tag/status')
     c.check((root / state['latestMilestoneReportPath']).is_file(), 'Missing milestone report')
 
     # Links are checked only for files created in this repository, not source text.
-    for p in sorted(root.glob('**/*.md')):
-        if any(x in p.parts for x in ('.git', 'node_modules')):
-            continue
+    files = list(repository_files(root))
+    for p in (p for p in files if p.suffix == '.md'):
         text = p.read_text(encoding='utf-8')
         for target in re.findall(r'\]\(([^)]+)\)', text):
             if target.startswith(('https://', 'http://', '#', 'mailto:')):
@@ -226,9 +253,7 @@ def verify(root):
     patterns = [r'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----',
                 r'AIza[0-9A-Za-z_-]{35}', r'gh[pousr]_[A-Za-z0-9]{30,}',
                 r'github_pat_[A-Za-z0-9_]{40,}', r'"private_key"\s*:\s*"[^"\n]{20,}']
-    for p in root.rglob('*'):
-        if not p.is_file() or any(x in p.relative_to(root).parts for x in ('.git', '.aws', '.codex', '.agents', '.local', '__pycache__', 'node_modules')):
-            continue
+    for p in files:
         if p.stat().st_size > 2_000_000:
             c.check(False, 'Unexpected oversized repository artifact: ' + str(p.relative_to(root)))
             continue

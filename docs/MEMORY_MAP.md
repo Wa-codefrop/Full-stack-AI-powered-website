@@ -5,8 +5,8 @@ BLOCKED = mandatory external proof unavailable. No application node is completed
 
 ```mermaid
 flowchart TB
-  Brief[DOC: preserved brief + 207 requirement mappings] --> M0[DOC: M00 architecture and contracts]
-  M0 --> FE[PENDING M01: React UI / Auth / route guard]
+  Brief[DOC: preserved brief + 207 requirement mappings] --> M0[COMPLETE M00: architecture and contracts]
+  M0 --> FE[IN PROGRESS M01: React UI / Auth / route guard]
   FE --> Auth[PENDING: Firebase identity verification]
   Auth --> Policy[PENDING: API ownership + capabilities]
   Policy --> Data[PENDING: users / curricula / evidence in Firestore]
@@ -23,7 +23,7 @@ flowchart TB
   M0 --> Cloud[PENDING M11: Hosting / Cloud Run / Secrets / monitoring]
   M0 --> Source[DOC: supplied scan read and 149 topics compared]
   M0 --> RepoPolicy[DOC: protected branches and required CI verified]
-  M0 --> Remote[DOC: foundation published; CI passed; PR ready; approved solo policy]
+  M0 --> Remote[DOC: foundation published; CI passed; M00 tag and protected merges verified]
   Worker --> Risk[OPEN RISK: egress, native licenses and quality]
   Data --> Restore[PENDING: retention / backup / restoration proof]
 ```
@@ -34,3 +34,6 @@ memory; local checker and CI definition. Code dependencies, cloud resources and 
 student features are pending. GitHub bootstrap .gitignore write was verified by fetch;
 foundation source-review commit 9678b49 has passing push/PR CI. Supplied-source and repository policy are resolved; merge/tag gates remain
 open; no merge or completion tag. Check latest evidence-update SHA against Git metadata.
+
+M00 completion is verified in .project/verified-milestones.json. M01 dependency review
+is in progress; all runtime modules remain unimplemented pending their evidence.

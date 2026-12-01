@@ -1,6 +1,6 @@
 # M00 — Discovery, architecture and planning
 
-Status: **Implemented — Awaiting Verification**. Date: 2026-12-02.
+Status: **Complete**. Date: 2026-12-02.
 Supplied-source and repository-policy gates are verified; integration/CI/tag gates remain open. Milestone is not Complete.
 
 ## Objectives and implementation
@@ -95,3 +95,15 @@ after owner CLI login. KI-009 and KI-010 remain external completion blockers.
 Owner approved ADR-006: required approvals changed 1→0 on main/develop; full protection
 records verified otherwise identical. Local CLI authentication works; KI-009/KI-010
 resolved. Final ordinary protected merges/CI and annotated remote tag remain pending.
+
+## Authoritative completion evidence (subsequent checkpoint)
+
+All applicable M00 planning/source/security/continuity gates verified. Protected PR #2
+merged into develop (14f85f356f32b7216b67f0a3764cb34fd59704a9); PR #4 promoted to main
+(45950981b846ae6bdbb74bf611878b16db900a83). Main CI run 46745254883 succeeded and
+its tree matched tested contents. Annotated milestone-00-complete tag object
+893dbccace5838b85cb05199c0c5e1bbf9f0403b published; remote peeled commit matches
+45950981b846ae6bdbb74bf611878b16db900a83. Verification record: .project/verified-milestones.json.
+Earlier pending/blocker paragraphs document chronology and are superseded by this
+completion evidence. No runtime app/security/provider/emulator/build result is claimed.
+Next: M01 foundation/authentication, requiring its own complete acceptance gates.

@@ -1,7 +1,7 @@
 # Handover
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS and source evidence.
-CompetencyPrep AI is at M00 architecture only; no application/runtime feature exists.
+M00 is Complete; M01 foundation/authentication is in progress. No M01 runtime feature exists yet.
 Run `python3 scripts/verify_foundation.py` and `python3 scripts/test_foundation_guards.py`
 with Python >=3.11. There is no frontend/backend/emulator start command yet.
 
@@ -46,3 +46,16 @@ do not embed a commit's own SHA in itself. M01 waits for verified M00 completion
 System/database/API/security plans and five ADRs remain the design baseline. Future
 workers need actual egress/metadata/process/file isolation and license/quality proof.
 Region/privacy/budget and exact package/model compatibility require later review.
+
+## Verified M00 completion and next milestone
+
+M00 protected integration PR #2 and promotion PR #4 merged. Main merge 45950981b846ae6bdbb74bf611878b16db900a83
+passed CI 46745254883; tested tree matched. Annotated milestone-00-complete is published,
+remote object 893dbccace5838b85cb05199c0c5e1bbf9f0403b peels to that main commit. See
+.project/verified-milestones.json. This subsequent checkpoint records prior evidence.
+
+M01 branch was created from the verified stable tag (which contains verified develop
+integration), preserving main ancestry for subsequent strict promotion. This is the
+existing requested repository; Sites guidance is applied locally with no hosted Site
+registration or public deployment. Review npm metadata/engines/peers/licenses and
+Firebase emulator prerequisites before installing. No M01 application implementation yet.

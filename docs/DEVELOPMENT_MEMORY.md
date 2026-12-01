@@ -137,3 +137,14 @@ admin enforcement, force/deletion blocks and strictness retained. No independent
 fabricated. gh works outside network sandbox; prior sandbox invalid-token output was
 not a valid credential diagnosis. KI-009/KI-010 resolved. Completing protected PR/CI/tag
 workflow; no M01 before verified tag.
+
+## M00 complete; M01 started — 2026-12-02
+
+PR #2 merged to develop (14f85f3) after CI; PR #4 promoted to main (4595098) after
+its own CI. Main push CI 46745254883 succeeded; main tree cc4bd6a matched tested
+contents. Created/pushed annotated milestone-00-complete; remote tag object
+893dbccace5838b85cb05199c0c5e1bbf9f0403b peels to main commit
+45950981b846ae6bdbb74bf611878b16db900a83. Verified both via remote ls-remote; tag type
+confirmed annotated. M00 Complete. Started milestone/01-authentication from stable tag
+so both main/develop verified ancestry is retained. No M01 runtime feature yet; package
+metadata and emulator prerequisites under review. Node 24.21.0/Java 25 available.

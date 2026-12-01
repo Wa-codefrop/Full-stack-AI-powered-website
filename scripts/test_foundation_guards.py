@@ -95,6 +95,16 @@ class GuardTests(unittest.TestCase):
                        lambda d: d.update(independentlyAuthenticated=True))
         self.assert_rejected('Unsupported document authentication/publication claim')
 
+    def test_unverified_milestone_tag_is_rejected(self):
+        self.edit_json('.project/verified-milestones.json',
+                       lambda d: d['milestones'][0].update(remoteVerified=False))
+        self.assert_rejected('Milestone remote tag proof missing')
+
+    def test_failed_milestone_ci_is_rejected(self):
+        self.edit_json('.project/verified-milestones.json',
+                       lambda d: d['milestones'][0]['ci'][0].update(conclusion='failure'))
+        self.assert_rejected('Milestone CI evidence incomplete')
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)
