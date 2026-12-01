@@ -25,6 +25,7 @@
     "M01-FOUNDATION"
   ],
   "blockedTaskIds": [
+    "M00-PR-REVIEW",
     "M00-TAG-AUTH"
   ],
   "latestLocalTestStatus": {
@@ -35,13 +36,13 @@
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "790a56fb67d6408ccf970fceefa1528bf251a8c9",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46739119140",
-    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46739106631"
+    "commit": "7b708be2f2345eb82212fb99b9c181026270c0a5",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46741135120",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46741123215"
   },
-  "previousVerifiedCommit": "790a56fb67d6408ccf970fceefa1528bf251a8c9",
+  "previousVerifiedCommit": "7b708be2f2345eb82212fb99b9c181026270c0a5",
   "latestVerifiedMilestoneTag": null,
-  "githubSynchronizationStatus": "verified through prior commit; closure documentation pending publication",
+  "githubSynchronizationStatus": "verified through integration head; gate-result documentation update pending publication",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -55,10 +56,11 @@
     "KI-005",
     "KI-006",
     "KI-007",
-    "KI-009"
+    "KI-009",
+    "KI-010"
   ],
-  "recommendedNextAction": "Verify closure CI and merge through protected PRs; publish/verify annotated milestone-00-complete after owner CLI login, then begin M01.",
-  "lastUpdateTimestamp": "2026-12-01T20:42:34.396074+00:00",
+  "recommendedNextAction": "Independent write-access collaborator approves PR #2; owner completes local gh login for annotated-tag transport. Then recheck latest CI/head, merge protected integration/promotion PRs and verify completion tag before M01.",
+  "lastUpdateTimestamp": "2026-12-01T20:46:31.142640+00:00",
   "featuresImplemented": [],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-01T20:42:34.396022+00:00",
@@ -68,6 +70,8 @@
     "checkAppId": 15368,
     "enforcementLevel": "everyone",
     "additionalRuleSettings": "owner-confirmed; full administration read remains restricted",
-    "report": "docs/test-reports/M00_REPOSITORY_POLICY.md"
+    "report": "docs/test-reports/M00_REPOSITORY_POLICY.md",
+    "requiredApprovals": 1,
+    "approvalEvidence": "GitHub protected merge API returned 405 requiring one write-access reviewer"
   }
 }

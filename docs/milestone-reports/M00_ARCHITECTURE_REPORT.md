@@ -60,7 +60,7 @@ not claimed. Source-review evidence: docs/test-reports/M00_HEC_SOURCE_REVIEW.md.
 | Local static and negative checks | Passed: source-update static checks + all 13 negative tests |
 | Local commit and reviewed staged diff | Verified: architecture 0478460 + tests/memory aae2139 |
 | Foundation remote SHA and CI | Verified at aae2139; push and PR runs passed |
-| PR/merge where required | Pending |
+| PR/merge where required | PR #2 ready; protected merge rejected 405 pending one independent approval |
 | Annotated remote milestone-00-complete tag | Not created; gates unmet |
 
 ## Version control and continuation
@@ -86,5 +86,8 @@ Branch metadata now reports main/develop protected and foundation enforced for e
 See docs/test-reports/M00_REPOSITORY_POLICY.md. Local gh authentication is needed for
 annotated-tag publication because the connector has no tag-create operation (KI-009).
 Earlier foundation was merged separately into main via PR #3 (a4932fb); preserve it.
-Recommended action: verify closure CI, satisfy protected integration/PR merge gates,
-then create/publish/verify the annotated completion tag after CLI login.
+Closure/integration head 7b708be passed push/PR CI (46741123215/46741135120).
+Normal merge attempt was rejected with 405 requiring one approving write-access review;
+no merge or bypass occurred. Recommended action: independent collaborator approves
+latest PR #2, then recheck CI and merge through policy; publish/verify annotated tag
+after owner CLI login. KI-009 and KI-010 remain external completion blockers.

@@ -27,3 +27,11 @@ and required-check metadata. Remaining completion stages are final CI, integrati
 annotated tag publication and exact remote verification. Local gh is not authenticated;
 the connected API has no annotated-tag creation capability, so owner-managed CLI login
 was requested. This is a tag transport blocker, not a request to bypass branch rules.
+
+Protected merge verification: PR #2 marked ready after normal incorporation of existing
+main history (merge-tree yielded unchanged reviewed tree ced839b6fee30a0b267b0040094ed19415d5f6ea).
+Head 7b708be2f2345eb82212fb99b9c181026270c0a5 had successful push/PR runs
+46741123215/46741135120. Standard merge API with expected head SHA returned 405:
+“At least 1 approving review is required by reviewers with write access.” This directly
+verifies an approval requirement as well as enforcement; no merge or bypass occurred.
+Owner was asked to arrange a collaborator review. Local gh remains unauthenticated.

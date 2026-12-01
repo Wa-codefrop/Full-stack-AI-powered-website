@@ -28,7 +28,7 @@ remote milestone branch matched d6da24c8cdebc783ddad00f72e2dd5ab50bd6d11; its pu
 9678b493cbdf8486c99e1e16a20b54b95ffa76eb is now published/fetched, local/remote SHA match verified,
 and its push/PR CI runs 46738447513/46738466159 passed. Issue #1 is closed. This
 subsequent evidence commit records prior verified results; inspect its own SHA/CI.
-Draft PR #2 targets develop. Remote main now contains the earlier foundation via
+PR #2 targets develop and is ready for review. Remote main now contains the earlier foundation via
 PR #3 merge a4932fbb0b7c2a954b7814ec9b966778a50b7c35; develop stays at bootstrap.
 Preserve that independently advanced main history; do not duplicate the repository.
 
@@ -36,7 +36,11 @@ Repository policy gate is resolved: both main/develop protected, required founda
 check enforced for everyone (GitHub Actions app ID 15368). Additional settings are
 owner-confirmed, not independently read via restricted administration endpoint. See
 M00_REPOSITORY_POLICY report. Use protected PR merges; no bypass/direct main/develop
-ref update. Complete closure CI and integration before the milestone tag.
+ref update. Closure/integration head 7b708be includes existing main ancestry and has successful
+push/PR runs 46741123215/46741135120. Protected merge API rejected the attempt with
+405 requiring one approving review by a write-access reviewer. No merge happened.
+Owner must arrange independent review (KI-010); do not approve the author account
+through another tool or bypass protections. Verify latest head/CI/review before merge.
 
 Tag transport blocker KI-009: local gh is unauthenticated and connected tools expose no
 annotated-tag creation. Owner was asked to sign in using gh auth login then gh auth

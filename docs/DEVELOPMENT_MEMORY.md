@@ -116,3 +116,14 @@ M00_REPOSITORY_POLICY. KI-008 resolved; source comparison already resolved. Prio
 integration; no completion tag/M01 yet. Discovered tag transport gap: local gh is unsigned-in
 and connector has no annotated-tag creation tool. Asked owner to run gh auth login and
 gh auth setup-git without supplying credentials in chat. KI-009 records this blocker.
+
+## Protected merge gate exercised
+
+Published closure commit 5230cc4. Used git merge-tree to verify incorporating existing
+main a4932fb into milestone produced the identical reviewed tree ced839b; created normal
+two-parent merge 7b708be, preserving all remote history. Its push/PR CI runs
+46741123215/46741135120 succeeded. Marked PR #2 ready and attempted standard expected-
+head merge into develop; GitHub returned 405 requiring one write-access approving
+review. No merge happened. KI-010 / M00-PR-REVIEW require independent collaborator
+approval; no policy bypass/self-approval attempted. Local gh sign-in remains pending
+for annotated-tag publication (KI-009). No tag/M01 work; asked owner to arrange review.

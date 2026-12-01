@@ -22,3 +22,9 @@ KI-009 — Open tag transport: local gh is not authenticated; connected GitHub t
 no annotated-tag creation operation. Owner was asked for browser-based local CLI login
 and git credential setup. Ordinary commits/PR merges remain available through connector;
 completion tag publication/verification is mandatory before M01. No secrets in chat.
+
+KI-010 — Open required review: ordinary protected merge of PR #2 returned GitHub 405:
+“At least 1 approving review is required by reviewers with write access.” PR is ready
+and CI passed at 7b708be; another write-access collaborator must review/approve the
+latest head. It was authored through Wa-codefrop, so the same account is not an
+independent approver. Do not change/bypass saved policy or fabricate a review.
