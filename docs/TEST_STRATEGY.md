@@ -4,7 +4,8 @@ M00: dependency-free static checks verify required documents, local links, sourc
 full section assignment, requirement IDs/evidence slots, exact user-brief topic coverage,
 weight sum, unknown official settings, JSON state, database entity coverage, endpoint
 policy inventory and cost arithmetic. Review architecture/security boundaries manually.
-These checks cannot verify the inaccessible official PDF, GitHub writes or runtime code.
+These checks validate the supplied-scan transcription/hash and mappings; they do not
+automatically read scanned pixels, authenticate issuance or verify runtime code.
 
 M01 onward: Vitest/Testing Library for UI/domain; Supertest for API; Firebase Emulator
 Suite for Auth/Firestore/Storage integration; Playwright for full journeys and axe;

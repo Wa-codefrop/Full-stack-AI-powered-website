@@ -21,7 +21,8 @@ flowchart TB
   Policy --> Events[PENDING M09: consented traffic / daily aggregates]
   Events --> Leads[PENDING: scoped lead management + consent]
   M0 --> Cloud[PENDING M11: Hosting / Cloud Run / Secrets / monitoring]
-  M0 --> Source[BLOCKED: direct official syllabus archive/comparison]
+  M0 --> Source[DOC: supplied scan read and 149 topics compared]
+  M0 --> RepoPolicy[BLOCKED: owner branch-policy verification]
   M0 --> Remote[DOC: foundation published; CI passed; draft PR open]
   Worker --> Risk[OPEN RISK: egress, native licenses and quality]
   Data --> Restore[PENDING: retention / backup / restoration proof]
@@ -31,5 +32,5 @@ Implemented files: source and provisional curriculum; requirements registry/matr
 architecture/database/API/threat/cost contracts; agent entry point and continuation
 memory; local checker and CI definition. Code dependencies, cloud resources and all
 student features are pending. GitHub bootstrap .gitignore write was verified by fetch;
-foundation commit aae2139 has passing push/PR CI. Source and branch-policy gates remain
+foundation commit aae2139 has passing push/PR CI. Supplied-source comparison is resolved; branch-policy and merge/tag gates remain
 open; no merge or completion tag. Check latest evidence-update SHA against Git metadata.

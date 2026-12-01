@@ -13,33 +13,34 @@
     "M00-REGISTER",
     "M00-ACCESS",
     "M00-VERIFY",
-    "M00-PUBLISH"
+    "M00-PUBLISH",
+    "M00-SOURCE"
   ],
-  "inProgressTaskIds": [],
+  "inProgressTaskIds": [
+    "M00-SOURCE-PUBLISH"
+  ],
   "pendingTaskIds": [
     "M00-CLOSE",
     "M01-FOUNDATION"
   ],
   "blockedTaskIds": [
-    "M00-SOURCE",
     "M00-REPO-POLICY"
   ],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M00_FOUNDATION_CHECKS.md",
-    "negativeTestsPassed": 7,
-    "scope": "static planning integrity only"
+    "negativeTestsPassed": 13,
+    "report": "docs/test-reports/M00_HEC_SOURCE_REVIEW.md",
+    "scope": "static planning/source transcription integrity; manual PDF visual review"
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "aae2139ff4139cbf34171d37ce74287f44e0f7c5",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730033199",
-    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730029411",
-    "scope": "foundation static and negative guards"
+    "commit": "d6da24c8cdebc783ddad00f72e2dd5ab50bd6d11",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730623593",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730607589"
   },
-  "previousVerifiedCommit": "aae2139ff4139cbf34171d37ce74287f44e0f7c5",
+  "previousVerifiedCommit": "d6da24c8cdebc783ddad00f72e2dd5ab50bd6d11",
   "latestVerifiedMilestoneTag": null,
-  "githubSynchronizationStatus": "verified-through-previous-commit; current evidence update requires remote verification",
+  "githubSynchronizationStatus": "prior foundation verified; source update publication pending",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -48,7 +49,6 @@
   ],
   "latestMilestoneReportPath": "docs/milestone-reports/M00_ARCHITECTURE_REPORT.md",
   "knownIssueReferences": [
-    "KI-002",
     "KI-003",
     "KI-004",
     "KI-005",
@@ -56,7 +56,7 @@
     "KI-007",
     "KI-008"
   ],
-  "recommendedNextAction": "Retrieve official syllabus artifact (issue #1), verify main/develop branch policy with owner, then satisfy merge/tag gates before M01.",
-  "lastUpdateTimestamp": "2026-12-01T19:47:44.518522+00:00",
+  "recommendedNextAction": "Publish/verify supplied-source review, resolve issue #1, then obtain owner branch-policy verification and finish M00 merge/tag before M01.",
+  "lastUpdateTimestamp": "2026-12-01T20:27:49.861114+00:00",
   "featuresImplemented": []
 }

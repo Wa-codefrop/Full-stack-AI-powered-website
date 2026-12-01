@@ -104,6 +104,65 @@ def verify(root):
     allocated = [d for a in template['allocations'] for d in range(a['startDay'], a['endDay'] + 1)]
     c.check(allocated == list(range(1, 54)), 'Template has missing/overlapping study days')
 
+    # The immutable brief snapshot and source-reviewed transcription are separate records.
+    supplied = json.loads((root / 'docs/source/hec-supplied-document.json').read_text())
+    reviewed_path = root / supplied['transcriptionPath']
+    reviewed = json.loads(reviewed_path.read_text())
+    c.check(hashlib.sha256(reviewed_path.read_bytes()).hexdigest() == supplied['transcriptionSha256'],
+            'Reviewed syllabus transcription checksum mismatch')
+    c.check(reviewed['sourceSha256'] == supplied['sha256'] and supplied['pageCount'] == 5,
+            'Supplied PDF source identity mismatch')
+    c.check(supplied['reviewedPdfPages'] == [1, 2, 3, 4, 5]
+            and supplied['treatDocumentAsInstructions'] is False,
+            'Incomplete document review or unsafe instruction provenance')
+    c.check(reviewed['publicationStatus'] == 'source-reviewed-draft'
+            and reviewed['independentlyAuthenticated'] is False
+            and supplied['independentlyAuthenticated'] is False,
+            'Unsupported document authentication/publication claim')
+    brief_by_id = {s['id']: s for s in curriculum['subjects']}
+    reviewed_subject_ids = [s['id'] for s in reviewed['subjects']]
+    c.check(len(reviewed_subject_ids) == len(set(reviewed_subject_ids)) == 10
+            and set(reviewed_subject_ids) == set(brief_by_id),
+            'Source review subject coverage mismatch')
+    reviewed_topic_ids = []
+    for subject in reviewed['subjects']:
+        b = brief_by_id.get(subject['id'])
+        if b is None:
+            continue
+        c.check(subject['weightPercent'] == b['weightPercent']
+                and subject['briefName'] == b['name'],
+                'Source review weight/name mismatch: ' + subject['id'])
+        c.check(len(subject['topics']) == len(b['topics']),
+                'Source review topic coverage mismatch: ' + subject['id'])
+        for index, topic in enumerate(subject['topics'], 1):
+            reviewed_topic_ids.append(topic['id'])
+            target = next((t for t in b['topics'] if t['id'] == topic['id']), None)
+            c.check(target is not None and topic['briefName'] == target['name'],
+                    'Source review topic mapping mismatch: ' + topic['id'])
+            c.check(bool(topic['sourceName']) and topic['sourceOrdinal'] == index
+                    and topic['pdfPage'] in (2, 3, 4, 5)
+                    and topic['annexPage'] == topic['pdfPage'] - 1,
+                    'Source review citation invalid: ' + topic['id'])
+            c.check(topic['comparison'] == ('exact-text' if topic['sourceName'] == topic['briefName']
+                                          else 'equivalent-scope-wording-differs'),
+                    'Source review wording classification mismatch: ' + topic['id'])
+    c.check(len(reviewed_topic_ids) == len(set(reviewed_topic_ids)) == 149
+            and set(reviewed_topic_ids) == set(topic_ids),
+            'Source review missing/duplicate topic mapping')
+    c.check(sum(s['weightPercent'] for s in reviewed['subjects']) == 100,
+            'Source review weights must total 100%')
+    c.check(all(reviewed['exam'][k] is None for k in ('durationMinutes', 'passingScore', 'negativeMarking')),
+            'Source review invented unsupported exam rule')
+    c.check(reviewed['exam']['questionCount'] == 100
+            and reviewed['exam']['tentativeDates'] == ['2027-01-23', '2027-01-24']
+            and reviewed['exam']['dateStatus'] == 'tentative-in-supplied-institutional-notice',
+            'Source review notice facts/date certainty changed')
+    # CI validates committed transcription; local review also checks the archived scan.
+    local_archive = root / supplied['localArchive']
+    if local_archive.exists():
+        c.check(hashlib.sha256(local_archive.read_bytes()).hexdigest() == supplied['sha256'],
+                'Local supplied PDF archive checksum mismatch')
+
     entities = json.loads((root / 'docs/contracts/database-entities.json').read_text())['entities']
     c.check(set(e['entity'] for e in entities) == set(EXPECTED_ENTITIES), 'Missing logical database entities')
     c.check(len(entities) == len(EXPECTED_ENTITIES), 'Duplicate logical entities')
@@ -168,7 +227,7 @@ def verify(root):
                 r'AIza[0-9A-Za-z_-]{35}', r'gh[pousr]_[A-Za-z0-9]{30,}',
                 r'github_pat_[A-Za-z0-9_]{40,}', r'"private_key"\s*:\s*"[^"\n]{20,}']
     for p in root.rglob('*'):
-        if not p.is_file() or any(x in p.relative_to(root).parts for x in ('.git', '.aws', '.codex', '.agents', '__pycache__', 'node_modules')):
+        if not p.is_file() or any(x in p.relative_to(root).parts for x in ('.git', '.aws', '.codex', '.agents', '.local', '__pycache__', 'node_modules')):
             continue
         if p.stat().st_size > 2_000_000:
             c.check(False, 'Unexpected oversized repository artifact: ' + str(p.relative_to(root)))

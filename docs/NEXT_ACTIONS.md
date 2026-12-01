@@ -1,14 +1,14 @@
 # Next actions
 
-| ID | Priority / status | Task and dependencies | Files | Acceptance / required evidence | Issue |
+| ID | Priority / status | Task and dependencies | Files | Acceptance / evidence | Issue |
 |---|---|---|---|---|---|
-| M00-VERIFY | P0 Verified locally | Run local checker; review architecture/schema/security/cost consistency | scripts/verify_foundation.py; docs/test-reports | All static checks pass; limits and unrun runtime tests explicit | None yet |
-| M00-PUBLISH | P0 Verified through aae2139 | After M00-VERIFY, publish reviewed commits via granted connector | Entire M00 foundation | Exact local/remote SHA matched; push + PR CI passed; draft PR #2 created | None yet |
-| M00-SOURCE | P0 Blocked | Retrieve referenced authoritative syllabus/notification; direct official URLs currently unavailable | docs/SOURCE_REGISTER.md; data/curricula | Archive/hash source; compare every topic/weight/original term; record unknown 2027 policies | #1 |
-| M00-REPO-POLICY | P0 Blocked | Connector branch-protection read returns 403; owner verifies main/develop CI/review policy | docs/GIT_WORKFLOW.md | Policy verified before merge; no bypass | None |
-| M00-CLOSE | P0 Pending | Depends on VERIFY, PUBLISH, SOURCE and REPO-POLICY | M00 report; state/memory | All acceptance gates, required CI, merge and annotated remote milestone-00-complete verified | None yet |
-| M01-FOUNDATION | P1 Not Started | Requires verified M00 tag; review exact package compatibility/licensing before scaffold | planned apps/web, apps/api, infra/firebase | Builds/type/lint/format and emulator/auth/two-user tests pass; actual run commands documented | None yet |
-| M02-CURRICULUM | P2 Not Started | Requires verified M01; official curriculum reviewed | planned roadmap/curriculum modules | Full topic coverage, deterministic date/DAG/rescheduling and persistence tests | None yet |
+| M00-VERIFY | P0 Verified locally | Static checks and negative guards, including source provenance | scripts; docs/test-reports | All checks and 13 negative tests pass; runtime limits explicit | — |
+| M00-SOURCE | P0 Verified for supplied scan | Five pages read; original local archive/hash; all terms/weights mapped | docs/source; data/curricula | 149/149 topics, 100% weights, page refs, unknown policies retained | #1, resolution publication pending |
+| M00-SOURCE-PUBLISH | P0 In Progress | Commit/publish source review and verify exact SHA/CI; resolve #1 | Source review and memory artifacts | Remote matches reviewed tree; CI passes; issue updated | #1 / PR #2 |
+| M00-REPO-POLICY | P0 Blocked | Fresh connector branch-protection read returns 403; owner verifies main/develop CI/review policy | docs/GIT_WORKFLOW.md | Policy verified before merge; no bypass | KI-008 |
+| M00-CLOSE | P0 Pending | Requires source publication and repository policy | M00 report; state/memory | Required CI/PR merge and annotated remote milestone-00-complete verified | PR #2 |
+| M01-FOUNDATION | P1 Not Started | Requires verified M00 tag; review package compatibility/licensing | planned apps/web, apps/api, infra/firebase | Auth/emulator/two-user/build/type/lint/CI checks pass | — |
+| M02-CURRICULUM | P2 Not Started | Requires verified M01; use reviewed source terms | planned curriculum/roadmap modules | Generic versioned source import and deterministic roadmap tests | — |
 
-See MILESTONES and the 207-row requirements matrix for all remaining authorized work.
-Do not create completion tags or begin the next milestone while M00-SOURCE is open.
+All 207 requirements remain assigned. Source comparison resolves the prior missing-PDF
+gate; it does not implement the M02 curriculum module or complete M00 merge/tag gates.

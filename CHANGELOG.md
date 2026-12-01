@@ -8,4 +8,8 @@
   requirements traceability, continuation memory and local verification.
 - Resolved initial GitHub integration write restrictions after owner configuration;
   recorded unavailable direct official source retrieval.
+- Read the supplied scanned institutional notification and Annexure-A; preserved a
+  local source archive/hash and a page-linked transcription mapping all 149 topics.
+- Recorded 62 equivalent topic-wording differences, source spelling and tentative exam
+  date/100-MCQ provenance; unknown exam policies remain null.
 - No educational functionality is implemented; no milestone completion tag exists.

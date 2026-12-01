@@ -22,7 +22,7 @@ Shared completion gate: applicable functional/integration/E2E/security/regressio
 
 ## M00 specific verification
 
-Required architecture covers UI, operational database, API policies, ownership, private storage, processing isolation, AI context, learning graph, analytics/lead privacy, environment separation and recovery. Documentation must support a clean agent handover. Cost assumptions use current official references and distinguish calculated estimates from unknown regional costs. Preserve all user topics. The direct official syllabus source remains unavailable; search-index evidence is supporting context, not an archived authoritative attachment. Do not mark M00 complete on the strength of provisional data.
+Required architecture covers UI, operational database, API policies, ownership, private storage, processing isolation, AI context, learning graph, analytics/lead privacy, environment separation and recovery. Documentation must support a clean agent handover. Cost assumptions use current official references and distinguish calculated estimates from unknown regional costs. Preserve all user topics. The supplied five-page institutional scan has now been visually read and compared, with checksum/local archive and 149-topic transcription evidence. Source comparison is verified for that supplied artifact; independent issuance authentication is not claimed. Branch policy, merge and remote completion tag remain required gates.
 
 ## Practical release sequence
 

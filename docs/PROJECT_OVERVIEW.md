@@ -21,10 +21,12 @@ grant blanket access to student records. Operational exception access requires a
 explicit time-limited grant, reason, student/resource scope and immutable audit trail.
 
 Initial source: the exact user brief is retained under docs/source. Its syllabus
-contains ten areas totaling 100% and 149 topics. An HEC-hosted PDF has been located
-but could not be retrieved; provenance remains unverified until independently compared.
-The dates January 23–24, 2027 are tentative user-supplied records. Exam duration,
-passing score and negative marking remain unknown. Practice settings are distinct.
+contains ten areas totaling 100% and 149 topics. The subsequently supplied five-page
+institutional scan has now been visually compared: all topics and weights correspond.
+Source wording/page references are retained in a separate reviewed draft. The notice
+supports 100 MCQs and tentative January 23–24, 2027 dates. Exam duration, passing score
+and negative marking remain unknown. Independent issuance authentication has not been
+performed; practice settings and national eligibility claims stay separate.
 
 No public deployment, paid resource activation or payment integration is authorized.
 Ordinary project commits and pushes are authorized by brief §29. Repository visibility

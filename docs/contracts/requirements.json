@@ -272,7 +272,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.1",
@@ -286,7 +291,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.1; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.2",
@@ -300,7 +310,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.2; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.3",
@@ -314,7 +329,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.3; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.4",
@@ -328,7 +348,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.4; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.5",
@@ -342,7 +367,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.5; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.6",
@@ -356,7 +386,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.6; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.7",
@@ -370,7 +405,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.7; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.8",
@@ -384,7 +424,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.8; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.9",
@@ -398,7 +443,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.9; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.10",
@@ -412,7 +462,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.10; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-6.11",
@@ -426,7 +481,12 @@
       "implementation": null,
       "requiredTest": "Scenario coverage of every clause in brief §6.11; see TEST_STRATEGY and milestone gate",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "SR-07",
@@ -3186,7 +3246,12 @@
       "implementation": null,
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for versioned generic curricula and official provenance",
       "testEvidence": null,
-      "status": "Planned"
+      "status": "Planned",
+      "sourceReviewEvidence": {
+        "path": "docs/source/HEC_SOURCE_COMPARISON.md",
+        "status": "verified-against-supplied-scan",
+        "runtimeImplementation": "not-implemented"
+      }
     },
     {
       "id": "FR-022",

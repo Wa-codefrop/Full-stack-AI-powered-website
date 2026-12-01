@@ -211,3 +211,8 @@ Generated from contracts/requirements.json. All rows are Planned; design artifac
 | NFR-016 | Supply-chain lock/pin/license review (§26, line 2171) | M01,M08,M10,M11 | docs/SECURITY_ARCHITECTURE.md | Not implemented | Milestone evidence and release review for supply-chain lock/pin/license review | Planned; no execution evidence |
 | NFR-017 | No paid activation/public deploy without approval (§3, line 76) | M00,M01,M02,M03,M04,M05,M06,M07,M08,M09,M10,M11,M12 | docs/SYSTEM_ARCHITECTURE.md | Not implemented | Milestone evidence and release review for no paid activation/public deploy without approval | Planned; no execution evidence |
 | NFR-018 | No placeholders or fabricated verification (§3, line 76) | M00,M01,M02,M03,M04,M05,M06,M07,M08,M09,M10,M11,M12 | docs/SYSTEM_ARCHITECTURE.md | Not implemented | Milestone evidence and release review for no placeholders or fabricated verification | Planned; no execution evidence |
+
+Source evidence update (2026-12-02): SR-06/SR-6.x and FR-021 now reference the
+[supplied-scan comparison](source/HEC_SOURCE_COMPARISON.md) through sourceReviewEvidence
+in the machine register. All 149 topics/weights mapped with page citations. Runtime
+delivery statuses stay Planned; source review does not implement the M02 curriculum API/UI.

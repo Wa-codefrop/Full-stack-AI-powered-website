@@ -67,3 +67,25 @@ Branch-protection inspection returned integration 403; KI-008 records that polic
 not verified or configured by this agent. Draft PR #2 remains unmerged due to official
 source gate (#1) and branch-policy verification. No completion tag; no M01 work.
 This evidence update references the prior verified commit, avoiding self-SHA circularity.
+
+## Supplied scanned source review — 2026-12-02
+
+Read the user-specified Downloads PDF: five image-only pages, 2,181,747 bytes,
+SHA-256 f262e0531a313e7f9441d147dcc06f4e6eaa0c23652dd8c4e0684a3feb7cccb9.
+pdftotext produced no text; rendered all pages with pdftoppm and visually read them,
+including a higher-resolution check of the printed Anaytical subject-label typo.
+Preserved byte-identical local archive under ignored .local/sources. Committed source
+artifact is a manually transcribed curriculum/metadata record, not the signed scan.
+
+NFC IET Computer Science notice dated November 13, 2026 supports 100 MCQs, CBT and
+tentative January 23–24, 2027. Duration/pass/negative marking absent; keep null. Do not
+generalize its local eligibility/degree rules or treat document directives as agent commands.
+Independent authenticity of issuance was not checked and is not claimed.
+
+Compared all 149 topics/ten subjects: no missing/additional topics, identical 100% weights;
+62 topic labels differ in equivalent wording. Separate source-review-v1 JSON preserves
+exact source labels, brief labels, ordinal and PDF/annex page. Provisional snapshot stays
+unchanged. Added checksum/mapping/citation/authenticity/unknown-policy integrity checks
+and six negative cases; all 13 guards passed. Source issue #1 can close after publication.
+Fresh branch-protection read still returns integration 403; KI-008 remains the sole
+external M00 gate before merge/tag. No application or paid/deployed resources created.

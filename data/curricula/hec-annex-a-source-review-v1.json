@@ -1,0 +1,1457 @@
+{
+  "schemaVersion": 1,
+  "id": "hec-nsct",
+  "version": "annex-a-source-review-v1",
+  "publicationStatus": "source-reviewed-draft",
+  "sourceComparisonStatus": "reviewed-against-user-supplied-scan",
+  "sourceManifest": "docs/source/hec-supplied-document.json",
+  "sourceSha256": "f262e0531a313e7f9441d147dcc06f4e6eaa0c23652dd8c4e0684a3feb7cccb9",
+  "independentlyAuthenticated": false,
+  "extractionMethod": "manual visual transcription of all five rendered PDF pages; PDF contains no text layer",
+  "subjects": [
+    {
+      "id": "hec-area-06",
+      "sourceName": "Computer Networks and Cloud Computing",
+      "briefName": "Computer Networks and Cloud Computing",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-06-01",
+          "sourceName": "Data Communication",
+          "briefName": "Data Communication",
+          "sourceOrdinal": 1,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-06-02",
+          "sourceName": "Computer Networks",
+          "briefName": "Computer Networks",
+          "sourceOrdinal": 2,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-06-03",
+          "sourceName": "Data Link Layer",
+          "briefName": "Data Link Layer",
+          "sourceOrdinal": 3,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-06-04",
+          "sourceName": "Network Layer",
+          "briefName": "Network Layer",
+          "sourceOrdinal": 4,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-06-05",
+          "sourceName": "Transport Layer",
+          "briefName": "Transport Layer",
+          "sourceOrdinal": 5,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-06-06",
+          "sourceName": "Application Layer",
+          "briefName": "Application Layer",
+          "sourceOrdinal": 6,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-06-07",
+          "sourceName": "Wireless Networks",
+          "briefName": "Wireless Networks",
+          "sourceOrdinal": 7,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-06-08",
+          "sourceName": "Cloud Computing",
+          "briefName": "Cloud Computing",
+          "sourceOrdinal": 8,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-06-09",
+          "sourceName": "Network Security (Networks Perspective)",
+          "briefName": "Network Security from the Networks Perspective",
+          "sourceOrdinal": 9,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-06-10",
+          "sourceName": "Next Generation Networks",
+          "briefName": "Next Generation Networks",
+          "sourceOrdinal": 10,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-02",
+      "sourceName": "Programming (C++/Java/Python)",
+      "briefName": "Programming (C++/Java/Python)",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-02-01",
+          "sourceName": "Programming Fundamentals",
+          "briefName": "Programming Fundamentals",
+          "sourceOrdinal": 1,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-02-02",
+          "sourceName": "Data Types & Variables",
+          "briefName": "Data Types and Variables",
+          "sourceOrdinal": 2,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-03",
+          "sourceName": "Operators & Expressions",
+          "briefName": "Operators and Expressions",
+          "sourceOrdinal": 3,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-04",
+          "sourceName": "Control Structures",
+          "briefName": "Control Structures",
+          "sourceOrdinal": 4,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-02-05",
+          "sourceName": "Functions / Methods,",
+          "briefName": "Functions and Methods",
+          "sourceOrdinal": 5,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-06",
+          "sourceName": "Input / Output Handling,",
+          "briefName": "Input/Output Handling",
+          "sourceOrdinal": 6,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-07",
+          "sourceName": "Strings & Text Processing",
+          "briefName": "Strings and Text Processing",
+          "sourceOrdinal": 7,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-08",
+          "sourceName": "Arrays & Collections",
+          "briefName": "Arrays and Collections",
+          "sourceOrdinal": 8,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-09",
+          "sourceName": "Object-Oriented Programming (OOP)",
+          "briefName": "Object-Oriented Programming",
+          "sourceOrdinal": 9,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-10",
+          "sourceName": "Memory Management Concepts",
+          "briefName": "Memory Management Concepts",
+          "sourceOrdinal": 10,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-02-11",
+          "sourceName": "Exception & Error Handling",
+          "briefName": "Exception and Error Handling",
+          "sourceOrdinal": 11,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-12",
+          "sourceName": "Modules, Packages & Libraries",
+          "briefName": "Modules, Packages and Libraries",
+          "sourceOrdinal": 12,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-13",
+          "sourceName": "Advanced Programming Concepts",
+          "briefName": "Advanced Programming Concepts",
+          "sourceOrdinal": 13,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-02-14",
+          "sourceName": "Concurrency & Parallelism (Introductory)",
+          "briefName": "Introductory Concurrency and Parallelism",
+          "sourceOrdinal": 14,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-15",
+          "sourceName": "Debugging, Testing & Optimization",
+          "briefName": "Debugging, Testing and Optimization",
+          "sourceOrdinal": 15,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-02-16",
+          "sourceName": "Software Development Practices",
+          "briefName": "Software Development Practices",
+          "sourceOrdinal": 16,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-03",
+      "sourceName": "Data Structures & Algorithms",
+      "briefName": "Data Structures and Algorithms",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-03-01",
+          "sourceName": "Foundations of Data Structure and Algorithms",
+          "briefName": "Foundations of Data Structures and Algorithms",
+          "sourceOrdinal": 1,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-03-02",
+          "sourceName": "Linear Data Structures",
+          "briefName": "Linear Data Structures",
+          "sourceOrdinal": 2,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-03-03",
+          "sourceName": "Non-Linear Data Structures",
+          "briefName": "Non-Linear Data Structures",
+          "sourceOrdinal": 3,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-03-04",
+          "sourceName": "Searching Algorithms",
+          "briefName": "Searching Algorithms",
+          "sourceOrdinal": 4,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-03-05",
+          "sourceName": "Sorting Algorithms",
+          "briefName": "Sorting Algorithms",
+          "sourceOrdinal": 5,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-03-06",
+          "sourceName": "Hashing",
+          "briefName": "Hashing",
+          "sourceOrdinal": 6,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-03-07",
+          "sourceName": "Tree Algorithms",
+          "briefName": "Tree Algorithms",
+          "sourceOrdinal": 7,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-03-08",
+          "sourceName": "Graph Algorithms",
+          "briefName": "Graph Algorithms",
+          "sourceOrdinal": 8,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-03-09",
+          "sourceName": "Algorithm Design Techniques",
+          "briefName": "Algorithm Design Techniques",
+          "sourceOrdinal": 9,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-03-10",
+          "sourceName": "Advanced Data Structures",
+          "briefName": "Advanced Data Structures",
+          "sourceOrdinal": 10,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-03-11",
+          "sourceName": "String Algorithms",
+          "briefName": "String Algorithms",
+          "sourceOrdinal": 11,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-03-12",
+          "sourceName": "Complexity & Optimization",
+          "briefName": "Complexity and Optimization",
+          "sourceOrdinal": 12,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "equivalent-scope-wording-differs"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-09",
+      "sourceName": "Operating Systems",
+      "briefName": "Operating Systems",
+      "weightPercent": 5,
+      "topics": [
+        {
+          "id": "hec-09-01",
+          "sourceName": "Introduction to Operating Systems",
+          "briefName": "Introduction to Operating Systems",
+          "sourceOrdinal": 1,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-09-02",
+          "sourceName": "Operating System Structures",
+          "briefName": "Operating System Structures",
+          "sourceOrdinal": 2,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-09-03",
+          "sourceName": "Process Management",
+          "briefName": "Process Management",
+          "sourceOrdinal": 3,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-09-04",
+          "sourceName": "CPU Scheduling",
+          "briefName": "CPU Scheduling",
+          "sourceOrdinal": 4,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-09-05",
+          "sourceName": "Thread Management",
+          "briefName": "Thread Management",
+          "sourceOrdinal": 5,
+          "pdfPage": 2,
+          "annexPage": 1,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-09-06",
+          "sourceName": "Concurrency & Synchronization",
+          "briefName": "Concurrency and Synchronization",
+          "sourceOrdinal": 6,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-09-07",
+          "sourceName": "Deadlocks",
+          "briefName": "Deadlocks",
+          "sourceOrdinal": 7,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-09-08",
+          "sourceName": "Memory Management",
+          "briefName": "Memory Management",
+          "sourceOrdinal": 8,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-09-09",
+          "sourceName": "File System Management",
+          "briefName": "File System Management",
+          "sourceOrdinal": 9,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-09-10",
+          "sourceName": "Secondary Storage Management",
+          "briefName": "Secondary Storage Management",
+          "sourceOrdinal": 10,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-09-11",
+          "sourceName": "Input / Output Systems",
+          "briefName": "Input/Output Systems",
+          "sourceOrdinal": 11,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-09-12",
+          "sourceName": "Protection & Security",
+          "briefName": "Protection and Security",
+          "sourceOrdinal": 12,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-07",
+      "sourceName": "Software Engineering",
+      "briefName": "Software Engineering",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-07-01",
+          "sourceName": "Introduction to Software Engineering",
+          "briefName": "Introduction to Software Engineering",
+          "sourceOrdinal": 1,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-02",
+          "sourceName": "Software Process Models",
+          "briefName": "Software Process Models",
+          "sourceOrdinal": 2,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-03",
+          "sourceName": "Agile Software Development",
+          "briefName": "Agile Software Development",
+          "sourceOrdinal": 3,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-04",
+          "sourceName": "Software Requirements Engineering",
+          "briefName": "Software Requirements Engineering",
+          "sourceOrdinal": 4,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-05",
+          "sourceName": "Software Project Management",
+          "briefName": "Software Project Management",
+          "sourceOrdinal": 5,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-06",
+          "sourceName": "Software Design",
+          "briefName": "Software Design",
+          "sourceOrdinal": 6,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-07",
+          "sourceName": "Software Architecture",
+          "briefName": "Software Architecture",
+          "sourceOrdinal": 7,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-08",
+          "sourceName": "User Interface Design",
+          "briefName": "User Interface Design",
+          "sourceOrdinal": 8,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-09",
+          "sourceName": "Software Implementation & Coding",
+          "briefName": "Software Implementation and Coding",
+          "sourceOrdinal": 9,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-07-10",
+          "sourceName": "Software Testing",
+          "briefName": "Software Testing",
+          "sourceOrdinal": 10,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-11",
+          "sourceName": "Software Maintenance & Evolution",
+          "briefName": "Software Maintenance and Evolution",
+          "sourceOrdinal": 11,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-07-12",
+          "sourceName": "Software Quality Assurance",
+          "briefName": "Software Quality Assurance",
+          "sourceOrdinal": 12,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-13",
+          "sourceName": "Software Metrics & Measurement",
+          "briefName": "Software Metrics and Measurement",
+          "sourceOrdinal": 13,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-07-14",
+          "sourceName": "Software Configuration Management",
+          "briefName": "Software Configuration Management",
+          "sourceOrdinal": 14,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-15",
+          "sourceName": "Software Risk Management",
+          "briefName": "Software Risk Management",
+          "sourceOrdinal": 15,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-07-16",
+          "sourceName": "Software Security Engineering",
+          "briefName": "Software Security Engineering",
+          "sourceOrdinal": 16,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-05",
+      "sourceName": "Web Development",
+      "briefName": "Web Development",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-05-01",
+          "sourceName": "Introduction to Web Development",
+          "briefName": "Introduction to Web Development",
+          "sourceOrdinal": 1,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-05-02",
+          "sourceName": "Web Architecture & Protocols",
+          "briefName": "Web Architecture and Protocols",
+          "sourceOrdinal": 2,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-05-03",
+          "sourceName": "HTML Fundamentals",
+          "briefName": "HTML Fundamentals",
+          "sourceOrdinal": 3,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-05-04",
+          "sourceName": "CSS Fundamentals",
+          "briefName": "CSS Fundamentals",
+          "sourceOrdinal": 4,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-05-05",
+          "sourceName": "Advanced CSS & Responsive Design",
+          "briefName": "Advanced CSS and Responsive Design",
+          "sourceOrdinal": 5,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-05-06",
+          "sourceName": "JavaScript Fundamentals",
+          "briefName": "JavaScript Fundamentals",
+          "sourceOrdinal": 6,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-05-07",
+          "sourceName": "Advanced JavaScript",
+          "briefName": "Advanced JavaScript",
+          "sourceOrdinal": 7,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-05-08",
+          "sourceName": "Frontend Frameworks & Libraries",
+          "briefName": "Frontend Frameworks and Libraries",
+          "sourceOrdinal": 8,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-05-09",
+          "sourceName": "Backend Development Fundamentals",
+          "briefName": "Backend Development Fundamentals",
+          "sourceOrdinal": 9,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-05-10",
+          "sourceName": "Server-Side Programming",
+          "briefName": "Server-Side Programming",
+          "sourceOrdinal": 10,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-05-11",
+          "sourceName": "Databases for Web Applications",
+          "briefName": "Databases for Web Applications",
+          "sourceOrdinal": 11,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-05-12",
+          "sourceName": "Web Security",
+          "briefName": "Web Security",
+          "sourceOrdinal": 12,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-05-13",
+          "sourceName": "Web Performance & Optimization",
+          "briefName": "Web Performance and Optimization",
+          "sourceOrdinal": 13,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-05-14",
+          "sourceName": "Web Testing & Debugging",
+          "briefName": "Web Testing and Debugging",
+          "sourceOrdinal": 14,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-05-15",
+          "sourceName": "Deployment & Hosting",
+          "briefName": "Deployment and Hosting",
+          "sourceOrdinal": 15,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-05-16",
+          "sourceName": "Web APIs & Integration",
+          "briefName": "Web APIs and Integration",
+          "sourceOrdinal": 16,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-05-17",
+          "sourceName": "Modern Web Development Practices",
+          "briefName": "Modern Web Development Practices",
+          "sourceOrdinal": 17,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-08",
+      "sourceName": "AI / Machine Learning and Data Analytics",
+      "briefName": "AI, Machine Learning and Data Analytics",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-08-01",
+          "sourceName": "Introduction to AI, ML & Data Analytics",
+          "briefName": "Introduction to AI, ML and Data Analytics",
+          "sourceOrdinal": 1,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-08-02",
+          "sourceName": "Mathematical Foundations",
+          "briefName": "Mathematical Foundations",
+          "sourceOrdinal": 2,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-08-03",
+          "sourceName": "Python for AI & Data Analytics",
+          "briefName": "Python for AI and Data Analytics",
+          "sourceOrdinal": 3,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-08-04",
+          "sourceName": "Data Collection & Pre-processing",
+          "briefName": "Data Collection and Preprocessing",
+          "sourceOrdinal": 4,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-08-05",
+          "sourceName": "Exploratory Data Analysis (EDA)",
+          "briefName": "Exploratory Data Analysis",
+          "sourceOrdinal": 5,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-08-06",
+          "sourceName": "Supervised Learning",
+          "briefName": "Supervised Learning",
+          "sourceOrdinal": 6,
+          "pdfPage": 3,
+          "annexPage": 2,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-08-07",
+          "sourceName": "Ensemble Learning",
+          "briefName": "Ensemble Learning",
+          "sourceOrdinal": 7,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-08-08",
+          "sourceName": "Unsupervised Learning",
+          "briefName": "Unsupervised Learning",
+          "sourceOrdinal": 8,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-08-09",
+          "sourceName": "Model Evaluation & Validation",
+          "briefName": "Model Evaluation and Validation",
+          "sourceOrdinal": 9,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-08-10",
+          "sourceName": "Feature Engineering & Selection",
+          "briefName": "Feature Engineering and Selection",
+          "sourceOrdinal": 10,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-08-11",
+          "sourceName": "Deep Learning Fundamentals",
+          "briefName": "Deep Learning Fundamentals",
+          "sourceOrdinal": 11,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-08-12",
+          "sourceName": "Advanced Deep Learning",
+          "briefName": "Advanced Deep Learning",
+          "sourceOrdinal": 12,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-08-13",
+          "sourceName": "Natural Language Processing (NLP)",
+          "briefName": "Natural Language Processing",
+          "sourceOrdinal": 13,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-08-14",
+          "sourceName": "Computer Vision",
+          "briefName": "Computer Vision",
+          "sourceOrdinal": 14,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-08-15",
+          "sourceName": "Big Data Analytics (Introductory)",
+          "briefName": "Introductory Big Data Analytics",
+          "sourceOrdinal": 15,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-08-16",
+          "sourceName": "Model Deployment & MLOps Basics",
+          "briefName": "Model Deployment and MLOps Basics",
+          "sourceOrdinal": 16,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-08-17",
+          "sourceName": "AI Ethics, Security & Privacy",
+          "briefName": "AI Ethics, Security and Privacy",
+          "sourceOrdinal": 17,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-10",
+      "sourceName": "Cyber Security",
+      "briefName": "Cyber Security",
+      "weightPercent": 5,
+      "topics": [
+        {
+          "id": "hec-10-01",
+          "sourceName": "Introduction to Cyber Security",
+          "briefName": "Introduction to Cyber Security",
+          "sourceOrdinal": 1,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-10-02",
+          "sourceName": "Security Fundamentals & Principles",
+          "briefName": "Security Fundamentals and Principles",
+          "sourceOrdinal": 2,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-10-03",
+          "sourceName": "Cryptography Basics",
+          "briefName": "Cryptography Basics",
+          "sourceOrdinal": 3,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-10-04",
+          "sourceName": "Network Security",
+          "briefName": "Network Security",
+          "sourceOrdinal": 4,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-10-05",
+          "sourceName": "Operating System Security",
+          "briefName": "Operating System Security",
+          "sourceOrdinal": 5,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-10-06",
+          "sourceName": "Web Application Security",
+          "briefName": "Web Application Security",
+          "sourceOrdinal": 6,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-10-07",
+          "sourceName": "Malware & Attack Techniques",
+          "briefName": "Malware and Attack Techniques",
+          "sourceOrdinal": 7,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-10-08",
+          "sourceName": "Authentication & Access Control",
+          "briefName": "Authentication and Access Control",
+          "sourceOrdinal": 8,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-10-09",
+          "sourceName": "Secure Software Development",
+          "briefName": "Secure Software Development",
+          "sourceOrdinal": 9,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-10-10",
+          "sourceName": "Wireless & Mobile Security",
+          "briefName": "Wireless and Mobile Security",
+          "sourceOrdinal": 10,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-10-11",
+          "sourceName": "Cloud & Virtualization Security",
+          "briefName": "Cloud and Virtualization Security",
+          "sourceOrdinal": 11,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-10-12",
+          "sourceName": "Digital Forensics",
+          "briefName": "Digital Forensics",
+          "sourceOrdinal": 12,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-10-13",
+          "sourceName": "Incident Response & Management",
+          "briefName": "Incident Response and Management",
+          "sourceOrdinal": 13,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-10-14",
+          "sourceName": "Security Monitoring & Auditing",
+          "briefName": "Security Monitoring and Auditing",
+          "sourceOrdinal": 14,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-10-15",
+          "sourceName": "Cyber Laws & Ethics",
+          "briefName": "Cyber Laws and Ethics",
+          "sourceOrdinal": 15,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-10-16",
+          "sourceName": "Emerging Trends in Cyber Security",
+          "briefName": "Emerging Trends in Cyber Security",
+          "sourceOrdinal": 16,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-04",
+      "sourceName": "Databases",
+      "briefName": "Databases",
+      "weightPercent": 10,
+      "topics": [
+        {
+          "id": "hec-04-01",
+          "sourceName": "Introduction to Database Systems",
+          "briefName": "Introduction to Database Systems",
+          "sourceOrdinal": 1,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-04-02",
+          "sourceName": "Database System Architecture",
+          "briefName": "Database System Architecture",
+          "sourceOrdinal": 2,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-04-03",
+          "sourceName": "Data Models",
+          "briefName": "Data Models",
+          "sourceOrdinal": 3,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-04-04",
+          "sourceName": "Relational Database Concepts",
+          "briefName": "Relational Database Concepts",
+          "sourceOrdinal": 4,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-04-05",
+          "sourceName": "Relational Algebra & Calculus",
+          "briefName": "Relational Algebra and Calculus",
+          "sourceOrdinal": 5,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-04-06",
+          "sourceName": "Structured Query Language (SQL)",
+          "briefName": "SQL",
+          "sourceOrdinal": 6,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-04-07",
+          "sourceName": "Advanced SQL",
+          "briefName": "Advanced SQL",
+          "sourceOrdinal": 7,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-04-08",
+          "sourceName": "Database Design & Normalization",
+          "briefName": "Database Design and Normalization",
+          "sourceOrdinal": 8,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-04-09",
+          "sourceName": "Transaction Management",
+          "briefName": "Transaction Management",
+          "sourceOrdinal": 9,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-04-10",
+          "sourceName": "Concurrency Control",
+          "briefName": "Concurrency Control",
+          "sourceOrdinal": 10,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-04-11",
+          "sourceName": "Recovery Management",
+          "briefName": "Recovery Management",
+          "sourceOrdinal": 11,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-04-12",
+          "sourceName": "Indexing & File Organization",
+          "briefName": "Indexing and File Organization",
+          "sourceOrdinal": 12,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-04-13",
+          "sourceName": "Query Processing & Optimization",
+          "briefName": "Query Processing and Optimization",
+          "sourceOrdinal": 13,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-04-14",
+          "sourceName": "Database Security",
+          "briefName": "Database Security",
+          "sourceOrdinal": 14,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-04-15",
+          "sourceName": "Distributed Databases",
+          "briefName": "Distributed Databases",
+          "sourceOrdinal": 15,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-04-16",
+          "sourceName": "NoSQL & Modern Databases",
+          "briefName": "NoSQL and Modern Databases",
+          "sourceOrdinal": 16,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-04-17",
+          "sourceName": "Data Warehousing & Data Mining (Introductory)",
+          "briefName": "Introductory Data Warehousing and Data Mining",
+          "sourceOrdinal": 17,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        }
+      ]
+    },
+    {
+      "id": "hec-area-01",
+      "sourceName": "Problem Solving And Anaytical Skills",
+      "briefName": "Problem Solving and Analytical Skills",
+      "weightPercent": 20,
+      "topics": [
+        {
+          "id": "hec-01-01",
+          "sourceName": "Introduction to Problem Solving",
+          "briefName": "Introduction to Problem Solving",
+          "sourceOrdinal": 1,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-01-02",
+          "sourceName": "Problem Understanding & Analysis",
+          "briefName": "Problem Understanding and Analysis",
+          "sourceOrdinal": 2,
+          "pdfPage": 4,
+          "annexPage": 3,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-01-03",
+          "sourceName": "Logical Reasoning Fundamentals",
+          "briefName": "Logical Reasoning Fundamentals",
+          "sourceOrdinal": 3,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-01-04",
+          "sourceName": "Algorithms & Flow Control",
+          "briefName": "Algorithms and Flow Control",
+          "sourceOrdinal": 4,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-01-05",
+          "sourceName": "Data Representation & Abstraction",
+          "briefName": "Data Representation and Abstraction",
+          "sourceOrdinal": 5,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-01-06",
+          "sourceName": "Pattern Recognition & Generalization",
+          "briefName": "Pattern Recognition and Generalization",
+          "sourceOrdinal": 6,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-01-07",
+          "sourceName": "Mathematical & Quantitative Reasoning",
+          "briefName": "Mathematical and Quantitative Reasoning",
+          "sourceOrdinal": 7,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-01-08",
+          "sourceName": "Algorithmic Thinking",
+          "briefName": "Algorithmic Thinking",
+          "sourceOrdinal": 8,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-01-09",
+          "sourceName": "Critical Thinking & Decision Making",
+          "briefName": "Critical Thinking and Decision Making",
+          "sourceOrdinal": 9,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-01-10",
+          "sourceName": "Debugging & Error Analysis",
+          "briefName": "Debugging and Error Analysis",
+          "sourceOrdinal": 10,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-01-11",
+          "sourceName": "Complexity & Efficiency Awareness",
+          "briefName": "Complexity and Efficiency Awareness",
+          "sourceOrdinal": 11,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-01-12",
+          "sourceName": "Problem Solving Using Programming",
+          "briefName": "Problem Solving Using Programming",
+          "sourceOrdinal": 12,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-01-13",
+          "sourceName": "Data-Driven Problem Solving",
+          "briefName": "Data-Driven Problem Solving",
+          "sourceOrdinal": 13,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-01-14",
+          "sourceName": "Creative & Innovative Thinking",
+          "briefName": "Creative and Innovative Thinking",
+          "sourceOrdinal": 14,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "equivalent-scope-wording-differs"
+        },
+        {
+          "id": "hec-01-15",
+          "sourceName": "Real-World Problem Solving",
+          "briefName": "Real-World Problem Solving",
+          "sourceOrdinal": 15,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "exact-text"
+        },
+        {
+          "id": "hec-01-16",
+          "sourceName": "Communication & Documentation of Solutions",
+          "briefName": "Communication and Documentation of Solutions",
+          "sourceOrdinal": 16,
+          "pdfPage": 5,
+          "annexPage": 4,
+          "comparison": "equivalent-scope-wording-differs"
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "notificationPdfPage": 1,
+    "noticeIssuer": "NFC Institute of Engineering & Technology, Multan — Department of Computer Science",
+    "noticeDate": "2026-11-13",
+    "format": "computer-based",
+    "questionCount": 100,
+    "tentativeDates": [
+      "2027-01-23",
+      "2027-01-24"
+    ],
+    "dateStatus": "tentative-in-supplied-institutional-notice",
+    "durationMinutes": null,
+    "passingScore": null,
+    "negativeMarking": null
+  },
+  "comparison": {
+    "briefTopicCount": 149,
+    "sourceTopicCount": 149,
+    "unmappedBriefTopicIds": [],
+    "additionalSourceTopicIds": [],
+    "scopeDifference": "none identified in visual review",
+    "independentIssuanceAuthentication": "not performed; supplied institutional scan, not a digital HEC attestation"
+  }
+}

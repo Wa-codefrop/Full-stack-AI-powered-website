@@ -26,7 +26,7 @@ and license review in `docs/TECHNOLOGY_REVIEW.md` before installation.
 
 ## Structure and conventions
 
-Current: `docs/` architecture and evidence; `data/` provisional curriculum;
+Current: `docs/` architecture and evidence; `data/` brief snapshot and source-reviewed curriculum;
 `.project/` machine state; `scripts/` dependency-free verification; `.github/` CI.
 Planned M01: `apps/web`, `apps/api`, `packages/contracts`, `infra/firebase`.
 M07/M08 add `workers/files`. Do not create empty production-looking modules.

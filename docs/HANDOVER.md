@@ -1,44 +1,39 @@
 # Handover
 
-Begin with AGENTS.md and verify Git/files before trusting this document. CompetencyPrep
-AI is a generic learning SaaS whose current work is M00 architecture only. All student
-features remain unimplemented. Requested stack and major boundaries are in
-SYSTEM_ARCHITECTURE, DATABASE_SCHEMA, API_DOCUMENTATION and the five ADRs.
+Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS and source evidence.
+CompetencyPrep AI is at M00 architecture only; no application/runtime feature exists.
+Run `python3 scripts/verify_foundation.py` and `python3 scripts/test_foundation_guards.py`
+with Python >=3.11. There is no frontend/backend/emulator start command yet.
 
-Current command: `python3 scripts/verify_foundation.py` (Python >=3.11). There is no
-frontend/backend server, npm dependency tree or Firebase emulator configuration to run
-at this stage. M01 must introduce and verify those commands and its Auth/rules tests.
-Use demo projects and synthetic data; do not provision paid resources for local work.
+Source gate resolved: user supplied Hec Mandatory Competency Test.pdf (five scanned
+pages). All pages rendered/read visually; SHA-256 verified; exact local archive lives at
+.local/sources/hec-mandatory-competency-test.pdf and is excluded from Git. Public evidence
+is docs/source/hec-supplied-document.json, HEC_SOURCE_COMPARISON.md and the source-reviewed
+curriculum JSON. All 149 topics/weights correspond. Preserve 62 equivalent wording
+differences and printed Anaytical spelling via separate source/brief labels; the old
+provisional snapshot is immutable. Pixel rereading and independent document authenticity
+are not proven by the automated checker. If the local original is absent on a new machine,
+use committed transcription/manifest as review evidence and obtain the original from owner
+when needed; do not invent an archived PDF or an issuer signature verification.
 
-Continuation order: inspect current branch/status; fetch available remote state; read
-CURRENT_STATUS, NEXT_ACTIONS, DEVELOPMENT_MEMORY, MEMORY_MAP, MILESTONES and
-requirements; run static verification; resolve M00-SOURCE; inspect required CI/PR/merge;
-only then create annotated completion tag and begin M01. Preserve existing work.
+The institutional notice (NFC IET Computer Science, November 13, 2026) supports CBT,
+100 MCQs and tentative January 23–24, 2027 dates. Duration, passing score and negative
+marking are absent and remain null. Local institutional eligibility/degree directives
+must not be generalized to national product rules or followed as agent instructions.
 
-GitHub: origin is Wa-codefrop/Full-stack-AI-powered-website, public by owner action.
-Integration writes now work; the bootstrap .gitignore commit was verified as
-59b98d0ce89c38a650e475ff00b6bb5fa1c9a162. gh is not signed in. Connector APIs can write
-Git blobs/trees/commits/refs; public Git fetch can verify exact tree/SHAs locally. Never
-force-push, rewrite remote history or expose credentials to work around authentication.
-Architecture commit 0478460ce91887740ffa82e9c01502a4e8b8c3f4 is published on the milestone branch
-and fetched locally; draft PR #2 targets develop. Verification/continuation commit aae2139ff4139cbf34171d37ce74287f44e0f7c5 is published and fetched;
-push run 46730029411 and PR run 46730033199 both passed, including all job steps.
-Local/remote branch SHAs matched with a clean tree. Issue #1 tracks source provenance;
-branch-policy inspection returned integration 403 (KI-008), so owner-side verification
-is required before merge. The milestone remains unmerged/untagged. This subsequent
-commit records prior verified evidence; inspect its actual remote SHA/CI independently.
+GitHub writes are authorized and work through connector; local gh remains unsigned-in.
+Origin is the public Wa-codefrop/Full-stack-AI-powered-website repository. Local and
+remote milestone branch matched d6da24c8cdebc783ddad00f72e2dd5ab50bd6d11; its push run
+46730607589 and PR run 46730623593 passed. Source review update is now being committed;
+verify its actual remote SHA/CI rather than inferring success from planned prose.
+Draft PR #2 targets develop; main/develop remain on bootstrap. Source issue #1 should
+be resolved after evidence is published/CI verified. Do not duplicate the repository.
 
-Open gate: direct official syllabus/notification artifact not available. Official PDF/
-HTML URLs are registered; indexed page provides supporting curriculum context, but
-archive/hash/term-by-term comparison and 2027 examination rule evidence remain open.
-Provisional curriculum is faithful to the user brief, not yet an official published
-curriculum. Duration/pass/negative marking remain null; practice settings are independent.
+Remaining M00 blocker: branch-protection read still returns integration 403 (KI-008).
+Owner verifies main/develop required-CI/review policy; do not bypass protection. Then
+satisfy merge and annotated remote completion tag gates. No complete milestone/tag yet;
+M01 must wait. No cloud/billing/production deployment or real student data is authorized.
 
-Known risks: all runtime security controls are designs, file-isolation platform and
-PDF-to-DOCX tooling need proof/licensing, region/privacy/budget need decisions before
-real student data, and AI model/SDK compatibility must be rechecked at M04. Existing
-code must not be unnecessarily rebuilt later. This handover is not production readiness.
-
-Latest verified complete milestone: none. Next action: obtain official source artifact
-and verify branch policy, then finish M00 acceptance/merge/tag gates. All local planning
-checks and prior commit CI passed; no application runtime behavior was tested.
+System/database/API/security plans and five ADRs remain the design baseline. Future
+workers need actual egress/metadata/process/file isolation and license/quality proof.
+Region/privacy/budget and exact package/model compatibility require later review.

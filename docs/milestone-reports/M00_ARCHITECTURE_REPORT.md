@@ -1,7 +1,7 @@
 # M00 — Discovery, architecture and planning
 
 Status: **Implemented — Awaiting Verification**. Date: 2026-12-02.
-Source/provenance, branch-policy and merge/tag gates remain open; milestone is not Complete.
+Supplied-source review is verified; branch-policy and merge/tag gates remain open. Milestone is not Complete.
 
 ## Objectives and implementation
 
@@ -42,9 +42,10 @@ Manual review checks design consistency and known limitations, not runtime secur
 
 Bugs discovered/resolved: initial topic-count prose corrected to actual 149; initial
 GitHub 404/403 resolved after owner made repository public/configured connector.
-No application bugs were testable. Open issue KI-002: official attachment absent and
-direct HEC PDF/HTML retrieval unavailable; search-indexed official page supports the
-list but does not provide the required source archive/terminology comparison.
+No application bugs were testable. KI-002 is resolved for supplied-source review: user
+provided the five-page scan, all pages read visually, original hash/local archive verified,
+and all 149 topics/weights mapped with source terms/pages. Independent authenticity is
+not claimed. Source-review evidence: docs/test-reports/M00_HEC_SOURCE_REVIEW.md.
 
 ## Acceptance criteria and evidence
 
@@ -55,8 +56,8 @@ list but does not provide the required source archive/terminology comparison.
 | System/data/API/security/worker/AI/analytics designs | Reviewed as design; runtime proof pending |
 | Cost references and reproducible arithmetic | Verified locally (planning scope) |
 | Agent memory/state/milestone definitions | Verified locally (planning scope) |
-| Official syllabus read/archive/term comparison | Blocked: direct source unavailable |
-| Local static and negative checks | Passed: static checks + 7 negative tests |
+| Supplied syllabus read/archive/term comparison | Verified against user-supplied five-page scan; see source manifest/comparison |
+| Local static and negative checks | Passed: source-update static checks + all 13 negative tests |
 | Local commit and reviewed staged diff | Verified: architecture 0478460 + tests/memory aae2139 |
 | Foundation remote SHA and CI | Verified at aae2139; push and PR runs passed |
 | PR/merge where required | Pending |
@@ -71,8 +72,8 @@ Architecture commit: 0478460ce91887740ffa82e9c01502a4e8b8c3f4, tree verified loc
 Draft PR: https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/2. Source gate: issue #1.
 Verification commit: aae2139ff4139cbf34171d37ce74287f44e0f7c5, fetched and matched against remote with a clean tree.
 CI: [PR run 46730033199](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730033199) and push run 46730029411 passed.
-Branch-policy read returned integration 403 (KI-008); source, policy, merge and tag gates
-remain open. This evidence-update commit records prior verified SHAs/checks. GitHub app writes now work; gh CLI remains unauthenticated.
+Fresh branch-policy read returned integration 403 (KI-008); policy, merge and tag gates
+remain open. Supplied source comparison has been verified; its publication is in progress. This evidence-update commit records prior verified SHAs/checks. GitHub app writes now work; gh CLI remains unauthenticated.
 
 Estimated current resource cost impact: $0 cloud/AI spend (no activation or API calls).
 Future illustrative operating costs appear in COST_MANAGEMENT.md; they are not prices
@@ -80,5 +81,5 @@ offered to students or an approved budget. Known risks/limitations are in the ri
 issues registers. No screenshots: there is no UI to capture.
 
 Next milestone: M01 Foundation and authentication, only after every M00 gate passes.
-Recommended action: retrieve/compare official source and verify owner-side branch policy,
-then satisfy remaining PR/merge gates and create/verify the annotated completion tag.
+Recommended action: publish/verify source evidence, resolve issue #1, verify owner-side
+branch policy, then satisfy PR/merge gates and create/verify the annotated completion tag.

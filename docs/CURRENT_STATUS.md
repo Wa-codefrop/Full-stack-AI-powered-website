@@ -1,30 +1,29 @@
 # Current status — 2026-12-02
 
-Milestone: M00 Discovery, architecture and planning — Implemented — Awaiting Verification.
-Branch: milestone/00-architecture. Latest verified complete milestone/tag: none.
+Milestone: M00 — Implemented — Awaiting Verification. Branch: milestone/00-architecture.
+Last verified complete milestone/tag: none. Draft PR #2 targets develop; not merged.
 
-Foundation artifacts are published in draft PR #2 into develop. Verified commit:
-aae2139ff4139cbf34171d37ce74287f44e0f7c5 (tree aa703f37153c5b5f048e9f52723212c3d1606957).
-Public Git fetch confirmed identical local/remote branch SHAs and a clean working tree.
-Push CI run 46730029411 and PR CI run 46730033199 both completed successfully for that
-commit; the foundation job's checkout, integrity, negative guards and whitespace steps
-were individually verified. This subsequent evidence-only commit records those results;
-its own SHA/checks are intentionally not embedded in itself.
+Completed this task: read all five scanned pages supplied by the user, retain a local
+checksum-verified source archive, transcribe Annexure-A source terms/page references,
+and compare all 149 topics/10 weightages. No topics missing/added; 62 topic labels have
+equivalent wording differences. The source's Anaytical spelling is explicitly preserved.
+M00-SOURCE is resolved for the supplied document; independent issuance authenticity is
+not claimed. Page 1 is an NFC IET institutional notice dated November 13, 2026, supporting
+CBT, 100 MCQs and tentative January 23–24, 2027 dates. Unknown exam policies stay null.
 
-Implemented: architecture/continuation artifacts, 207 requirement mappings, 41 entity
-contracts, 80 API policy contracts, provisional 149-topic curriculum, local checker and
-7 negative tests. All 1,725 current-tree static checks and all 7 negative tests passed.
-No frontend/backend/student feature, deployed rules, cloud environment or provider call.
+New evidence: docs/source/HEC_SOURCE_COMPARISON.md and hec-supplied-document.json;
+data/curricula/hec-annex-a-source-review-v1.json. Original provisional snapshot unchanged.
+Original scan archive is .local/sources/hec-mandatory-competency-test.pdf, excluded from
+the public repository; committed transcription/metadata support future handover.
 
-Open gates: issue #1 requires actual official syllabus artifact/archive and original-term
-comparison; direct PDF/HTML retrieval failed. Indexed official-page context supports the
-list but is not substituted for the required artifact. Official 2027 unknowns stay null.
-Branch-protection inspection returned integration 403 (KI-008); owner-side policy must
-be verified before integration/merge. No completion tag or next milestone has started.
+Latest local checks: static verification and all 13 negative guards pass; source mapping,
+weights, citations, checksums, unknown-rule protection and honest authenticity labels tested.
+Current source-update commit/publication/CI are in progress. Prior verified remote commit
+d6da24c8cdebc783ddad00f72e2dd5ab50bd6d11 matched local and passed push/PR CI.
 
-GitHub write access is resolved. gh is not authenticated, but connector writes and public
-Git fetch work. main/develop currently contain only the verified bootstrap; this draft
-has deliberately not been merged. Runtime and security tests remain future gates.
+Remaining blocker: M00-REPO-POLICY / KI-008. Fresh main branch-protection read still
+returns integration 403; owner-side main/develop CI/review policy must be verified.
+Merge/tag gates remain pending. No M01 work, runtime feature, paid resource or deployment.
 
-Next action: retrieve source and verify branch policy, resolve remaining M00 acceptance,
-then PR/merge and annotated remote completion tag. See NEXT_ACTIONS and HANDOVER.
+Next action: publish/verify the source-review update, resolve issue #1, verify repository
+policy with owner, then satisfy M00 merge and annotated remote tag gates before M01.

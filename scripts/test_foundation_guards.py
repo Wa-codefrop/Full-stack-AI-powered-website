@@ -65,6 +65,36 @@ class GuardTests(unittest.TestCase):
             f.write('\nChanged source\n')
         self.assert_rejected('Source brief checksum mismatch')
 
+    def test_reviewed_transcription_tamper_is_rejected(self):
+        self.edit_json('data/curricula/hec-annex-a-source-review-v1.json',
+                       lambda d: d['subjects'][0]['topics'][0].update(sourceName='Changed'))
+        self.assert_rejected('Reviewed syllabus transcription checksum mismatch')
+
+    def test_reviewed_topic_omission_is_rejected(self):
+        self.edit_json('data/curricula/hec-annex-a-source-review-v1.json',
+                       lambda d: d['subjects'][0]['topics'].pop())
+        self.assert_rejected('Source review missing/duplicate topic mapping')
+
+    def test_reviewed_subject_weight_is_rejected(self):
+        self.edit_json('data/curricula/hec-annex-a-source-review-v1.json',
+                       lambda d: d['subjects'][0].update(weightPercent=20))
+        self.assert_rejected('Source review weight/name mismatch')
+
+    def test_reviewed_exam_rule_is_rejected(self):
+        self.edit_json('data/curricula/hec-annex-a-source-review-v1.json',
+                       lambda d: d['exam'].update(durationMinutes=120))
+        self.assert_rejected('Source review invented unsupported exam rule')
+
+    def test_invalid_source_page_is_rejected(self):
+        self.edit_json('data/curricula/hec-annex-a-source-review-v1.json',
+                       lambda d: d['subjects'][0]['topics'][0].update(pdfPage=99))
+        self.assert_rejected('Source review citation invalid')
+
+    def test_false_independent_authentication_is_rejected(self):
+        self.edit_json('docs/source/hec-supplied-document.json',
+                       lambda d: d.update(independentlyAuthenticated=True))
+        self.assert_rejected('Unsupported document authentication/publication claim')
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)
