@@ -18,12 +18,19 @@ the public repository; committed transcription/metadata support future handover.
 
 Latest local checks: static verification and all 13 negative guards pass; source mapping,
 weights, citations, checksums, unknown-rule protection and honest authenticity labels tested.
-Current source-update commit/publication/CI are in progress. Prior verified remote commit
-d6da24c8cdebc783ddad00f72e2dd5ab50bd6d11 matched local and passed push/PR CI.
+Source-review commit 9678b493cbdf8486c99e1e16a20b54b95ffa76eb was published/fetched and matched
+local HEAD with a clean tree. Push CI 46738447513 and PR CI 46738466159 passed.
+Issue #1 is closed as completed. This subsequent evidence commit records those verified
+results without embedding its own SHA. Local checks passed 2,217 assertions and 13 guards.
 
 Remaining blocker: M00-REPO-POLICY / KI-008. Fresh main branch-protection read still
-returns integration 403; owner-side main/develop CI/review policy must be verified.
+returns integration 403; read-only branch metadata additionally reports main/develop
+unprotected with status-check enforcement off. Owner is saving/verifying the rules.
 Merge/tag gates remain pending. No M01 work, runtime feature, paid resource or deployment.
 
-Next action: publish/verify the source-review update, resolve issue #1, verify repository
-policy with owner, then satisfy M00 merge and annotated remote tag gates before M01.
+Observed remote main advanced to a4932fbb0b7c2a954b7814ec9b966778a50b7c35 through
+PR #3, merging the earlier foundation. That history is preserved. Develop remains on
+the bootstrap; source review remains on the milestone branch/PR #2.
+
+Next action: owner saves/verifies repository policy, then satisfy M00 integration/merge
+and annotated remote tag gates before M01. Source review requires no further upload.

@@ -32,5 +32,5 @@ Implemented files: source and provisional curriculum; requirements registry/matr
 architecture/database/API/threat/cost contracts; agent entry point and continuation
 memory; local checker and CI definition. Code dependencies, cloud resources and all
 student features are pending. GitHub bootstrap .gitignore write was verified by fetch;
-foundation commit aae2139 has passing push/PR CI. Supplied-source comparison is resolved; branch-policy and merge/tag gates remain
+foundation source-review commit 9678b49 has passing push/PR CI. Supplied-source comparison is resolved; branch-policy and merge/tag gates remain
 open; no merge or completion tag. Check latest evidence-update SHA against Git metadata.

@@ -73,7 +73,8 @@ Draft PR: https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/2. S
 Verification commit: aae2139ff4139cbf34171d37ce74287f44e0f7c5, fetched and matched against remote with a clean tree.
 CI: [PR run 46730033199](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730033199) and push run 46730029411 passed.
 Fresh branch-policy read returned integration 403 (KI-008); policy, merge and tag gates
-remain open. Supplied source comparison has been verified; its publication is in progress. This evidence-update commit records prior verified SHAs/checks. GitHub app writes now work; gh CLI remains unauthenticated.
+remain open. Supplied source comparison has been verified; publication verified at 9678b493cbdf8486c99e1e16a20b54b95ffa76eb; push/PR CI
+46738447513/46738466159 passed and issue #1 is closed. This evidence-update commit records prior verified SHAs/checks. GitHub app writes now work; gh CLI remains unauthenticated.
 
 Estimated current resource cost impact: $0 cloud/AI spend (no activation or API calls).
 Future illustrative operating costs appear in COST_MANAGEMENT.md; they are not prices
@@ -81,5 +82,7 @@ offered to students or an approved budget. Known risks/limitations are in the ri
 issues registers. No screenshots: there is no UI to capture.
 
 Next milestone: M01 Foundation and authentication, only after every M00 gate passes.
-Recommended action: publish/verify source evidence, resolve issue #1, verify owner-side
-branch policy, then satisfy PR/merge gates and create/verify the annotated completion tag.
+Branch metadata reports main/develop currently unprotected; owner is saving rules.
+Earlier foundation was merged separately into main via PR #3 (a4932fb); preserve it.
+Recommended action: verify saved owner-side branch policy, then satisfy integration/PR
+merge gates and create/verify the annotated completion tag.

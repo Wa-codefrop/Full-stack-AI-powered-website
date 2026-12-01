@@ -24,13 +24,18 @@ must not be generalized to national product rules or followed as agent instructi
 GitHub writes are authorized and work through connector; local gh remains unsigned-in.
 Origin is the public Wa-codefrop/Full-stack-AI-powered-website repository. Local and
 remote milestone branch matched d6da24c8cdebc783ddad00f72e2dd5ab50bd6d11; its push run
-46730607589 and PR run 46730623593 passed. Source review update is now being committed;
-verify its actual remote SHA/CI rather than inferring success from planned prose.
-Draft PR #2 targets develop; main/develop remain on bootstrap. Source issue #1 should
-be resolved after evidence is published/CI verified. Do not duplicate the repository.
+46730607589 and PR run 46730623593 passed. Source review commit
+9678b493cbdf8486c99e1e16a20b54b95ffa76eb is now published/fetched, local/remote SHA match verified,
+and its push/PR CI runs 46738447513/46738466159 passed. Issue #1 is closed. This
+subsequent evidence commit records prior verified results; inspect its own SHA/CI.
+Draft PR #2 targets develop. Remote main now contains the earlier foundation via
+PR #3 merge a4932fbb0b7c2a954b7814ec9b966778a50b7c35; develop stays at bootstrap.
+Preserve that independently advanced main history; do not duplicate the repository.
 
 Remaining M00 blocker: branch-protection read still returns integration 403 (KI-008).
-Owner verifies main/develop required-CI/review policy; do not bypass protection. Then
+Branch metadata presently reports both main/develop unprotected with enforcement off.
+Owner is configuring the documented PR/foundation-CI/admin-enforcement rules; verify
+the saved settings and do not bypass protection. Then
 satisfy merge and annotated remote completion tag gates. No complete milestone/tag yet;
 M01 must wait. No cloud/billing/production deployment or real student data is authorized.
 

@@ -3,9 +3,9 @@
 | ID | Priority / status | Task and dependencies | Files | Acceptance / evidence | Issue |
 |---|---|---|---|---|---|
 | M00-VERIFY | P0 Verified locally | Static checks and negative guards, including source provenance | scripts; docs/test-reports | All checks and 13 negative tests pass; runtime limits explicit | — |
-| M00-SOURCE | P0 Verified for supplied scan | Five pages read; original local archive/hash; all terms/weights mapped | docs/source; data/curricula | 149/149 topics, 100% weights, page refs, unknown policies retained | #1, resolution publication pending |
-| M00-SOURCE-PUBLISH | P0 In Progress | Commit/publish source review and verify exact SHA/CI; resolve #1 | Source review and memory artifacts | Remote matches reviewed tree; CI passes; issue updated | #1 / PR #2 |
-| M00-REPO-POLICY | P0 Blocked | Fresh connector branch-protection read returns 403; owner verifies main/develop CI/review policy | docs/GIT_WORKFLOW.md | Policy verified before merge; no bypass | KI-008 |
+| M00-SOURCE | P0 Verified for supplied scan | Five pages read; original local archive/hash; all terms/weights mapped | docs/source; data/curricula | 149/149 topics, 100% weights, page refs, unknown policies retained | #1 closed |
+| M00-SOURCE-PUBLISH | P0 Verified at 9678b49 | Commit/publish source review and verify exact SHA/CI; resolve #1 | Source review and memory artifacts | Remote SHA matches; push/PR CI passed; #1 closed | #1 / PR #2 |
+| M00-REPO-POLICY | P0 Blocked | Branch metadata shows both unprotected; administration read 403; owner saves/verifies CI/PR rules | docs/GIT_WORKFLOW.md | Policy verified before merge; no bypass | KI-008 |
 | M00-CLOSE | P0 Pending | Requires source publication and repository policy | M00 report; state/memory | Required CI/PR merge and annotated remote milestone-00-complete verified | PR #2 |
 | M01-FOUNDATION | P1 Not Started | Requires verified M00 tag; review package compatibility/licensing | planned apps/web, apps/api, infra/firebase | Auth/emulator/two-user/build/type/lint/CI checks pass | — |
 | M02-CURRICULUM | P2 Not Started | Requires verified M01; use reviewed source terms | planned curriculum/roadmap modules | Generic versioned source import and deterministic roadmap tests | — |

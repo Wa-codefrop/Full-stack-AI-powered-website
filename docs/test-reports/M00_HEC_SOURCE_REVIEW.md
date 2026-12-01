@@ -24,3 +24,9 @@ No runtime application/emulator/provider/worker/deployment test was executed; no
 feature is implemented. Branch-protection read was retried and still returns integration
 403. Source-update remote SHA, CI and issue #1 closure are pending publication at this
 report's creation and must be verified independently in GitHub metadata.
+
+Publication evidence: commit 9678b493cbdf8486c99e1e16a20b54b95ffa76eb matched local/remote branch with
+a clean tree. [PR CI](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46738466159) and [push CI](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46738447513) both passed. Final pre-publication local
+run passed 2,217 checks and all 13 guards. Original scan is ignored/untracked. Issue #1
+closed as completed; M00 remains open for repository policy/integration/tag gates.
+This subsequent evidence commit records prior CI; check its own final SHA/CI in GitHub.

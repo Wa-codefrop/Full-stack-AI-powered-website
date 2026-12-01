@@ -89,3 +89,19 @@ unchanged. Added checksum/mapping/citation/authenticity/unknown-policy integrity
 and six negative cases; all 13 guards passed. Source issue #1 can close after publication.
 Fresh branch-protection read still returns integration 403; KI-008 remains the sole
 external M00 gate before merge/tag. No application or paid/deployed resources created.
+
+## Source publication and remote-state reconciliation
+
+Published source-review commit 9678b493cbdf8486c99e1e16a20b54b95ffa76eb, tree
+877ffa7434f451082a6fd057d6d7119ca03d8fb1. Git fetch verified local/remote SHA equality
+and clean worktree; ignored original scan is not tracked. Local 2,217 checks and all
+13 guards passed. Push run 46738447513 and PR run 46738466159 both passed; closed
+issue #1 with the supplied-scan evidence and independent-authentication limitation.
+
+Detected remote main advance via PR #3 merge a4932fbb0b7c2a954b7814ec9b966778a50b7c35
+(earlier foundation d6da24c). Preserved it; source updates remain on milestone branch.
+Read-only branch metadata reports main/develop protected=false and status enforcement
+off; administrative protection endpoint still returns integration 403. Guided owner
+through saving classic protection rules with PRs, foundation checks, up-to-date branches,
+resolved conversations, administrator enforcement, force pushes/deletions disabled.
+Owner verification remains pending; no tag/M01 or extra merge was performed.

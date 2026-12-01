@@ -14,11 +14,10 @@
     "M00-ACCESS",
     "M00-VERIFY",
     "M00-PUBLISH",
-    "M00-SOURCE"
-  ],
-  "inProgressTaskIds": [
+    "M00-SOURCE",
     "M00-SOURCE-PUBLISH"
   ],
+  "inProgressTaskIds": [],
   "pendingTaskIds": [
     "M00-CLOSE",
     "M01-FOUNDATION"
@@ -34,13 +33,14 @@
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "d6da24c8cdebc783ddad00f72e2dd5ab50bd6d11",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730623593",
-    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46730607589"
+    "commit": "9678b493cbdf8486c99e1e16a20b54b95ffa76eb",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46738466159",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46738447513",
+    "scope": "static planning/source transcription integrity and 13 negative guards"
   },
-  "previousVerifiedCommit": "d6da24c8cdebc783ddad00f72e2dd5ab50bd6d11",
+  "previousVerifiedCommit": "9678b493cbdf8486c99e1e16a20b54b95ffa76eb",
   "latestVerifiedMilestoneTag": null,
-  "githubSynchronizationStatus": "prior foundation verified; source update publication pending",
+  "githubSynchronizationStatus": "source-review commit verified; subsequent evidence update records prior results",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -56,7 +56,14 @@
     "KI-007",
     "KI-008"
   ],
-  "recommendedNextAction": "Publish/verify supplied-source review, resolve issue #1, then obtain owner branch-policy verification and finish M00 merge/tag before M01.",
-  "lastUpdateTimestamp": "2026-12-01T20:27:49.861114+00:00",
-  "featuresImplemented": []
+  "recommendedNextAction": "Owner saves/verifies main/develop PR and foundation-CI protection rules; then complete M00 integration/tag gates. Source review is resolved and issue #1 closed.",
+  "lastUpdateTimestamp": "2026-12-01T20:32:44.425354+00:00",
+  "featuresImplemented": [],
+  "repositoryPolicySnapshot": {
+    "checkedAt": "2026-12-01T20:32:44.425329+00:00",
+    "mainProtected": false,
+    "developProtected": false,
+    "administrationEndpointStatus": "403 integration restriction",
+    "mainObservedCommit": "a4932fbb0b7c2a954b7814ec9b966778a50b7c35"
+  }
 }
