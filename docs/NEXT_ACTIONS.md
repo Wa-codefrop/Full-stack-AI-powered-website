@@ -1,14 +1,15 @@
 # Next actions
 
-| ID | Priority / status | Task and dependencies | Files | Acceptance / evidence | Issue |
-|---|---|---|---|---|---|
-| M00-VERIFY | P0 Verified locally | Static checks and negative guards, including source provenance | scripts; docs/test-reports | All checks and 13 negative tests pass; runtime limits explicit | — |
-| M00-SOURCE | P0 Verified for supplied scan | Five pages read; original local archive/hash; all terms/weights mapped | docs/source; data/curricula | 149/149 topics, 100% weights, page refs, unknown policies retained | #1 closed |
-| M00-SOURCE-PUBLISH | P0 Verified at 9678b49 | Commit/publish source review and verify exact SHA/CI; resolve #1 | Source review and memory artifacts | Remote SHA matches; push/PR CI passed; #1 closed | #1 / PR #2 |
-| M00-REPO-POLICY | P0 Verified | Both protected; foundation enforced for everyone; additional settings owner-confirmed | docs/test-reports/M00_REPOSITORY_POLICY.md | Independent branch metadata plus owner evidence; no bypass | KI-008 resolved |
-| M00-CLOSE | P0 In Progress | Source/policy verified; final CI and protected integration/tag pending | M00 report; state/memory | Required CI/PR merge and annotated remote milestone-00-complete verified | PR #2 |
-| M01-FOUNDATION | P1 Not Started | Requires verified M00 tag; review package compatibility/licensing | planned apps/web, apps/api, infra/firebase | Auth/emulator/two-user/build/type/lint/CI checks pass | — |
-| M02-CURRICULUM | P2 Not Started | Requires verified M01; use reviewed source terms | planned curriculum/roadmap modules | Generic versioned source import and deterministic roadmap tests | — |
+M00 is Complete; M01 is implemented locally and remains In Progress until remote gates.
+Preserve ADR-006; no repeated repository-access or approval setup is needed.
 
-All 207 requirements remain assigned. Source comparison resolves the prior missing-PDF
-gate; it does not implement the M02 curriculum module or complete M00 merge/tag gates.
+| ID | Priority / status | Task | Acceptance / evidence |
+|---|---|---|---|
+| M01-FOUNDATION | Implemented, local checks passed | Monorepo, strict types, dependency review, emulator-only defaults, CI | Lockfile, build/lint/format, metadata register |
+| M01-AUTH | Implemented, emulator/browser baseline passed | Auth lifecycle, profile, protected routes, capability policies | Actual Firebase/browser journeys; real cloud setup unverified |
+| M01-SECURITY-TESTS | Local checks passed; CI pending | Final coverage/negative tests and exact-head remote CI | Expired/revoked/disabled identity, two users, denied rules, privacy, quota |
+| M01-CLOSE | P0 In Progress | Review diff/secrets, commit/push, protected PR/merge, successful CI, annotated tag | Verify exact remote commit/tree and tag; then update completion evidence |
+| M02-PLAN | Waiting for M01 completion | Curriculum/roadmaps full brief scope | Do not begin while M01 gate is open |
+
+Keep KI-011–KI-013 visible. No native install scripts or cloud deployment are authorized
+by local testing. All later requirements remain in the matrix without scope reduction.

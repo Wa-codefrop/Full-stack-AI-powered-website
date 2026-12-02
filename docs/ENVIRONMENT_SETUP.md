@@ -1,22 +1,56 @@
 # Environment setup
 
-Observed discovery tools: Node v24.21.0, Python 3.14.4, Git and gh. GitHub CLI is not
-authenticated. The connector identifies Wa-codefrop. Its initial write failed with
-integration 403, then succeeded after the owner configured repository access. Public
-Git fetch verified the bootstrap commit. No token was requested, printed or saved.
+M01 uses npm workspaces: apps/web, apps/api and packages/contracts. Verified local
+runtime: Node 24.21.0, npm 11.19.0, OpenJDK 25; CI uses Node 24 and Java 21.
+Dependencies require Node >=24.12 and <25. Exact pins and licenses are recorded in
+contracts/m01-package-review.json; commit package-lock.json. Python >=3.11 runs
+foundation integrity checks. No cloud account or billing is needed locally.
 
-Current M00 needs Python >=3.11 only: run `python3 scripts/verify_foundation.py` from
-the repository root. Copying .env.example is unnecessary until application scaffolding.
-No npm install, frontend server, API server or emulator configuration exists yet.
+## Run locally
 
-M01 setup: recheck supported LTS Node, package engines/peers/licenses; choose and pin
-versions in an npm lockfile; scaffold apps/web, apps/api and packages/contracts. Default
-to demo-competencyprep with Auth 9099, Firestore 8080 and Storage 9199 bound to localhost.
-Verify Firebase CLI/Java emulator requirements against official docs then document actual
-tested start/build/test commands. Do not present prospective commands as runnable now.
+Run `npm ci --ignore-scripts`, then `npm run build`. In one terminal run
+`npm run emulators`; in another run `npm run dev`. Open http://127.0.0.1:5173.
+The API listens on 127.0.0.1:3001; Vite proxies /api. Auth, Firestore and Storage
+bind to loopback ports 9099, 8080 and 9199. Emulator downloads are cached under
+ignored .local/firebase-emulators. Use only synthetic accounts; no export/import
+of real student records. Stop both terminal commands with Ctrl-C.
 
-Separate development/staging/production project identifiers and secrets. Reject emulator
-host configuration in staging/production; reject real cloud credentials/project IDs in
-ordinary CI. A developer should be able to learn/test using synthetic emulator data
-without a billing account or Gemini key. Paid AI/storage/cloud activation requires owner
-authorization. Production secrets use managed identity/Secret Manager, never VITE_.
+Configuration defaults to demo-competencyprep. Root .env is optional and read by the
+API; .env.example lists actual supported variables. Browser configuration belongs in
+apps/web/.env.local. Development uses the Auth emulator by default. Production builds
+require explicit public Firebase web configuration at execution; missing configuration
+shows a safe unavailable page. Backend staging/production rejects demo projects,
+non-HTTPS origins and emulator overrides. A real project/provider is not provisioned.
+
+Auth emulator emails are printed in the emulator terminal. Its local OOB inspection
+endpoint is http://127.0.0.1:9099/emulator/v1/projects/demo-competencyprep/oobCodes.
+To exercise this app's handler, open /auth/action?mode=verifyEmail&oobCode=CODE or
+/auth/action?mode=resetPassword&oobCode=CODE using a synthetic code from that endpoint.
+The default emulator email link uses the emulator's own handler. Real email delivery,
+OAuth consent, authorized domains and custom email-action templates need separate
+cloud configuration and verification before release.
+
+## Verification
+
+Run npm scripts check:foundation, typecheck, lint, format:check, build, scan:secrets and
+test:unit. Install the pinned browser with `npx --no-install playwright install chromium`;
+CI also installs OS libraries using --with-deps. Run `npm run test:emulators` with ports
+3001/5173/9099/8080/9199 free. It starts isolated Firebase emulators, runs 27 unit and nine integration
+cases with security coverage, starts stable API/Vite servers for Playwright, and cleans up its own processes.
+Do not edit app files while browser tests are running (Vite hot reload can change the run).
+Local browser cache for this session is /tmp/competencyprep-playwright; set
+PLAYWRIGHT_BROWSERS_PATH to that directory when reusing it. This path is not needed in CI.
+
+Node lifecycle scripts remain disabled. The tar security override changes a CLI dependency's
+major API; emulator/CLI paths are tested, native re2/node-gyp compilation and cloud deployment
+paths are not enabled or verified. Do not turn install scripts on or deploy without reviewing
+that compatibility limitation; see TECHNOLOGY_REVIEW and KNOWN_ISSUES.
+
+## Repository access and deployment
+
+Origin is Wa-codefrop/Full-stack-AI-powered-website. gh is authenticated outside the
+restricted network sandbox; a sandbox-only auth failure is not evidence of expired
+credentials. Native Git may use gh's credential helper without printing tokens.
+Protected main/develop retain required foundation CI and PRs under ADR-006 (zero
+external approvals). No automatic deploy or paid activation occurs. Separate cloud
+projects, identity, region, privacy and budget decisions remain release gates.

@@ -1,0 +1,47 @@
+import { z } from 'zod';
+
+const schema = z.object({
+  APP_ENV: z.enum(['development', 'test', 'staging', 'production']).default('development'),
+  PORT: z.coerce.number().int().min(1).max(65535).default(3001),
+  WEB_ORIGIN: z.string().url().default('http://127.0.0.1:5173'),
+  FIREBASE_PROJECT_ID: z.string().min(1).default('demo-competencyprep'),
+  FIREBASE_AUTH_EMULATOR_HOST: z.string().optional(),
+  FIRESTORE_EMULATOR_HOST: z.string().optional(),
+  FIREBASE_STORAGE_EMULATOR_HOST: z.string().optional(),
+  API_RATE_LIMIT_PER_MINUTE: z.coerce.number().int().min(1).max(1000).default(120),
+});
+
+export function loadConfig(environment: NodeJS.ProcessEnv = process.env) {
+  const config = schema.parse(environment);
+  const local = config.APP_ENV === 'development' || config.APP_ENV === 'test';
+  if (local) {
+    if (!config.FIREBASE_PROJECT_ID.startsWith('demo-')) {
+      throw new Error('Local development/tests require a demo- project.');
+    }
+    config.FIREBASE_AUTH_EMULATOR_HOST ??= '127.0.0.1:9099';
+    config.FIRESTORE_EMULATOR_HOST ??= '127.0.0.1:8080';
+    config.FIREBASE_STORAGE_EMULATOR_HOST ??= '127.0.0.1:9199';
+    for (const host of [
+      config.FIREBASE_AUTH_EMULATOR_HOST,
+      config.FIRESTORE_EMULATOR_HOST,
+      config.FIREBASE_STORAGE_EMULATOR_HOST,
+    ]) {
+      if (!/^(127\.0\.0\.1|localhost):\d+$/.test(host))
+        throw new Error('Emulators must use a loopback host.');
+    }
+  } else {
+    if (
+      config.FIREBASE_PROJECT_ID.startsWith('demo-') ||
+      config.FIREBASE_AUTH_EMULATOR_HOST ||
+      config.FIRESTORE_EMULATOR_HOST ||
+      config.FIREBASE_STORAGE_EMULATOR_HOST ||
+      new URL(config.WEB_ORIGIN).protocol !== 'https:'
+    ) {
+      throw new Error(
+        'Cloud environments require a real project, HTTPS and no emulator overrides.',
+      );
+    }
+  }
+  return { ...config, local };
+}
+export type AppConfig = ReturnType<typeof loadConfig>;

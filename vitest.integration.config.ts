@@ -1,0 +1,16 @@
+import { defineConfig } from 'vitest/config';
+export default defineConfig({
+  test: {
+    include: ['tests/integration/**/*.test.ts', 'tests/unit/**/*.test.ts'],
+    environment: 'node',
+    fileParallelism: false,
+    testTimeout: 20000,
+    hookTimeout: 30000,
+    coverage: {
+      provider: 'v8',
+      include: ['apps/api/src/{app,config,firebase}.ts', 'packages/contracts/src/index.ts'],
+      reporter: ['text', 'json-summary', 'html'],
+      thresholds: { branches: 90, functions: 90, lines: 90, statements: 90 },
+    },
+  },
+});

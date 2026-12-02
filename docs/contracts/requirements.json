@@ -2960,10 +2960,10 @@
         2
       ],
       "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
-      "implementation": null,
+      "implementation": "apps/web/src/pages/auth.tsx",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for student registration and onboarding",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
+      "status": "Partial: local M01; later/cloud gates pending"
     },
     {
       "id": "FR-002",
@@ -2974,10 +2974,10 @@
         1
       ],
       "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
-      "implementation": null,
+      "implementation": "apps/api/src/firebase.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for firebase authentication and session lifecycle",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
+      "status": "Partial: local M01; later/cloud gates pending"
     },
     {
       "id": "FR-003",
@@ -3465,10 +3465,10 @@
         3
       ],
       "designArtifact": "docs/UI_DESIGN.md",
-      "implementation": null,
+      "implementation": "apps/web/src/pages/workspace.tsx",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for light/dark responsive accessible next-action dashboard",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
+      "status": "Partial: local M01; later/cloud gates pending"
     },
     {
       "id": "FR-037",
@@ -3524,10 +3524,10 @@
         12
       ],
       "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
-      "implementation": null,
+      "implementation": "apps/api/src/app.ts",
       "requiredTest": "Milestone evidence and release review for security and deny-by-default policies",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
+      "status": "Partial: local M01; later/cloud gates pending"
     },
     {
       "id": "NFR-002",
@@ -3543,10 +3543,10 @@
         11
       ],
       "designArtifact": "docs/DATA_RETENTION.md",
-      "implementation": null,
+      "implementation": "apps/api/src/app.ts",
       "requiredTest": "Milestone evidence and release review for privacy/consent/minimized data",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
+      "status": "Partial: local M01; later/cloud gates pending"
     },
     {
       "id": "NFR-003",
@@ -3577,10 +3577,10 @@
         11
       ],
       "designArtifact": "docs/UI_DESIGN.md",
-      "implementation": null,
+      "implementation": "tests/e2e/student.spec.ts",
       "requiredTest": "Milestone evidence and release review for verified wcag 2.2 aa practices",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
+      "status": "Partial: local M01; later/cloud gates pending"
     },
     {
       "id": "NFR-005",
@@ -3776,10 +3776,10 @@
         11
       ],
       "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
-      "implementation": null,
+      "implementation": "apps/api/src/config.ts",
       "requiredTest": "Milestone evidence and release review for separate environments and managed identity",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
+      "status": "Partial: local M01; later/cloud gates pending"
     },
     {
       "id": "NFR-015",
@@ -3808,10 +3808,10 @@
         11
       ],
       "designArtifact": "docs/SECURITY_ARCHITECTURE.md",
-      "implementation": null,
+      "implementation": "package-lock.json",
       "requiredTest": "Milestone evidence and release review for supply-chain lock/pin/license review",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
+      "status": "Partial: local M01; later/cloud gates pending"
     },
     {
       "id": "NFR-017",
