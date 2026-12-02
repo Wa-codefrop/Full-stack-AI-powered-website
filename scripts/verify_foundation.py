@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate planning artifacts. This does not verify application or cloud behavior."""
 import argparse
+from verify_nsct_framework import verify_framework
 import hashlib
 import json
 import math
@@ -172,6 +173,8 @@ def verify(root):
     if local_archive.exists():
         c.check(hashlib.sha256(local_archive.read_bytes()).hexdigest() == supplied['sha256'],
                 'Local supplied PDF archive checksum mismatch')
+
+    verify_framework(root, c)
 
     entities = json.loads((root / 'docs/contracts/database-entities.json').read_text())['entities']
     c.check(set(e['entity'] for e in entities) == set(EXPECTED_ENTITIES), 'Missing logical database entities')

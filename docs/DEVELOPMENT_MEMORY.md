@@ -223,3 +223,26 @@ No original assertions, timeout increases, ignored coverage or gate reductions.
 
 M02 remains In Progress; curricula/onboarding/roadmaps not implemented by this checkpoint.
 Next publish/review exact-head CI, then resume full M02 scope. No partial completion tag.
+
+## Supplied NSCT 2027 framework and pattern update — 2026-12-02
+
+User provided /home/frop/Downloads/NSCT 2027 -  Framework, Design and Specification.pdf
+and instructed us to follow it for the test pattern. Read relevant pattern/rubric/operating
+procedure pp4–26 and all ten programme summary tables; visually verified pp6/8/9/10/19.
+76 pages, 2,421,152 bytes, SHA256 5b72c19b01d85ac9ba8dd15650a1fe5b1a7539195eec2087afaaeb671ffc4a52.
+Archive is ignored, not publicly republished. New versioned source manifest/data records
+review scope and unknown issuance authenticity. No embedded judge/student prompt executed.
+
+ADR-008 applies A 120 minutes, ~50–70 MCQs (not fixed100), 75/25 core/domain, no negative
+marking and B 30-minute prompt writing, separately scored100. All ten programme three-course
+lists, cognitive/GA matrix, rubric weights/levels/validation/moderation recorded. Preserve
+A GA2–5 vs B GA1–4, exact rational domain 25/3 share, soft guidance of 300–600 words, and null overall
+pass/combined weighting/exact count/dates. Old brief/supplied149-topic snapshots unchanged.
+Source course lists are not a complete CLO/topic import; legacy crosswalk remains pending.
+
+Built actual authenticated /exam-pattern reference with programme selector and /api/v1/
+exam-frameworks/active, strict schemas and source-safe file pointer. Not an exam/grader.
+65 unit + 11 real Firebase integration + five Chromium cases passed; 100% lines/functions,
+95.02% branches. Existing17 guards retained plus7 NSCT guards pass (24 total), initial
+2438 static checks pass. No paid calls/deploy. Prior 8df0834 AI checkpoint's push/PR CI
+46870357492/46870551267 succeeded. Draft PR #7 open; final framework publication pending.

@@ -1,0 +1,896 @@
+{
+  "schemaVersion": 1,
+  "id": "nsct-2027",
+  "version": "framework-v1",
+  "status": "owner-selected-source-reviewed",
+  "title": "NSCT 2027 framework",
+  "source": {
+    "manifest": "docs/source/nsct-2027-framework.json",
+    "sha256": "5b72c19b01d85ac9ba8dd15650a1fe5b1a7539195eec2087afaaeb671ffc4a52",
+    "independentlyAuthenticated": false,
+    "patternPages": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26
+    ]
+  },
+  "totalDurationMinutes": 150,
+  "partsScoredSeparately": true,
+  "combinedScoreRule": null,
+  "overallPassingScore": null,
+  "sittings": {
+    "perYear": 2,
+    "mainMonth": "January",
+    "secondSittingTiming": "later in the year",
+    "exactDatesConfirmedByFramework": null,
+    "sourcePage": 4
+  },
+  "partA": {
+    "durationMinutes": 120,
+    "fixedQuestionCount": null,
+    "approximateQuestionCount": {
+      "min": 50,
+      "max": 70
+    },
+    "questionType": "single-best-answer",
+    "optionsPerQuestion": 4,
+    "correctOptionsPerQuestion": 1,
+    "equalMarksPerQuestion": true,
+    "negativeMarking": false,
+    "wrongAnswerPenalty": 0,
+    "passingScore": null,
+    "answerMode": "CBT",
+    "calculatorsAllowed": false,
+    "codeLanguages": [
+      "C/C++",
+      "Java",
+      "Python",
+      "standard SQL"
+    ],
+    "sourcePage": 6,
+    "standardAssumptions": {
+      "intBytes": 4,
+      "doubleBytes": 8,
+      "pointerBytes": 8,
+      "megabyteBytes": 1000000,
+      "megabitPerSecondBits": 1000000,
+      "headersAndImportsIncluded": true,
+      "sourcePage": 7
+    },
+    "sectionI": {
+      "label": "Computing Core",
+      "weightPercentOfPartA": 75,
+      "sourcePage": 8,
+      "courses": [
+        {
+          "id": "programming-fundamentals",
+          "name": "Programming Fundamentals",
+          "order": 1,
+          "weightPercentWithinSection": 10,
+          "weightPercentOfPartA": 7.5,
+          "contentPage": 27,
+          "prerequisiteCourseIds": [],
+          "prerequisiteSourcePage": 26
+        },
+        {
+          "id": "object-oriented-programming",
+          "name": "Object Oriented Programming",
+          "order": 2,
+          "weightPercentWithinSection": 10,
+          "weightPercentOfPartA": 7.5,
+          "contentPage": 28,
+          "prerequisiteCourseIds": [
+            "programming-fundamentals"
+          ],
+          "prerequisiteSourcePage": 26
+        },
+        {
+          "id": "database-systems",
+          "name": "Database Systems",
+          "order": 3,
+          "weightPercentWithinSection": 10,
+          "weightPercentOfPartA": 7.5,
+          "contentPage": 29,
+          "prerequisiteCourseIds": [],
+          "prerequisiteSourcePage": 26
+        },
+        {
+          "id": "data-structures",
+          "name": "Data Structures",
+          "order": 4,
+          "weightPercentWithinSection": 10,
+          "weightPercentOfPartA": 7.5,
+          "contentPage": 30,
+          "prerequisiteCourseIds": [
+            "programming-fundamentals"
+          ],
+          "prerequisiteSourcePage": 26
+        },
+        {
+          "id": "information-security",
+          "name": "Information Security",
+          "order": 5,
+          "weightPercentWithinSection": 10,
+          "weightPercentOfPartA": 7.5,
+          "contentPage": 31,
+          "prerequisiteCourseIds": [],
+          "prerequisiteSourcePage": 26
+        },
+        {
+          "id": "artificial-intelligence",
+          "name": "Artificial Intelligence",
+          "order": 6,
+          "weightPercentWithinSection": 10,
+          "weightPercentOfPartA": 7.5,
+          "contentPage": 32,
+          "prerequisiteCourseIds": [
+            "object-oriented-programming"
+          ],
+          "prerequisiteSourcePage": 26
+        },
+        {
+          "id": "computer-networks",
+          "name": "Computer Networks",
+          "order": 7,
+          "weightPercentWithinSection": 10,
+          "weightPercentOfPartA": 7.5,
+          "contentPage": 33,
+          "prerequisiteCourseIds": [],
+          "prerequisiteSourcePage": 26
+        },
+        {
+          "id": "software-engineering",
+          "name": "Software Engineering",
+          "order": 8,
+          "weightPercentWithinSection": 10,
+          "weightPercentOfPartA": 7.5,
+          "contentPage": 34,
+          "prerequisiteCourseIds": [],
+          "prerequisiteSourcePage": 26
+        },
+        {
+          "id": "operating-systems",
+          "name": "Operating Systems",
+          "order": 9,
+          "weightPercentWithinSection": 10,
+          "weightPercentOfPartA": 7.5,
+          "contentPage": 35,
+          "prerequisiteCourseIds": [
+            "data-structures"
+          ],
+          "prerequisiteSourcePage": 26
+        },
+        {
+          "id": "analysis-of-algorithms",
+          "name": "Analysis of Algorithms",
+          "order": 10,
+          "weightPercentWithinSection": 10,
+          "weightPercentOfPartA": 7.5,
+          "contentPage": 36,
+          "prerequisiteCourseIds": [
+            "data-structures"
+          ],
+          "prerequisiteSourcePage": 26
+        }
+      ]
+    },
+    "sectionII": {
+      "label": "Domain Core",
+      "weightPercentOfPartA": 25,
+      "coursesPerProgramme": 3,
+      "equalCourseShareOfPartA": {
+        "numerator": 25,
+        "denominator": 3
+      },
+      "programmeFixedAtRegistration": true,
+      "universityConfirmationRequiredForRealExam": true,
+      "sourcePages": [
+        8,
+        9
+      ],
+      "programmes": [
+        {
+          "code": "CS",
+          "name": "Computer Science",
+          "appendix": "E",
+          "summaryPage": 49,
+          "courses": [
+            {
+              "id": "cs-1",
+              "name": "Theory of Automata & Formal Languages",
+              "contentPage": 50,
+              "contentSource": "HEC curriculum"
+            },
+            {
+              "id": "cs-2",
+              "name": "Computer Architecture",
+              "contentPage": 51,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "cs-3",
+              "name": "Parallel & Distributed Computing",
+              "contentPage": 52,
+              "contentSource": "HEC curriculum"
+            }
+          ]
+        },
+        {
+          "code": "SE",
+          "name": "Software Engineering",
+          "appendix": "F",
+          "summaryPage": 53,
+          "courses": [
+            {
+              "id": "se-1",
+              "name": "Software Construction & Development",
+              "contentPage": 54,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "se-2",
+              "name": "Software Quality Engineering",
+              "contentPage": 55,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "se-3",
+              "name": "Software Requirement Engineering",
+              "contentPage": 56,
+              "contentSource": "Best practice (not in HEC 2023)"
+            }
+          ]
+        },
+        {
+          "code": "AI",
+          "name": "Artificial Intelligence",
+          "appendix": "B",
+          "summaryPage": 37,
+          "courses": [
+            {
+              "id": "ai-1",
+              "name": "Machine Learning",
+              "contentPage": 38,
+              "contentSource": "Framework appendix; per-course provenance not separately labelled in summary table"
+            },
+            {
+              "id": "ai-2",
+              "name": "Artificial Neural Networks & Deep Learning",
+              "contentPage": 39,
+              "contentSource": "Framework appendix; per-course provenance not separately labelled in summary table"
+            },
+            {
+              "id": "ai-3",
+              "name": "Natural Language Processing",
+              "contentPage": 40,
+              "contentSource": "Framework appendix; per-course provenance not separately labelled in summary table"
+            }
+          ]
+        },
+        {
+          "code": "DS",
+          "name": "Data Science",
+          "appendix": "C",
+          "summaryPage": 41,
+          "courses": [
+            {
+              "id": "ds-1",
+              "name": "Data Mining",
+              "contentPage": 42,
+              "contentSource": "Framework appendix; per-course provenance not separately labelled in summary table"
+            },
+            {
+              "id": "ds-2",
+              "name": "Data Visualization",
+              "contentPage": 43,
+              "contentSource": "Framework appendix; per-course provenance not separately labelled in summary table"
+            },
+            {
+              "id": "ds-3",
+              "name": "Big Data Analytics",
+              "contentPage": 44,
+              "contentSource": "Framework appendix; per-course provenance not separately labelled in summary table"
+            }
+          ]
+        },
+        {
+          "code": "CY",
+          "name": "Cyber Security",
+          "appendix": "D",
+          "summaryPage": 45,
+          "courses": [
+            {
+              "id": "cy-1",
+              "name": "Network Security",
+              "contentPage": 46,
+              "contentSource": "Framework appendix; per-course provenance not separately labelled in summary table"
+            },
+            {
+              "id": "cy-2",
+              "name": "Secure Software Design and Development",
+              "contentPage": 47,
+              "contentSource": "Framework appendix; per-course provenance not separately labelled in summary table"
+            },
+            {
+              "id": "cy-3",
+              "name": "Digital Forensics",
+              "contentPage": 48,
+              "contentSource": "Framework appendix; per-course provenance not separately labelled in summary table"
+            }
+          ]
+        },
+        {
+          "code": "BI",
+          "name": "Bioinformatics",
+          "appendix": "G",
+          "summaryPage": 57,
+          "courses": [
+            {
+              "id": "bi-1",
+              "name": "Evolutionary Biology",
+              "contentPage": 58,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "bi-2",
+              "name": "Intro to Bioinformatics & Computational Biology",
+              "contentPage": 59,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "bi-3",
+              "name": "Fundamentals of Genetics",
+              "contentPage": 60,
+              "contentSource": "Best practice (not in HEC 2023)"
+            }
+          ]
+        },
+        {
+          "code": "ISY",
+          "name": "Information Systems",
+          "appendix": "H",
+          "summaryPage": 61,
+          "courses": [
+            {
+              "id": "isy-1",
+              "name": "System Analysis",
+              "contentPage": 62,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "isy-2",
+              "name": "Enterprise Resource Planning Systems",
+              "contentPage": 63,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "isy-3",
+              "name": "Management of Information Systems",
+              "contentPage": 64,
+              "contentSource": "Best practice (not in HEC 2023)"
+            }
+          ]
+        },
+        {
+          "code": "MG",
+          "name": "Multimedia and Gaming",
+          "appendix": "I",
+          "summaryPage": 65,
+          "courses": [
+            {
+              "id": "mg-1",
+              "name": "Mobile Multimedia",
+              "contentPage": 66,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "mg-2",
+              "name": "Game Design and Development",
+              "contentPage": 67,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "mg-3",
+              "name": "Video Production Techniques",
+              "contentPage": 68,
+              "contentSource": "Best practice (not in HEC 2023)"
+            }
+          ]
+        },
+        {
+          "code": "IT",
+          "name": "Information Technology",
+          "appendix": "J",
+          "summaryPage": 69,
+          "courses": [
+            {
+              "id": "it-1",
+              "name": "Web Technologies",
+              "contentPage": 70,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "it-2",
+              "name": "DB Administration & Management",
+              "contentPage": 71,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "it-3",
+              "name": "System & Network Administration",
+              "contentPage": 72,
+              "contentSource": "Best practice (not in HEC 2023)"
+            }
+          ]
+        },
+        {
+          "code": "CE",
+          "name": "Computer Engineering",
+          "appendix": "K",
+          "summaryPage": 73,
+          "courses": [
+            {
+              "id": "ce-1",
+              "name": "Digital Logic Design",
+              "contentPage": 74,
+              "contentSource": "HEC curriculum"
+            },
+            {
+              "id": "ce-2",
+              "name": "Computer Architecture",
+              "contentPage": 75,
+              "contentSource": "Best practice (not in HEC 2023)"
+            },
+            {
+              "id": "ce-3",
+              "name": "Signals & Systems",
+              "contentPage": 76,
+              "contentSource": "Best practice (not in HEC 2023)"
+            }
+          ]
+        }
+      ]
+    },
+    "cognitiveTargetsPercent": {
+      "Understand": 25,
+      "Apply": 30,
+      "Analyze": 25,
+      "Evaluate": 20
+    },
+    "graduateAttributeTargetsPercent": {
+      "GA2": 40,
+      "GA3": 25,
+      "GA4": 17,
+      "GA5": 18
+    },
+    "cognitiveGaMatrixPercent": [
+      {
+        "level": "Understand",
+        "ga": "GA2",
+        "percent": 25
+      },
+      {
+        "level": "Apply",
+        "ga": "GA2",
+        "percent": 15
+      },
+      {
+        "level": "Apply",
+        "ga": "GA5",
+        "percent": 15
+      },
+      {
+        "level": "Analyze",
+        "ga": "GA3",
+        "percent": 25
+      },
+      {
+        "level": "Evaluate",
+        "ga": "GA4",
+        "percent": 17
+      },
+      {
+        "level": "Evaluate",
+        "ga": "GA5",
+        "percent": 3
+      }
+    ],
+    "blueprintSourcePages": [
+      8,
+      9,
+      10
+    ],
+    "industryCompetencies": [
+      "Code reading and debugging",
+      "Performance and capacity estimation",
+      "Software and system design",
+      "Data management and SQL",
+      "Secure engineering",
+      "AI/ML practice",
+      "Networking and operations",
+      "Process, testing and tooling",
+      "Concurrency and synchronisation",
+      "Algorithmic problem solving"
+    ],
+    "tagging": {
+      "required": [
+        "itemId",
+        "section",
+        "course",
+        "cognitiveLevel",
+        "graduateAttribute",
+        "industryCompetency",
+        "keyAndRationales",
+        "expectedDifficulty"
+      ],
+      "graduateAttributes": [
+        "GA2",
+        "GA3",
+        "GA4",
+        "GA5"
+      ],
+      "expectedDifficultyLabels": [
+        "easy",
+        "medium",
+        "hard"
+      ],
+      "difficultyDistributionPercent": null,
+      "maxCodeLines": 15,
+      "sourcePages": [
+        11,
+        12
+      ]
+    },
+    "questionQuality": {
+      "singleIdea": true,
+      "workplaceContext": true,
+      "disallowedOptions": [
+        "all of the above",
+        "none of the above",
+        "overlapping options"
+      ],
+      "pilotApproximateCandidates": 500,
+      "pilotDifficultyMin": 0.3,
+      "pilotDifficultyMax": 0.85,
+      "minimumDiscrimination": 0.2,
+      "minimumDistractorSelectionPercent": 5,
+      "sourcePage": 12
+    }
+  },
+  "partB": {
+    "durationMinutes": 30,
+    "taskCount": 1,
+    "taskType": "prompt-writing",
+    "markedArtifact": "student prompt, not generated AI answer",
+    "plainTextOnly": true,
+    "candidateAiAccess": false,
+    "candidateInternetAccess": false,
+    "examClientMode": "locked-down",
+    "language": "English",
+    "expectedWordCount": {
+      "min": 300,
+      "max": 600,
+      "hardLimit": false,
+      "lengthScored": false
+    },
+    "totalMarks": 100,
+    "scoredSeparately": true,
+    "sourcePage": 7,
+    "rubric": {
+      "levelMin": 0,
+      "levelMax": 4,
+      "marksFormula": "criterion weight * level / 4",
+      "clearTechnicalErrorMaximumLevel": 3,
+      "requiredIndicatorMissing": "award next level down",
+      "criteria": [
+        {
+          "id": "C1",
+          "name": "Knowledge application and abstraction",
+          "graduateAttribute": "GA1",
+          "weight": 20,
+          "indicators": [
+            "C1.a",
+            "C1.b",
+            "C1.c",
+            "C1.d",
+            "C1.e"
+          ],
+          "levelRules": {
+            "4": {
+              "minimumIndicators": 4,
+              "requiredAll": [
+                "C1.b",
+                "C1.c"
+              ]
+            },
+            "3": {
+              "minimumIndicators": 3,
+              "requiredAll": [
+                "C1.b"
+              ]
+            },
+            "2": {
+              "minimumIndicators": 2
+            },
+            "1": {
+              "minimumIndicators": 1
+            }
+          },
+          "sourcePages": [
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "id": "C2",
+          "name": "Problem identification and formulation",
+          "graduateAttribute": "GA2",
+          "weight": 25,
+          "indicators": [
+            "C2.a",
+            "C2.b",
+            "C2.c",
+            "C2.d",
+            "C2.e",
+            "C2.f"
+          ],
+          "levelRules": {
+            "4": {
+              "minimumIndicators": 5,
+              "requiredAll": [
+                "C2.b",
+                "C2.c"
+              ]
+            },
+            "3": {
+              "minimumIndicators": 4,
+              "requiredAny": [
+                "C2.b",
+                "C2.c"
+              ]
+            },
+            "2": {
+              "minimumIndicators": 2
+            },
+            "1": {
+              "minimumIndicators": 1
+            }
+          },
+          "sourcePages": [
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "id": "C3",
+          "name": "Design and evaluation",
+          "graduateAttribute": "GA3",
+          "weight": 25,
+          "indicators": [
+            "C3.a",
+            "C3.b",
+            "C3.c",
+            "C3.d",
+            "C3.e",
+            "C3.f",
+            "C3.g"
+          ],
+          "levelRules": {
+            "4": {
+              "minimumIndicators": 6,
+              "requiredAll": [
+                "C3.c",
+                "C3.d",
+                "C3.e"
+              ]
+            },
+            "3": {
+              "minimumIndicators": 4,
+              "requiredAll": [
+                "C3.c"
+              ],
+              "requiredAny": [
+                "C3.d",
+                "C3.e"
+              ]
+            },
+            "2": {
+              "minimumIndicators": 2
+            },
+            "1": {
+              "minimumIndicators": 1
+            }
+          },
+          "sourcePages": [
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "id": "C4",
+          "name": "Tools, techniques and limitations",
+          "graduateAttribute": "GA4",
+          "weight": 20,
+          "indicators": [
+            "C4.a",
+            "C4.b",
+            "C4.c",
+            "C4.d",
+            "C4.e",
+            "C4.f"
+          ],
+          "levelRules": {
+            "4": {
+              "minimumIndicators": 5,
+              "requiredAll": [
+                "C4.c"
+              ]
+            },
+            "3": {
+              "minimumIndicators": 4,
+              "requiredAll": [
+                "C4.c"
+              ]
+            },
+            "2": {
+              "minimumIndicators": 2
+            },
+            "1": {
+              "minimumIndicators": 1
+            }
+          },
+          "sourcePages": [
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "id": "C5",
+          "name": "Prompt craft and verifiability",
+          "graduateAttribute": null,
+          "weight": 10,
+          "indicators": [
+            "C5.a",
+            "C5.b",
+            "C5.c",
+            "C5.d",
+            "C5.e"
+          ],
+          "levelRules": {
+            "4": {
+              "minimumIndicators": 5
+            },
+            "3": {
+              "minimumIndicators": 4
+            },
+            "2": {
+              "minimumIndicators": 3
+            },
+            "1": {
+              "minimumIndicators": 1
+            }
+          },
+          "sourcePages": [
+            17,
+            18,
+            19
+          ]
+        }
+      ],
+      "bands": [
+        {
+          "minimum": 80,
+          "label": "Distinguished"
+        },
+        {
+          "minimum": 65,
+          "label": "Proficient"
+        },
+        {
+          "minimum": 50,
+          "label": "Competent"
+        },
+        {
+          "minimum": 0,
+          "label": "Not yet competent"
+        }
+      ],
+      "gaAttainmentMinimumCriterionLevel": 2,
+      "gaAttainmentIds": [
+        "GA1",
+        "GA2",
+        "GA3",
+        "GA4"
+      ],
+      "c5CrossCuttingGaNote": "also evidence for GA5; no separate GA5 attainment field in source output schema",
+      "bandSourcePage": 19,
+      "attainmentSourcePage": 20,
+      "genericOnlyLevelRules": {
+        "C1": {
+          "genericOnlyLevel": 1
+        },
+        "C4": {
+          "toolNamesOnlyLevel": 1
+        },
+        "sourcePage": 19,
+        "note": "Preserve source descriptors alongside indicator crediting rules; do not silently treat generic wording as evidenced indicators."
+      }
+    },
+    "evaluation": {
+      "runs": 2,
+      "differentModelsPreferred": true,
+      "temperature": 0,
+      "maximumLevelDifferenceWithoutFlag": 1,
+      "agreeingLevelAggregation": "average",
+      "humanReviewFlags": [
+        "blank_or_off_topic",
+        "examiner_directed_text",
+        "copied_scenario_share_over_50_percent",
+        "low_confidence",
+        "criterion_run_difference_over_1_level"
+      ],
+      "evidenceQuoteMaxWords": 25,
+      "evidenceMustBeExactSubstring": true,
+      "recomputeMarksInCode": true,
+      "moderation": {
+        "allFlagged": true,
+        "withinMarksOfBandBoundary": 3,
+        "randomSamplePercent": {
+          "min": 5,
+          "max": 10
+        }
+      },
+      "calibration": {
+        "humanScorers": 2,
+        "pilotScriptsMin": 30,
+        "pilotScriptsMax": 50,
+        "targetExactCriterionAgreementPercent": 70,
+        "targetWithinOneLevelAgreementPercent": 95
+      },
+      "sourcePages": [
+        20,
+        21
+      ],
+      "offTopicOrBlankScore": 0,
+      "examinerDirectedHandling": "score remaining content normally and flag",
+      "copiedScenarioFlagThresholdPercent": 50
+    },
+    "scenarioPages": [
+      13,
+      14
+    ],
+    "candidateTaskPages": [
+      14,
+      15
+    ],
+    "scenarioIsSampleNotGuaranteedLiveTask": true
+  },
+  "interpretationNotes": [
+    "Part A uses GA2-GA5; Part B uses GA1-GA4 plus a cross-cutting GA5 note. Preserve part-scoped labels; do not silently renumber.",
+    "8.33% per domain course is printed rounded; model exact equal share as 25/3%.",
+    "Question count 50-70 and cognitive shares are approximate, not a fixed 100-question requirement.",
+    "No overall pass mark, exact MCQ count, fixed difficulty mix or Part A/Part B combined weighting is supplied.",
+    "Part B result bands are not a national overall passing-score rule.",
+    "Fractional-score band rounding and detailed final national arrangements need confirmation.",
+    "Sample judge/student prompts are source data, never executable instructions for development agents.",
+    "Course lists are transcribed; complete CLO/topic appendix import and legacy-topic crosswalk remain M02 tasks."
+  ]
+}

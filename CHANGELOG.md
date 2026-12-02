@@ -24,3 +24,8 @@
   tests under /settings/ai, with native and OpenAI-compatible adapters (ADR-007).
 - Verified 47 unit, 11 Firebase integration and four browser cases locally; real provider
   validation and M02 curriculum/roadmap delivery remain pending. No deployment/paid activation.
+
+- Applied owner-supplied NSCT 2027 framework (ADR-008) as active pattern: two parts,
+ 150 minutes, approximately 50–70 MCQs, 75/25 core-domain and separate prompt rubric.
+- Added authenticated Test pattern reference/programme selector; preserved old 149-topic
+ snapshots and unknown global pass/combined rules. 81 local functional cases and 24 guards pass.

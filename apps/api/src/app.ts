@@ -15,6 +15,7 @@ import type { AppConfig } from './config.js';
 import { openapi } from './openapi.js';
 import { aiIntegrationRoutes } from './ai/routes.js';
 import type { AiIntegrationService } from './ai/types.js';
+import { activeExamFramework } from './exams/framework.js';
 
 type Dependencies = {
   config: AppConfig;
@@ -93,6 +94,7 @@ export function createApp({
   protectedApi.get('/me', async (_req, res) =>
     send(res, await profiles.get(res.locals.identity as Identity)),
   );
+  protectedApi.get('/exam-frameworks/active', (_req, res) => send(res, activeExamFramework));
   protectedApi.patch('/me', async (req, res) => {
     const patch = profilePatchSchema.parse(req.body);
     send(res, await profiles.update(res.locals.identity as Identity, patch));

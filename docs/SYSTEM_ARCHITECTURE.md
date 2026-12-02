@@ -46,8 +46,10 @@ AI generation and the M04 mentor remain unimplemented until their own validation
 
 Assessment service issues immutable question-version snapshots with public prompts
 separate from backend answer keys. Submission, grading, evidence creation and unlocks
-are idempotent, transactionally coordinated. Official 100-MCQ allocations are validated
-by code. Timers use server start/deadline timestamps; refresh/reconnect cannot reset time.
+are idempotent, transactionally coordinated. The active NSCT source profile follows ADR-008: Part A 120 minutes, approximate
+50–70 questions, 75/25 core/domain and joint cognitive/GA targets; Part B 30-minute
+prompt writing is scored separately. The current validated reference is not an exam
+assembler/grader; the future M05 engine must expose rounding and preserve all scopes. Timers use server start/deadline timestamps; refresh/reconnect cannot reset time.
 Late submissions and auto-submit races resolve to one authoritative attempt.
 
 Deployment boundaries: three independent Firebase/GCP projects (development, staging,

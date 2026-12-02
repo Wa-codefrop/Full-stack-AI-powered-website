@@ -28,6 +28,19 @@ export const openapi = {
   },
   security: [{ firebaseIdToken: [] }],
   paths: {
+    '/exam-frameworks/active': {
+      get: {
+        summary:
+          'Active source-reviewed NSCT 2027 pattern reference; not an exam attempt or question bank',
+        responses: {
+          '200': {
+            description:
+              'Validated framework-v1 reference envelope with provenance and programme-specific course lists.',
+          },
+          ...protectedResponses,
+        },
+      },
+    },
     ...aiOpenapiPaths,
     '/health': {
       get: {

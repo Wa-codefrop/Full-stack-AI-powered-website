@@ -22,3 +22,15 @@ views and exports; owner persistence and optimistic revisions; approved reschedu
 preserves completed work/history; actual AI recommendations behind the selected provider;
 business/security/regression verification, documentation and protected Git/CI/merge/tag gates.
 Connecting a model is not a roadmap generator or mentor. No remaining scope is silently waived.
+
+## Supplied NSCT framework update
+
+ADR-008 records the owner-authorized pattern change. New active exam-framework data,
+source manifest, strict runtime schemas, authenticated /exam-pattern reference and read-only
+API are implemented. Old source snapshots remain immutable. Current active profile is
+two-part, 150 minutes with approximately 50–70 MCQs and 75/25 core/domain weighting plus separately scored
+prompt writing. All programme lists and source GA/rubric policies are preserved.
+Source/reference evidence: [NSCT framework checks](../test-reports/M02_NSCT_FRAMEWORK_CHECKS.md).
+65 unit + 11 Firebase integration + five browser cases passed; covered branches 95.02%,
+lines/functions 100%. 24 guards passed. Full curriculum/CLO import, roadmap and exam-engine
+scope remains incomplete; no M02 completion tag. Prior AI checkpoint 8df0834 push/PR CI passed.

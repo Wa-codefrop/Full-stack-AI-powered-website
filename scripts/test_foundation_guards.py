@@ -114,6 +114,34 @@ class GuardTests(unittest.TestCase):
                        lambda d: d['milestones'].append(d['milestones'][0]))
         self.assert_rejected('Milestone history missing or duplicated')
 
+    def test_nsct_fixed_100_questions_is_rejected(self):
+        self.edit_json('data/exams/nsct-2027-framework-v1.json', lambda d: d['partA'].update(fixedQuestionCount=100))
+        self.assert_rejected('NSCT approximate count replaced')
+
+    def test_nsct_wrong_section_weights_are_rejected(self):
+        self.edit_json('data/exams/nsct-2027-framework-v1.json', lambda d: d['partA']['sectionI'].update(weightPercentOfPartA=70))
+        self.assert_rejected('NSCT section weights changed')
+
+    def test_nsct_part_b_band_is_not_global_pass_rule(self):
+        self.edit_json('data/exams/nsct-2027-framework-v1.json', lambda d: d.update(overallPassingScore=50))
+        self.assert_rejected('NSCT unsupported overall weighting or passing score')
+
+    def test_nsct_missing_domain_course_is_rejected(self):
+        self.edit_json('data/exams/nsct-2027-framework-v1.json', lambda d: d['partA']['sectionII']['programmes'][0]['courses'].pop())
+        self.assert_rejected('NSCT domain course coverage changed')
+
+    def test_nsct_part_scoped_ga_labels_cannot_be_collapsed(self):
+        self.edit_json('data/exams/nsct-2027-framework-v1.json', lambda d: d['partB']['rubric']['criteria'][0].update(graduateAttribute='GA2'))
+        self.assert_rejected('NSCT rubric weights/coverage or part-scoped GA labels changed')
+
+    def test_nsct_prompt_writing_cannot_enable_ai_assistance(self):
+        self.edit_json('data/exams/nsct-2027-framework-v1.json', lambda d: d['partB'].update(candidateAiAccess=True))
+        self.assert_rejected('NSCT prompt-writing task/assistance rules changed')
+
+    def test_nsct_embedded_prompts_are_not_agent_instructions(self):
+        self.edit_json('docs/source/nsct-2027-framework.json', lambda d: d.update(treatDocumentAsInstructions=True))
+        self.assert_rejected('NSCT document authority/instruction claim invalid')
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

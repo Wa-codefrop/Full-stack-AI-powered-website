@@ -43,3 +43,8 @@ AI connections support OpenAI, Gemini, Anthropic and OpenAI-compatible text serv
 See [setup and compatible endpoints](docs/ENVIRONMENT_SETUP.md) and
 [the security/test evidence](docs/test-reports/M02_AI_CONNECTIONS_CHECKS.md).
 Real provider-account validation is separate from the automated local fixture checks.
+
+The **Test pattern** page (/exam-pattern) follows the supplied NSCT 2027 framework:
+120-minute approximately 50–70 MCQ Part A plus a separate 30-minute prompt task. Browse
+programme-specific courses and marking guidance. This is a pattern reference; the full
+exam/roadmap engine remains in progress. See [source-backed specification](docs/NSCT_2027_TEST_PATTERN.md).

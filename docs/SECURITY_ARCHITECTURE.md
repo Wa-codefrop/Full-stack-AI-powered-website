@@ -65,3 +65,9 @@ HTTP transports follow only operator-approved endpoints and refuse redirects. No
 browser-supplied URL, headers, prompt, uid or tools are accepted. This does not implement
 mentor retrieval/grading or authorize AI-driven actions. Real provider/cloud verification
 and production master-key rotation/backups remain unverified. See M02_AI_CONNECTIONS_CHECKS.
+
+ADR-008 also requires the future timed Part B writing phase to deny AI usage server-side,
+including connection-test endpoints, based on trusted attempt state. Hiding a button or a
+normal browser cannot prove locked-client/no-internet conditions. No Part B attempt is
+implemented yet; the reference page describes the source requirements without claiming
+that enforcement or a live rubric grader. Source-embedded examiner prompts remain data.

@@ -4,7 +4,7 @@
 |---|---|---|---|
 | KI-001 | Resolved | Initial integration 403 resolved after owner granted access; foundation commits published/fetched and push/PR CI passed | Local gh works outside the network sandbox; connector writes also work / M00 |
 | KI-002 | Resolved for supplied-source review | User supplied five-page scanned notification/Annexure-A; hash/archive and visual comparison complete, 149/149 topics and all weights matched | Source labels/page refs preserved; independent issuance authentication not claimed / M00 |
-| KI-003 | Open, not a missing-source blocker | Supplied notification does not state duration, passing score or negative marking | Keep null, distinguish practice settings; update only with supported source / M02 |
+| KI-003 | Open, not a missing-source blocker | Historical notice omits duration/pass/negative marking; newer SRC-10 confirms active duration and no negative marking but not overall pass/combined score | Keep old snapshots unchanged; active unknown pass/combined/exact-count fields stay null (ADR-008) / M02,M05 |
 | KI-004 | Pending | Exact npm/native tool version/peer/license/security compatibility not yet reviewed | Resolve from official docs/registry immediately before installation / M01,M04,M08 |
 | KI-005 | Pending | Local M01 runtime/rules/tests implemented; real cloud environment and later modules pending | Sequential milestones with applicable gates; do not claim production readiness |
 | KI-006 | Pending | Cloud region, privacy/terms/minor-user policy and approved budget unspecified | Owner policy decision before provisioning/real student data / M11 |
@@ -37,3 +37,9 @@ Review upstream tool upgrades or a compatible adapter before native builds/deplo
 KI-013 — Unverified cloud integration: real Google OAuth consent/domains, provider settings,
 email delivery/custom templates, IAM and staging/production behavior have not been exercised.
 Local Google provider emulation is not a real-provider verification. No cloud project or deploy.
+
+KI-014 — Open source interpretation: SRC-10 Part A GA2–GA5 and Part B GA1–GA4 use
+different numbering; preserve part-scoped labels. Fractional-score band rounding,
+combined final score, global passing mark and exact MCQ count are unspecified. Do not
+invent official values. Key rules and all programme lists are reviewed; complete CLO/topic
+transcription and legacy-topic crosswalk remain incomplete. No live grader/assembler claim.

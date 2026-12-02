@@ -826,3 +826,83 @@ nav a:hover {
     animation: none !important;
   }
 }
+.pattern-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.pattern-summary svg {
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+.pattern-summary h2 {
+  font-size: 1.1rem;
+}
+.pattern-summary p {
+  color: var(--muted);
+  margin-bottom: 0;
+}
+.pattern-notice,
+.pattern-section {
+  margin-top: 1.5rem;
+}
+.pattern-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.pattern-course-list {
+  padding-left: 1.4rem;
+  line-height: 1.8;
+  margin: 1.4rem 0;
+}
+.pattern-targets {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.pattern-targets > div {
+  background: var(--soft);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.pattern-targets strong {
+  font-size: 1.5rem;
+  color: var(--accent);
+}
+.pattern-targets span {
+  font-size: 0.9rem;
+}
+.pattern-table-wrap {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+}
+.pattern-table-wrap table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+}
+.pattern-table-wrap th,
+.pattern-table-wrap td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.8rem;
+}
+.pattern-table-wrap caption {
+  text-align: left;
+  margin-bottom: 1rem;
+  color: var(--muted);
+}
+@media (max-width: 900px) {
+  .pattern-summary,
+  .pattern-columns {
+    grid-template-columns: 1fr;
+  }
+  .pattern-targets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

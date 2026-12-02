@@ -11,7 +11,8 @@ export default defineConfig({
       include: [
         'apps/api/src/{app,config,firebase}.ts',
         'apps/api/src/ai/{service,vault,providers,transport,repository,routes}.ts',
-        'packages/contracts/src/{index,ai}.ts',
+        'packages/contracts/src/{index,ai,exam-framework}.ts',
+        'apps/api/src/exams/framework.ts',
       ],
       reporter: ['text', 'json-summary', 'html'],
       thresholds: { branches: 90, functions: 90, lines: 90, statements: 90 },

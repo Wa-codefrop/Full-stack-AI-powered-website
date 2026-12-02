@@ -63,3 +63,10 @@ Use owner-scoped idempotency/{keyHash} with request hash/result/status/expiry; q
 Transactions coordinate attempt finalization→grade evidence→mastery update/unlock; quota reservation→usage reconciliation; approved roadmap proposal→revision increment; outbox creation→job enqueue state. Repeated calls return the original result. Avoid network/provider calls inside retryable Firestore transactions. Limit transaction size and use chunked idempotent work for large roadmaps/deletions. No single global hot counter; shard high-volume aggregates and reconcile from immutable events.
 
 Published curriculum/question/rubric/prompt/policy versions are immutable. Roadmaps and attempts pin their versions. Schema changes use additive fields and explicit versioned migration scripts with dry runs, backups and resumability; never silently relabel old evidence against a changed policy. Related refs must exist and belong to the same authorized scope. Prerequisite DAG cycles and dangling refs block publication. Deleting a Firestore parent does not remove its subcollections: recursive deletion jobs are required. Retention classes and restore deletion safeguards are defined in DATA_RETENTION.md.
+
+ADR-008 updates active NSCT design: immutable exam framework/version plus independently
+versioned Part A/Part B attempt policies. Part A stores nullable official exact count,
+approximate 50–70 guidance, 120-minute policy, programme/course and joint cognitive-GA
+allocation; Part B stores a separate 30-minute written artifact/rubric. Scores stay separate
+without an invented combined rule. Public prompts and private answer/rubric evidence remain
+separate. Current implementation is a read-only source reference, not persisted exam attempts.

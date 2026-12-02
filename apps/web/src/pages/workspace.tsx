@@ -10,6 +10,7 @@ import {
   Sun,
   UserRound,
   PlugZap,
+  FileText,
 } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { sendEmailVerification } from 'firebase/auth';
@@ -61,6 +62,10 @@ export function Workspace() {
           <NavLink to="/settings/ai">
             <PlugZap size={20} aria-hidden="true" />
             AI connections
+          </NavLink>
+          <NavLink to="/exam-pattern">
+            <FileText size={20} aria-hidden="true" />
+            Test pattern
           </NavLink>
         </nav>
         <div className="sidebar-note">

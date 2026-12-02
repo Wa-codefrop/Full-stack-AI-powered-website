@@ -21,7 +21,7 @@ flowchart TB
   Policy --> Events[PENDING M09: consented traffic / daily aggregates]
   Events --> Leads[PENDING: scoped lead management + consent]
   M0 --> Cloud[PENDING M11: Hosting / Cloud Run / Secrets / monitoring]
-  M0 --> Source[DOC: supplied scan read and 149 topics compared]
+  M0 --> Source[DOC: legacy 149 topics preserved; NEW active NSCT framework + pattern reference]
   M0 --> RepoPolicy[DOC: protected branches and required CI verified]
   M0 --> Remote[DOC: foundation published; CI passed; M00 tag and protected merges verified]
   Worker --> Risk[OPEN RISK: egress, native licenses and quality]
@@ -34,3 +34,8 @@ in test-reports/M01_AUTHENTICATION_CHECKS.md. All later product modules and clou
 resources remain pending. M00 remote completion is verified in .project/verified-milestones.json;
 M01 exact-head CI/protected merges/remote tag are verified. M02 AI connection settings
 are implemented and locally tested; curriculum/onboarding/roadmap runtime is pending.
+
+ADR-008/SRC-10 is now the active NSCT test-pattern authority. /exam-pattern and source
+schemas/data are implemented and locally tested; full CLO/topic import, roadmap engine
+and M05 exam/grader remain pending. Legacy 149-topic data is preserved, not the active
+fixed-count blueprint. See M02_NSCT_FRAMEWORK_CHECKS for actual scope/evidence.

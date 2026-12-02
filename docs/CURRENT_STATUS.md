@@ -3,7 +3,8 @@
 M00 and M01 Complete. M02 Curriculum and roadmaps — In Progress.
 Branch: milestone/02-roadmaps, created from verified develop and fast-forwarded to the
 M01 stable release. Owner-requested provider-neutral AI connection settings are now
-implemented and locally verified. Curriculum/onboarding/roadmap runtime is not yet implemented.
+implemented and locally verified, along with the new source-backed Test pattern reference.
+Curriculum/onboarding/roadmap runtime is not yet implemented.
 
 M01 protected PR #5 integrated develop (e7d44b9); PR #6 promoted to main
 028b59548d40378aaa7091088bbce0ed9afc73a2. Main CI 46864098612 passed; exact tree
@@ -40,3 +41,20 @@ ADR-007 records the owner's change from Gemini-only design. 47 unit + 11 Firebas
 integration + four browser cases passed; covered backend/contracts have 100% lines/
 functions and 94.3% branches. Real vendor-account validation remains unverified; QA used
 only a local synthetic provider. Publication/CI for this checkpoint is pending. No M02 tag.
+
+## Supplied NSCT framework update
+
+Owner selected the new 76-page framework as active test-pattern authority (ADR-008).
+Active data/exams profile is framework-v1: 150 minutes, Part A 120 with approximately
+50–70 single-best-answer MCQs, no negative marking, 75/25 common/domain sections;
+Part B 30-minute prompt writing, 100 marks separately. All ten programme course lists,
+cognitive/GA matrix and rubric policies are transcribed with page references. Overall
+pass, combined scoring, exact question count and exact dates are not invented. Historical
+brief/149-topic snapshots remain unchanged; full new CLO/topic import is still pending.
+
+Authenticated /exam-pattern and /api/v1/exam-frameworks/active expose a validated reference,
+not an exam attempt/assembler/grader. Full local regression passed: 65 unit + 11 Firebase
+integration + five Chromium journeys; covered API/contracts 100% lines/functions and
+95.02% branches. 24 negative guards passed. The source update has not yet passed its
+own remote CI. Prior AI checkpoint 8df0834 passed push 46870357492 and PR 46870551267.
+Draft PR #7 is open; M02 remains partial and has no completion tag.

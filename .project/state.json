@@ -26,10 +26,12 @@
     "M01-AUTH",
     "M01-SECURITY-TESTS",
     "M01-CLOSE",
-    "M02-AI-CONNECTIONS-LOCAL"
+    "M02-AI-CONNECTIONS-LOCAL",
+    "M02-FRAMEWORK-LOCAL",
+    "M02-AI-CONNECTIONS-PUBLISH"
   ],
   "inProgressTaskIds": [
-    "M02-AI-CONNECTIONS-PUBLISH",
+    "M02-FRAMEWORK-PUBLISH",
     "M02-PLAN"
   ],
   "pendingTaskIds": [
@@ -43,25 +45,27 @@
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M02_AI_CONNECTIONS_CHECKS.md",
-    "scope": "47 unit + 11 real Firebase integration + 4 Chromium journeys; covered backend/contracts 100% lines/statements/functions and 94.3% branches; quality checks passed",
-    "negativeTestsPassed": 17
+    "report": "docs/test-reports/M02_NSCT_FRAMEWORK_CHECKS.md",
+    "scope": "65 unit +11 Firebase integration +5 Chromium journeys; covered backend/contracts 100% lines/statements/functions and 95.02% branches",
+    "negativeTestsPassed": 24
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "028b59548d40378aaa7091088bbce0ed9afc73a2",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46864098612"
+    "commit": "8df0834eb7ca593604eaf4d7d7fe5a19635167ae",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46870551267",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46870357492"
   },
   "previousVerifiedCommit": "028b59548d40378aaa7091088bbce0ed9afc73a2",
   "latestVerifiedMilestoneTag": "milestone-01-complete",
-  "githubSynchronizationStatus": "Provider-neutral AI option locally verified; implementation checkpoint commit/push/CI pending",
+  "githubSynchronizationStatus": "AI option 8df0834 exact remote SHA and push/PR CI verified; supplied NSCT framework update locally verified and pending publication",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
   "pullRequestReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/2",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/5",
-    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/6"
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/6",
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/7"
   ],
   "latestMilestoneReportPath": "docs/milestone-reports/M02_ROADMAPS_REPORT.md",
   "knownIssueReferences": [
@@ -72,16 +76,18 @@
     "KI-007",
     "KI-011",
     "KI-012",
-    "KI-013"
+    "KI-013",
+    "KI-014"
   ],
-  "recommendedNextAction": "Publish reviewed AI integration option and verify exact-head CI; continue M02 curriculum/onboarding/roadmap implementation without a partial completion tag.",
-  "lastUpdateTimestamp": "2026-12-02T11:18:13.390829+00:00",
+  "recommendedNextAction": "Publish source-reviewed NSCT framework/reference checkpoint and verify exact-head CI; resume M02 full curriculum/CLO/onboarding/roadmap implementation using ADR-008 active pattern.",
+  "lastUpdateTimestamp": "2026-12-02T11:39:33.931316+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
     "Protected React routes; responsive account/dashboard foundation with theme",
     "Backend revocation/capability/ownership checks, atomic rate limit and deny-all client rules",
-    "Owner-selected AI provider/model, encrypted per-user credentials and bounded connection testing (local protocol fixtures; real vendor validation unverified)"
+    "Owner-selected AI provider/model, encrypted per-user credentials and bounded connection testing (local protocol fixtures; real vendor validation unverified)",
+    "Source-backed NSCT 2027 two-part pattern reference/API with all programme course lists; actual exam/roadmap engine remains unimplemented"
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-01T21:04:41.023809+00:00",
@@ -92,5 +98,12 @@
     "requiredCheck": "foundation",
     "policy": "ADR-006 owner-approved solo-maintainer policy",
     "report": "docs/contracts/repository-policy.json"
+  },
+  "activeExamFramework": {
+    "id": "nsct-2027",
+    "version": "framework-v1",
+    "sourceId": "SRC-10",
+    "decision": "ADR-008",
+    "path": "data/exams/active.json"
   }
 }

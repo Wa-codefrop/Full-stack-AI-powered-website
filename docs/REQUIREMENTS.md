@@ -21,3 +21,14 @@ Examination unknowns stay null. AI assistance must not masquerade as official co
 objective grades remain deterministic, and official syllabus coverage is preserved.
 Educational core precedes commercial/file tooling. No payment processing or prices are
 invented. Completion requires tests, documentation, remote SHA, applicable CI and tag.
+
+## Owner-approved source updates
+
+ADR-007 replaces the fixed Gemini-only integration direction with configurable providers.
+ADR-008 applies the supplied NSCT 2027 framework to the current exam pattern, superseding
+the brief's fixed-100 default for this profile. Preserve the original brief and earlier
+149-topic sources unchanged; their historical facts are not the active NSCT default.
+See NSCT_2027_TEST_PATTERN.md. M02 curriculum/roadmap and M05 assessment acceptance
+must use versioned pattern data, including programme domain, cognitive/GA tags, separate
+prompt writing and explicit unknown global passing/combined scoring rules. No unrelated
+product requirement is waived, and the read-only pattern page is not an exam engine.

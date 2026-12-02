@@ -277,6 +277,11 @@
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
         "runtimeImplementation": "not-implemented"
+      },
+      "ownerSourceOverride": {
+        "decision": "ADR-008",
+        "sourceManifest": "docs/source/nsct-2027-framework.json",
+        "scope": "Current NSCT pattern supersedes fixed100; preserve historical topics and all unrelated scope"
       }
     },
     {
@@ -486,6 +491,11 @@
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
         "runtimeImplementation": "not-implemented"
+      },
+      "ownerSourceOverride": {
+        "decision": "ADR-008",
+        "sourceManifest": "docs/source/nsct-2027-framework.json",
+        "scope": "Current NSCT pattern supersedes fixed100; preserve historical topics and all unrelated scope"
       }
     },
     {
@@ -838,11 +848,16 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
-      "requiredTest": "Scenario coverage of every clause in brief §12; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "designArtifact": "docs/NSCT_2027_TEST_PATTERN.md",
+      "implementation": "apps/api/src/exams/framework.ts",
+      "requiredTest": "ADR-008 versioned NSCT Part A approximate50–70/core-domain/cognitive-GA blueprint plus separate timed prompt rubric; deterministic scoring, owner isolation, immutable submissions and quote/human-review safeguards at M05",
+      "testEvidence": "docs/test-reports/M02_NSCT_FRAMEWORK_CHECKS.md",
+      "status": "Partial: active framework reference verified locally; exam assembly/grading pending",
+      "ownerSourceOverride": {
+        "decision": "ADR-008",
+        "sourceManifest": "docs/source/nsct-2027-framework.json",
+        "scope": "Current NSCT pattern supersedes fixed100; preserve historical topics and all unrelated scope"
+      }
     },
     {
       "id": "SR-13",
@@ -3088,11 +3103,16 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
-      "requiredTest": "Positive, boundary, failure and owner-isolation tests for weighted timed full mock examinations",
-      "testEvidence": null,
-      "status": "Planned"
+      "designArtifact": "docs/NSCT_2027_TEST_PATTERN.md",
+      "implementation": "apps/api/src/exams/framework.ts",
+      "requiredTest": "ADR-008 versioned NSCT Part A approximate50–70/core-domain/cognitive-GA blueprint plus separate timed prompt rubric; deterministic scoring, owner isolation, immutable submissions and quote/human-review safeguards at M05",
+      "testEvidence": "docs/test-reports/M02_NSCT_FRAMEWORK_CHECKS.md",
+      "status": "Partial: active framework reference verified locally; exam assembly/grading pending",
+      "ownerSourceOverride": {
+        "decision": "ADR-008",
+        "sourceManifest": "docs/source/nsct-2027-framework.json",
+        "scope": "Current NSCT pattern supersedes fixed100; preserve historical topics and all unrelated scope"
+      }
     },
     {
       "id": "FR-011",

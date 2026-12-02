@@ -285,7 +285,7 @@
       "entity": "mockExaminations",
       "path": "mockDefinitions/{mockId}",
       "purpose": "Configurable practice exam policy",
-      "fields": "curriculumId:string;version:string;distribution:map;questionCount:int;durationMinutes:int;negativeMarking:number;practicePolicy:bool",
+      "fields": "curriculumId:string;frameworkVersion:string;programmeCode:string;partA:section/course/cognitive-GA policy;officialExactCount:int?;practiceQuestionCount:int;partADurationMinutes:int;negativeMarking:number;partB:separate prompt/rubric policy;combinedScoreRule:null unless sourced;practicePolicy:bool",
       "commonFields": "schemaVersion:int;createdAt:serverTimestamp;updatedAt:serverTimestamp;ownerUid:string for private records",
       "relationships": "Parent uid owns private records; curriculum/topic/attempt/file IDs resolve within authorized version/scope",
       "ownership": "uid from verified token for users subtree; capability/service for global records",

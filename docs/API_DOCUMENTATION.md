@@ -37,6 +37,15 @@ probe per 30 seconds and 20/day, in addition to the ordinary API limit. See Open
 [connection evidence](test-reports/M02_AI_CONNECTIONS_CHECKS.md). Real vendor accounts
 remain unverified; supported protocol mappings are tested with synthetic fixtures.
 
+## Active NSCT framework reference
+
+GET /exam-frameworks/active is authenticated/read-only and returns the validated
+owner-selected framework-v1 with source citations and programme course lists.
+It accepts no file path/programme mutation and returns no question/answer bank or attempt.
+The versioned JSON is runtime data under data/exams, independent of frontend components.
+Both source and compiled API resolve the same committed data directory; future deployment
+packaging must include these data assets. See NSCT_2027_TEST_PATTERN and ADR-008.
+
 ## Full planned inventory
 
 | Method / path (prefix /api/v1) | Auth | Owner/capability rule | DTO contract | Rate limit | Audit |

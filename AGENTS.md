@@ -2,7 +2,8 @@
 
 Read this file before changing the repository. The user-supplied brief in
 `docs/source/MASTER_DEVELOPMENT_PROMPT.txt` is the scope authority. Do not reduce it
-to the MVP or claim planned functionality works.
+to the MVP or claim planned functionality works. Owner-authorized ADR-007/ADR-008
+updates take precedence for provider choice and the active NSCT test pattern.
 
 ## Resume and inspect
 
@@ -18,7 +19,8 @@ to the MVP or claim planned functionality works.
 
 Generic curriculum-based education SaaS. MVP: authentication, versioned curriculum,
 deterministic roadmaps, evidence-based memory graph, Gemini mentor, assessments and
-100-question weighted mocks. React/TypeScript/Vite, Tailwind/shadcn, Router,
+versioned weighted mocks and prompt writing (active NSCT framework: ADR-008; legacy
+100-question profile retained). React/TypeScript/Vite, Tailwind/shadcn, Router,
 TanStack Query; Express/TypeScript/Zod; Firebase Auth, Firestore and private Storage;
 Configurable AI providers server-side (ADR-007); Hosting and Cloud Run only after deployment authorization.
 M01 has local React/Express/Firebase emulator implementation and locked dependencies.

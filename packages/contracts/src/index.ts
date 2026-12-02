@@ -1,5 +1,6 @@
 import { z } from 'zod';
 export * from './ai.js';
+export * from './exam-framework.js';
 
 export const profilePatchSchema = z
   .object({
