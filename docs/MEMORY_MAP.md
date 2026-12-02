@@ -1,15 +1,15 @@
 # Development memory map
 
 Legend: DOC = implemented planning artifact only; PENDING = no runtime implementation;
-BLOCKED = mandatory external proof unavailable. No application node is completed.
+BLOCKED = mandatory external proof unavailable. LOCAL = implemented and tested locally; remote gates pending.
 
 ```mermaid
 flowchart TB
   Brief[DOC: preserved brief + 207 requirement mappings] --> M0[COMPLETE M00: architecture and contracts]
   M0 --> FE[IN PROGRESS M01: React UI / Auth / route guard]
-  FE --> Auth[PENDING: Firebase identity verification]
-  Auth --> Policy[PENDING: API ownership + capabilities]
-  Policy --> Data[PENDING: users / curricula / evidence in Firestore]
+  FE --> Auth[LOCAL M01: Firebase identity verification]
+  Auth --> Policy[LOCAL M01: API ownership + capabilities]
+  Policy --> Data[LOCAL profiles; PENDING curricula and evidence]
   Policy --> Roadmap[PENDING M02: deterministic roadmaps]
   Roadmap --> Graph[PENDING M03: evidence graph + accessible list]
   Data --> Context[PENDING M04: private context + consent + quota]
@@ -28,12 +28,8 @@ flowchart TB
   Data --> Restore[PENDING: retention / backup / restoration proof]
 ```
 
-Implemented files: source and provisional curriculum; requirements registry/matrix;
-architecture/database/API/threat/cost contracts; agent entry point and continuation
-memory; local checker and CI definition. Code dependencies, cloud resources and all
-student features are pending. GitHub bootstrap .gitignore write was verified by fetch;
-foundation source-review commit 9678b49 has passing push/PR CI. Supplied-source and repository policy are resolved; merge/tag gates remain
-open; no merge or completion tag. Check latest evidence-update SHA against Git metadata.
-
-M00 completion is verified in .project/verified-milestones.json. M01 dependency review
-is in progress; all runtime modules remain unimplemented pending their evidence.
+Implemented files: source/requirements/architecture contracts plus apps/web, apps/api,
+packages/contracts and infra/firebase for local M01 authentication. Test evidence is
+in test-reports/M01_AUTHENTICATION_CHECKS.md. All later product modules and cloud
+resources remain pending. M00 remote completion is verified in .project/verified-milestones.json;
+M01 cannot be marked complete until exact-head CI/protected merges/remote tag are verified.

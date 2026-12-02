@@ -1,8 +1,29 @@
-# REST API architecture — planned inventory
+# REST API architecture and implemented M01 routes
 
-No endpoint is currently implemented. contracts/api-inventory.json defines the complete planned route inventory. Authentication registration/login/Google/email verification/recovery use Firebase Auth SDK, not proxy password endpoints. Firebase ID tokens accompany protected API requests. The API verifies identity and resource/capability policy independently.
+M01 implements the routes listed below. contracts/api-inventory.json and the larger inventory table remain the full design baseline; they do not claim later modules work. Authentication registration/login/Google/email verification/recovery use Firebase Auth SDK, not proxy password endpoints. Firebase ID tokens accompany protected API requests. The API verifies identity and resource/capability policy independently.
 
 Common request: Authorization: Bearer <Firebase ID token>; X-Request-Id optional validated UUID; Idempotency-Key required for expensive/irreversible POST operations. Correlate sanitized server request IDs. Success body {data, requestId, nextCursor?}; errors {error:{code,message,details?},requestId}. Never return private stack traces or authorization internals. List limits 1–50 and owner-bound opaque cursor. Unknown IDs use a consistent 404 after policy checks. 400 schema, 401 identity, 403 policy, 409 version/idempotency race, 413 size, 422 domain infeasibility, 429 quota, 503 dependency failure.
+
+## Implemented M01 subset
+
+Runtime OpenAPI 3.1 is served at GET /api/v1/openapi.json (apps/api/src/openapi.ts).
+Actual routes: public GET /health and /openapi.json; authenticated GET/PATCH /me;
+verified-email GET /auth/verified; recent-auth POST /auth/revoke-sessions; and
+verified-email plus signed operations:read GET /admin/health. The latter proves the
+capability boundary; it grants no student-data or administrative management access.
+Profiles accept only displayName, 1–120 trimmed characters. Owner is always the verified
+uid. All protected routes currently share an atomic per-uid 120/min Firestore limit
+(API_RATE_LIMIT_PER_MINUTE); narrower per-operation policies in the design inventory
+are future hardening, not current guarantees. Health is process liveness only, unthrottled.
+Every response has a server-generated request ID and no-store; log records contain only
+event/requestId/status/duration or sanitized error code. Body limit is 64 KiB.
+Revocation checks apply on every protected request, including already-issued old tokens.
+Profile-change audit and general idempotency middleware are not yet implemented.
+
+Evidence: tests/unit/security.test.ts, tests/integration/firebase.test.ts and
+test-reports/M01_AUTHENTICATION_CHECKS.md.
+
+## Full planned inventory
 
 | Method / path (prefix /api/v1) | Auth | Owner/capability rule | DTO contract | Rate limit | Audit |
 |---|---|---|---|---|---|
@@ -89,7 +110,7 @@ Common request: Authorization: Bearer <Firebase ID token>; X-Request-Id optional
 
 ## Contract decisions
 
-All named DTOs above are planned schema names, not implemented or complete OpenAPI schemas. M01 introduces the OpenAPI document for actual Auth/profile/health routes and strict shared Zod DTOs; subsequent modules extend it with concrete request/response/error examples before exposure. Do not generate permissive object schemas and call them validated. Default body limit 64 KiB, explicit endpoint exceptions; file bytes use authorized object storage upload, never JSON base64 on the API.
+Most named DTOs above are planned schema names. M01 provides OpenAPI for its actual subset and strict shared profile Zod DTOs; subsequent modules extend it with concrete request/response/error examples before exposure. Do not generate permissive object schemas and call them validated. Default body limit 64 KiB, explicit endpoint exceptions; file bytes use authorized object storage upload, never JSON base64 on the API.
 
 RoadmapCreate includes mode, optional curriculum/version, start/target dates, timezone, bounded availability/rest/commitments and objective. It returns deterministic items, infeasibility details and revision. RoadmapPatch/ApproveProposal require baseRevision; conflicts return 409. User actions cannot mutate past evidence. TutorMessageInput contains bounded text/topic/mode/stage reference; response excludes answer keys before submission. AttemptSubmission carries issued question IDs and typed answers; scores/uid/policy are never accepted. Finalized results are immutable; subjective feedback is labeled AI-assisted.
 

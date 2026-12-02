@@ -148,3 +148,28 @@ contents. Created/pushed annotated milestone-00-complete; remote tag object
 confirmed annotated. M00 Complete. Started milestone/01-authentication from stable tag
 so both main/develop verified ancestry is retained. No M01 runtime feature yet; package
 metadata and emulator prerequisites under review. Node 24.21.0/Java 25 available.
+
+## M01 local implementation and verification — 2026-12-02
+
+Reviewed official npm metadata/engines/peers/licenses before installing exact workspace
+pins. Kept TypeScript 6.0.3 for typescript-eslint compatibility, Node 24 types, disabled
+install scripts. Added React/Vite/Tailwind/shadcn-style Button, Router/Query, Express/Zod,
+Firebase web/Admin/CLI and actual tests. Patched SDK gRPC and CLI tar advisories; no
+high/critical audit findings, 14 moderate development CLI findings remain. tar 8 breaks
+node-gyp's streamed extraction; native compilation stays disabled and is tracked KI-012.
+
+Implemented demo-only local Auth lifecycle, real owner-scoped Firestore profile API,
+protected UI, verified-email/capability/recent-auth policies, revocation checks on every
+protected request, atomic rate windows, safe metadata logs and deny-all browser rules.
+Baseline 16 unit + seven real emulator + three browser tests passed; type/lint/format/
+build/Secretlint passed. Initial watched-server E2E restart and default-origin mismatch
+were fixed; password reset captures form data before awaiting. Real OAuth/email/IAM/
+deployment/native tools are unverified, not claimed. Expanded coverage/security cases
+are being checked before commit/remote CI. M01 remains In Progress; M02 not started.
+
+Final expanded local run passed: 27 policy/schema unit + nine real Firebase integration +
+three browser journeys. V8 app/config/Firebase/contracts coverage is 100% statements/lines/
+functions and 97.26% branches (Firebase 90%, other covered modules 100%). Original 90%
+gates retained. Added expired tokens, log privacy, strict input/cloud guards, quota failures,
+missing-name initialization, dark theme, global logout and same-browser account switch.
+Next gate is ordinary reviewed publication and exact-head CI, then protected PR integration.

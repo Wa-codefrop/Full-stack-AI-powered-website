@@ -1,22 +1,26 @@
 # Current status — 2026-12-02
 
 M00 Complete. M01 Foundation and authentication — In Progress.
-Branch: milestone/01-authentication, created from verified milestone-00-complete.
-No M01 application functionality is implemented yet.
+Branch: milestone/01-authentication. M01 is implemented locally; remote CI/PR/merge/tag
+are still pending. Do not begin M02 or create a completion tag until every M01 gate passes.
 
-Protected PR #2 integrated M00 into develop; PR #4 promoted it to main. Main merge
-45950981b846ae6bdbb74bf611878b16db900a83 passed CI run 46745254883. Its exact tree
-matched the locally tested contents (2,227 static checks and all 13 negative tests).
-Annotated tag milestone-00-complete published and checked by remote ls-remote:
-tag object 893dbccace5838b85cb05199c0c5e1bbf9f0403b, peeled commit 45950981b846ae6bdbb74bf611878b16db900a83.
-Machine evidence: .project/verified-milestones.json. No deployment or paid activation.
+React/TypeScript/Vite UI, shared Zod contracts and Express/Firebase Admin API now exist.
+Local registration/login/Google popup/logout/email verification/password recovery,
+protected routes, profile persistence and session revocation work against demo emulators.
+The dashboard shows real account state with an honest empty study-activity state.
+Backend tokens are checked for revocation, owners derive from identity, capability checks
+are server-side, Firestore/Storage browser access is denied, and quotas are transactional.
 
-Owner-approved ADR-006 sets external approvals to zero on main/develop; required PRs,
-foundation CI, admin enforcement and all other saved protections remain. Full protection
-before/after comparisons passed. Native authenticated Git/CLI is available outside the
-network sandbox. KI-009/KI-010 resolved; do not request setup again.
+Executed: strict type/lint/format/build and secret scan passed; 27 API/schema unit cases,
+nine real-emulator integration cases and three expanded browser journeys passed. V8
+API/contract coverage: 100% lines/statements/functions and 97.26% branches. See
+test-reports/M01_AUTHENTICATION_CHECKS.md for scope and limitations.
+Audit: zero high/critical and 14 moderate dev-tooling findings. KI-011/KI-012 record
+moderate findings and tar/native-tooling compatibility limits; KI-013 records unverified
+real cloud OAuth/email/IAM. No real student data, cloud deployment or paid activation.
 
-Current task: M01 dependency compatibility/license review and local emulator setup.
-Requested React/Vite/TypeScript and Express/Firebase stack retained. Node 24.21.0 and
-OpenJDK 25 are installed. Package versions must be verified before installation.
-No registration/login/runtime feature or application test result is claimed yet.
+M00 completion evidence remains .project/verified-milestones.json: main merge
+45950981b846ae6bdbb74bf611878b16db900a83, successful run 46745254883, annotated
+milestone-00-complete object 893dbccace5838b85cb05199c0c5e1bbf9f0403b verified remotely.
+Protected PRs, required foundation CI and admin enforcement remain under ADR-006 with
+zero external approvals. gh/native Git work outside the restricted network sandbox.

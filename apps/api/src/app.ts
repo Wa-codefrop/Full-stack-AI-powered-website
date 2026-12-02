@@ -1,0 +1,144 @@
+import { randomUUID } from 'node:crypto';
+import express, { type Request, type Response, type NextFunction } from 'express';
+import cors from 'cors';
+import helmet from 'helmet';
+import pino, { type Logger } from 'pino';
+import { ZodError } from 'zod';
+import { profilePatchSchema } from '@competencyprep/contracts';
+import {
+  ApiError,
+  type Identity,
+  type IdentityProvider,
+  type ProfileRepository,
+} from './domain.js';
+import type { AppConfig } from './config.js';
+import { openapi } from './openapi.js';
+
+type Dependencies = {
+  config: AppConfig;
+  identities: IdentityProvider;
+  profiles: ProfileRepository;
+  logger?: Logger;
+};
+export function createApp({
+  config,
+  identities,
+  profiles,
+  logger = pino({ level: 'info' }),
+}: Dependencies) {
+  const app = express();
+  app.disable('x-powered-by');
+  app.use(helmet());
+  app.use((_req, res, next) => {
+    res.locals.requestId = randomUUID();
+    res.setHeader('X-Request-Id', res.locals.requestId as string);
+    res.setHeader('Cache-Control', 'no-store');
+    const start = Date.now();
+    res.on('finish', () =>
+      logger.info({
+        event: 'http_request',
+        requestId: res.locals.requestId,
+        status: res.statusCode,
+        durationMs: Date.now() - start,
+      }),
+    );
+    next();
+  });
+  app.use(
+    cors({
+      origin(origin, callback) {
+        callback(
+          origin && origin !== config.WEB_ORIGIN
+            ? new ApiError(403, 'ORIGIN_DENIED', 'Origin not permitted.')
+            : null,
+          true,
+        );
+      },
+    }),
+  );
+  app.use(express.json({ limit: '64kb', strict: true }));
+  const send = (res: Response, data: unknown) =>
+    res.json({ data, requestId: res.locals.requestId });
+  app.get('/api/v1/health', (_req, res) =>
+    send(res, { status: 'ok', service: 'competencyprep-api' }),
+  );
+  app.get('/api/v1/openapi.json', (_req, res) => res.json(openapi));
+  const protectedApi = express.Router();
+  protectedApi.use(async (req, res, next) => {
+    const header = req.headers.authorization;
+    if (!header || !/^Bearer [^\s]{1,9000}$/.test(header)) {
+      return next(new ApiError(401, 'UNAUTHENTICATED', 'Please sign in to continue.'));
+    }
+    let identity: Identity;
+    try {
+      identity = await identities.verify(header.slice(7));
+    } catch {
+      return next(new ApiError(401, 'UNAUTHENTICATED', 'Please sign in again.'));
+    }
+    res.locals.identity = identity;
+    try {
+      if (!(await profiles.consume(identity.uid, config.API_RATE_LIMIT_PER_MINUTE))) {
+        res.setHeader('Retry-After', '60');
+        return next(new ApiError(429, 'RATE_LIMITED', 'Too many requests. Try again shortly.'));
+      }
+      next();
+    } catch (error) {
+      next(error);
+    }
+  });
+  protectedApi.get('/me', async (_req, res) =>
+    send(res, await profiles.get(res.locals.identity as Identity)),
+  );
+  protectedApi.patch('/me', async (req, res) => {
+    const patch = profilePatchSchema.parse(req.body);
+    send(res, await profiles.update(res.locals.identity as Identity, patch));
+  });
+  protectedApi.get('/auth/verified', (_req, res) => {
+    if (!(res.locals.identity as Identity).emailVerified)
+      throw new ApiError(403, 'EMAIL_UNVERIFIED', 'Verify your email to continue.');
+    send(res, { verified: true });
+  });
+  protectedApi.post('/auth/revoke-sessions', async (req, res) => {
+    if (req.body && Object.keys(req.body as object).length)
+      throw new ApiError(400, 'INVALID_INPUT', 'This action accepts no fields.');
+    const identity = res.locals.identity as Identity;
+    if (Date.now() / 1000 - identity.authTime > 300)
+      throw new ApiError(403, 'RECENT_AUTH_REQUIRED', 'Sign in again before changing sessions.');
+    await identities.revoke(identity.uid);
+    await profiles.audit(identity.uid, 'auth.revoke_sessions', res.locals.requestId as string);
+    send(res, { revoked: true });
+  });
+  protectedApi.get('/admin/health', (_req, res) => {
+    const identity = res.locals.identity as Identity;
+    if (!identity.emailVerified || !identity.capabilities.includes('operations:read')) {
+      throw new ApiError(403, 'FORBIDDEN', 'This action is not permitted.');
+    }
+    send(res, { status: 'ok' });
+  });
+  app.use('/api/v1', protectedApi);
+  app.use((_req, _res, next) => next(new ApiError(404, 'NOT_FOUND', 'Resource not found.')));
+  app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {
+    let status = 500,
+      code = 'INTERNAL_ERROR',
+      message = 'The request could not be completed.';
+    if (error instanceof ApiError) ({ status, code, message } = error);
+    else if (error instanceof ZodError || error instanceof SyntaxError) {
+      status = 400;
+      code = 'INVALID_INPUT';
+      message = 'Check the submitted fields.';
+    } else if (
+      typeof error === 'object' &&
+      error &&
+      'type' in error &&
+      error.type === 'entity.too.large'
+    ) {
+      status = 413;
+      code = 'BODY_TOO_LARGE';
+      message = 'The request is too large.';
+    }
+    if (status === 500)
+      logger.error({ event: 'request_failed', requestId: res.locals.requestId, code });
+    res.status(status).json({ error: { code, message }, requestId: res.locals.requestId });
+  });
+  return app;
+}

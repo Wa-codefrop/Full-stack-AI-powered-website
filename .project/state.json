@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.0.0",
+  "projectVersion": "0.1.0",
   "projectName": "CompetencyPrep AI",
   "repositoryUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website",
   "currentBranch": "milestone/01-authentication",
@@ -21,21 +21,21 @@
     "M00-TAG-AUTH",
     "M00-CLOSE",
     "M00-INTEGRATE",
-    "M00-TAG"
-  ],
-  "inProgressTaskIds": [
-    "M01-FOUNDATION"
-  ],
-  "pendingTaskIds": [
+    "M00-TAG",
+    "M01-FOUNDATION",
     "M01-AUTH",
     "M01-SECURITY-TESTS"
   ],
+  "inProgressTaskIds": [
+    "M01-CLOSE"
+  ],
+  "pendingTaskIds": [],
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "negativeTestsPassed": 13,
-    "report": "docs/test-reports/M00_HEC_SOURCE_REVIEW.md",
-    "scope": "static planning/source transcription integrity; manual PDF visual review"
+    "report": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
+    "scope": "27 unit + 9 Firebase integration + 3 Chromium journeys; coverage: 100% lines/statements/functions and 97.26% branches; quality/build/secret checks passed",
+    "negativeTestsPassed": 15
   },
   "latestAvailableCiStatus": {
     "status": "passed",
@@ -44,24 +44,32 @@
   },
   "previousVerifiedCommit": "45950981b846ae6bdbb74bf611878b16db900a83",
   "latestVerifiedMilestoneTag": "milestone-00-complete",
-  "githubSynchronizationStatus": "M00 main/merge CI/annotated tag verified; M01 continuation checkpoint pending",
+  "githubSynchronizationStatus": "M01 local checks passed; implementation commit/push/CI/PR/merge/tag pending",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
   "pullRequestReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/2"
   ],
-  "latestMilestoneReportPath": "docs/milestone-reports/M00_ARCHITECTURE_REPORT.md",
+  "latestMilestoneReportPath": "docs/milestone-reports/M01_AUTHENTICATION_REPORT.md",
   "knownIssueReferences": [
     "KI-003",
     "KI-004",
     "KI-005",
     "KI-006",
-    "KI-007"
+    "KI-007",
+    "KI-011",
+    "KI-012",
+    "KI-013"
   ],
-  "recommendedNextAction": "Verify package compatibility, scaffold requested React/Express/Firebase emulator architecture and execute M01 gates.",
-  "lastUpdateTimestamp": "2026-12-01T21:10:48.902762+00:00",
-  "featuresImplemented": [],
+  "recommendedNextAction": "Review staged diff and secrets, commit/push M01 and verify exact-head CI, then protected PR/merge/tag workflow.",
+  "lastUpdateTimestamp": "2026-12-02T10:28:25.706670+00:00",
+  "featuresImplemented": [
+    "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
+    "Owner-scoped persistent profile and recent-auth session revocation",
+    "Protected React routes; responsive account/dashboard foundation with theme",
+    "Backend revocation/capability/ownership checks, atomic rate limit and deny-all client rules"
+  ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-01T21:04:41.023809+00:00",
     "mainProtected": true,

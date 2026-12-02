@@ -1,14 +1,15 @@
 # Next actions
 
-M00 is Complete; annotated remote milestone-00-complete verified. Source/protection/
-CLI/integration blockers are resolved. Preserve ADR-006; no repeated owner setup needed.
+M00 is Complete; M01 is implemented locally and remains In Progress until remote gates.
+Preserve ADR-006; no repeated repository-access or approval setup is needed.
 
 | ID | Priority / status | Task | Acceptance / evidence |
 |---|---|---|---|
-| M01-FOUNDATION | P0 In Progress | Verify versions/licenses/peers; scaffold React/Express/contracts and emulator config | Lockfile, reproducible type/lint/build, validated environment |
-| M01-AUTH | P0 Pending | Firebase registration/login/Google/verify/reset/logout/revocation, profile and capability policy | Actual functional/negative/API/UI integration behavior verified |
-| M01-SECURITY-TESTS | P0 Pending | Two-user isolation, denied rules, invalid tokens, production environment guards | Emulator/security/E2E/regression/CI evidence |
-| M01-CLOSE | P1 Pending | Complete docs/report/PR/merge/tag workflow | Required M01 checks and remote tag verified |
+| M01-FOUNDATION | Implemented, local checks passed | Monorepo, strict types, dependency review, emulator-only defaults, CI | Lockfile, build/lint/format, metadata register |
+| M01-AUTH | Implemented, emulator/browser baseline passed | Auth lifecycle, profile, protected routes, capability policies | Actual Firebase/browser journeys; real cloud setup unverified |
+| M01-SECURITY-TESTS | Local checks passed; CI pending | Final coverage/negative tests and exact-head remote CI | Expired/revoked/disabled identity, two users, denied rules, privacy, quota |
+| M01-CLOSE | P0 In Progress | Review diff/secrets, commit/push, protected PR/merge, successful CI, annotated tag | Verify exact remote commit/tree and tag; then update completion evidence |
+| M02-PLAN | Waiting for M01 completion | Curriculum/roadmaps full brief scope | Do not begin while M01 gate is open |
 
-All remaining requirements are preserved in the matrix and milestone plan. M02 starts
-only after fully verified M01 completion. No paid resources or public deployment.
+Keep KI-011–KI-013 visible. No native install scripts or cloud deployment are authorized
+by local testing. All later requirements remain in the matrix without scope reduction.

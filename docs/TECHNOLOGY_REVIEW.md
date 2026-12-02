@@ -35,3 +35,33 @@ Sources: [Node release policy](https://nodejs.org/en/about/previous-releases),
 [Firebase Admin](https://firebase.google.com/docs/admin/setup),
 [Gemini Flash](https://aistudio.google.com/docs/models/gemini-3.8-flash),
 [Gemini Flash-Lite](https://aistudio.google.com/docs/models/gemini-3.5-flash-lite).
+
+## M01 installed review
+
+Exact selected versions, official npm engine/peer/license metadata and decisions are
+in contracts/m01-package-review.json. TypeScript 6.0.3 is intentionally selected because
+typescript-eslint 8.74 supports <6.1; latest TypeScript 7 was rejected as incompatible.
+Node 24 type definitions match the runtime. React 19, Vite 8, Tailwind 4, Express 5,
+Zod 4 and modular Firebase SDKs passed the local strict build and emulator/browser tests.
+All direct dependencies use exact pins; npm lifecycle scripts are disabled. shadcn-style
+Button uses Radix Slot/cva with source attribution; no speculative chart/editor/AI packages.
+Secretlint 14 includes its recommended preset; the deprecated separate preset was removed.
+
+Licenses are primarily MIT/Apache-2.0/ISC; axe Playwright is MPL-2.0 and retained only as
+a development test dependency. tar 8 is BlueOak-1.0.0 (permissive). No conversion/native
+license approval is implied. Runtime bundles exclude Firebase Admin and server code.
+
+Security overrides: @grpc/grpc-js 1.14.7 patches a vulnerable SDK-pinned 1.9.x path.
+tar 8.0.5 removes high-severity tar 7 advisories. The upstream tar 8 API removes Node
+streams/callbacks and changes extraction interfaces: see [upstream changelog](https://github.com/isaacs/node-tar/blob/main/CHANGELOG.md).
+Firebase CLI's file-based tar.create call remains compatible; node-gyp's streamed
+header extraction is incompatible. That native path is disabled by ignore-scripts and
+not part of M01. CLI emulation is tested after the override; no native compilation,
+archive deployment, Hosting or Cloud Run readiness is claimed. Revisit before enabling
+such paths (KI-012), rather than silently re-enabling vulnerable tar or install scripts.
+
+After the overrides, npm audit reports 14 moderate findings in Firebase CLI tooling
+(pubsub/OpenTelemetry 1.x, glob/minimatch, uuid and their dependents), zero high/critical.
+No force downgrade to incompatible Firebase SDK/CLI versions was applied. CI fails on
+high/critical; the moderate dev-tooling debt remains tracked (KI-011). This does not
+assert zero dependency risk or prove production supply-chain readiness.

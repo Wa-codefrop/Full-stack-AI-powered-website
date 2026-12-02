@@ -1,0 +1,19 @@
+import { z } from 'zod';
+
+export const profilePatchSchema = z
+  .object({
+    displayName: z.string().trim().min(1).max(120),
+  })
+  .strict();
+
+export const profileSchema = profilePatchSchema.extend({
+  uid: z.string().min(1).max(128),
+  email: z.string().email().nullable(),
+  emailVerified: z.boolean(),
+  createdAt: z.string().datetime(),
+  updatedAt: z.string().datetime(),
+});
+
+export type Profile = z.infer<typeof profileSchema>;
+export type ProfilePatch = z.infer<typeof profilePatchSchema>;
+export type ApiEnvelope<T> = { data: T; requestId: string };
