@@ -1,15 +1,18 @@
 # Next actions
 
-M00 is Complete; M01 is implemented locally and remains In Progress until remote gates.
-Preserve ADR-006; no repeated repository-access or approval setup is needed.
+M00/M01 are Complete; protected merges, main CI and annotated remote tags are verified.
+M02 starts from the verified M01 stable release. No M02 functionality is claimed yet.
 
-| ID | Priority / status | Task | Acceptance / evidence |
+| ID | Priority/status | Task | Acceptance |
 |---|---|---|---|
-| M01-FOUNDATION | Implemented, local checks passed | Monorepo, strict types, dependency review, emulator-only defaults, CI | Lockfile, build/lint/format, metadata register |
-| M01-AUTH | Implemented, emulator/browser baseline passed | Auth lifecycle, profile, protected routes, capability policies | Actual Firebase/browser journeys; real cloud setup unverified |
-| M01-SECURITY-TESTS | Local checks passed; CI pending | Final coverage/negative tests and exact-head remote CI | Expired/revoked/disabled identity, two users, denied rules, privacy, quota |
-| M01-CLOSE | P0 In Progress | Review diff/secrets, commit/push, protected PR/merge, successful CI, annotated tag | Verify exact remote commit/tree and tag; then update completion evidence |
-| M02-PLAN | Waiting for M01 completion | Curriculum/roadmaps full brief scope | Do not begin while M01 gate is open |
+| M02-PLAN | P0 In Progress | Translate full brief §§5–7 and M02 into executable contracts | Preserve all clauses, dependencies and unknown exam policy |
+| M02-CURRICULUM | P0 Pending | Generic versioned curricula, source-preserving HEC import, administrative edits | 149 topics/weights/source refs; DAG validation; immutable versions |
+| M02-ONBOARDING | P0 Pending | Optional minimized student preferences with later editing | Owner-scoped persistence and personalized next action |
+| M02-SCHEDULER | P0 Pending | Deterministic manual/generated/hybrid/template and rescheduling contracts | Dates/rest/budgets/prerequisites/impossibility/completion preservation |
+| M02-ROADMAP-UI | P0 Pending | All requested views, customizations and exports | Actual persisted journeys; official exclusion acknowledgment |
+| M02-SECURITY-TESTS | P0 Pending | Business/owner/race/coverage/regression checks | All M01 regressions retained; no fake provider evidence |
+| M02-CLOSE | Pending | Docs, protected Git/CI/merge/tag gates | No tag for a partial milestone |
 
-Keep KI-011–KI-013 visible. No native install scripts or cloud deployment are authorized
-by local testing. All later requirements remain in the matrix without scope reduction.
+AI recommendations require actual provider integration; architecture keeps AI disabled
+until M04. Resolve this dependency explicitly without advertising an unimplemented AI mode.
+KI-011–KI-013 remain visible. No cloud deployment or paid activation.

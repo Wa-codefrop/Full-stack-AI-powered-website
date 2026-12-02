@@ -32,6 +32,39 @@
       ],
       "localVerification": "2227 static checks and 13 negative tests passed; final main tree matched tested tree",
       "policyDecision": "ADR-006"
+    },
+    {
+      "milestone": 1,
+      "status": "Complete",
+      "tag": "milestone-01-complete",
+      "tagObjectSha": "0b03bf0c53a853dee3b86ccba581d9f073be2b1c",
+      "commitSha": "028b59548d40378aaa7091088bbce0ed9afc73a2",
+      "treeSha": "a9a5b3a349cdcc8dfe3d947306461540ae111242",
+      "annotated": true,
+      "remoteVerified": true,
+      "verifiedAt": "2026-12-02T10:48:36.768081+00:00",
+      "ci": [
+        {
+          "runId": 46864098612,
+          "event": "push",
+          "commitSha": "028b59548d40378aaa7091088bbce0ed9afc73a2",
+          "conclusion": "success",
+          "url": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46864098612"
+        },
+        {
+          "runId": 46863652716,
+          "event": "pull_request",
+          "commitSha": "e7d44b9b6a7f0295289d17dc972f46298bdcc101",
+          "conclusion": "success",
+          "url": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46863652716"
+        }
+      ],
+      "mergedPullRequests": [
+        5,
+        6
+      ],
+      "localVerification": "27 unit + 9 Firebase integration + 3 Chromium journeys; coverage 100% lines/statements/functions and 97.26% branches; main tree equals tested checkpoint",
+      "policyDecision": "ADR-006"
     }
   ]
 }

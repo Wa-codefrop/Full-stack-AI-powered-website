@@ -1,16 +1,16 @@
 # Development memory map
 
 Legend: DOC = implemented planning artifact only; PENDING = no runtime implementation;
-BLOCKED = mandatory external proof unavailable. LOCAL = implemented and tested locally; remote gates pending.
+BLOCKED = mandatory external proof unavailable. LOCAL = implemented and tested locally; future cloud gates remain.
 
 ```mermaid
 flowchart TB
   Brief[DOC: preserved brief + 207 requirement mappings] --> M0[COMPLETE M00: architecture and contracts]
-  M0 --> FE[IN PROGRESS M01: React UI / Auth / route guard]
+  M0 --> FE[COMPLETE M01: React UI / Auth / route guard]
   FE --> Auth[LOCAL M01: Firebase identity verification]
   Auth --> Policy[LOCAL M01: API ownership + capabilities]
   Policy --> Data[LOCAL profiles; PENDING curricula and evidence]
-  Policy --> Roadmap[PENDING M02: deterministic roadmaps]
+  Policy --> Roadmap[IN PROGRESS M02: planning; no roadmap runtime]
   Roadmap --> Graph[PENDING M03: evidence graph + accessible list]
   Data --> Context[PENDING M04: private context + consent + quota]
   Context --> Gemini[PENDING: Gemini adapter / schema / private cache]
@@ -32,4 +32,4 @@ Implemented files: source/requirements/architecture contracts plus apps/web, app
 packages/contracts and infra/firebase for local M01 authentication. Test evidence is
 in test-reports/M01_AUTHENTICATION_CHECKS.md. All later product modules and cloud
 resources remain pending. M00 remote completion is verified in .project/verified-milestones.json;
-M01 cannot be marked complete until exact-head CI/protected merges/remote tag are verified.
+M01 exact-head CI/protected merges/remote tag are verified. M02 planning is underway.

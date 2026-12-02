@@ -1,10 +1,12 @@
 # Handover
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS and the preserved brief.
-M00 is Complete. M01 local authentication implementation exists; local test gates passed;
-implementation push/PR CI passed (87406a0, runs 46861692916/46861726102).
-Verification-evidence checkpoint CI, PR #5 integration/main promotion and tag are outstanding. M02 is not started.
-Never infer completion from old prose or a successful local build.
+M00 and M01 are Complete. M02 planning has started; no M02 application feature yet.
+M01 main commit 028b59548d40378aaa7091088bbce0ed9afc73a2 passed CI 46864098612,
+with exactly the tested tree. Protected PRs #5/#6 merged. Annotated milestone-01-complete
+object 0b03bf0c53a853dee3b86ccba581d9f073be2b1c peels to that main commit remotely.
+See .project/verified-milestones.json. M02 branch starts from verified develop then
+fast-forwards to the stable main tag to retain both histories. Never infer future completion.
 
 Use Node 24 >=24.12 and Java >=21. `npm ci --ignore-scripts`, `npm run build`;
 run `npm run emulators` and `npm run dev` in separate terminals, then open

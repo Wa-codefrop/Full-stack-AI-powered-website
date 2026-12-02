@@ -3,8 +3,8 @@
 A curriculum-based education SaaS for learning, exam preparation and technical placements.
 The full scope is preserved in [the source request](docs/source/MASTER_DEVELOPMENT_PROMPT.txt).
 
-M00 architecture is complete. M01 authentication is implemented locally and undergoing
-its final CI/integration gates. Curriculum, roadmaps, mentor, exams and file tools follow
+M00 architecture and M01 authentication are complete with verified CI/merges/tags.
+M02 curriculum and roadmaps are in planning; mentor, exams and file tools follow
 in later milestones; this checkpoint does not implement those features.
 
 Use Node 24 (>=24.12), npm and Java >=21. No Firebase account, billing or AI key is

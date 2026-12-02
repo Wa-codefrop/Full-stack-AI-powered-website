@@ -105,6 +105,15 @@ class GuardTests(unittest.TestCase):
                        lambda d: d['milestones'][0]['ci'][0].update(conclusion='failure'))
         self.assert_rejected('Milestone CI evidence incomplete')
 
+    def test_missing_prior_milestone_is_rejected(self):
+        self.edit_json('.project/verified-milestones.json', lambda d: d['milestones'].pop(0))
+        self.assert_rejected('Milestone history missing or duplicated')
+
+    def test_duplicate_milestone_record_is_rejected(self):
+        self.edit_json('.project/verified-milestones.json',
+                       lambda d: d['milestones'].append(d['milestones'][0]))
+        self.assert_rejected('Milestone history missing or duplicated')
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

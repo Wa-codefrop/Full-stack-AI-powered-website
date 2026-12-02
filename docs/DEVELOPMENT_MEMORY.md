@@ -180,3 +180,21 @@ targets protected develop. Push CI 46861692916 and PR CI 46861726102 both succee
 including fresh install/Java 21/browser tests and coverage. Runtime-only npm audit reports
 zero findings; 14 moderate findings are development tooling. No servers left running.
 Recording evidence before final protected merges/promotion/tag; M01 stays In Progress.
+
+## M01 complete; M02 continuation — 2026-12-02
+
+Evidence checkpoint 210f6eb push 46862500926 and PR 46862516296 passed. Protected
+PR #5 merged develop e7d44b9 (CI 46863596625); promotion PR #6 passed 46863652716
+and merged main 028b59548d40378aaa7091088bbce0ed9afc73a2. Main run 46864098612
+succeeded. Exact main tree a9a5b3a matched tested checkpoint. Created annotated
+milestone-01-complete; remote object 0b03bf0c53a853dee3b86ccba581d9f073be2b1c
+peels to that main commit. M01 Complete. Both branches retain required PR/foundation CI,
+admin enforcement, force/deletion blocks and zero external approvals; main strict=true,
+develop strict=false match saved policy. Created M02 branch from verified develop then
+fast-forwarded to stable tag. M02 full scope planning begins, no runtime claims yet.
+
+Adding the second completion record exposed a continuation-validator defect: only the
+latest milestone record was checked, so existing tampered-M00 guard tests failed. Fixed
+validation to require consecutive unique history and validate every prior tag/CI record;
+retained the failing tests and added missing/duplicate-history guards. Now 2,346 static
+checks and all 17 guards pass. M01 runtime/tag evidence remains unchanged.

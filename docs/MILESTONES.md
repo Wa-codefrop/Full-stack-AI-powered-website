@@ -1,14 +1,14 @@
 # Milestones and acceptance gates
 
-M00 is Complete (verified milestone-00-complete); M01 is In Progress; M02–M12 are Not Started. Source §30 defines full scope; summaries below never waive those requirements. Every milestone depends on the previous verified completion.
+M00 and M01 are Complete (verified remote completion tags); M02 is In Progress; M03–M12 are Not Started. Source §30 defines full scope; summaries below never waive those requirements. Every milestone depends on the previous verified completion.
 
 Shared completion gate: applicable functional/integration/E2E/security/regression checks, builds/type/lint/format/scans where code exists; docs/memory/state/matrix/report; reviewed Git commit; verified non-force GitHub push; required CI and PR/merge; annotated remote tag. Unavailable checks stay unverified and stop progression.
 
 | Milestone | Scope and acceptance | Status |
 |---|---|---|
 | M00: Discovery, architecture and planning | All required artifacts exist; every source section is assigned; schema/API/security/cost feasibility reviewed; official syllabus read and compared; GitHub identity/permissions and remote content verified. | Complete |
-| M01: Project foundation and authentication | Auth lifecycle, verified-email gates, roles, two-user isolation, denied Firestore/Storage rules, environment guards, structured errors/logs and responsive accessible foundation pass emulator/API/UI/build/CI checks. | In Progress |
-| M02: Curriculum and personalized roadmap engine | All official topics and weights validated; manual/hybrid/template roadmaps persist; calendar/timeline/all requested views/exports, rest days, timezone, impossible schedules, prerequisites and approved rescheduling preserve evidence. | Not Started |
+| M01: Project foundation and authentication | Auth lifecycle, verified-email gates, roles, two-user isolation, denied Firestore/Storage rules, environment guards, structured errors/logs and responsive accessible foundation pass emulator/API/UI/build/CI checks. | Complete |
+| M02: Curriculum and personalized roadmap engine | All official topics and weights validated; manual/hybrid/template roadmaps persist; calendar/timeline/all requested views/exports, rest days, timezone, impossible schedules, prerequisites and approved rescheduling preserve evidence. | In Progress |
 | M03: Student memory map and learning progress | Graph and accessible list expose evidence-driven mastery/status/history; DAG/filter/export/deletion and two-user isolation tests pass; no client score setter. | Not Started |
 | M04: AI mentor integration | Five-stage mentor, bounded owner context/private cache, model/prompt schemas, quota reservations, injection tests, outage fallback and provider usage accounting pass with authorized provider evaluation. | Not Started |
 | M05: Assessments and mock examination engine | Versioned question/rubric bank; >=80% objective checkpoint plus rubric gates; deterministic grading, immutable submission, server timer/race handling and exact weighted 100-question mocks pass. MVP staging eligibility only. | Not Started |

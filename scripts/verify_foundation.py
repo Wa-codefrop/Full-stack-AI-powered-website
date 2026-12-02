@@ -221,17 +221,22 @@ def verify(root):
     else:
         c.check(type(last) is int and 0 <= last <= current, 'Unsupported completed milestone claim')
         evidence = json.loads((root / '.project/verified-milestones.json').read_text())['milestones']
-        record = next((r for r in evidence if r['milestone'] == last), {})
-        c.check(record.get('remoteVerified') is True and record.get('annotated') is True
-                and record.get('status') == 'Complete'
-                and record.get('tag') == state['latestVerifiedMilestoneTag'] == f'milestone-{last:02d}-complete'
-                and all(re.fullmatch(r'[0-9a-f]{40}', record.get(k, ''))
-                        for k in ('tagObjectSha', 'commitSha', 'treeSha')),
+        c.check(sorted(r['milestone'] for r in evidence) == list(range(last + 1)),
+                'Milestone history missing or duplicated')
+        c.check(state['latestVerifiedMilestoneTag'] == f'milestone-{last:02d}-complete',
                 'Milestone remote tag proof missing')
-        c.check(bool(record.get('ci')) and all(r.get('conclusion') == 'success' for r in record['ci'])
-                and any(r.get('commitSha') == record.get('commitSha') for r in record['ci'])
-                and bool(record.get('mergedPullRequests')),
-                'Milestone CI evidence incomplete')
+        for number in range(last + 1):
+            record = next((r for r in evidence if r['milestone'] == number), {})
+            c.check(record.get('remoteVerified') is True and record.get('annotated') is True
+                    and record.get('status') == 'Complete'
+                    and record.get('tag') == f'milestone-{number:02d}-complete'
+                    and all(re.fullmatch(r'[0-9a-f]{40}', record.get(k, ''))
+                            for k in ('tagObjectSha', 'commitSha', 'treeSha')),
+                    'Milestone remote tag proof missing')
+            c.check(bool(record.get('ci')) and all(r.get('conclusion') == 'success' for r in record['ci'])
+                    and any(r.get('commitSha') == record.get('commitSha') for r in record['ci'])
+                    and bool(record.get('mergedPullRequests')),
+                    'Milestone CI evidence incomplete')
         c.check(state['milestoneStatus'] != 'Complete' or current == last,
                 'Unsupported completion tag/status')
     c.check((root / state['latestMilestoneReportPath']).is_file(), 'Missing milestone report')
