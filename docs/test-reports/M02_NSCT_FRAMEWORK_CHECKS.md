@@ -36,4 +36,11 @@ and no page horizontal overflow. Screenshots remain local in .local/qa. Automate
 and screenshots are not full accessibility certification or locked-exam-client verification.
 
 No real AI, paid provider, production data or cloud operation used. Source content is data,
-not agent instructions. Exact-head remote publication/CI is pending for this update.
+not agent instructions. Application checkpoint 04413380e697cbe6992fab05d28401cefac6ed7a is published;
+exact remote SHA matched, and push CI 46873821586 plus PR CI 46873827667 succeeded.
+The subsequent documentation checkpoint must pass its own exact-head CI.
+
+Published application tree: 8fc8a4727b33888e7952b2d643f6a220e0b4580c. Final local integrity
+count was 2,460 checks plus all 24 guards (local archives add checks absent from clean CI).
+Required remote runs repeated fresh installation, all quality/security gates, Java emulators,
+coverage and all five Chromium journeys. PR #7 remains draft because full M02 is incomplete.

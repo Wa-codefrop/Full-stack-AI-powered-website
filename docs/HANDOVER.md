@@ -95,5 +95,7 @@ programme data, immutable legacy preservation and static guards are tested. Loca
 65 unit + 11 Firebase integration + five Chromium cases passed; 100% lines/functions,
 95.02% branches; 24 negative guards. Check M02_NSCT_FRAMEWORK_CHECKS for limits.
 Prior AI implementation 8df0834 is pushed with successful push/PR CI 46870357492/
-46870551267; PR #7 draft targets develop. Current framework-update commit/CI is pending.
+46870551267; PR #7 draft targets develop. Framework/reference application commit 04413380e697cbe6992fab05d28401cefac6ed7a is
+published, exact remote SHA matched, and push 46873821586/PR 46873827667 succeeded.
+The subsequent evidence checkpoint must have its own exact-head CI verified.
 M02 stays In Progress; do not create a partial tag or start M03.

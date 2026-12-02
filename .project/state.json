@@ -28,10 +28,10 @@
     "M01-CLOSE",
     "M02-AI-CONNECTIONS-LOCAL",
     "M02-FRAMEWORK-LOCAL",
-    "M02-AI-CONNECTIONS-PUBLISH"
+    "M02-AI-CONNECTIONS-PUBLISH",
+    "M02-FRAMEWORK-PUBLISH"
   ],
   "inProgressTaskIds": [
-    "M02-FRAMEWORK-PUBLISH",
     "M02-PLAN"
   ],
   "pendingTaskIds": [
@@ -51,13 +51,13 @@
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "8df0834eb7ca593604eaf4d7d7fe5a19635167ae",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46870551267",
-    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46870357492"
+    "commit": "04413380e697cbe6992fab05d28401cefac6ed7a",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46873827667",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46873821586"
   },
   "previousVerifiedCommit": "028b59548d40378aaa7091088bbce0ed9afc73a2",
   "latestVerifiedMilestoneTag": "milestone-01-complete",
-  "githubSynchronizationStatus": "AI option 8df0834 exact remote SHA and push/PR CI verified; supplied NSCT framework update locally verified and pending publication",
+  "githubSynchronizationStatus": "NSCT framework/reference application commit 0441338 exact remote SHA and push/PR CI verified; subsequent evidence checkpoint must pass its own CI; draft PR #7 remains partial M02",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -79,8 +79,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Publish source-reviewed NSCT framework/reference checkpoint and verify exact-head CI; resume M02 full curriculum/CLO/onboarding/roadmap implementation using ADR-008 active pattern.",
-  "lastUpdateTimestamp": "2026-12-02T11:39:33.931316+00:00",
+  "recommendedNextAction": "Resume full M02 curriculum/CLO import, editable onboarding and roadmap implementation with ADR-008 active pattern and provider-neutral AI boundary. Preserve legacy sources; no partial M02 tag.",
+  "lastUpdateTimestamp": "2026-12-02T11:45:19.377175+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",

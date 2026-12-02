@@ -34,3 +34,7 @@ Source/reference evidence: [NSCT framework checks](../test-reports/M02_NSCT_FRAM
 65 unit + 11 Firebase integration + five browser cases passed; covered branches 95.02%,
 lines/functions 100%. 24 guards passed. Full curriculum/CLO import, roadmap and exam-engine
 scope remains incomplete; no M02 completion tag. Prior AI checkpoint 8df0834 push/PR CI passed.
+
+Framework/reference application checkpoint 0441338 is published with exact remote SHA
+verification and successful push/PR runs 46873821586/46873827667. PR #7 remains draft;
+M02 full scope is incomplete. This evidence update does not create a completion tag.

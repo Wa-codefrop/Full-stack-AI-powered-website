@@ -246,3 +246,11 @@ exam-frameworks/active, strict schemas and source-safe file pointer. Not an exam
 95.02% branches. Existing17 guards retained plus7 NSCT guards pass (24 total), initial
 2438 static checks pass. No paid calls/deploy. Prior 8df0834 AI checkpoint's push/PR CI
 46870357492/46870551267 succeeded. Draft PR #7 open; final framework publication pending.
+
+Published framework/reference application commit 04413380e697cbe6992fab05d28401cefac6ed7a,
+tree 8fc8a4727b33888e7952b2d643f6a220e0b4580c. Remote branch SHA exactly matched.
+Push 46873821586 and PR 46873827667 both succeeded, repeating quality/audit/secrets,
+all 81 functional cases, coverage and 24 guards on clean CI. Updated PR #7 title/body
+around both actual changes (AI connections and active NSCT pattern). No merge/tag for
+partial M02. Recording prior verified results in this subsequent evidence checkpoint;
+check its own exact-head CI before treating the current head as verified.

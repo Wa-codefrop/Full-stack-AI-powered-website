@@ -55,6 +55,10 @@ brief/149-topic snapshots remain unchanged; full new CLO/topic import is still p
 Authenticated /exam-pattern and /api/v1/exam-frameworks/active expose a validated reference,
 not an exam attempt/assembler/grader. Full local regression passed: 65 unit + 11 Firebase
 integration + five Chromium journeys; covered API/contracts 100% lines/functions and
-95.02% branches. 24 negative guards passed. The source update has not yet passed its
-own remote CI. Prior AI checkpoint 8df0834 passed push 46870357492 and PR 46870551267.
+95.02% branches. 24 negative guards passed. Framework/reference commit 0441338 is published; exact remote SHA matched and
+push/PR CI 46873821586/46873827667 passed. Prior AI checkpoint 8df0834 passed push 46870357492 and PR 46870551267.
 Draft PR #7 is open; M02 remains partial and has no completion tag.
+
+The subsequent evidence checkpoint records that verified application commit without
+self-embedding its own SHA. Check current Git metadata/CI for the evidence checkpoint.
+All remaining M02 roadmap/onboarding/CLO import tasks retain their incomplete status.

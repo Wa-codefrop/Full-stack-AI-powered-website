@@ -45,3 +45,9 @@ Preserve both legacy curriculum files and all 149 earlier topics. Active framewo
 lists do not establish a completed CLO/topic import or one-to-one legacy-topic crosswalk.
 No complete question bank, official exact-count paper, live grader, combined final score,
 full exam engine or institutional authenticity verification is implied by the new reference page.
+
+Integer-count limitation for future assembly: equal marks plus exact 7.5% core-course
+and exact 25/3% domain-course shares would require a total divisible by 120, outside the
+source's approximate 50–70 range. A real practice assembler must define and disclose a
+reviewed rounding policy and actual allocations, rather than claim all course percentages
+are simultaneously exact. No official rounding tolerance is specified in this framework.

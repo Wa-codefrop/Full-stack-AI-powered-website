@@ -7,7 +7,7 @@ are locally verified; curriculum/onboarding/roadmap functionality remains pendin
 | ID | Priority/status | Task | Acceptance |
 |---|---|---|---|
 | M02-AI-CONNECTIONS | Published; CI passed (8df0834) | User-selected providers/models with encrypted keys and connection test | 62 local cases, no real-vendor verification |
-| M02-FRAMEWORK | Local checks passed; publication pending | Apply owner-supplied NSCT framework and expose pattern reference | Active 150-minute/two-part/75–25 pattern; 81 runtime cases and 24 guards |
+| M02-FRAMEWORK | Published; CI passed (0441338) | Apply owner-supplied NSCT framework and expose pattern reference | Active 150-minute/two-part/75–25 pattern; 81 runtime cases and 24 guards |
 | M02-PLAN | P0 In Progress | Translate full brief §§5–7 and M02 into executable contracts | Preserve all clauses, dependencies and unknown exam policy |
 | M02-CURRICULUM | P0 Pending | Generic versioned curricula, source-preserving HEC import, administrative edits | 149 topics/weights/source refs; DAG validation; immutable versions |
 | M02-ONBOARDING | P0 Pending | Optional minimized student preferences with later editing | Owner-scoped persistence and personalized next action |
