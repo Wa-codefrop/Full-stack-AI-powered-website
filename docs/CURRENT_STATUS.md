@@ -1,38 +1,26 @@
 # Current status — 2026-12-02
 
-Milestone: M00 — Implemented — Awaiting Verification. Branch: milestone/00-architecture.
-Last verified complete milestone/tag: none. PR #2 is ready for review into develop; not merged.
+M00 Complete. M01 Foundation and authentication — In Progress.
+Branch: milestone/01-authentication. M01 implementation 87406a0 is published; push/PR CI passed (46861692916/46861726102).
+Evidence-checkpoint CI, protected PR #5 integration/main promotion and tag are pending. Do not begin M02 or create a completion tag until every M01 gate passes.
 
-Completed this task: read all five scanned pages supplied by the user, retain a local
-checksum-verified source archive, transcribe Annexure-A source terms/page references,
-and compare all 149 topics/10 weightages. No topics missing/added; 62 topic labels have
-equivalent wording differences. The source's Anaytical spelling is explicitly preserved.
-M00-SOURCE is resolved for the supplied document; independent issuance authenticity is
-not claimed. Page 1 is an NFC IET institutional notice dated November 13, 2026, supporting
-CBT, 100 MCQs and tentative January 23–24, 2027 dates. Unknown exam policies stay null.
+React/TypeScript/Vite UI, shared Zod contracts and Express/Firebase Admin API now exist.
+Local registration/login/Google popup/logout/email verification/password recovery,
+protected routes, profile persistence and session revocation work against demo emulators.
+The dashboard shows real account state with an honest empty study-activity state.
+Backend tokens are checked for revocation, owners derive from identity, capability checks
+are server-side, Firestore/Storage browser access is denied, and quotas are transactional.
 
-New evidence: docs/source/HEC_SOURCE_COMPARISON.md and hec-supplied-document.json;
-data/curricula/hec-annex-a-source-review-v1.json. Original provisional snapshot unchanged.
-Original scan archive is .local/sources/hec-mandatory-competency-test.pdf, excluded from
-the public repository; committed transcription/metadata support future handover.
+Executed: strict type/lint/format/build and secret scan passed; 27 API/schema unit cases,
+nine real-emulator integration cases and three expanded browser journeys passed. V8
+API/contract coverage: 100% lines/statements/functions and 97.26% branches. See
+test-reports/M01_AUTHENTICATION_CHECKS.md for scope and limitations.
+Audit: zero high/critical and 14 moderate dev-tooling findings. KI-011/KI-012 record
+moderate findings and tar/native-tooling compatibility limits; KI-013 records unverified
+real cloud OAuth/email/IAM. No real student data, cloud deployment or paid activation.
 
-Latest local checks: static verification and all 13 negative guards pass; source mapping,
-weights, citations, checksums, unknown-rule protection and honest authenticity labels tested.
-Source-review commit 9678b493cbdf8486c99e1e16a20b54b95ffa76eb was published/fetched and matched
-local HEAD with a clean tree. Push CI 46738447513 and PR CI 46738466159 passed.
-Issue #1 is closed as completed. This subsequent evidence commit records those verified
-results without embedding its own SHA. Local checks passed 2,217 assertions and 13 guards.
-
-Repository policy is now verified: main/develop both protected, foundation required from
-GitHub Actions for everyone. Owner reports the requested rule settings saved. Detailed
-API-vs-owner evidence: docs/test-reports/M00_REPOSITORY_POLICY.md. KI-008 is resolved.
-
-Owner approved ADR-006: required external approvals changed 1→0 on main/develop.
-Complete before/after protection JSON comparisons passed, preserving every other field.
-Evidence: docs/contracts/repository-policy.json. No independent review is fabricated.
-
-Authenticated gh works outside the restricted network sandbox and supports native tag
-publication. KI-009/KI-010 are resolved. Final closure documentation/CI, ordinary PR #2
-integration, protected main promotion and merge CI are next. Create/push/verify the
-annotated M00 completion tag only after those gates. No M01 implementation, deployment
-or paid activation yet.
+M00 completion evidence remains .project/verified-milestones.json: main merge
+45950981b846ae6bdbb74bf611878b16db900a83, successful run 46745254883, annotated
+milestone-00-complete object 893dbccace5838b85cb05199c0c5e1bbf9f0403b verified remotely.
+Protected PRs, required foundation CI and admin enforcement remain under ADR-006 with
+zero external approvals. gh/native Git work outside the restricted network sandbox.

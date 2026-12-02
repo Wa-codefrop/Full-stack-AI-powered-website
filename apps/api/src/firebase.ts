@@ -1,0 +1,95 @@
+import { createHash } from 'node:crypto';
+import { getApps, initializeApp } from 'firebase-admin/app';
+import { getAuth } from 'firebase-admin/auth';
+import { FieldValue, Timestamp, getFirestore } from 'firebase-admin/firestore';
+import { profileSchema, type ProfilePatch } from '@competencyprep/contracts';
+import type { AppConfig } from './config.js';
+import type { Identity, IdentityProvider, ProfileRepository } from './domain.js';
+
+export function firebaseServices(config: AppConfig) {
+  if (config.local) {
+    process.env.FIREBASE_AUTH_EMULATOR_HOST = config.FIREBASE_AUTH_EMULATOR_HOST;
+    process.env.FIRESTORE_EMULATOR_HOST = config.FIRESTORE_EMULATOR_HOST;
+    process.env.FIREBASE_STORAGE_EMULATOR_HOST = config.FIREBASE_STORAGE_EMULATOR_HOST;
+  }
+  const app =
+    getApps().find((a) => a.name === config.FIREBASE_PROJECT_ID) ??
+    initializeApp({ projectId: config.FIREBASE_PROJECT_ID }, config.FIREBASE_PROJECT_ID);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+  const identities: IdentityProvider = {
+    async verify(token) {
+      const claims = await auth.verifyIdToken(token, true);
+      return {
+        uid: claims.uid,
+        email: claims.email ?? null,
+        emailVerified: claims.email_verified === true,
+        displayName: typeof claims.name === 'string' ? claims.name.slice(0, 120) : '',
+        authTime: claims.auth_time,
+        capabilities: Array.isArray(claims.capabilities)
+          ? claims.capabilities.filter((v): v is string => typeof v === 'string')
+          : [],
+      };
+    },
+    async revoke(uid) {
+      await auth.revokeRefreshTokens(uid);
+    },
+  };
+  const profileRef = (uid: string) => db.collection('users').doc(encodeURIComponent(uid));
+  const profiles: ProfileRepository = {
+    async get(identity) {
+      const ref = profileRef(identity.uid);
+      await db.runTransaction(async (transaction) => {
+        const snapshot = await transaction.get(ref);
+        if (!snapshot.exists)
+          transaction.create(ref, {
+            displayName: identity.displayName.trim() || 'Learner',
+            schemaVersion: 1,
+            createdAt: FieldValue.serverTimestamp(),
+            updatedAt: FieldValue.serverTimestamp(),
+          });
+      });
+      const data = (await ref.get()).data();
+      return profileSchema.parse({
+        uid: identity.uid,
+        email: identity.email,
+        emailVerified: identity.emailVerified,
+        displayName: data?.displayName,
+        createdAt: (data?.createdAt as Timestamp).toDate().toISOString(),
+        updatedAt: (data?.updatedAt as Timestamp).toDate().toISOString(),
+      });
+    },
+    async update(identity: Identity, patch: ProfilePatch) {
+      await this.get(identity);
+      await profileRef(identity.uid).update({
+        displayName: patch.displayName,
+        updatedAt: FieldValue.serverTimestamp(),
+      });
+      return this.get(identity);
+    },
+    async consume(uid, limit) {
+      const minute = Math.floor(Date.now() / 60000);
+      const id = createHash('sha256').update(`${uid}:${minute}`).digest('hex');
+      return db.runTransaction(async (transaction) => {
+        const ref = db.collection('apiRateWindows').doc(id);
+        const data = (await transaction.get(ref)).data();
+        if (Number(data?.count ?? 0) >= limit) return false;
+        transaction.set(ref, {
+          count: Number(data?.count ?? 0) + 1,
+          expiresAt: Timestamp.fromMillis((minute + 2) * 60000),
+        });
+        return true;
+      });
+    },
+    async audit(uid, action, requestId) {
+      await db.collection('auditEvents').add({
+        actorId: uid,
+        action,
+        requestId,
+        createdAt: FieldValue.serverTimestamp(),
+        outcome: 'success',
+      });
+    },
+  };
+  return { identities, profiles };
+}

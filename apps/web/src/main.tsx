@@ -1,0 +1,52 @@
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { BrowserRouter, Navigate, Outlet, Route, Routes } from 'react-router-dom';
+import { QueryClientProvider } from '@tanstack/react-query';
+import { SessionProvider, queryClient, useSession } from './lib/session';
+import { AuthActionPage, AuthPage } from './pages/auth';
+import { Account, Dashboard, Workspace } from './pages/workspace';
+import './styles.css';
+
+document.documentElement.dataset.theme =
+  localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
+function Protected() {
+  const { user, ready } = useSession();
+  if (!ready)
+    return (
+      <main className="centered-page" role="status">
+        Opening your workspace…
+      </main>
+    );
+  return user ? <Outlet /> : <Navigate to="/sign-in" replace />;
+}
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <QueryClientProvider client={queryClient}>
+      <SessionProvider>
+        <BrowserRouter>
+          <Routes>
+            <Route path="/sign-in" element={<AuthPage mode="sign-in" />} />
+            <Route path="/register" element={<AuthPage mode="register" />} />
+            <Route path="/recover" element={<AuthPage mode="recover" />} />
+            <Route path="/auth/action" element={<AuthActionPage />} />
+            <Route element={<Protected />}>
+              <Route element={<Workspace />}>
+                <Route index element={<Dashboard />} />
+                <Route path="/account" element={<Account />} />
+              </Route>
+            </Route>
+            <Route
+              path="*"
+              element={
+                <main className="centered-page">
+                  <h1>Page not found</h1>
+                  <a href="/">Return to your workspace</a>
+                </main>
+              }
+            />
+          </Routes>
+        </BrowserRouter>
+      </SessionProvider>
+    </QueryClientProvider>
+  </StrictMode>,
+);

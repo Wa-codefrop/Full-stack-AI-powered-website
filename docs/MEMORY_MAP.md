@@ -1,15 +1,15 @@
 # Development memory map
 
 Legend: DOC = implemented planning artifact only; PENDING = no runtime implementation;
-BLOCKED = mandatory external proof unavailable. No application node is completed.
+BLOCKED = mandatory external proof unavailable. LOCAL = implemented and tested locally; remote gates pending.
 
 ```mermaid
 flowchart TB
-  Brief[DOC: preserved brief + 207 requirement mappings] --> M0[DOC: M00 architecture and contracts]
-  M0 --> FE[PENDING M01: React UI / Auth / route guard]
-  FE --> Auth[PENDING: Firebase identity verification]
-  Auth --> Policy[PENDING: API ownership + capabilities]
-  Policy --> Data[PENDING: users / curricula / evidence in Firestore]
+  Brief[DOC: preserved brief + 207 requirement mappings] --> M0[COMPLETE M00: architecture and contracts]
+  M0 --> FE[IN PROGRESS M01: React UI / Auth / route guard]
+  FE --> Auth[LOCAL M01: Firebase identity verification]
+  Auth --> Policy[LOCAL M01: API ownership + capabilities]
+  Policy --> Data[LOCAL profiles; PENDING curricula and evidence]
   Policy --> Roadmap[PENDING M02: deterministic roadmaps]
   Roadmap --> Graph[PENDING M03: evidence graph + accessible list]
   Data --> Context[PENDING M04: private context + consent + quota]
@@ -23,14 +23,13 @@ flowchart TB
   M0 --> Cloud[PENDING M11: Hosting / Cloud Run / Secrets / monitoring]
   M0 --> Source[DOC: supplied scan read and 149 topics compared]
   M0 --> RepoPolicy[DOC: protected branches and required CI verified]
-  M0 --> Remote[DOC: foundation published; CI passed; PR ready; approved solo policy]
+  M0 --> Remote[DOC: foundation published; CI passed; M00 tag and protected merges verified]
   Worker --> Risk[OPEN RISK: egress, native licenses and quality]
   Data --> Restore[PENDING: retention / backup / restoration proof]
 ```
 
-Implemented files: source and provisional curriculum; requirements registry/matrix;
-architecture/database/API/threat/cost contracts; agent entry point and continuation
-memory; local checker and CI definition. Code dependencies, cloud resources and all
-student features are pending. GitHub bootstrap .gitignore write was verified by fetch;
-foundation source-review commit 9678b49 has passing push/PR CI. Supplied-source and repository policy are resolved; merge/tag gates remain
-open; no merge or completion tag. Check latest evidence-update SHA against Git metadata.
+Implemented files: source/requirements/architecture contracts plus apps/web, apps/api,
+packages/contracts and infra/firebase for local M01 authentication. Test evidence is
+in test-reports/M01_AUTHENTICATION_CHECKS.md. All later product modules and cloud
+resources remain pending. M00 remote completion is verified in .project/verified-milestones.json;
+M01 cannot be marked complete until exact-head CI/protected merges/remote tag are verified.

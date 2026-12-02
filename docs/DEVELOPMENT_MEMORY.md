@@ -137,3 +137,46 @@ admin enforcement, force/deletion blocks and strictness retained. No independent
 fabricated. gh works outside network sandbox; prior sandbox invalid-token output was
 not a valid credential diagnosis. KI-009/KI-010 resolved. Completing protected PR/CI/tag
 workflow; no M01 before verified tag.
+
+## M00 complete; M01 started — 2026-12-02
+
+PR #2 merged to develop (14f85f3) after CI; PR #4 promoted to main (4595098) after
+its own CI. Main push CI 46745254883 succeeded; main tree cc4bd6a matched tested
+contents. Created/pushed annotated milestone-00-complete; remote tag object
+893dbccace5838b85cb05199c0c5e1bbf9f0403b peels to main commit
+45950981b846ae6bdbb74bf611878b16db900a83. Verified both via remote ls-remote; tag type
+confirmed annotated. M00 Complete. Started milestone/01-authentication from stable tag
+so both main/develop verified ancestry is retained. No M01 runtime feature yet; package
+metadata and emulator prerequisites under review. Node 24.21.0/Java 25 available.
+
+## M01 local implementation and verification — 2026-12-02
+
+Reviewed official npm metadata/engines/peers/licenses before installing exact workspace
+pins. Kept TypeScript 6.0.3 for typescript-eslint compatibility, Node 24 types, disabled
+install scripts. Added React/Vite/Tailwind/shadcn-style Button, Router/Query, Express/Zod,
+Firebase web/Admin/CLI and actual tests. Patched SDK gRPC and CLI tar advisories; no
+high/critical audit findings, 14 moderate development CLI findings remain. tar 8 breaks
+node-gyp's streamed extraction; native compilation stays disabled and is tracked KI-012.
+
+Implemented demo-only local Auth lifecycle, real owner-scoped Firestore profile API,
+protected UI, verified-email/capability/recent-auth policies, revocation checks on every
+protected request, atomic rate windows, safe metadata logs and deny-all browser rules.
+Baseline 16 unit + seven real emulator + three browser tests passed; type/lint/format/
+build/Secretlint passed. Initial watched-server E2E restart and default-origin mismatch
+were fixed; password reset captures form data before awaiting. Real OAuth/email/IAM/
+deployment/native tools are unverified, not claimed. Expanded coverage/security cases
+are being checked before commit/remote CI. M01 remains In Progress; M02 not started.
+
+Final expanded local run passed: 27 policy/schema unit + nine real Firebase integration +
+three browser journeys. V8 app/config/Firebase/contracts coverage is 100% statements/lines/
+functions and 97.26% branches (Firebase 90%, other covered modules 100%). Original 90%
+gates retained. Added expired tokens, log privacy, strict input/cloud guards, quota failures,
+missing-name initialization, dark theme, global logout and same-browser account switch.
+Next gate is ordinary reviewed publication and exact-head CI, then protected PR integration.
+
+Published implementation 87406a04ea9118c83c6f88ec45a57e29926edc88, tree
+9a3b6e4b72183074d8635b6aeba64d55a98bbeba. Exact remote branch SHA matched. Draft PR #5
+targets protected develop. Push CI 46861692916 and PR CI 46861726102 both succeeded,
+including fresh install/Java 21/browser tests and coverage. Runtime-only npm audit reports
+zero findings; 14 moderate findings are development tooling. No servers left running.
+Recording evidence before final protected merges/promotion/tag; M01 stays In Progress.

@@ -1,23 +1,39 @@
 # CompetencyPrep AI
 
-An educational SaaS project for personalized learning, exam preparation and technical
-placements. The architecture supports multiple curricula and independent learning goals.
+A curriculum-based education SaaS for learning, exam preparation and technical placements.
+The full scope is preserved in [the source request](docs/source/MASTER_DEVELOPMENT_PROMPT.txt).
 
-**Current stage: Milestone 0 — architecture and planning. No application exists yet.**
-The complete brief is preserved in [the source request](docs/source/MASTER_DEVELOPMENT_PROMPT.txt).
+M00 architecture is complete. M01 authentication is implemented locally and undergoing
+its final CI/integration gates. Curriculum, roadmaps, mentor, exams and file tools follow
+in later milestones; this checkpoint does not implement those features.
 
-Start with [AGENTS.md](AGENTS.md), [current status](docs/CURRENT_STATUS.md) and
-[handover](docs/HANDOVER.md). The [requirements matrix](docs/REQUIREMENTS_TRACEABILITY.md)
-maps the full scope to milestones; [system architecture](docs/SYSTEM_ARCHITECTURE.md)
-and [decisions](docs/decisions/ADR-001-modular-architecture.md) describe the foundation.
-
-Run the local foundation checks with Python 3.11 or later:
+Use Node 24 (>=24.12), npm and Java >=21. No Firebase account, billing or AI key is
+needed for local development. From the repository root:
 
 ```sh
-python3 scripts/verify_foundation.py
+npm ci --ignore-scripts
+npm run build
+npm run emulators
 ```
 
-This checks documentation, traceability, curriculum preservation, links, machine state,
-cost arithmetic and common secret patterns. It is not an application test suite.
-Frontend, API and Firebase emulator commands will be introduced and verified in M01.
-No cloud resources, billing accounts or deployments have been activated.
+Keep the emulators running; in another terminal run `npm run dev`, then open
+http://127.0.0.1:5173. Accounts and emails are synthetic/local. Emulator data is ephemeral.
+See [environment setup](docs/ENVIRONMENT_SETUP.md) for recovery links, checks and configuration.
+
+```sh
+npm run check:foundation
+npm run typecheck
+npm run lint
+npm run format:check
+npm run scan:secrets
+npm run test:unit
+npx --no-install playwright install chromium
+npm run test:emulators
+```
+
+The emulator test command owns its emulator processes and browser servers; stop manually
+started servers before running it. In a restricted sandbox, local socket checks need
+network/socket permission. No deployment happens on push.
+
+Read [AGENTS.md](AGENTS.md), [current status](docs/CURRENT_STATUS.md), [handover](docs/HANDOVER.md)
+and the [requirements matrix](docs/REQUIREMENTS_TRACEABILITY.md) before continuing work.

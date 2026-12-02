@@ -21,14 +21,15 @@ deterministic roadmaps, evidence-based memory graph, Gemini mentor, assessments 
 100-question weighted mocks. React/TypeScript/Vite, Tailwind/shadcn, Router,
 TanStack Query; Express/TypeScript/Zod; Firebase Auth, Firestore and private Storage;
 Gemini server-side; Hosting and Cloud Run only after deployment authorization.
-No application or npm dependencies exist at M00. Versions must pass the compatibility
-and license review in `docs/TECHNOLOGY_REVIEW.md` before installation.
+M01 has local React/Express/Firebase emulator implementation and locked dependencies.
+New versions must pass the compatibility and license review in `docs/TECHNOLOGY_REVIEW.md`
+before installation. See `docs/ENVIRONMENT_SETUP.md` for actual commands.
 
 ## Structure and conventions
 
 Current: `docs/` architecture and evidence; `data/` brief snapshot and source-reviewed curriculum;
 `.project/` machine state; `scripts/` dependency-free verification; `.github/` CI.
-Planned M01: `apps/web`, `apps/api`, `packages/contracts`, `infra/firebase`.
+M01: `apps/web`, `apps/api`, `packages/contracts`, `infra/firebase` (local implementation).
 M07/M08 add `workers/files`. Do not create empty production-looking modules.
 Use strict TypeScript, explicit domain types, schema validation, small modules and
 Conventional Commits. Separate handlers, policies, services and repositories.

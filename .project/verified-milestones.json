@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "milestones": [
+    {
+      "milestone": 0,
+      "status": "Complete",
+      "tag": "milestone-00-complete",
+      "tagObjectSha": "893dbccace5838b85cb05199c0c5e1bbf9f0403b",
+      "commitSha": "45950981b846ae6bdbb74bf611878b16db900a83",
+      "treeSha": "cc4bd6a399f1c8ccd6d8c788dd9a583196b4609a",
+      "annotated": true,
+      "remoteVerified": true,
+      "verifiedAt": "2026-12-01T21:10:48.902416+00:00",
+      "ci": [
+        {
+          "runId": 46745254883,
+          "event": "push",
+          "commitSha": "45950981b846ae6bdbb74bf611878b16db900a83",
+          "conclusion": "success",
+          "url": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46745254883"
+        },
+        {
+          "runId": 46745109337,
+          "event": "pull_request",
+          "conclusion": "success",
+          "url": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46745109337"
+        }
+      ],
+      "mergedPullRequests": [
+        2,
+        4
+      ],
+      "localVerification": "2227 static checks and 13 negative tests passed; final main tree matched tested tree",
+      "policyDecision": "ADR-006"
+    }
+  ]
+}
