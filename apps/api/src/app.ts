@@ -13,17 +13,21 @@ import {
 } from './domain.js';
 import type { AppConfig } from './config.js';
 import { openapi } from './openapi.js';
+import { aiIntegrationRoutes } from './ai/routes.js';
+import type { AiIntegrationService } from './ai/types.js';
 
 type Dependencies = {
   config: AppConfig;
   identities: IdentityProvider;
   profiles: ProfileRepository;
   logger?: Logger;
+  aiIntegrations?: AiIntegrationService;
 };
 export function createApp({
   config,
   identities,
   profiles,
+  aiIntegrations,
   logger = pino({ level: 'info' }),
 }: Dependencies) {
   const app = express();
@@ -115,6 +119,7 @@ export function createApp({
     }
     send(res, { status: 'ok' });
   });
+  if (aiIntegrations) protectedApi.use(aiIntegrationRoutes(aiIntegrations));
   app.use('/api/v1', protectedApi);
   app.use((_req, _res, next) => next(new ApiError(404, 'NOT_FOUND', 'Resource not found.')));
   app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {

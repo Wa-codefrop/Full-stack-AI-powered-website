@@ -184,10 +184,10 @@
         11
       ],
       "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
-      "implementation": null,
+      "implementation": "apps/api/src/ai/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §4.6; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M02_AI_CONNECTIONS_CHECKS.md",
+      "status": "Partial: owner-directed provider settings (ADR-007); mentor pending"
     },
     {
       "id": "SR-4.7",

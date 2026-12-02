@@ -25,9 +25,11 @@
     "M01-FOUNDATION",
     "M01-AUTH",
     "M01-SECURITY-TESTS",
-    "M01-CLOSE"
+    "M01-CLOSE",
+    "M02-AI-CONNECTIONS-LOCAL"
   ],
   "inProgressTaskIds": [
+    "M02-AI-CONNECTIONS-PUBLISH",
     "M02-PLAN"
   ],
   "pendingTaskIds": [
@@ -41,8 +43,8 @@
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
-    "scope": "27 unit + 9 Firebase integration + 3 Chromium journeys; coverage: 100% lines/statements/functions and 97.26% branches; quality/build/secret checks passed",
+    "report": "docs/test-reports/M02_AI_CONNECTIONS_CHECKS.md",
+    "scope": "47 unit + 11 real Firebase integration + 4 Chromium journeys; covered backend/contracts 100% lines/statements/functions and 94.3% branches; quality checks passed",
     "negativeTestsPassed": 17
   },
   "latestAvailableCiStatus": {
@@ -52,7 +54,7 @@
   },
   "previousVerifiedCommit": "028b59548d40378aaa7091088bbce0ed9afc73a2",
   "latestVerifiedMilestoneTag": "milestone-01-complete",
-  "githubSynchronizationStatus": "M01 protected develop/main merges, main CI and annotated remote tag verified; M02 continuation checkpoint pending",
+  "githubSynchronizationStatus": "Provider-neutral AI option locally verified; implementation checkpoint commit/push/CI pending",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -61,7 +63,7 @@
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/5",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/6"
   ],
-  "latestMilestoneReportPath": "docs/milestone-reports/M01_AUTHENTICATION_REPORT.md",
+  "latestMilestoneReportPath": "docs/milestone-reports/M02_ROADMAPS_REPORT.md",
   "knownIssueReferences": [
     "KI-003",
     "KI-004",
@@ -72,13 +74,14 @@
     "KI-012",
     "KI-013"
   ],
-  "recommendedNextAction": "Implement M02 full curriculum/onboarding/scheduler/roadmap scope with meaningful tests; preserve all topics and explicit provider limitations.",
-  "lastUpdateTimestamp": "2026-12-02T10:48:36.768081+00:00",
+  "recommendedNextAction": "Publish reviewed AI integration option and verify exact-head CI; continue M02 curriculum/onboarding/roadmap implementation without a partial completion tag.",
+  "lastUpdateTimestamp": "2026-12-02T11:18:13.390829+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
     "Protected React routes; responsive account/dashboard foundation with theme",
-    "Backend revocation/capability/ownership checks, atomic rate limit and deny-all client rules"
+    "Backend revocation/capability/ownership checks, atomic rate limit and deny-all client rules",
+    "Owner-selected AI provider/model, encrypted per-user credentials and bounded connection testing (local protocol fixtures; real vendor validation unverified)"
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-01T21:04:41.023809+00:00",

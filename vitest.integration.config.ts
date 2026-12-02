@@ -8,7 +8,11 @@ export default defineConfig({
     hookTimeout: 30000,
     coverage: {
       provider: 'v8',
-      include: ['apps/api/src/{app,config,firebase}.ts', 'packages/contracts/src/index.ts'],
+      include: [
+        'apps/api/src/{app,config,firebase}.ts',
+        'apps/api/src/ai/{service,vault,providers,transport,repository,routes}.ts',
+        'packages/contracts/src/{index,ai}.ts',
+      ],
       reporter: ['text', 'json-summary', 'html'],
       thresholds: { branches: 90, functions: 90, lines: 90, statements: 90 },
     },

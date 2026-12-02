@@ -5,6 +5,7 @@ import { QueryClientProvider } from '@tanstack/react-query';
 import { SessionProvider, queryClient, useSession } from './lib/session';
 import { AuthActionPage, AuthPage } from './pages/auth';
 import { Account, Dashboard, Workspace } from './pages/workspace';
+import { AiSettings } from './pages/ai-settings';
 import './styles.css';
 
 document.documentElement.dataset.theme =
@@ -33,6 +34,7 @@ createRoot(document.getElementById('root')!).render(
               <Route element={<Workspace />}>
                 <Route index element={<Dashboard />} />
                 <Route path="/account" element={<Account />} />
+                <Route path="/settings/ai" element={<AiSettings />} />
               </Route>
             </Route>
             <Route

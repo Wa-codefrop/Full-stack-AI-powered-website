@@ -198,3 +198,28 @@ latest milestone record was checked, so existing tampered-M00 guard tests failed
 validation to require consecutive unique history and validate every prior tag/CI record;
 retained the failing tests and added missing/duplicate-history guards. Now 2,346 static
 checks and all 17 guards pass. M01 runtime/tag evidence remains unchanged.
+
+## Owner-directed provider-neutral AI option — 2026-12-02
+
+User requested moving to M02, then explicitly replaced the Gemini-only integration ask
+with an option to integrate other models. Added ADR-007; retained every M02 requirement.
+Built authenticated /settings/ai with selectable provider/model, password input, consent,
+encrypted save/reuse/delete, status and fixed-prompt connection tests. Adapters: OpenAI
+Responses, Gemini Generate Content, Anthropic Messages (2026-10-21), compatible Chat
+Completions; presets also include OpenRouter/Groq. Models are user-entered, not hardcoded.
+Additional compatible endpoints are operator configuration, never browser-supplied URLs.
+No new dependencies or live keys requested/printed. No actual vendor/paid requests.
+
+AES-GCM credentials bind uid/provider/endpoint with fresh IVs; .local/credentials key is
+0600 and ignored, production lacks connections without explicit backend key. Firestore
+private rules/owner API scope are tested. Atomic probes cap 1/30sec and 20/day; config UUID
+prevents stale test success after edits/delete/reconnect. Sanitized bounded network adapter,
+no redirects/private prompt data and no credentials in API responses, logs or browser cache.
+Provider changes clear unsaved keys and consent. Complete local suite: 47 unit + 11 real
+Firebase integration + four Chromium journeys passed; 100% lines/functions, 94.3% branches.
+Initial QA preserved occupied dev ports by isolating QA, used Vite’s second-instance option,
+fixed select role locator and disabled SDK metadata discovery only in emulator mode.
+No original assertions, timeout increases, ignored coverage or gate reductions.
+
+M02 remains In Progress; curricula/onboarding/roadmaps not implemented by this checkpoint.
+Next publish/review exact-head CI, then resume full M02 scope. No partial completion tag.

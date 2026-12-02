@@ -1,4 +1,5 @@
 import { z } from 'zod';
+export * from './ai.js';
 
 export const profilePatchSchema = z
   .object({

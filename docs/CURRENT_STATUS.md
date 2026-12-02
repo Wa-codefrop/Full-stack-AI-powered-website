@@ -1,8 +1,9 @@
 # Current status — 2026-12-02
 
-M00 and M01 Complete. M02 Curriculum and roadmaps — In Progress (planning only).
+M00 and M01 Complete. M02 Curriculum and roadmaps — In Progress.
 Branch: milestone/02-roadmaps, created from verified develop and fast-forwarded to the
-M01 stable release. No M02 application feature is implemented yet.
+M01 stable release. Owner-requested provider-neutral AI connection settings are now
+implemented and locally verified. Curriculum/onboarding/roadmap runtime is not yet implemented.
 
 M01 protected PR #5 integrated develop (e7d44b9); PR #6 promoted to main
 028b59548d40378aaa7091088bbce0ed9afc73a2. Main CI 46864098612 passed; exact tree
@@ -31,3 +32,11 @@ M00 completion evidence remains .project/verified-milestones.json: main merge
 milestone-00-complete object 893dbccace5838b85cb05199c0c5e1bbf9f0403b verified remotely.
 Protected PRs, required foundation CI and admin enforcement remain under ADR-006 with
 zero external approvals. gh/native Git work outside the restricted network sandbox.
+
+Current M02 checkpoint: /settings/ai supports provider/model selection, encrypted per-user
+API key save/update/delete and bounded connection tests. Native OpenAI/Gemini/Anthropic,
+plus OpenAI-compatible services (presets OpenRouter/Groq, operator-configurable others).
+ADR-007 records the owner's change from Gemini-only design. 47 unit + 11 Firebase
+integration + four browser cases passed; covered backend/contracts have 100% lines/
+functions and 94.3% branches. Real vendor-account validation remains unverified; QA used
+only a local synthetic provider. Publication/CI for this checkpoint is pending. No M02 tag.

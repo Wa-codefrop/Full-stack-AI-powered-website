@@ -12,7 +12,15 @@
   local source archive/hash and a page-linked transcription mapping all 149 topics.
 - Recorded 62 equivalent topic-wording differences, source spelling and tentative exam
   date/100-MCQ provenance; unknown exam policies remain null.
-- No educational functionality is implemented; no milestone completion tag exists.
+- M00 historical planning checkpoint initially had no runtime functionality or completion tag.
 
 - Applied owner-approved solo policy ADR-006; required PR/CI/admin enforcement retained,
   every other protection field verified unchanged.
+
+## M01 verified / M02 in progress — 2026-12-02
+
+- Completed and remotely tagged the local authentication foundation through protected PRs/CI.
+- Added owner-requested provider/model selection, encrypted credentials and bounded connection
+  tests under /settings/ai, with native and OpenAI-compatible adapters (ADR-007).
+- Verified 47 unit, 11 Firebase integration and four browser cases locally; real provider
+  validation and M02 curriculum/roadmap delivery remain pending. No deployment/paid activation.

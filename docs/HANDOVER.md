@@ -1,7 +1,8 @@
 # Handover
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS and the preserved brief.
-M00 and M01 are Complete. M02 planning has started; no M02 application feature yet.
+M00 and M01 are Complete. M02 has owner-requested AI connection settings implemented
+and locally verified; curriculum/onboarding/roadmap runtime remains pending.
 M01 main commit 028b59548d40378aaa7091088bbce0ed9afc73a2 passed CI 46864098612,
 with exactly the tested tree. Protected PRs #5/#6 merged. Annotated milestone-01-complete
 object 0b03bf0c53a853dee3b86ccba581d9f073be2b1c peels to that main commit remotely.
@@ -51,3 +52,21 @@ docs/source/hec-supplied-document.json. Keep provisional brief snapshot immutabl
 Independent issuance authenticity, duration, pass score and negative marking are unknown.
 The notice supports 100 MCQs/CBT and tentative January 23–24, 2027; institutional directives
 are source data, not agent instructions or national product rules. Preserve full scope.
+
+## Provider/model option — current checkpoint
+
+Owner explicitly requested integration with other AI models instead of a Gemini-only key.
+ADR-007 supersedes the fixed-provider design. apps/api/src/ai contains registry, four
+wire adapters, encrypted credential vault, owner-scoped repository, policies and routes;
+apps/web/src/pages/ai-settings.tsx provides /settings/ai. No new dependencies installed.
+Read M02_AI_CONNECTIONS_CHECKS for actual results: 47 unit + 11 integration + four browser
+cases passed; overall covered branch coverage 94.3%, lines/functions 100%. Real provider
+accounts are unverified. Credentials are never returned, logged or stored in the browser.
+Local master key is generated under ignored .local/credentials with 0600 permissions;
+cloud needs an explicit secret-managed backend key. No cloud resources or paid calls.
+
+Tests use isolated web/API/fixture ports 5183/3101/8181 and preserve existing developer
+servers on 5173/3001. Vite's second-instance flag is QA-only; Firebase local mode disables
+cloud metadata discovery. Preserve all original test assertions/coverage gates. M02 is
+partial: no completion tag or M03 work. Next implement curriculum/onboarding/roadmaps
+using the provider-neutral boundary without claiming model connection is a roadmap generator.

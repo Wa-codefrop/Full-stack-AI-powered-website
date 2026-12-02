@@ -1,10 +1,12 @@
 # Next actions
 
 M00/M01 are Complete; protected merges, main CI and annotated remote tags are verified.
-M02 starts from the verified M01 stable release. No M02 functionality is claimed yet.
+M02 starts from the verified M01 stable release. Owner-requested AI connection settings
+are locally verified; curriculum/onboarding/roadmap functionality remains pending.
 
 | ID | Priority/status | Task | Acceptance |
 |---|---|---|---|
+| M02-AI-CONNECTIONS | Local checks passed; publication pending | User-selected providers/models with encrypted keys and connection test | 62 local cases, no real-vendor verification |
 | M02-PLAN | P0 In Progress | Translate full brief §§5–7 and M02 into executable contracts | Preserve all clauses, dependencies and unknown exam policy |
 | M02-CURRICULUM | P0 Pending | Generic versioned curricula, source-preserving HEC import, administrative edits | 149 topics/weights/source refs; DAG validation; immutable versions |
 | M02-ONBOARDING | P0 Pending | Optional minimized student preferences with later editing | Owner-scoped persistence and personalized next action |
@@ -13,6 +15,7 @@ M02 starts from the verified M01 stable release. No M02 functionality is claimed
 | M02-SECURITY-TESTS | P0 Pending | Business/owner/race/coverage/regression checks | All M01 regressions retained; no fake provider evidence |
 | M02-CLOSE | Pending | Docs, protected Git/CI/merge/tag gates | No tag for a partial milestone |
 
-AI recommendations require actual provider integration; architecture keeps AI disabled
-until M04. Resolve this dependency explicitly without advertising an unimplemented AI mode.
+ADR-007 implements provider-neutral connections at the owner’s request before M04.
+Actual roadmap recommendations and mentor behavior still require their own implementation
+and validation. A connected model alone does not fulfill those requirements.
 KI-011–KI-013 remain visible. No cloud deployment or paid activation.

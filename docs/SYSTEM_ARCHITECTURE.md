@@ -11,7 +11,7 @@ flowchart LR
   Browser[React SPA: untrusted] --> Auth[Firebase Auth]
   Browser -->|ID token + validated request| API[Express policy boundary]
   API -->|owner-scoped repositories| DB[(Firestore)]
-  API -->|minimal context + consent| AI[Gemini adapter]
+  API -->|minimal context + consent| AI[Provider adapter: user-selected model]
   API -->|authorized upload/download| Storage[(Private object storage)]
   API --> Outbox[Transactional job outbox]
   Outbox --> Queue[Managed queue, deferred M07]
@@ -40,8 +40,9 @@ Prioritize prerequisites, weightage and weak topics with deterministic tie-break
 Reserve revision/mock capacity; preserve completed work. Return infeasibility with
 remaining hours and uncovered topics, never silently drop topics. Changes are revisioned
 optimistically; major rescheduling requires a student-approved proposal and base revision.
-Generated mode may use Gemini recommendations only after deterministic validation.
-Before M04, AI mode is disabled and manual/template/deterministic assistance remains available.
+Generated mode may use configured-provider recommendations only after deterministic validation.
+ADR-007 adds provider-neutral connection settings at the owner’s request. Actual roadmap
+AI generation and the M04 mentor remain unimplemented until their own validation gates.
 
 Assessment service issues immutable question-version snapshots with public prompts
 separate from backend answer keys. Submission, grading, evidence creation and unlocks

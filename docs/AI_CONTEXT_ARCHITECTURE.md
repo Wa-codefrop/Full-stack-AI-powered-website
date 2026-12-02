@@ -41,9 +41,9 @@ edges must not. Expose history, weak areas, revision, prerequisites and next act
 an accessible list alternative. Students may edit/delete optional notes and confidence;
 attempt history follows the published account deletion policy.
 
-Provider is Gemini through a backend interface. Model is required configuration,
+ADR-007 now provides user-selected providers/models through a backend interface. Model is required configuration,
 rechecked for support and evaluated at M04, never a permanent source-code constant.
-M00 candidates and pricing appear in TECHNOLOGY_REVIEW/COST_MANAGEMENT. No live call
-has occurred. External AI/file analysis remains disabled without consent and authorized
+M00 candidates and pricing appear in TECHNOLOGY_REVIEW/COST_MANAGEMENT. No live vendor call
+has occurred; protocol and UI QA use synthetic fixtures. External AI/file analysis remains disabled without consent and authorized
 provider/billing setup. Saved lessons, roadmaps, notes, prior assessments and memory
 remain available during outages; no fabricated replacement lesson is displayed.

@@ -13,7 +13,7 @@ flowchart TB
   Policy --> Roadmap[IN PROGRESS M02: planning; no roadmap runtime]
   Roadmap --> Graph[PENDING M03: evidence graph + accessible list]
   Data --> Context[PENDING M04: private context + consent + quota]
-  Context --> Gemini[PENDING: Gemini adapter / schema / private cache]
+  Context --> Gemini[LOCAL connections: multi-provider adapters; PENDING mentor/schema/private cache]
   Graph --> Grade[PENDING M05: checkpoint / mock / mastery]
   Grade --> Revision[PENDING M06: revision / placement / personal analytics]
   Policy --> Files[PENDING M07: private quarantine / Storage / metadata]
@@ -32,4 +32,5 @@ Implemented files: source/requirements/architecture contracts plus apps/web, app
 packages/contracts and infra/firebase for local M01 authentication. Test evidence is
 in test-reports/M01_AUTHENTICATION_CHECKS.md. All later product modules and cloud
 resources remain pending. M00 remote completion is verified in .project/verified-milestones.json;
-M01 exact-head CI/protected merges/remote tag are verified. M02 planning is underway.
+M01 exact-head CI/protected merges/remote tag are verified. M02 AI connection settings
+are implemented and locally tested; curriculum/onboarding/roadmap runtime is pending.

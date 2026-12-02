@@ -54,3 +54,31 @@ credentials. Native Git may use gh's credential helper without printing tokens.
 Protected main/develop retain required foundation CI and PRs under ADR-006 (zero
 external approvals). No automatic deploy or paid activation occurs. Separate cloud
 projects, identity, region, privacy and budget decisions remain release gates.
+
+## AI connection settings
+
+Open /settings/ai after signing in. Verify email, choose a provider and its exact text
+model ID, enter the provider key, check consent, and save. Blank key keeps the stored key
+for the same provider/endpoint. Switching providers needs a new key. Save does not make
+a provider call; Test connection sends a short fixed prompt (usage charges may apply).
+Disconnect deletes the active stored credential. Other learning features are not enabled
+by this settings page alone. Never paste keys into chat, issue bodies or Git files.
+
+Local API startup auto-creates .local/credentials/ai-vault.key with 0600 permissions;
+keep it private and intact for existing encrypted credentials. Cloud requires an explicit
+AI_CREDENTIAL_ENCRYPTION_KEY (canonical base64 encoding of 32 random bytes) from a
+backend secret facility. Never use a VITE_ prefix. Without a cloud key, settings show
+unavailable and credential operations fail closed. Lost/rotated keys require re-entry;
+production secret rotation/backup/deployment remains a future operational gate.
+
+AI_CUSTOM_PROVIDERS is a JSON array of additional operator-approved endpoints; .env.example
+shows the format. Provider IDs must be unique. Protocols: openai-responses, openai-chat,
+gemini, anthropic. API endpoints must match those wire formats, bearer/key headers and
+text outputs. This is not an adapter for every proprietary model protocol. Only operators
+can register URLs; do not include URL credentials or query parameters. HTTPS is required;
+explicit loopback HTTP is permitted only locally, e.g. a local compatible gateway.
+Native presets and actual adapters are documented in decisions/ADR-007-provider-neutral-ai-connections.md.
+
+Browser tests use web 5183, API 3101 and a synthetic provider at 8181; dev stays 5173/3001.
+The QA-only API_PROXY_TARGET environment setting configures the Vite proxy. Do not run
+multiple Firebase emulator suites against the same ports. Existing dev servers are retained.

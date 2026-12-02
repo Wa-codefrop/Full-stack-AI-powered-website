@@ -9,6 +9,7 @@ import {
   ShieldCheck,
   Sun,
   UserRound,
+  PlugZap,
 } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { sendEmailVerification } from 'firebase/auth';
@@ -56,6 +57,10 @@ export function Workspace() {
           <NavLink to="/account">
             <ShieldCheck size={20} aria-hidden="true" />
             Account & security
+          </NavLink>
+          <NavLink to="/settings/ai">
+            <PlugZap size={20} aria-hidden="true" />
+            AI connections
           </NavLink>
         </nav>
         <div className="sidebar-note">

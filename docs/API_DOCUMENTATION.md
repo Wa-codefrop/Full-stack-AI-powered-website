@@ -23,6 +23,20 @@ Profile-change audit and general idempotency middleware are not yet implemented.
 Evidence: tests/unit/security.test.ts, tests/integration/firebase.test.ts and
 test-reports/M01_AUTHENTICATION_CHECKS.md.
 
+## Owner-requested AI connection routes
+
+ADR-007 adds GET/PUT/DELETE /me/ai-integration and POST /me/ai-integration/test.
+All derive the owner from verified Firebase identity. PUT/test require verified email.
+PUT accepts only providerId, model, optional apiKey and consent=true. Omitting apiKey
+retains an existing key only for the same provider and endpoint. GET returns availability,
+registered providers and configuration metadata, never credentials/ciphertext. DELETE
+removes the owner's active credential; there is no cross-user administrative key reader.
+Test accepts no fields and sends a fixed connection prompt with no profile/study data;
+its response includes only connected/testedAt/providerId/model. Shared quotas are one
+probe per 30 seconds and 20/day, in addition to the ordinary API limit. See OpenAPI and
+[connection evidence](test-reports/M02_AI_CONNECTIONS_CHECKS.md). Real vendor accounts
+remain unverified; supported protocol mappings are tested with synthetic fixtures.
+
 ## Full planned inventory
 
 | Method / path (prefix /api/v1) | Auth | Owner/capability rule | DTO contract | Rate limit | Audit |

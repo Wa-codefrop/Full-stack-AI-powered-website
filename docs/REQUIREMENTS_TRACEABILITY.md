@@ -1,6 +1,6 @@
 # Requirements traceability matrix
 
-Generated from contracts/requirements.json. Partial M01 implementation and evidence are explicitly marked; other rows remain planned. Source lines refer to the preserved full brief.
+Generated from contracts/requirements.json. Partial implementation and evidence are explicitly marked; other rows remain planned. Source lines refer to the preserved full brief. ADR-007 records the owner-requested provider-neutral extension.
 
 | ID | Requirement / source | Milestones | Design | Implementation | Required proof | Verification |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Generated from contracts/requirements.json. Partial M01 implementation and evide
 | SR-4.3 | 4.3 Authentication (§4.3, line 149) | M00,M01,M04,M07,M08,M11 | docs/SYSTEM_ARCHITECTURE.md | Not implemented | Scenario coverage of every clause in brief §4.3; see TEST_STRATEGY and milestone gate | Planned; no execution evidence |
 | SR-4.4 | 4.4 Database (§4.4, line 165) | M00,M01,M04,M07,M08,M11 | docs/SYSTEM_ARCHITECTURE.md | Not implemented | Scenario coverage of every clause in brief §4.4; see TEST_STRATEGY and milestone gate | Planned; no execution evidence |
 | SR-4.5 | 4.5 File Storage (§4.5, line 182) | M00,M01,M04,M07,M08,M11 | docs/SYSTEM_ARCHITECTURE.md | Not implemented | Scenario coverage of every clause in brief §4.5; see TEST_STRATEGY and milestone gate | Planned; no execution evidence |
-| SR-4.6 | 4.6 Artificial Intelligence (§4.6, line 197) | M00,M01,M04,M07,M08,M11 | docs/SYSTEM_ARCHITECTURE.md | Not implemented | Scenario coverage of every clause in brief §4.6; see TEST_STRATEGY and milestone gate | Planned; no execution evidence |
+| SR-4.6 | 4.6 Artificial Intelligence (§4.6, line 197) | M00,M01,M04,M07,M08,M11 | docs/SYSTEM_ARCHITECTURE.md | apps/api/src/ai/service.ts | Scenario coverage of every clause in brief §4.6; see TEST_STRATEGY and milestone gate | Partial: owner-directed provider settings (ADR-007); mentor pending; docs/test-reports/M02_AI_CONNECTIONS_CHECKS.md |
 | SR-4.7 | 4.7 Google Cloud and Deployment (§4.7, line 220) | M00,M01,M04,M07,M08,M11 | docs/SYSTEM_ARCHITECTURE.md | Not implemented | Scenario coverage of every clause in brief §4.7; see TEST_STRATEGY and milestone gate | Planned; no execution evidence |
 | SR-4.8 | 4.8 Testing Frameworks (§4.8, line 236) | M00,M01,M04,M07,M08,M11 | docs/SYSTEM_ARCHITECTURE.md | Not implemented | Scenario coverage of every clause in brief §4.8; see TEST_STRATEGY and milestone gate | Planned; no execution evidence |
 | SR-4.9 | 4.9 Version Control (§4.9, line 250) | M00,M01,M04,M07,M08,M11 | docs/SYSTEM_ARCHITECTURE.md | Not implemented | Scenario coverage of every clause in brief §4.9; see TEST_STRATEGY and milestone gate | Planned; no execution evidence |

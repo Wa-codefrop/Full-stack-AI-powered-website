@@ -1,3 +1,4 @@
+import { aiOpenapiPaths } from './ai/openapi.js';
 const error = {
   description: 'Sanitized error envelope with error.code, error.message and requestId.',
 };
@@ -27,6 +28,7 @@ export const openapi = {
   },
   security: [{ firebaseIdToken: [] }],
   paths: {
+    ...aiOpenapiPaths,
     '/health': {
       get: {
         security: [],

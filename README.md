@@ -4,7 +4,8 @@ A curriculum-based education SaaS for learning, exam preparation and technical p
 The full scope is preserved in [the source request](docs/source/MASTER_DEVELOPMENT_PROMPT.txt).
 
 M00 architecture and M01 authentication are complete with verified CI/merges/tags.
-M02 curriculum and roadmaps are in planning; mentor, exams and file tools follow
+AI connections are available under Settings: choose your provider/model and securely save
+your API key. M02 curriculum and roadmaps are pending; mentor, exams and file tools follow
 in later milestones; this checkpoint does not implement those features.
 
 Use Node 24 (>=24.12), npm and Java >=21. No Firebase account, billing or AI key is
@@ -37,3 +38,8 @@ network/socket permission. No deployment happens on push.
 
 Read [AGENTS.md](AGENTS.md), [current status](docs/CURRENT_STATUS.md), [handover](docs/HANDOVER.md)
 and the [requirements matrix](docs/REQUIREMENTS_TRACEABILITY.md) before continuing work.
+
+AI connections support OpenAI, Gemini, Anthropic and OpenAI-compatible text services.
+See [setup and compatible endpoints](docs/ENVIRONMENT_SETUP.md) and
+[the security/test evidence](docs/test-reports/M02_AI_CONNECTIONS_CHECKS.md).
+Real provider-account validation is separate from the automated local fixture checks.

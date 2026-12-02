@@ -20,7 +20,7 @@ Generic curriculum-based education SaaS. MVP: authentication, versioned curricul
 deterministic roadmaps, evidence-based memory graph, Gemini mentor, assessments and
 100-question weighted mocks. React/TypeScript/Vite, Tailwind/shadcn, Router,
 TanStack Query; Express/TypeScript/Zod; Firebase Auth, Firestore and private Storage;
-Gemini server-side; Hosting and Cloud Run only after deployment authorization.
+Configurable AI providers server-side (ADR-007); Hosting and Cloud Run only after deployment authorization.
 M01 has local React/Express/Firebase emulator implementation and locked dependencies.
 New versions must pass the compatibility and license review in `docs/TECHNOLOGY_REVIEW.md`
 before installation. See `docs/ENVIRONMENT_SETUP.md` for actual commands.

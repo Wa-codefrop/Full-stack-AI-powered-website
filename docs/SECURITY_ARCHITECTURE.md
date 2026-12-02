@@ -54,3 +54,14 @@ Release gates: two-user isolation, privileged policy tests, malformed-token test
 rules/worker/AI tests, secret/dependency scans, backup restore, cloud IAM verification,
 no confirmed exploitable critical/high issues and documented residual risk. M10 is a
 comprehensive review, not permission to defer these controls until the end.
+
+## Implemented AI credential boundary (ADR-007)
+
+User-selected AI connections now have verified-email/consent save/test gates, encrypted
+owner-scoped credentials, no secret read API, denied direct browser access, fixed-prompt
+bounded probes, sanitized provider failures and atomic cross-replica probe limits.
+Unique configuration IDs reject stale success after concurrent edits/deletion/reconnection.
+HTTP transports follow only operator-approved endpoints and refuse redirects. No arbitrary
+browser-supplied URL, headers, prompt, uid or tools are accepted. This does not implement
+mentor retrieval/grading or authorize AI-driven actions. Real provider/cloud verification
+and production master-key rotation/backups remain unverified. See M02_AI_CONNECTIONS_CHECKS.

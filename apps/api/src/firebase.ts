@@ -5,9 +5,17 @@ import { FieldValue, Timestamp, getFirestore } from 'firebase-admin/firestore';
 import { profileSchema, type ProfilePatch } from '@competencyprep/contracts';
 import type { AppConfig } from './config.js';
 import type { Identity, IdentityProvider, ProfileRepository } from './domain.js';
+import { integrationRepository } from './ai/repository.js';
+import { providerRegistry } from './ai/providers.js';
+import { credentialVault } from './ai/vault.js';
+import { vaultKey } from './ai/key.js';
+import { aiIntegrationService } from './ai/service.js';
+import { providerTransport } from './ai/transport.js';
 
 export function firebaseServices(config: AppConfig) {
   if (config.local) {
+    // Emulator-only processes must not probe cloud metadata for credentials.
+    process.env.METADATA_SERVER_DETECTION = 'none';
     process.env.FIREBASE_AUTH_EMULATOR_HOST = config.FIREBASE_AUTH_EMULATOR_HOST;
     process.env.FIRESTORE_EMULATOR_HOST = config.FIRESTORE_EMULATOR_HOST;
     process.env.FIREBASE_STORAGE_EMULATOR_HOST = config.FIREBASE_STORAGE_EMULATOR_HOST;
@@ -91,5 +99,12 @@ export function firebaseServices(config: AppConfig) {
       });
     },
   };
-  return { identities, profiles };
+  const key = vaultKey(config);
+  const aiIntegrations = aiIntegrationService({
+    providers: providerRegistry(config.AI_CUSTOM_PROVIDERS, config.local),
+    repository: integrationRepository(db),
+    vault: key ? credentialVault(key) : undefined,
+    transport: providerTransport(),
+  });
+  return { identities, profiles, aiIntegrations };
 }
