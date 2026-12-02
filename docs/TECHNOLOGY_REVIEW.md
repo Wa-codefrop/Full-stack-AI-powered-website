@@ -17,7 +17,8 @@ do not equate this installed patch with the latest release.
 | Vitest, RTL, Supertest, Playwright | Automated quality gates | Peer compatibility, CI browser/emulator runtime and reproducible lockfile |
 | PWA plugin | Public-shell-only service worker | Cache isolation/privacy tests; avoid private offline caches by default |
 
-No exact package pins or successful compatibility matrix are claimed before installation.
+M00 baseline: exact package pins and compatibility were not claimed before installation;
+the completed M01 installed review follows below.
 For each selected package record package/version, official source URL, engines/peers,
 license, direct/transitive vulnerability review, decision and executed build/tests in M01.
 Commit one npm lockfile. Add chart/editor/graph/worker dependencies when their milestone
@@ -63,5 +64,6 @@ such paths (KI-012), rather than silently re-enabling vulnerable tar or install 
 After the overrides, npm audit reports 14 moderate findings in Firebase CLI tooling
 (pubsub/OpenTelemetry 1.x, glob/minimatch, uuid and their dependents), zero high/critical.
 No force downgrade to incompatible Firebase SDK/CLI versions was applied. CI fails on
-high/critical; the moderate dev-tooling debt remains tracked (KI-011). This does not
+high/critical; the moderate dev-tooling debt remains tracked (KI-011). A separate
+`npm audit --omit=dev` check reports zero runtime dependency findings at this checkpoint. This does not
 assert zero dependency risk or prove production supply-chain readiness.

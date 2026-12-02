@@ -2,7 +2,8 @@
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS and the preserved brief.
 M00 is Complete. M01 local authentication implementation exists; local test gates passed;
-remote CI, integration/promotion and annotated tag are outstanding. M02 is not started.
+implementation push/PR CI passed (87406a0, runs 46861692916/46861726102).
+Verification-evidence checkpoint CI, PR #5 integration/main promotion and tag are outstanding. M02 is not started.
 Never infer completion from old prose or a successful local build.
 
 Use Node 24 >=24.12 and Java >=21. `npm ci --ignore-scripts`, `npm run build`;

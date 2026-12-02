@@ -1,8 +1,8 @@
 # Current status — 2026-12-02
 
 M00 Complete. M01 Foundation and authentication — In Progress.
-Branch: milestone/01-authentication. M01 is implemented locally; remote CI/PR/merge/tag
-are still pending. Do not begin M02 or create a completion tag until every M01 gate passes.
+Branch: milestone/01-authentication. M01 implementation 87406a0 is published; push/PR CI passed (46861692916/46861726102).
+Evidence-checkpoint CI, protected PR #5 integration/main promotion and tag are pending. Do not begin M02 or create a completion tag until every M01 gate passes.
 
 React/TypeScript/Vite UI, shared Zod contracts and Express/Firebase Admin API now exist.
 Local registration/login/Google popup/logout/email verification/password recovery,

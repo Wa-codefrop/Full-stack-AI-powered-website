@@ -16,13 +16,15 @@ and cleans up its own demo emulators and stable API/Vite test servers.
 | Strict typecheck, ESLint, Prettier, frontend/API/contracts build | Passed |
 | Secretlint recommended rules | Passed, no findings |
 | npm audit --audit-level=high | Passed: 0 high/critical, 14 moderate development-tooling findings |
+| npm audit --omit=dev | Passed: 0 runtime dependency findings |
 | Baseline policy unit suite | 16/16 passed before additional cases |
 | Baseline real Firebase integration | 7/7 passed after dependency overrides |
 | Baseline Chromium journeys | 3/3 passed after dependency overrides |
 | Final expanded policy/schema/Firebase suite | 36/36 passed (27 unit + nine integration) |
 | Final expanded Chromium journeys | 3/3 passed, including dark theme, global revocation and account switch |
 | V8 API/contract coverage | 100% statements/lines/functions; 97.26% branches; configured 90% gates passed |
-| Remote CI and protected integration | Pending publication of this checkpoint |
+| Remote implementation CI | Push 46861692916 and PR 46861726102 passed at 87406a0 |
+| Protected integration/promotion/tag | Pending; evidence checkpoint needs its own CI |
 
 ## Cases and observed corrections
 
@@ -64,3 +66,15 @@ backup/restore, monitoring and production readiness are unverified. The build wa
 an uncompressed JS chunk >500 KiB; actual main gzip is about 164.5 KiB, below the planning
 300 KiB target. This is a bundle measurement, not a mobile LCP result. KI-011–KI-013 track
 moderate CLI audit debt, tar/native API compatibility and cloud provider verification.
+
+## Published implementation evidence
+
+Local and remote milestone/01-authentication matched
+87406a04ea9118c83c6f88ec45a57e29926edc88, tree
+9a3b6e4b72183074d8635b6aeba64d55a98bbeba. Both
+[push CI](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46861692916)
+and [PR CI](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46861726102)
+completed successfully, including fresh npm ci, Java 21 emulators and Chromium.
+[PR #5](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/5) targets
+protected develop. This subsequent evidence commit is not self-certified; check its
+own exact-head CI before merge. Integrity checker: 2,342 checks and all 15 guards passed.

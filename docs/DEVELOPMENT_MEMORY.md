@@ -173,3 +173,10 @@ functions and 97.26% branches (Firebase 90%, other covered modules 100%). Origin
 gates retained. Added expired tokens, log privacy, strict input/cloud guards, quota failures,
 missing-name initialization, dark theme, global logout and same-browser account switch.
 Next gate is ordinary reviewed publication and exact-head CI, then protected PR integration.
+
+Published implementation 87406a04ea9118c83c6f88ec45a57e29926edc88, tree
+9a3b6e4b72183074d8635b6aeba64d55a98bbeba. Exact remote branch SHA matched. Draft PR #5
+targets protected develop. Push CI 46861692916 and PR CI 46861726102 both succeeded,
+including fresh install/Java 21/browser tests and coverage. Runtime-only npm audit reports
+zero findings; 14 moderate findings are development tooling. No servers left running.
+Recording evidence before final protected merges/promotion/tag; M01 stays In Progress.

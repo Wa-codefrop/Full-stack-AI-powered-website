@@ -39,17 +39,19 @@
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "45950981b846ae6bdbb74bf611878b16db900a83",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46745254883"
+    "commit": "87406a04ea9118c83c6f88ec45a57e29926edc88",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46861726102",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46861692916"
   },
   "previousVerifiedCommit": "45950981b846ae6bdbb74bf611878b16db900a83",
   "latestVerifiedMilestoneTag": "milestone-00-complete",
-  "githubSynchronizationStatus": "M01 local checks passed; implementation commit/push/CI/PR/merge/tag pending",
+  "githubSynchronizationStatus": "M01 implementation exact local/remote SHA verified; push and PR CI passed at 87406a0; evidence checkpoint and protected integration/tag pending",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
   "pullRequestReferences": [
-    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/2"
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/2",
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/5"
   ],
   "latestMilestoneReportPath": "docs/milestone-reports/M01_AUTHENTICATION_REPORT.md",
   "knownIssueReferences": [
@@ -62,8 +64,8 @@
     "KI-012",
     "KI-013"
   ],
-  "recommendedNextAction": "Review staged diff and secrets, commit/push M01 and verify exact-head CI, then protected PR/merge/tag workflow.",
-  "lastUpdateTimestamp": "2026-12-02T10:28:25.706670+00:00",
+  "recommendedNextAction": "Publish verification evidence, verify its exact-head CI, use normal protected PR #5 integration and main promotion, then verify merge CI and annotated M01 tag.",
+  "lastUpdateTimestamp": "2026-12-02T10:33:59.088231+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",

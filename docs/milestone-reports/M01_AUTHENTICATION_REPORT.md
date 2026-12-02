@@ -1,7 +1,8 @@
 # M01 foundation and authentication report
 
 Status: In Progress. Implementation and final local checks passed;
-remote CI, protected merges and annotated milestone-01-complete remain required.
+implementation push/PR CI passed; evidence-checkpoint CI, protected merges and annotated
+milestone-01-complete remain required.
 No M02 code, deployment or paid resource activation is included.
 
 ## Delivered implementation
@@ -38,3 +39,8 @@ and exact-SHA verified push, successful required CI, normal protected develop/ma
 successful merge CI and an annotated remotely verified tag. ADR-006 zero external approvals
 applies; other protections remain enforced. No independent approval is fabricated.
 The next evidence checkpoint must record actual remote results before declaring Complete.
+
+Implementation 87406a04ea9118c83c6f88ec45a57e29926edc88 is published with successful push
+46861692916 and PR 46861726102 runs. PR #5 targets protected develop. The subsequent
+verification-evidence checkpoint must pass its own CI; integration/promotion/tag remain
+open. See test report for canonical links and tested-tree evidence.
