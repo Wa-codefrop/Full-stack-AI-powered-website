@@ -4,7 +4,7 @@ M00 and M01 Complete. M02 Curriculum and roadmaps — In Progress.
 Branch: milestone/02-roadmaps, created from verified develop and fast-forwarded to the
 M01 stable release. Owner-requested provider-neutral AI connection settings are now
 implemented and locally verified, along with the new source-backed Test pattern reference.
-Curriculum/onboarding/roadmap runtime is not yet implemented.
+Curriculum import/browser and editable preferences are now implemented locally. Roadmap runtime remains pending.
 
 M01 protected PR #5 integrated develop (e7d44b9); PR #6 promoted to main
 028b59548d40378aaa7091088bbce0ed9afc73a2. Main CI 46864098612 passed; exact tree
@@ -62,3 +62,18 @@ Draft PR #7 is open; M02 remains partial and has no completion tag.
 The subsequent evidence checkpoint records that verified application commit without
 self-embedding its own SHA. Check current Git metadata/CI for the evidence checkpoint.
 All remaining M02 roadmap/onboarding/CLO import tasks retain their incomplete status.
+
+## Curriculum and preferences checkpoint — 2026-12-02
+
+Implemented immutable source-backed curriculum browser/API (40 courses, 163 CLOs,
+778 outline segments), preserved legacy snapshots and a conservative 149-ID crosswalk.
+Optional preferences now persist per owner with transactional revisions, skip/edit/remove,
+and dashboard next action. Generic curriculum publication requires a verified signed
+capability, immutable version and atomic audit; no source authenticity is invented.
+All 113 unit/integration cases and six Chromium journeys pass, including desktop/mobile
+axe; covered API/contracts have 100% lines/functions and 96.09% branches. Twenty-eight
+negative guards pass. See CURRICULUM_AND_PREFERENCES and the M02_CURRICULUM_PREFERENCES
+test report for actual scope/limits. Full roadmap modes/scheduler/persistence/views/exports
+and approved rescheduling remain required. Diagnostics depend on M05. No M02 tag/M03.
+Prior e2d3333 push/PR CI 46874413282/46874424935 verified; this checkpoint requires
+its own exact-head publication/CI. No deployment, real vendor request or paid activation.

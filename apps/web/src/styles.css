@@ -906,3 +906,72 @@ nav a:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* Learning preferences and source-backed curriculum */
+.preferences-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+.preferences-form {
+  display: grid;
+  gap: 1.25rem;
+}
+.preferences-form label,
+.preferences-grid label {
+  display: grid;
+  gap: 0.45rem;
+  min-width: 0;
+}
+.preferences-form p a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.preferences-form fieldset {
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+.weekday-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.weekday-options label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.weekday-options input {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+.preferences-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.curriculum-course {
+  margin-top: 1rem;
+}
+.curriculum-course summary {
+  cursor: pointer;
+  padding: 0.5rem 0;
+}
+.curriculum-course summary span {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+}
+.curriculum-course li {
+  margin: 0.5rem 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 650px) {
+  .preferences-grid {
+    grid-template-columns: 1fr;
+  }
+}

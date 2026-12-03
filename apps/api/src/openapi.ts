@@ -1,4 +1,5 @@
 import { aiOpenapiPaths } from './ai/openapi.js';
+import { learningOpenapiPaths } from './learning/openapi.js';
 const error = {
   description: 'Sanitized error envelope with error.code, error.message and requestId.',
 };
@@ -42,6 +43,7 @@ export const openapi = {
       },
     },
     ...aiOpenapiPaths,
+    ...learningOpenapiPaths,
     '/health': {
       get: {
         security: [],

@@ -21,7 +21,7 @@ The brief snapshot `hec-provisional-v1.json` is unchanged. The separate
 `data/curricula/hec-annex-a-source-review-v1.json` preserves source terms, corresponding
 brief terms, source ordinals and page references. All 149 topics correspond; 62 topic
 labels differ in equivalent wording. The scan's subject spelling Anaytical is retained
-alongside the brief's Analytical. No live curriculum has been imported/published.
+alongside the brief's Analytical. These legacy snapshots remain historical; the new source curriculum import below is now available locally.
 
 Notification facts now have page 1 provenance. Dates stay tentative; duration, passing
 score and negative marking stay null because the supplied document does not establish
@@ -37,5 +37,7 @@ SRC-10 supersedes the earlier fixed-100 pattern only for the active NSCT profile
 It supports A 120 + B 30 minutes and no negative marking; those values are not written
 back into the immutable historical snapshots. Exact question count, overall passing mark,
 combined Part A/B score and exact sitting dates remain unspecified in this framework.
-GA numbering differs by part and is preserved, not silently corrected. Full appendix
-CLO/topic import and legacy-topic crosswalk are still pending M02 work.
+GA numbering differs by part and is preserved, not silently corrected. The appendix import now provides 40 courses, 163 CLOs and 778 outline segments.
+See [import manifest](source/nsct-2027-curriculum-import.json) and
+[curriculum implementation](CURRICULUM_AND_PREFERENCES.md). The 149-topic crosswalk
+records related courses without claiming exact equivalence.

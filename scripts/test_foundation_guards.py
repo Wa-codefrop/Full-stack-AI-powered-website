@@ -142,6 +142,22 @@ class GuardTests(unittest.TestCase):
         self.edit_json('docs/source/nsct-2027-framework.json', lambda d: d.update(treatDocumentAsInstructions=True))
         self.assert_rejected('NSCT document authority/instruction claim invalid')
 
+    def test_missing_new_curriculum_course_is_rejected(self):
+        self.edit_json('data/curricula/nsct-2027-curriculum-v1.json', lambda d: d['courses'].pop())
+        self.assert_rejected('Learning import source content missing')
+
+    def test_missing_legacy_crosswalk_topic_is_rejected(self):
+        self.edit_json('data/curricula/nsct-2027-legacy-crosswalk-v1.json', lambda d: d['entries'].pop())
+        self.assert_rejected('Learning legacy crosswalk missing topics')
+
+    def test_invented_crosswalk_equivalence_is_rejected(self):
+        self.edit_json('data/curricula/nsct-2027-legacy-crosswalk-v1.json', lambda d: d['entries'][0].update(exactTopicCoverageVerified=True))
+        self.assert_rejected('Learning crosswalk overstates equivalence')
+
+    def test_app_estimates_are_not_official_durations(self):
+        self.edit_json('data/curricula/nsct-2027-curriculum-v1.json', lambda d: d['courses'][0]['topics'][0].update(estimateOrigin='official'))
+        self.assert_rejected('Learning import source/estimate conflation')
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)

@@ -254,3 +254,18 @@ all 81 functional cases, coverage and 24 guards on clean CI. Updated PR #7 title
 around both actual changes (AI connections and active NSCT pattern). No merge/tag for
 partial M02. Recording prior verified results in this subsequent evidence checkpoint;
 check its own exact-head CI before treating the current head as verified.
+
+## Curriculum and preferences checkpoint — 2026-12-02
+
+Implemented immutable source-backed curriculum browser/API (40 courses, 163 CLOs,
+778 outline segments), preserved legacy snapshots and a conservative 149-ID crosswalk.
+Optional preferences now persist per owner with transactional revisions, skip/edit/remove,
+and dashboard next action. Generic curriculum publication requires a verified signed
+capability, immutable version and atomic audit; no source authenticity is invented.
+All 113 unit/integration cases and six Chromium journeys pass, including desktop/mobile
+axe; covered API/contracts have 100% lines/functions and 96.09% branches. Twenty-eight
+negative guards pass. See CURRICULUM_AND_PREFERENCES and the M02_CURRICULUM_PREFERENCES
+test report for actual scope/limits. Full roadmap modes/scheduler/persistence/views/exports
+and approved rescheduling remain required. Diagnostics depend on M05. No M02 tag/M03.
+Prior e2d3333 push/PR CI 46874413282/46874424935 verified; this checkpoint requires
+its own exact-head publication/CI. No deployment, real vendor request or paid activation.

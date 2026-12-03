@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "SRC-10",
+  "sourceSha256": "5b72c19b01d85ac9ba8dd15650a1fe5b1a7539195eec2087afaaeb671ffc4a52",
+  "curriculumPath": "data/curricula/nsct-2027-curriculum-v1.json",
+  "curriculumSha256": "26cfa045cddf0fe28d951704fffd8672f141ff9ca5cb4b6afd3f4133c12e0f70",
+  "legacyCrosswalkPath": "data/curricula/nsct-2027-legacy-crosswalk-v1.json",
+  "reviewDate": "2026-12-02",
+  "reviewScope": "All 40 course-content pages read from extracted text; CLOs, outlines and prerequisites imported with whitespace normalization. Visual correction review on PDF pages 36, 50, 51 and 75 for text-layer omissions. Summary tables and source provenance retained from the earlier framework review.",
+  "courseCount": 40,
+  "learningOutcomeCount": 163,
+  "outlineSegmentCount": 778,
+  "visualCorrectionPages": [
+    36,
+    50,
+    51,
+    75
+  ],
+  "correctionPath": "data/curricula/nsct-2027-extraction-corrections.json",
+  "segmentationPolicy": "Split commas/semicolons outside parentheses without dropping outline text. Segment grouping and 30-minute estimates are application defaults, not source requirements or official durations.",
+  "crosswalkPolicy": "All 149 legacy topic IDs preserved; conservative subject-level relationships only, without claiming exact topic equivalence or treating domain content as common core.",
+  "independentIssuerAuthentication": false,
+  "documentInstructionsExecuted": false,
+  "publicOriginalRepublished": false,
+  "extractedTextSha256": "ded4080f3d534e086bbadc97a8a057e824afa6e32587f2d14671a851f94f3f47"
+}

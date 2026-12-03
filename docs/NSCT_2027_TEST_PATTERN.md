@@ -51,3 +51,7 @@ and exact 25/3% domain-course shares would require a total divisible by 120, out
 source's approximate 50–70 range. A real practice assembler must define and disclose a
 reviewed rounding policy and actual allocations, rather than claim all course percentages
 are simultaneously exact. No official rounding tolerance is specified in this framework.
+
+The subsequent [curriculum import](CURRICULUM_AND_PREFERENCES.md) now exposes all
+40 course outlines and CLOs with source pages. The source pattern reference remains
+separate from the future exam-attempt and roadmap engines.

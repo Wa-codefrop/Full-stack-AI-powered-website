@@ -7,6 +7,8 @@ import { AuthActionPage, AuthPage } from './pages/auth';
 import { Account, Dashboard, Workspace } from './pages/workspace';
 import { AiSettings } from './pages/ai-settings';
 import { ExamPattern } from './pages/exam-pattern';
+import { LearningPreferencesPage } from './pages/learning-preferences';
+import { CurriculumPage } from './pages/curriculum';
 import './styles.css';
 
 document.documentElement.dataset.theme =
@@ -37,6 +39,8 @@ createRoot(document.getElementById('root')!).render(
                 <Route path="/account" element={<Account />} />
                 <Route path="/settings/ai" element={<AiSettings />} />
                 <Route path="/exam-pattern" element={<ExamPattern />} />
+                <Route path="/preferences" element={<LearningPreferencesPage />} />
+                <Route path="/curriculum" element={<CurriculumPage />} />
               </Route>
             </Route>
             <Route

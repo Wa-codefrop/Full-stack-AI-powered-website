@@ -3,7 +3,7 @@
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS and the preserved brief.
 M00 and M01 are Complete. M02 has owner-requested AI connection settings implemented
 and locally verified; the new source-backed Test pattern reference is also implemented.
-Curriculum/onboarding/roadmap runtime remains pending.
+Curriculum import/browser and editable preferences are implemented locally; roadmap runtime remains pending.
 M01 main commit 028b59548d40378aaa7091088bbce0ed9afc73a2 passed CI 46864098612,
 with exactly the tested tree. Protected PRs #5/#6 merged. Annotated milestone-01-complete
 object 0b03bf0c53a853dee3b86ccba581d9f073be2b1c peels to that main commit remotely.
@@ -99,3 +99,18 @@ Prior AI implementation 8df0834 is pushed with successful push/PR CI 46870357492
 published, exact remote SHA matched, and push 46873821586/PR 46873827667 succeeded.
 The subsequent evidence checkpoint must have its own exact-head CI verified.
 M02 stays In Progress; do not create a partial tag or start M03.
+
+## Curriculum and preferences checkpoint — 2026-12-02
+
+Implemented immutable source-backed curriculum browser/API (40 courses, 163 CLOs,
+778 outline segments), preserved legacy snapshots and a conservative 149-ID crosswalk.
+Optional preferences now persist per owner with transactional revisions, skip/edit/remove,
+and dashboard next action. Generic curriculum publication requires a verified signed
+capability, immutable version and atomic audit; no source authenticity is invented.
+All 113 unit/integration cases and six Chromium journeys pass, including desktop/mobile
+axe; covered API/contracts have 100% lines/functions and 96.09% branches. Twenty-eight
+negative guards pass. See CURRICULUM_AND_PREFERENCES and the M02_CURRICULUM_PREFERENCES
+test report for actual scope/limits. Full roadmap modes/scheduler/persistence/views/exports
+and approved rescheduling remain required. Diagnostics depend on M05. No M02 tag/M03.
+Prior e2d3333 push/PR CI 46874413282/46874424935 verified; this checkpoint requires
+its own exact-head publication/CI. No deployment, real vendor request or paid activation.

@@ -255,10 +255,10 @@
         2
       ],
       "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
-      "implementation": null,
+      "implementation": "apps/web/src/pages/learning-preferences.tsx",
       "requiredTest": "Scenario coverage of every clause in brief §5; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M02_CURRICULUM_PREFERENCES_CHECKS.md",
+      "status": "Partial: local editable owner preferences; diagnostics/roadmap next action and cloud gates pending"
     },
     {
       "id": "SR-06",
@@ -269,10 +269,10 @@
         2
       ],
       "designArtifact": "data/curricula/hec-provisional-v1.json",
-      "implementation": null,
+      "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned",
+      "testEvidence": "docs/test-reports/M02_CURRICULUM_PREFERENCES_CHECKS.md",
+      "status": "Partial: source curriculum import/browser and immutable generic publication; legacy runtime/template and cloud gates pending",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -483,10 +483,10 @@
         2
       ],
       "designArtifact": "data/curricula/hec-provisional-v1.json",
-      "implementation": null,
+      "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.11; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned",
+      "testEvidence": "docs/test-reports/M02_CURRICULUM_PREFERENCES_CHECKS.md",
+      "status": "Partial: source curriculum import/browser and immutable generic publication; legacy runtime/template and cloud gates pending",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -2975,10 +2975,10 @@
         2
       ],
       "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
-      "implementation": "apps/web/src/pages/auth.tsx",
+      "implementation": "apps/web/src/pages/learning-preferences.tsx",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for student registration and onboarding",
-      "testEvidence": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
-      "status": "Partial: local M01; later/cloud gates pending"
+      "testEvidence": "docs/test-reports/M02_CURRICULUM_PREFERENCES_CHECKS.md",
+      "status": "Partial: local editable owner preferences; diagnostics/roadmap next action and cloud gates pending"
     },
     {
       "id": "FR-002",
@@ -3263,10 +3263,10 @@
         2
       ],
       "designArtifact": "data/curricula/hec-provisional-v1.json",
-      "implementation": null,
+      "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for versioned generic curricula and official provenance",
-      "testEvidence": null,
-      "status": "Planned",
+      "testEvidence": "docs/test-reports/M02_CURRICULUM_PREFERENCES_CHECKS.md",
+      "status": "Partial: source curriculum import/browser and immutable generic publication; legacy runtime/template and cloud gates pending",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -3283,10 +3283,10 @@
         5
       ],
       "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
-      "implementation": null,
+      "implementation": "apps/web/src/pages/learning-preferences.tsx",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for optional diagnostic and adjustable preferences",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M02_CURRICULUM_PREFERENCES_CHECKS.md",
+      "status": "Partial: local editable owner preferences; diagnostics/roadmap next action and cloud gates pending"
     },
     {
       "id": "FR-023",

@@ -9,7 +9,7 @@ flowchart TB
   M0 --> FE[COMPLETE M01: React UI / Auth / route guard]
   FE --> Auth[LOCAL M01: Firebase identity verification]
   Auth --> Policy[LOCAL M01: API ownership + capabilities]
-  Policy --> Data[LOCAL profiles; PENDING curricula and evidence]
+  Policy --> Data[LOCAL profiles, curriculum and preferences; PENDING evidence]
   Policy --> Roadmap[IN PROGRESS M02: planning; no roadmap runtime]
   Roadmap --> Graph[PENDING M03: evidence graph + accessible list]
   Data --> Context[PENDING M04: private context + consent + quota]
@@ -33,9 +33,9 @@ packages/contracts and infra/firebase for local M01 authentication. Test evidenc
 in test-reports/M01_AUTHENTICATION_CHECKS.md. All later product modules and cloud
 resources remain pending. M00 remote completion is verified in .project/verified-milestones.json;
 M01 exact-head CI/protected merges/remote tag are verified. M02 AI connection settings
-are implemented and locally tested; curriculum/onboarding/roadmap runtime is pending.
+are implemented and locally tested; curriculum/browser/preferences are local; roadmap runtime remains pending.
 
 ADR-008/SRC-10 is now the active NSCT test-pattern authority. /exam-pattern and source
-schemas/data are implemented and locally tested; full CLO/topic import, roadmap engine
+schemas/data are implemented and locally tested; CLO/topic import is local; roadmap engine
 and M05 exam/grader remain pending. Legacy 149-topic data is preserved, not the active
 fixed-count blueprint. See M02_NSCT_FRAMEWORK_CHECKS for actual scope/evidence.

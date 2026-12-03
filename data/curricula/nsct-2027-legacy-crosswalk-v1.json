@@ -1,0 +1,1942 @@
+{
+  "schemaVersion": 1,
+  "legacyVersion": "annex-a-source-review-v1",
+  "activeVersion": "curriculum-v1",
+  "reviewPolicy": "Conservative subject-level relationship review only. Related courses do not establish equivalence or complete topic coverage. Preserve every legacy topic; do not invent it as an explicit current-framework topic. Programme-specific courses apply only to that programme.",
+  "entries": [
+    {
+      "legacyTopicId": "hec-06-01",
+      "legacySourceName": "Data Communication",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "computer-networks",
+        "cs-3",
+        "it-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-06-02",
+      "legacySourceName": "Computer Networks",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "computer-networks",
+        "cs-3",
+        "it-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-06-03",
+      "legacySourceName": "Data Link Layer",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "computer-networks",
+        "cs-3",
+        "it-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-06-04",
+      "legacySourceName": "Network Layer",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "computer-networks",
+        "cs-3",
+        "it-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-06-05",
+      "legacySourceName": "Transport Layer",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "computer-networks",
+        "cs-3",
+        "it-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-06-06",
+      "legacySourceName": "Application Layer",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "computer-networks",
+        "cs-3",
+        "it-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-06-07",
+      "legacySourceName": "Wireless Networks",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "computer-networks",
+        "cs-3",
+        "it-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-06-08",
+      "legacySourceName": "Cloud Computing",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "computer-networks",
+        "cs-3",
+        "it-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-06-09",
+      "legacySourceName": "Network Security (Networks Perspective)",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "computer-networks",
+        "cs-3",
+        "it-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-06-10",
+      "legacySourceName": "Next Generation Networks",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "computer-networks",
+        "cs-3",
+        "it-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-01",
+      "legacySourceName": "Programming Fundamentals",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-02",
+      "legacySourceName": "Data Types & Variables",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-03",
+      "legacySourceName": "Operators & Expressions",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-04",
+      "legacySourceName": "Control Structures",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-05",
+      "legacySourceName": "Functions / Methods,",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-06",
+      "legacySourceName": "Input / Output Handling,",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-07",
+      "legacySourceName": "Strings & Text Processing",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-08",
+      "legacySourceName": "Arrays & Collections",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-09",
+      "legacySourceName": "Object-Oriented Programming (OOP)",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-10",
+      "legacySourceName": "Memory Management Concepts",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-11",
+      "legacySourceName": "Exception & Error Handling",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-12",
+      "legacySourceName": "Modules, Packages & Libraries",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-13",
+      "legacySourceName": "Advanced Programming Concepts",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-14",
+      "legacySourceName": "Concurrency & Parallelism (Introductory)",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-15",
+      "legacySourceName": "Debugging, Testing & Optimization",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-02-16",
+      "legacySourceName": "Software Development Practices",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "object-oriented-programming"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-01",
+      "legacySourceName": "Foundations of Data Structure and Algorithms",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-02",
+      "legacySourceName": "Linear Data Structures",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-03",
+      "legacySourceName": "Non-Linear Data Structures",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-04",
+      "legacySourceName": "Searching Algorithms",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-05",
+      "legacySourceName": "Sorting Algorithms",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-06",
+      "legacySourceName": "Hashing",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-07",
+      "legacySourceName": "Tree Algorithms",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-08",
+      "legacySourceName": "Graph Algorithms",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-09",
+      "legacySourceName": "Algorithm Design Techniques",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-10",
+      "legacySourceName": "Advanced Data Structures",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-11",
+      "legacySourceName": "String Algorithms",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-03-12",
+      "legacySourceName": "Complexity & Optimization",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "data-structures",
+        "analysis-of-algorithms"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-01",
+      "legacySourceName": "Introduction to Operating Systems",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-02",
+      "legacySourceName": "Operating System Structures",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-03",
+      "legacySourceName": "Process Management",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-04",
+      "legacySourceName": "CPU Scheduling",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-05",
+      "legacySourceName": "Thread Management",
+      "legacyPdfPage": 2,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-06",
+      "legacySourceName": "Concurrency & Synchronization",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-07",
+      "legacySourceName": "Deadlocks",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-08",
+      "legacySourceName": "Memory Management",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-09",
+      "legacySourceName": "File System Management",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-10",
+      "legacySourceName": "Secondary Storage Management",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-11",
+      "legacySourceName": "Input / Output Systems",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-09-12",
+      "legacySourceName": "Protection & Security",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "operating-systems"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-01",
+      "legacySourceName": "Introduction to Software Engineering",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-02",
+      "legacySourceName": "Software Process Models",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-03",
+      "legacySourceName": "Agile Software Development",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-04",
+      "legacySourceName": "Software Requirements Engineering",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-05",
+      "legacySourceName": "Software Project Management",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-06",
+      "legacySourceName": "Software Design",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-07",
+      "legacySourceName": "Software Architecture",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-08",
+      "legacySourceName": "User Interface Design",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-09",
+      "legacySourceName": "Software Implementation & Coding",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-10",
+      "legacySourceName": "Software Testing",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-11",
+      "legacySourceName": "Software Maintenance & Evolution",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-12",
+      "legacySourceName": "Software Quality Assurance",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-13",
+      "legacySourceName": "Software Metrics & Measurement",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-14",
+      "legacySourceName": "Software Configuration Management",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-15",
+      "legacySourceName": "Software Risk Management",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-07-16",
+      "legacySourceName": "Software Security Engineering",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "software-engineering",
+        "se-1",
+        "se-2",
+        "se-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-01",
+      "legacySourceName": "Introduction to Web Development",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-02",
+      "legacySourceName": "Web Architecture & Protocols",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-03",
+      "legacySourceName": "HTML Fundamentals",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-04",
+      "legacySourceName": "CSS Fundamentals",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-05",
+      "legacySourceName": "Advanced CSS & Responsive Design",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-06",
+      "legacySourceName": "JavaScript Fundamentals",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-07",
+      "legacySourceName": "Advanced JavaScript",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-08",
+      "legacySourceName": "Frontend Frameworks & Libraries",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-09",
+      "legacySourceName": "Backend Development Fundamentals",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-10",
+      "legacySourceName": "Server-Side Programming",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-11",
+      "legacySourceName": "Databases for Web Applications",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-12",
+      "legacySourceName": "Web Security",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-13",
+      "legacySourceName": "Web Performance & Optimization",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-14",
+      "legacySourceName": "Web Testing & Debugging",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-15",
+      "legacySourceName": "Deployment & Hosting",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-16",
+      "legacySourceName": "Web APIs & Integration",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-05-17",
+      "legacySourceName": "Modern Web Development Practices",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "it-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-01",
+      "legacySourceName": "Introduction to AI, ML & Data Analytics",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-02",
+      "legacySourceName": "Mathematical Foundations",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-03",
+      "legacySourceName": "Python for AI & Data Analytics",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-04",
+      "legacySourceName": "Data Collection & Pre-processing",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-05",
+      "legacySourceName": "Exploratory Data Analysis (EDA)",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-06",
+      "legacySourceName": "Supervised Learning",
+      "legacyPdfPage": 3,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-07",
+      "legacySourceName": "Ensemble Learning",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-08",
+      "legacySourceName": "Unsupervised Learning",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-09",
+      "legacySourceName": "Model Evaluation & Validation",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-10",
+      "legacySourceName": "Feature Engineering & Selection",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-11",
+      "legacySourceName": "Deep Learning Fundamentals",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-12",
+      "legacySourceName": "Advanced Deep Learning",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-13",
+      "legacySourceName": "Natural Language Processing (NLP)",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-14",
+      "legacySourceName": "Computer Vision",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-15",
+      "legacySourceName": "Big Data Analytics (Introductory)",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-16",
+      "legacySourceName": "Model Deployment & MLOps Basics",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-08-17",
+      "legacySourceName": "AI Ethics, Security & Privacy",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "artificial-intelligence",
+        "ai-1",
+        "ai-2",
+        "ai-3",
+        "ds-1",
+        "ds-2",
+        "ds-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-01",
+      "legacySourceName": "Introduction to Cyber Security",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-02",
+      "legacySourceName": "Security Fundamentals & Principles",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-03",
+      "legacySourceName": "Cryptography Basics",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-04",
+      "legacySourceName": "Network Security",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-05",
+      "legacySourceName": "Operating System Security",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-06",
+      "legacySourceName": "Web Application Security",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-07",
+      "legacySourceName": "Malware & Attack Techniques",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-08",
+      "legacySourceName": "Authentication & Access Control",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-09",
+      "legacySourceName": "Secure Software Development",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-10",
+      "legacySourceName": "Wireless & Mobile Security",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-11",
+      "legacySourceName": "Cloud & Virtualization Security",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-12",
+      "legacySourceName": "Digital Forensics",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-13",
+      "legacySourceName": "Incident Response & Management",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-14",
+      "legacySourceName": "Security Monitoring & Auditing",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-15",
+      "legacySourceName": "Cyber Laws & Ethics",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-10-16",
+      "legacySourceName": "Emerging Trends in Cyber Security",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "information-security",
+        "cy-1",
+        "cy-2",
+        "cy-3"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-01",
+      "legacySourceName": "Introduction to Database Systems",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-02",
+      "legacySourceName": "Database System Architecture",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-03",
+      "legacySourceName": "Data Models",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-04",
+      "legacySourceName": "Relational Database Concepts",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-05",
+      "legacySourceName": "Relational Algebra & Calculus",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-06",
+      "legacySourceName": "Structured Query Language (SQL)",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-07",
+      "legacySourceName": "Advanced SQL",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-08",
+      "legacySourceName": "Database Design & Normalization",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-09",
+      "legacySourceName": "Transaction Management",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-10",
+      "legacySourceName": "Concurrency Control",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-11",
+      "legacySourceName": "Recovery Management",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-12",
+      "legacySourceName": "Indexing & File Organization",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-13",
+      "legacySourceName": "Query Processing & Optimization",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-14",
+      "legacySourceName": "Database Security",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-15",
+      "legacySourceName": "Distributed Databases",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-16",
+      "legacySourceName": "NoSQL & Modern Databases",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-04-17",
+      "legacySourceName": "Data Warehousing & Data Mining (Introductory)",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "database-systems",
+        "it-2"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-01",
+      "legacySourceName": "Introduction to Problem Solving",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-02",
+      "legacySourceName": "Problem Understanding & Analysis",
+      "legacyPdfPage": 4,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-03",
+      "legacySourceName": "Logical Reasoning Fundamentals",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-04",
+      "legacySourceName": "Algorithms & Flow Control",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-05",
+      "legacySourceName": "Data Representation & Abstraction",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-06",
+      "legacySourceName": "Pattern Recognition & Generalization",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-07",
+      "legacySourceName": "Mathematical & Quantitative Reasoning",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-08",
+      "legacySourceName": "Algorithmic Thinking",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-09",
+      "legacySourceName": "Critical Thinking & Decision Making",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-10",
+      "legacySourceName": "Debugging & Error Analysis",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-11",
+      "legacySourceName": "Complexity & Efficiency Awareness",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-12",
+      "legacySourceName": "Problem Solving Using Programming",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-13",
+      "legacySourceName": "Data-Driven Problem Solving",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-14",
+      "legacySourceName": "Creative & Innovative Thinking",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-15",
+      "legacySourceName": "Real-World Problem Solving",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    },
+    {
+      "legacyTopicId": "hec-01-16",
+      "legacySourceName": "Communication & Documentation of Solutions",
+      "legacyPdfPage": 5,
+      "relatedCourseIds": [
+        "programming-fundamentals",
+        "analysis-of-algorithms",
+        "cs-1"
+      ],
+      "relationship": "related-course-only",
+      "exactTopicCoverageVerified": false,
+      "disposition": "preserved-in-legacy-source"
+    }
+  ]
+}

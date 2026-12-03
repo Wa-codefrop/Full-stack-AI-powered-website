@@ -140,3 +140,11 @@ RoadmapCreate includes mode, optional curriculum/version, start/target dates, ti
 UploadIntentInput includes filename, declared bytes/MIME and safe association IDs; server derives object ID/owner/quota reservation. Completion verifies actual generation/signature/size. FileJobInput selects an allowlisted operation and bounded settings over owned available file IDs; no command/path/URL fields. AnalyticsEvent metadata is a discriminated allowlist; LeadInput consent is purpose-specific. Admin DTOs reject roles/keys or private records outside their capability. User score/mastery setters and unrestricted AI/tool-execution routes deliberately do not exist.
 
 Backend rate limits must be shared across replicas, configured per environment and tested for races. Idempotency binds uid+operation+request hash, lasts at least the retry window (proposed 24 h) and returns 409 on changed payload. Requests reserve quota before provider/job work. Server timestamps/deadlines govern exams. Audit is content-free and append-only. OpenAPI examples use synthetic data only.
+
+## Implemented M02 curriculum/preferences subset
+
+Actual local routes and contracts are documented in [Curriculum and preferences](CURRICULUM_AND_PREFERENCES.md)
+and the runtime OpenAPI document. Generic publication currently uses POST
+`/api/v1/admin/curriculum-versions` with a complete immutable version, a 64 KiB ceiling
+and a verified `curriculum:publish` capability. The draft/publish endpoints in the larger
+planned inventory are not implemented by that simpler local publication operation.

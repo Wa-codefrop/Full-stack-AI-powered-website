@@ -13,6 +13,8 @@ export default defineConfig({
         'apps/api/src/ai/{service,vault,providers,transport,repository,routes}.ts',
         'packages/contracts/src/{index,ai,exam-framework}.ts',
         'apps/api/src/exams/framework.ts',
+        'packages/contracts/src/learning.ts',
+        'apps/api/src/learning/{curricula,preferences,catalogue,routes}.ts',
       ],
       reporter: ['text', 'json-summary', 'html'],
       thresholds: { branches: 90, functions: 90, lines: 90, statements: 90 },

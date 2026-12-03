@@ -2,6 +2,7 @@
 """Validate planning artifacts. This does not verify application or cloud behavior."""
 import argparse
 from verify_nsct_framework import verify_framework
+from verify_learning_import import verify_learning_import
 import hashlib
 import json
 import math
@@ -175,6 +176,7 @@ def verify(root):
                 'Local supplied PDF archive checksum mismatch')
 
     verify_framework(root, c)
+    verify_learning_import(root, c)
 
     entities = json.loads((root / 'docs/contracts/database-entities.json').read_text())['entities']
     c.check(set(e['entity'] for e in entities) == set(EXPECTED_ENTITIES), 'Missing logical database entities')

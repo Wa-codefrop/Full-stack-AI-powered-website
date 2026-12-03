@@ -29,3 +29,10 @@
  150 minutes, approximately 50–70 MCQs, 75/25 core-domain and separate prompt rubric.
 - Added authenticated Test pattern reference/programme selector; preserved old 149-topic
  snapshots and unknown global pass/combined rules. 81 local functional cases and 24 guards pass.
+
+## M02 curriculum/preferences local checkpoint — 2026-12-02
+
+- Import source outlines/CLOs for all ten NSCT programmes, retain legacy snapshots and conservative crosswalk.
+- Add source curriculum browser and optional editable owner preferences with revision conflict protection.
+- Add immutable generic publication API with verified capability and atomic audit.
+- Validate source coverage, ownership, races, direct-rule denials and accessible browser journeys; roadmaps remain pending.

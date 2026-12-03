@@ -48,3 +48,8 @@ The **Test pattern** page (/exam-pattern) follows the supplied NSCT 2027 framewo
 120-minute approximately 50–70 MCQ Part A plus a separate 30-minute prompt task. Browse
 programme-specific courses and marking guidance. This is a pattern reference; the full
 exam/roadmap engine remains in progress. See [source-backed specification](docs/NSCT_2027_TEST_PATTERN.md).
+
+The **Curriculum library** (/curriculum) now includes all ten programmes’ course outlines
+and CLOs. **Learning preferences** (/preferences) are optional, editable and owner-scoped.
+See [implementation and source limits](docs/CURRICULUM_AND_PREFERENCES.md).
+Roadmap creation and scheduling remain in progress.

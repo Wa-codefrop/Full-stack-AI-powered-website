@@ -1,0 +1,28 @@
+{
+  "36": {
+    "outcomes": {
+      "CLO-1": "Explain what is meant by “best”, “expected”, and “worst” case behavior of an algorithm"
+    },
+    "outlineReplacements": [
+      ["Big- -o, little- recurrence relations", "Big-O, Big Ω, Big Θ, little-o, little-ω, Sorting Algorithm analysis, loop invariants, Recursion and recurrence relations"]
+    ]
+  },
+  "50": {
+    "outlineReplacements": [
+      ["Finite automata Pumping lemma", "Finite automata (FAs), Transition graphs (TGs), NFAs, Kleene’s theorem, Transducers (automata with output), Pumping lemma"],
+      ["Context sensitive languages, Turing machines", "Context sensitive languages, grammars and linear bounded automata (LBA), Chomsky’s hierarchy of grammars. Turing Machines Theory: Turing machines"]
+    ]
+  },
+  "51": {
+    "outcomes": {
+      "CLO-2": "Analyze processor performance using execution time, CPI, clock rate and Amdahl’s law"
+    },
+    "outlineReplacements": [["energy;", "Computer abstractions and technology, performance metrics and benchmarks, Amdahl’s law, power and energy;"]]
+  },
+  "75": {
+    "outcomes": {
+      "CLO-2": "Analyze processor performance using execution time, CPI, clock rate and Amdahl’s law"
+    },
+    "outlineReplacements": [["energy;", "Computer abstractions and technology, performance metrics and benchmarks, Amdahl’s law, power and energy;"]]
+  }
+}

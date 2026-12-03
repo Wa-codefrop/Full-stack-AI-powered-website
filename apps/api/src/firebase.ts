@@ -11,6 +11,8 @@ import { credentialVault } from './ai/vault.js';
 import { vaultKey } from './ai/key.js';
 import { aiIntegrationService } from './ai/service.js';
 import { providerTransport } from './ai/transport.js';
+import { preferencesRepository } from './learning/preferences.js';
+import { curriculumCatalogue } from './learning/catalogue.js';
 
 export function firebaseServices(config: AppConfig) {
   if (config.local) {
@@ -106,5 +108,11 @@ export function firebaseServices(config: AppConfig) {
     vault: key ? credentialVault(key) : undefined,
     transport: providerTransport(),
   });
-  return { identities, profiles, aiIntegrations };
+  return {
+    identities,
+    profiles,
+    aiIntegrations,
+    preferences: preferencesRepository(db),
+    catalogue: curriculumCatalogue(db),
+  };
 }

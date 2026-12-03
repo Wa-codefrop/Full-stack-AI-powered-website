@@ -19,6 +19,7 @@ import { Button } from '../components/ui/button';
 import { api } from '../lib/api';
 import { useSession } from '../lib/session';
 import { isLocalWorkspace } from '../lib/firebase';
+import { usePreferences } from './learning-preferences';
 
 export function useProfile() {
   const { user } = useSession();
@@ -66,6 +67,14 @@ export function Workspace() {
           <NavLink to="/exam-pattern">
             <FileText size={20} aria-hidden="true" />
             Test pattern
+          </NavLink>
+          <NavLink to="/preferences">
+            <UserRound size={20} aria-hidden="true" />
+            Learning preferences
+          </NavLink>
+          <NavLink to="/curriculum">
+            <BookOpen size={20} aria-hidden="true" />
+            Curriculum library
           </NavLink>
         </nav>
         <div className="sidebar-note">
@@ -118,12 +127,31 @@ export function Workspace() {
 }
 export function Dashboard() {
   const profile = useProfile();
+  const preferences = usePreferences();
   const { user } = useSession();
   return (
     <>
       <p className="eyebrow">YOUR NEXT CHAPTER</p>
       <h1>Welcome, {profile.data?.displayName ?? 'learner'}.</h1>
       <p className="page-intro">A little focus today can take you a long way.</p>
+      {preferences.data && (
+        <section className="card next-action">
+          <h2>
+            {preferences.data.revision
+              ? 'Your next learning action'
+              : 'Make a plan that fits your life'}
+          </h2>
+          <p>
+            {preferences.data.preferences.objectives ??
+              'Choose your learning goals and review the curriculum before building your study plan.'}
+          </p>
+          <Button asChild>
+            <Link to={preferences.data.revision ? '/curriculum' : '/preferences'}>
+              {preferences.data.revision ? 'Explore your curriculum' : 'Set learning preferences'}
+            </Link>
+          </Button>
+        </section>
+      )}
       <section className="welcome-card">
         <div>
           <span className="eyebrow">MAKE YOURSELF AT HOME</span>

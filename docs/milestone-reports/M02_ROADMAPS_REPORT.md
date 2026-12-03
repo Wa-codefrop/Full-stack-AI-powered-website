@@ -38,3 +38,18 @@ scope remains incomplete; no M02 completion tag. Prior AI checkpoint 8df0834 pus
 Framework/reference application checkpoint 0441338 is published with exact remote SHA
 verification and successful push/PR runs 46873821586/46873827667. PR #7 remains draft;
 M02 full scope is incomplete. This evidence update does not create a completion tag.
+
+## Curriculum and preferences checkpoint — 2026-12-02
+
+Implemented immutable source-backed curriculum browser/API (40 courses, 163 CLOs,
+778 outline segments), preserved legacy snapshots and a conservative 149-ID crosswalk.
+Optional preferences now persist per owner with transactional revisions, skip/edit/remove,
+and dashboard next action. Generic curriculum publication requires a verified signed
+capability, immutable version and atomic audit; no source authenticity is invented.
+All 113 unit/integration cases and six Chromium journeys pass, including desktop/mobile
+axe; covered API/contracts have 100% lines/functions and 96.09% branches. Twenty-eight
+negative guards pass. See CURRICULUM_AND_PREFERENCES and the M02_CURRICULUM_PREFERENCES
+test report for actual scope/limits. Full roadmap modes/scheduler/persistence/views/exports
+and approved rescheduling remain required. Diagnostics depend on M05. No M02 tag/M03.
+Prior e2d3333 push/PR CI 46874413282/46874424935 verified; this checkpoint requires
+its own exact-head publication/CI. No deployment, real vendor request or paid activation.

@@ -16,6 +16,9 @@ import { openapi } from './openapi.js';
 import { aiIntegrationRoutes } from './ai/routes.js';
 import type { AiIntegrationService } from './ai/types.js';
 import { activeExamFramework } from './exams/framework.js';
+import { learningRoutes } from './learning/routes.js';
+import type { PreferencesRepository } from './learning/preferences.js';
+import type { CurriculumCatalogue } from './learning/catalogue.js';
 
 type Dependencies = {
   config: AppConfig;
@@ -23,12 +26,16 @@ type Dependencies = {
   profiles: ProfileRepository;
   logger?: Logger;
   aiIntegrations?: AiIntegrationService;
+  preferences?: PreferencesRepository;
+  catalogue?: CurriculumCatalogue;
 };
 export function createApp({
   config,
   identities,
   profiles,
   aiIntegrations,
+  preferences,
+  catalogue,
   logger = pino({ level: 'info' }),
 }: Dependencies) {
   const app = express();
@@ -122,6 +129,7 @@ export function createApp({
     send(res, { status: 'ok' });
   });
   if (aiIntegrations) protectedApi.use(aiIntegrationRoutes(aiIntegrations));
+  if (preferences) protectedApi.use(learningRoutes(preferences, catalogue));
   app.use('/api/v1', protectedApi);
   app.use((_req, _res, next) => next(new ApiError(404, 'NOT_FOUND', 'Resource not found.')));
   app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {

@@ -2,15 +2,15 @@
 
 M00/M01 are Complete; protected merges, main CI and annotated remote tags are verified.
 M02 starts from the verified M01 stable release. Owner-requested AI connection settings
-are locally verified; curriculum/onboarding/roadmap functionality remains pending.
+are locally verified; curriculum import/browser and editable preferences now pass local checks; roadmaps remain pending.
 
 | ID | Priority/status | Task | Acceptance |
 |---|---|---|---|
 | M02-AI-CONNECTIONS | Published; CI passed (8df0834) | User-selected providers/models with encrypted keys and connection test | 62 local cases, no real-vendor verification |
 | M02-FRAMEWORK | Published; CI passed (0441338) | Apply owner-supplied NSCT framework and expose pattern reference | Active 150-minute/two-part/75–25 pattern; 81 runtime cases and 24 guards |
 | M02-PLAN | P0 In Progress | Translate full brief §§5–7 and M02 into executable contracts | Preserve all clauses, dependencies and unknown exam policy |
-| M02-CURRICULUM | P0 Pending | Generic versioned curricula, source-preserving HEC import, administrative edits | 149 topics/weights/source refs; DAG validation; immutable versions |
-| M02-ONBOARDING | P0 Pending | Optional minimized student preferences with later editing | Owner-scoped persistence and personalized next action |
+| M02-CURRICULUM | P0 In Progress | 40-course/163-CLO/778-segment source import and generic immutable publication locally verified; legacy runtime/template integration remains | All-source preservation, DAG, immutable versions |
+| M02-ONBOARDING | P0 In Progress | Optional editable preferences with transactional ownership/revision checks locally verified; roadmap next action pending | Saved answers, skip/edit/remove, isolated accounts; diagnostics depend on M05 |
 | M02-SCHEDULER | P0 Pending | Deterministic manual/generated/hybrid/template and rescheduling contracts | Dates/rest/budgets/prerequisites/impossibility/completion preservation |
 | M02-ROADMAP-UI | P0 Pending | All requested views, customizations and exports | Actual persisted journeys; official exclusion acknowledgment |
 | M02-SECURITY-TESTS | P0 Pending | Business/owner/race/coverage/regression checks | All M01 regressions retained; no fake provider evidence |
