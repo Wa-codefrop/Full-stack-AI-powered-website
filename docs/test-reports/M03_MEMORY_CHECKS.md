@@ -1,6 +1,7 @@
 # M03 memory checks — 2026-12-04
 
-Status: local acceptance passed; protected release gates remain. No M03 completion tag or M04 work.
+Status: Complete — 2026-12-05. Local acceptance, protected merges, exact main CI/tree
+and annotated remote completion tag are verified; M04 has not started.
 
 Final full local suite: 219 unit/integration cases (163 unit + 56 real Firebase integration)
 and eleven Chromium journeys, 230 unique functional cases total. Covered API/contracts:
@@ -27,11 +28,10 @@ notes/confidence/session persistence, title correction, all six earned/self-repo
 using synthetic internal graded fixtures, retention estimate labels, optional deletion
 without grade loss, all scored archive, JSON/SVG safety, desktop/mobile/dark axe and
 overflow, account isolation and earlier auth/AI/curriculum/roadmap regressions. Screenshots
-under ignored .local/qa require visual inspection before reporting final verification.
+under ignored .local/qa were visually inspected.
 
 Graph dependency: exact @xyflow/react 13.0.3, Node/React peers and permissive licenses
-reviewed; transitives locked. Type/lint/build pass at earlier checkpoint; final checks
-follow edits. Fresh audit: 14 moderate development-tool findings, zero runtime/high/critical.
+reviewed; transitives locked. Final type/lint/build checks pass. Fresh audit: 14 moderate development-tool findings, zero runtime/high/critical.
 Native build/real vendor/cloud proof remains unverified. No paid or production services.
 
 Real assessed attempts arrive in M05, mentor advice in M04 and adaptive revision/reminders
@@ -68,3 +68,12 @@ dark evidence screenshots were inspected. The full 230-case run and focused asse
 are green. An earlier follow-up stalled during export and did not count as verification;
 its clean rerun passed without changing product code or test limits. A permission-review
 timeout on test launch was retried once and approved; no permission change was required.
+
+## Verified release — 2026-12-05
+
+M03 release: b36c355244faba977eb032310a5cbb4181170e85, tested tree 59feadd2d3c77a9f4d67a04cbb09cc91490609a6.
+Protected PRs #11/#12 merged; exact main CI 47432043549 passed. Annotated
+milestone-03-complete object 5031093b72e1a01f9e2b5e80182d84c09cb4b6a5 peels to that main commit remotely.
+Machine evidence: .project/verified-milestones.json. This subsequent documentation
+checkpoint records external proof; verify its own publication/CI from current GitHub
+metadata without embedding its own SHA. ADR-006 protections remain enforced.

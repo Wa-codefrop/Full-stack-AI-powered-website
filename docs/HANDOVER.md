@@ -1,26 +1,22 @@
-# Handover — 2026-12-04
+# Handover — 2026-12-05
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS, state JSON, MEMORY_MAP,
-the full preserved brief and ADR-006/007/008/009 before changing the repository. M00/M01/M02
-are Complete. M03 is In Progress on milestone/03-memory-map; M04–M12 are Not Started.
-Read M03_IMPLEMENTATION_PLAN, MEMORY_MAP_ENGINE and M03_MEMORY_CHECKS. A study
-checkbox or confidence report must never grant mastery. New memory code is local and
-under full acceptance; no M03 tag or M04 work.
+the complete preserved brief and ADR-006/007/008/009 before changes. M00–M03 are Complete;
+M04–M12 are Not Started. Read MEMORY_MAP_ENGINE, M03_MEMORY_CHECKS and the M03 report.
+A study checkbox or confidence report must never grant mastery. Real M05 grader and
+M04 mentor do not exist yet; synthetic trusted adapters prove boundaries only.
 
-Origin is public Wa-codefrop/Full-stack-AI-powered-website. Protected PR #7 integrated
-develop (5d840a0); PR #8 promoted main 59dda292325d5c49c67078a352439d4fe0d59ca6. Main
-CI 47367205582 passed and its tree matched tested e63fce2. Annotated milestone-02-complete
-object 3c4c2f4e0e01470390788fa23a74ec11e952103e peels remotely to that main release. Full
-M00–M02 evidence: .project/verified-milestones.json. A subsequent documentation checkpoint
-records these observations without self-embedding a commit SHA; verify its own current CI.
+M03 release: b36c355244faba977eb032310a5cbb4181170e85, tested tree 59feadd2d3c77a9f4d67a04cbb09cc91490609a6.
+Protected PRs #11/#12 merged; exact main CI 47432043549 passed. Annotated
+milestone-03-complete object 5031093b72e1a01f9e2b5e80182d84c09cb4b6a5 peels to that main commit remotely.
+Machine evidence: .project/verified-milestones.json. This subsequent documentation
+checkpoint records external proof; verify its own publication/CI from current GitHub
+metadata without embedding its own SHA. ADR-006 protections remain enforced.
 
-For M03 create milestone/03-memory-map from verified develop, then fast-forward to the
-stable main release as needed to retain verified main ancestry. Read exact Git metadata
-and all prior gates before work. Ordinary commits/pushes and normal protected merges
-are authorized. ADR-006 retains PRs/foundation CI/admin enforcement with zero external
-approvals. Never bypass, force push or invent independent approval. Git metadata/network
-operations need sandbox escalation; gh works outside the restricted network sandbox.
-Do not expose credentials.
+Ordinary commits/pushes and normal protected merges are authorized. Never bypass,
+force push or invent independent approval. Start M04 from verified develop and retain
+verified main ancestry. Git metadata/network writes require sandbox escalation; gh works
+outside the restricted network sandbox. Do not expose credentials.
 
 Use Node 24 >=24.12 and Java >=21. npm ci --ignore-scripts; npm run build. Local app:
 npm run emulators plus npm run dev, http://127.0.0.1:5173, API 3001. Keep synthetic data
@@ -51,18 +47,15 @@ Current NSCT: 120-min approximate 50–70 MCQ Part A, 75/25 common/domain; separ
 30-min/100-mark prompt Part B. Keep part-scoped GA labels and unknown global pass,
 combined scoring, exact count/date and rounding policies explicit. No live exam engine.
 
-Read M02_ROADMAP_ENGINE_CHECKS and M02_ROADMAPS_REPORT for current executed checks.
-Latest backend: 184 cases, covered lines 99.89%, branches 97.52%, thresholds unchanged.
-All nine Chromium journeys now pass after contention/proposal feedback fixes (193 total
-functional cases); desktop/mobile axe/overflow, PDF/SVG and drag/keyboard checks pass.
-No further functional rerun is required unless code or failures justify it. Root check:foundation
-includes 28 source/state mutation guards plus two private/generated-path guard tests.
-Ignored development logs must be preserved; forced tracking of private/generated paths
-is rejected independently. Full staged diff/secrets review is required before each new publication.
+M03 latest acceptance: 219 unit/integration plus eleven Chromium cases, 230 total;
+99.41% covered lines/97.12% branches, critical memory modules above 90%. Focused actual
+pan, safe-note and readable dark checks pass. Type/lint/format/build/secrets, foundation
+and 30 negative guards pass. Screenshots were visually reviewed. No functional rerun
+is required unless code changes or failures justify it. A shared-contract rebuild during
+a browser test caused hot reload: finish builds/checks before starting browser QA.
 
-Do not claim diagnostics, assessed mastery, automatic failed-assessment triggers, mentor
-retrieval, broad admin UI or cloud/IAM/deployment readiness. These retain M03/M04/M05/
-M09/M11 dependencies. No paid resource activation or deployment is authorized. KI-011
-moderate tooling vulnerabilities, KI-012 native tar/node-gyp compatibility and KI-013
-real cloud/vendor verification remain visible. M02 closure has exact remote SHA/CI, protected develop/main PRs, main CI and annotated
-remote tag verified; future milestones retain those same gates.
+The next task is the complete M04 mentor/context/privacy/quota plan and implementation.
+Keep missing M05 grading, M06 adaptive revision, full-account erasure, actual vendor/cloud
+and production performance explicit. KI-011/012/013 and other open issues retain their
+gates. No deployment or paid activation is authorized. Review staged diff and secrets
+before every publication, then verify exact remote SHA, required CI and protected merges.

@@ -3,12 +3,12 @@
 A curriculum-based education SaaS for learning, exam preparation and technical placements.
 The full scope is preserved in [the source request](docs/source/MASTER_DEVELOPMENT_PROMPT.txt).
 
-M00 architecture, M01 authentication and M02 curriculum/roadmaps are complete with
+M00 architecture, M01 authentication, M02 curriculum/roadmaps and M03 learning memory are complete with
 verified CI, protected merges and remote completion tags.
 AI connections are available under Settings: choose your provider/model and securely save
 your API key. M02 includes source-backed curricula, optional preferences and persisted
 roadmaps. Mentor, assessed mastery, timed exams and file tools follow in later milestones.
-M03 memory map/progress is next; see the current status document.
+M04 AI mentor is next; see the current status document.
 
 Use Node 24 (>=24.12), npm and Java >=21. No Firebase account, billing or AI key is
 needed for local development. From the repository root:
@@ -62,9 +62,9 @@ use persisted owner-scoped records. AI advice uses your saved connection only wi
 explicit consent. See [roadmap implementation](docs/ROADMAP_ENGINE.md) and
 [verification and limits](docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md).
 
-**Learning memory** (/memory-maps) is the M03 implementation in local acceptance. Create
+**Learning memory** (/memory-maps) is the verified M03 implementation. Create
 a versioned map, explore subjects/topics in the interactive graph or accessible list,
 record optional notes/confidence/study and review evidence-based progress. Mastery is
 separate from self-reported completion and estimated retention. Missing quiz/mentor data
 is shown honestly. See [memory engine](docs/MEMORY_MAP_ENGINE.md) and
-[acceptance evidence](docs/test-reports/M03_MEMORY_CHECKS.md). Release gates remain open.
+[acceptance evidence](docs/test-reports/M03_MEMORY_CHECKS.md). Protected merges, main CI and the annotated remote completion tag are verified.

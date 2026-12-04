@@ -1,16 +1,19 @@
-# Next actions — M03 release gates
+# Next actions — after verified M03
 
-M00–M02 are verified Complete. M03 local acceptance passes 230 unique functional cases
-plus focused pan/visual checks; all critical memory modules meet the 90% branch target.
-M04–M12 remain Not Started.
+M00–M03 are Complete. M04–M12 remain Not Started. M03 passed 230 unique functional
+cases plus focused graph checks, protected PRs #11/#12, exact main CI/tree and annotated
+remote milestone-03-complete verification. See .project/verified-milestones.json.
 
-1. Finish staged diff/private-artifact/secrets review and publish the tested M03 commit.
-2. Verify exact remote SHA and required push/PR CI, normal protected develop/main PRs
-   and main CI. Create/verify the annotated M03 completion tag only after these pass.
-3. Record external tag/CI evidence in documentation/state without embedding a commit's
-   own SHA; keep handover and full requirements traceability accurate.
+1. Verify this post-tag evidence checkpoint's exact remote SHA, required CI and normal
+   protected develop/main integration from current GitHub metadata. Never self-embed its SHA.
+2. Resume M04 on milestone/04-ai-mentor from verified develop, retaining main ancestry.
+   Read the complete brief mentor/context/security requirements, architecture and ADR-007;
+   write the implementation and meaningful verification plan before changes.
+3. Implement five-stage mentor, bounded owner context/private cache, consent, schemas,
+   quotas/usage accounting, injection defenses and outage fallback. Reuse saved provider
+   selection and honestly distinguish synthetic tests from authorized real evaluation.
 
 Read MEMORY_MAP_ENGINE, M03_MEMORY_CHECKS and the M03 report for actual scope and limits.
-No M04 work/partial M03 tag. Preserve development emulators/logs; QA uses separate ports.
-Actual mentor, grading, adaptive revision, full-account erasure and cloud readiness retain
-their future gates. No deployment or paid activation.
+Preserve development emulators/logs; QA uses separate ports. Actual grading, adaptive
+revision, full-account erasure and cloud readiness retain future gates. No deployment
+or paid activation. No M04 implementation has begun in this checkpoint.
