@@ -11,7 +11,7 @@ flowchart TB
   Auth --> Policy[LOCAL M01: API ownership + capabilities]
   Policy --> Data[LOCAL profiles, curriculum and preferences; PENDING evidence]
   Policy --> Roadmap[COMPLETE M02: source curricula / preferences / roadmaps]
-  Roadmap --> Graph[PENDING M03: evidence graph + accessible list]
+  Roadmap --> Graph[IN PROGRESS M03: evidence memory / graph / accessible list]
   Data --> Context[PENDING M04: private context + consent + quota]
   Context --> Gemini[LOCAL connections + roadmap advice; PENDING mentor/private cache]
   Graph --> Grade[PENDING M05: checkpoint / mock / mastery]
@@ -33,7 +33,7 @@ provider/model connections and persisted deterministic/manual/AI/hybrid/template
 ROADMAP_ENGINE.md and M02_ROADMAP_ENGINE_CHECKS.md map actual behavior and current gates.
 M00/M01 exact-head CI/protected merges/remote tags are verified in machine evidence.
 M02 local acceptance passes 193 cases; exact main CI/protected merges/remote tag verified.
-No M03 implementation.
+M03 local implementation is under acceptance; read MEMORY_MAP_ENGINE and M03_MEMORY_CHECKS.
 
 ADR-008/SRC-10 is the active NSCT pattern; all 40 courses/163 CLOs/778 segments are
 imported. Historical 149-topic/53-day data remains separately selectable. Checklist study

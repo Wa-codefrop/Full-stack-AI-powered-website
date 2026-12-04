@@ -1,8 +1,13 @@
 # Current status — 2026-12-04
 
-M00, M01 and M02 are Complete with protected merges, exact-head CI and annotated remote
-tags verified. M03–M12 are Not Started. The next implementation is M03 student memory
-map and learning progress. No deployment or paid activation.
+M00–M02 are Complete. M03 student memory map and learning progress is In Progress on
+milestone/03-memory-map. M04–M12 are Not Started. No deployment or paid activation.
+
+M03 local implementation includes versioned owner memory, trusted scored receipts,
+separate confidence/study/mastery/retention, policy approval, graph/list/details, optional
+correction/deletion and private exports. Full local acceptance passed 230 cases (219 backend + eleven Chromium journeys);
+covered lines 99.41%/branches 97.12%. Protected release gates remain. Read MEMORY_MAP_ENGINE.md, M03_MEMORY_CHECKS
+and the M03 report for current scope/remaining gates. No M03 completion tag.
 
 Implemented M02: provider/model connections with encrypted owner credentials (ADR-007),
 active NSCT pattern reference (ADR-008), all 40 courses/163 CLOs/778 outline segments,

@@ -163,3 +163,12 @@ AI/hybrid creation requires verified email, a saved connection and plan-specific
 Advice quota is five requests/day with 30-second spacing and no automatic provider retry.
 The shared API quota is unchanged. Same-key quota transactions serialize within an API
 instance to reduce contention; Firestore still enforces limits across instances.
+
+## Implemented M03 memory subset
+
+Runtime OpenAPI now lists /memory-maps creation/list/detail/title, topic details, optional
+personal replacement/deletion, scored archive/history pagination and mastery-policy
+read/verified curriculum-publisher activation. MEMORY_MAP_ENGINE.md lists exact paths
+and strict DTOs. No public graded-evidence/recommendation ingest route exists. Grade
+projection, source/DAG validation, quota/revisions/owner checks and content-free history
+are backend operations. These implemented paths do not activate the full design inventory.

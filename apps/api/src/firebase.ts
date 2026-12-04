@@ -17,6 +17,8 @@ import { roadmapRepository } from './roadmaps/repository.js';
 import { roadmapService } from './roadmaps/service.js';
 import { roadmapRecommendations } from './roadmaps/ai.js';
 import { serialByKey } from './serial.js';
+import { memoryRepository } from './memory/repository.js';
+import { memoryService } from './memory/service.js';
 
 export function firebaseServices(config: AppConfig) {
   if (config.local) {
@@ -126,6 +128,7 @@ export function firebaseServices(config: AppConfig) {
     aiIntegrations,
     preferences: preferencesRepository(db),
     catalogue,
+    memory: memoryService(memoryRepository(db), catalogue),
     roadmaps: roadmapService(
       roadmapRepository(db),
       catalogue,

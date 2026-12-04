@@ -260,6 +260,7 @@ export function RoadmapViews({ view, controls }: { view: RoadmapView; controls: 
   const [date, setDate] = useState(() => localDate(roadmap.input.settings.timeZone));
   const [month, setMonth] = useState(roadmap.input.settings.startDate.slice(0, 7));
   const [course, setCourse] = useState('');
+  const [visibleCounts, setVisibleCounts] = useState<Record<string, number>>({});
   const tasks = controls.orderedIds.length
     ? controls.orderedIds.map((id) => roadmap.tasks.find((t) => t.id === id)!).filter(Boolean)
     : roadmap.tasks;
@@ -381,7 +382,42 @@ export function RoadmapViews({ view, controls }: { view: RoadmapView; controls: 
             <h3>
               {status} ({tasks.filter((t) => t.status === status).length})
             </h3>
-            {tasks.filter((t) => t.status === status).map(card)}
+            <p className="field-hint">
+              Showing{' '}
+              {Math.min(
+                visibleCounts[status] ?? 50,
+                tasks.filter((t) => t.status === status).length,
+              )}{' '}
+              of {tasks.filter((t) => t.status === status).length} tasks. Every task remains saved
+              and available.
+            </p>
+            {tasks
+              .filter((t) => t.status === status)
+              .slice(0, visibleCounts[status] ?? 50)
+              .map(card)}
+            {(visibleCounts[status] ?? 50) < tasks.filter((t) => t.status === status).length && (
+              <Button
+                variant="outline"
+                onClick={() =>
+                  setVisibleCounts((v) => ({ ...v, [status]: (v[status] ?? 50) + 50 }))
+                }
+              >
+                Show 50 more {status} tasks
+              </Button>
+            )}
+            {(visibleCounts[status] ?? 50) > 50 && (
+              <Button
+                variant="outline"
+                onClick={() =>
+                  setVisibleCounts((v) => ({
+                    ...v,
+                    [status]: Math.max(50, (v[status] ?? 50) - 50),
+                  }))
+                }
+              >
+                Show 50 fewer {status} tasks
+              </Button>
+            )}
           </section>
         ))}
       </div>

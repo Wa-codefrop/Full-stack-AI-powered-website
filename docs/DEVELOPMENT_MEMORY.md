@@ -342,3 +342,40 @@ was inspected. The guard only set milestoneStatus=Complete, which is now valid f
 so it did not corrupt the fixture. Corrected it to advance to an unverified milestone and
 claim Complete; the validator still rejects that unsupported state. No guard/assertion
 was removed, source tag rewritten or failing checkpoint merged. Retest before integration.
+
+## 2026-12-04 — M03 local implementation
+
+Verified M02 main 7bfbb84/CI47370099807 and remote annotated tag, then created
+milestone/03-memory-map from verified develop and fast-forwarded verified main. Read
+full §8 and preserved all requested memory scope. Added owner versioned memory, trusted
+graded/advice adapters, transparent policy/approval, strict personal correction/deletion,
+DAG/source preservation, six states, graph/list/details and JSON/SVG exports. No public
+score setter; no real M04 mentor/M05 grader or paid call. Graph dependency exact version/
+peer/license review completed; runtime licenses are MIT/ISC/BSD-3-Clause and lockfile changes limited
+to new graph packages. First 214 backend cases passed; current title/namespace/all-state
+browser acceptance remains active. Initial browser locator was overly exact for a sentence
+that already displayed insufficient evidence; corrected without relaxing assertions.
+
+Preserve development emulators/logs and avoid app/package edits while browser QA runs.
+Use isolated ports and pinned Chromium. No M03 tag/M04 work until all protected gates.
+
+M03 final full suite passed 219 backend cases plus eleven Chromium journeys (230 total).
+Memory module branches: projection/schema/routes 100%, repository93.58/service96.29/
+topology94.59; covered global lines99.41/branches97.12. All source topics remain; title
+correction and generated-node namespaces are tested. Dashboard now uses real owner memory
+counts and a deep-linked evidence next action. Legacy large roadmap Kanban gained
+explicit 50-card paging after its unchanged a11y journey exceeded the existing timeout;
+all tasks/exports remain available, with More/Fewer behavior tested.
+
+A focused run overlapped a shared-contract rebuild and hot reloaded the browser; static
+builds/checks are now fully awaited before QA. No thresholds/assertions/timeouts were
+relaxed. Current focused pan/safe-text assertions and readable dark capture are finishing
+on unchanged product source. Full dependency review retains all20 MIT/ISC/BSD-3-Clause
+notices in the public build. No paid provider call/deployment or M04 implementation.
+
+Final focused M03 follow-up passed both browser journeys, including actual pan-transform
+change, graph readiness after reload, safe notes and dark evidence capture. Earlier
+export-stalled follow-up remained unverified until this clean rerun; no timeout/assertion
+was relaxed. One test-launch approval review timed out and the allowed single retry
+succeeded. Full230 plus focused checks pass; visual review completed. Ready for staged
+review/publication and protected CI/integration/tag gates.

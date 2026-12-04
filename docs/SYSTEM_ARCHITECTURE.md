@@ -65,3 +65,10 @@ Targets to measure later: warm API p95 <500 ms excluding AI/conversions; p95 roa
 generation <2 s for 500 nodes/180 days; graph responsive at 1,000 nodes using grouping;
 first route JS <300 KiB gzip; mobile LCP <2.5 s under documented test profile. Availability
 objective 99.5% monthly after monitoring; no SLA or performance result is claimed now.
+
+M03 now implements memory graph/projection and optional personal memory below owner
+memoryMaps. It uses immutable source/version topology, transactional DAG edits and
+internal graded/advice adapters. A lazy React Flow graph and accessible list share
+server-derived states. Mastery is unavailable without approved policy/required evidence;
+retention stays an estimate. See MEMORY_MAP_ENGINE.md for actual routes/storage/bounds
+and M03_MEMORY_CHECKS for executed gates. Later mentor/grading/cloud modules remain pending.

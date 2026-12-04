@@ -57,3 +57,14 @@
   matches the tested source tree. Annotated milestone-02-complete was verified remotely.
 - Updated full-brief traceability, reports and continuation state with external evidence.
   M03–M12 remain unstarted; no deployment or paid resources activated.
+
+## M03 memory local acceptance — 2026-12-04
+
+- Add versioned owner memory maps, complete source topology, six labelled states and
+  evidence-driven mastery/retention with administrator-approved configurable policy.
+- Add immutable trusted receipt/archive adapters, optional correction/deletion retaining
+  grades, stale-advice rejection and transactional ownership/revision/DAG/quota checks.
+- Add lazy interactive graph, accessible list, filters/groups/paths/details and JSON/SVG
+  exports; preserve original source data and distinguish future mentor/grading engines.
+- Review/pin graph dependency, lock transitives and retain MIT/ISC/BSD-3-Clause notices.
+  No provider cost, deployment or production learning results are claimed.

@@ -27,3 +27,12 @@ provider resources. Stop in-flight publication using deletion epoch/tombstone. M
 minimal deletion ledger sufficient to avoid resurrection during restoration. Export
 requires recent authentication, owner-bound asynchronous job, expiring download and
 redaction of other users/internal secrets. No legal hold is invented without a basis.
+
+## M03 local optional-memory correction
+
+Owners can replace or clear notes, confidence, study/revision sessions, personal mistakes,
+subtopics and relationships; deletion also clears saved AI advice. Map titles can be
+corrected. Action history retains only content-free metadata and never old note/advice
+copies. Graded receipts remain immutable for the published evidence/history boundary.
+No full-account deletion, deployed backups/TTL, provider erasure or legal retention
+certification is claimed. Those broader gates retain their original milestone assignments.
