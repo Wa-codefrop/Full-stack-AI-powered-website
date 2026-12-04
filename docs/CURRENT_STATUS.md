@@ -1,51 +1,40 @@
-# Current status — 2026-12-04
+# Current status — 2026-12-05
 
-M00–M02 are Complete. M03 student memory map and learning progress is In Progress on
-milestone/03-memory-map. M04–M12 are Not Started. No deployment or paid activation.
+M00–M03 are Complete with verified CI, protected merges and remote annotated tags.
+M04–M12 are Not Started. No deployment or paid activation.
 
-M03 local implementation includes versioned owner memory, trusted scored receipts,
-separate confidence/study/mastery/retention, policy approval, graph/list/details, optional
-correction/deletion and private exports. Full local acceptance passed 230 cases (219 backend + eleven Chromium journeys);
-covered lines 99.41%/branches 97.12%. Protected release gates remain. Read MEMORY_MAP_ENGINE.md, M03_MEMORY_CHECKS
-and the M03 report for current scope/remaining gates. No M03 completion tag.
+M03 implements versioned owner learning maps, trusted internal graded receipts and a
+full paginated evidence archive, separate confidence/study/mastery/estimated retention,
+configurable publisher-approved mastery policy, source-preserving graph/list/details,
+optional correction/deletion retaining grades, private JSON/SVG export and dashboard
+next actions. The default policy is unapproved until an authorized publisher activates
+an immutable version. Live assessment grading remains M05; mentor remains M04.
 
-Implemented M02: provider/model connections with encrypted owner credentials (ADR-007),
-active NSCT pattern reference (ADR-008), all 40 courses/163 CLOs/778 outline segments,
-immutable generic publication, historical 149-topic runtime profile and conservative
-crosswalk, optional editable preferences, and owner-persisted study roadmaps.
+Acceptance passed 219 unit/integration cases plus eleven Chromium journeys (230 total),
+with covered lines 99.41% and branches 97.12%; all critical memory modules exceed 90%
+branches. Focused actual panning, safe text and readable dark details passed. Earlier
+regressions, mobile/desktop/dark axe/overflow, type/lint/format/build/secrets and 30
+negative integrity/privacy guards pass. Read MEMORY_MAP_ENGINE.md,
+test-reports/M03_MEMORY_CHECKS.md and milestone-reports/M03_MEMORY_REPORT.md.
 
-Roadmaps support deterministic/manual/AI/hybrid/historical-template modes, civil calendars,
-rest/budgets/commitments, prerequisites, explicit exclusions, priorities/weak-area time,
-custom tasks and infeasibility reports. Revisioned proposals require approval; completed
-work/history persist. Seven views, countdown, drag/keyboard ordering, print/save PDF,
-escaped SVG export and dashboard next actions are implemented. Checklist completion is
-self-reported study, never assessed mastery. Read ROADMAP_ENGINE.md for exact behavior.
+M03 release: b36c355244faba977eb032310a5cbb4181170e85, tested tree 59feadd2d3c77a9f4d67a04cbb09cc91490609a6.
+Protected PRs #11/#12 merged; exact main CI 47432043549 passed. Annotated
+milestone-03-complete object 5031093b72e1a01f9e2b5e80182d84c09cb4b6a5 peels to that main commit remotely.
+Machine evidence: .project/verified-milestones.json. This subsequent documentation
+checkpoint records external proof; verify its own publication/CI from current GitHub
+metadata without embedding its own SHA. ADR-006 protections remain enforced.
 
-AI/hybrid creation now calls the saved provider through bounded transport with verified
-email, plan-specific consent, minimized context, strict output and transactional quota/
-idempotency. Tests use synthetic adapters/HTTP fixtures only; no real vendor account
-validation or universal-model compatibility is claimed. Rescheduling reuses saved advice.
+M02 includes owner-selected encrypted provider/model connections, the source-backed NSCT
+pattern (ADR-008), 40 courses/163 CLOs/778 outline segments and all ten programmes,
+versioned generic curriculum publication, historical 149-topic curriculum and optional
+preferences. Persisted manual/deterministic/AI/hybrid/template roadmaps support civil
+calendars, prerequisites, constraints, approved revisions, all seven views and exports.
+Roadmap completion remains self-reported study. AI roadmap advice uses explicit consent,
+minimized context, strict output and quota/idempotency with synthetic HTTP validation;
+real vendor/model compatibility is unverified. M00–M02 proofs remain in the machine record.
 
-Latest acceptance: 184 unit/integration cases plus nine Chromium journeys (193 total),
-99.89% lines and 97.52% branches for covered API/contracts; 90% thresholds retained.
-Desktop/mobile axe and overflow, drag/keyboard ordering, PDF and SVG checks pass.
-The quota-contention/proposal-feedback fixes pass the fresh-emulator browser run.
-The current detailed report is test-reports/M02_ROADMAP_ENGINE_CHECKS.md. Do not infer
-remote success from local passing runs or create a partial M02 completion tag.
-
-Latest verified M02 release: 59dda292325d5c49c67078a352439d4fe0d59ca6, main CI 47367205582 passed.
-Protected PRs #7/#8 merged; tested tree 1e8c8e3e0113e2a17f1a00d12f519d30ccdaa99e matched exactly.
-Annotated milestone-02-complete object 3c4c2f4e0e01470390788fa23a74ec11e952103e peels to that
-main commit remotely. Machine proof is .project/verified-milestones.json. This subsequent
-documentation checkpoint records external evidence without embedding its own SHA.
-Normal protected PRs/foundation CI/admin enforcement and zero external approvals remain
-under ADR-006. No force push, bypass or fabricated independent approval.
-
-M01 stable main: 028b59548d40378aaa7091088bbce0ed9afc73a2; CI 46864098612 passed;
-annotated milestone-01-complete object 0b03bf0c53a853dee3b86ccba581d9f073be2b1c is
-remotely verified. M00/M01 machine evidence: .project/verified-milestones.json.
-
-Diagnostics, actual attempts/grades/failed-assessment triggers remain M05; mentor/private
-retrieval remains M04, broader admin UI M09 and cloud readiness M11. Fourteen moderate
-development-tool findings, native-tool compatibility and cloud/vendor proof remain visible
-in KNOWN_ISSUES. QA uses separate ports from development; preserve user services/logs.
+Next: M04 mentor implementation planning after this evidence checkpoint is verified.
+Diagnostics/actual attempts/grades remain M05, adaptive revision M06, broader admin UI
+M09 and cloud readiness M11. Fourteen moderate development-tool findings, native-tool
+compatibility and real cloud/vendor/performance/full-account-erasure gates remain visible
+in KNOWN_ISSUES. Preserve user development emulators and logs; QA uses separate ports.

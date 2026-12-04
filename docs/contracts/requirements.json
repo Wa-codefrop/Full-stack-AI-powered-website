@@ -596,7 +596,7 @@
       "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
-      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected M03 release verified"
     },
     {
       "id": "SR-8.1",
@@ -610,7 +610,7 @@
       "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.1; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
-      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected M03 release verified"
     },
     {
       "id": "SR-8.2",
@@ -624,7 +624,7 @@
       "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.2; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
-      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected M03 release verified"
     },
     {
       "id": "SR-8.3",
@@ -638,7 +638,7 @@
       "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.3; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
-      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected M03 release verified"
     },
     {
       "id": "SR-8.4",
@@ -652,7 +652,7 @@
       "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.4; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
-      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected M03 release verified"
     },
     {
       "id": "SR-8.5",
@@ -666,7 +666,7 @@
       "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.5; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
-      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected M03 release verified"
     },
     {
       "id": "SR-8.6",
@@ -680,7 +680,7 @@
       "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.6; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
-      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected M03 release verified"
     },
     {
       "id": "SR-09",
@@ -3053,7 +3053,7 @@
       "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for interactive evidence-based memory map",
       "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
-      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected M03 release verified"
     },
     {
       "id": "FR-007",
@@ -3068,7 +3068,7 @@
       "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for persistent learning memory and privacy controls",
       "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
-      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending; live mentor/grading retains later milestone dependencies"
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected M03 release verified; live mentor/grading retains later milestone dependencies"
     },
     {
       "id": "FR-008",
@@ -3328,11 +3328,11 @@
       "milestones": [
         3
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/web/src/pages/memory/graph.tsx",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for graph search/filter/history/list alternative/export",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 graph/list/search/filter/history/JSON/SVG implemented; 230-case acceptance and protected release verified"
     },
     {
       "id": "FR-026",
@@ -3347,7 +3347,7 @@
       "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for transparent mastery separate from retention",
       "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
-      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending; live mentor/grading retains later milestone dependencies"
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected M03 release verified; live mentor/grading retains later milestone dependencies"
     },
     {
       "id": "FR-027",
