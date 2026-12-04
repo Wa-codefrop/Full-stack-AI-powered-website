@@ -1,6 +1,6 @@
 # M02 curriculum and roadmap report — 2026-12-04
 
-Status: local acceptance passed; protected Git/CI/merge/remote-tag gates remain. M00/M01 are Complete; M03 has not started.
+Status: Complete for M02; protected integration, main CI and remote annotated tag verified. M00/M01 are Complete; M03 has not started.
 
 M02 delivers the full study-planning portion of brief §§5–7 with ADR-007 provider choice
 and ADR-008 current NSCT pattern. All 40 courses/163 CLOs/778 source outline segments,
@@ -33,13 +33,29 @@ branches 97.52%, thresholds unchanged. Desktop/mobile a11y, PDF/SVG and ordering
 pass. Audit has zero runtime/high/critical findings and 14 moderate dev-tool findings.
 The Vite main chunk warning remains a later measured-performance concern.
 
-Latest published checkpoint: 87800d3ad1c94ca4d1b39d1435bcfbb8eb4a73f4 with successful
-exact-head push/PR CI 47125410233/47125426171. Draft PR #7 remains for full M02 integration.
-New roadmap work needs its own reviewed commit, exact remote SHA/CI, normal protected
-develop/main merges and annotated remote tag. No partial milestone tag is permitted.
+Prior published checkpoint 87800d3 passed push/PR CI 47125410233/47125426171. Full
+roadmap implementation e63fce2 then passed its own exact-head local and GitHub gates.
+The protected integrations and final release/tag proof are recorded below.
 
 Cross-milestone dependencies are mapped explicitly, not waived: optional diagnostics and
 automatic failed-assessment integration M05, evidence mastery M03, mentor/private context
 M04, broader admin UI M09 and cloud/performance/deployment readiness M11. Full source
 scope remains preserved. Real vendor/cloud proof, native-build limitations and unknown
 NSCT overall pass/combined/count/date/rounding policies remain visible. No deployment.
+
+## Verified M02 release — 2026-12-04
+
+Protected PR #7 integrated develop at 5d840a0ba2191cd4c2189ee14fbd0717eead3a1a;
+PR #8 promoted main at 59dda292325d5c49c67078a352439d4fe0d59ca6. Feature push/PR CI
+47365656637/47365668539 and develop push/promotion PR CI 47366452641/47366505688
+passed. [Exact main CI 47367205582](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47367205582) passed. The main tree
+1e8c8e3e0113e2a17f1a00d12f519d30ccdaa99e matches the tested e63fce2 source exactly.
+
+Annotated milestone-02-complete object 3c4c2f4e0e01470390788fa23a74ec11e952103e was pushed and
+remotely verified; its peeled target is that exact main commit. No completion tag was
+created before these gates passed. .project/verified-milestones.json records full evidence.
+Branch protections were reread: main/develop foundation check app 15368, PRs, zero
+external approvals, admin enforcement and force/deletion blocks retained (ADR-006).
+This post-tag documentation checkpoint records prior external evidence, not its own SHA.
+M03–M12 remain Not Started; real vendor/cloud/diagnostic/assessment dependencies remain
+explicit. No deployment, paid activation or production readiness is claimed.

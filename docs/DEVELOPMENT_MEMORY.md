@@ -319,3 +319,26 @@ Visual review completed: desktop task cards, full synthetic PDF task text and mo
 prerequisite graph. The graph has an internal scrollable viewport and accessible subject
 controls; mobile axe/overflow still pass. A focused source-roadmap rerun passes after
 fixing the screenshot capture region. Local acceptance is ready for staged review/publication.
+
+## Verified M02 release — 2026-12-04
+
+Protected PR #7 integrated develop at 5d840a0ba2191cd4c2189ee14fbd0717eead3a1a;
+PR #8 promoted main at 59dda292325d5c49c67078a352439d4fe0d59ca6. Feature push/PR CI
+47365656637/47365668539 and develop push/promotion PR CI 47366452641/47366505688
+passed. [Exact main CI 47367205582](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47367205582) passed. The main tree
+1e8c8e3e0113e2a17f1a00d12f519d30ccdaa99e matches the tested e63fce2 source exactly.
+
+Annotated milestone-02-complete object 3c4c2f4e0e01470390788fa23a74ec11e952103e was pushed and
+remotely verified; its peeled target is that exact main commit. No completion tag was
+created before these gates passed. .project/verified-milestones.json records full evidence.
+Branch protections were reread: main/develop foundation check app 15368, PRs, zero
+external approvals, admin enforcement and force/deletion blocks retained (ADR-006).
+This post-tag documentation checkpoint records prior external evidence, not its own SHA.
+M03–M12 remain Not Started; real vendor/cloud/diagnostic/assessment dependencies remain
+explicit. No deployment, paid activation or production readiness is claimed.
+
+Post-tag documentation checkpoint 6612f92 was pushed before its negative-guard failure
+was inspected. The guard only set milestoneStatus=Complete, which is now valid for M02,
+so it did not corrupt the fixture. Corrected it to advance to an unverified milestone and
+claim Complete; the validator still rejects that unsupported state. No guard/assertion
+was removed, source tag rewritten or failing checkpoint merged. Retest before integration.

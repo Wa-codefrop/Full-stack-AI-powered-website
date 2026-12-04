@@ -3,11 +3,12 @@
 A curriculum-based education SaaS for learning, exam preparation and technical placements.
 The full scope is preserved in [the source request](docs/source/MASTER_DEVELOPMENT_PROMPT.txt).
 
-M00 architecture and M01 authentication are complete with verified CI/merges/tags.
+M00 architecture, M01 authentication and M02 curriculum/roadmaps are complete with
+verified CI, protected merges and remote completion tags.
 AI connections are available under Settings: choose your provider/model and securely save
 your API key. M02 includes source-backed curricula, optional preferences and persisted
 roadmaps. Mentor, assessed mastery, timed exams and file tools follow in later milestones.
-Protected M02 release gates are tracked in the current status document.
+M03 memory map/progress is next; see the current status document.
 
 Use Node 24 (>=24.12), npm and Java >=21. No Firebase account, billing or AI key is
 needed for local development. From the repository root:

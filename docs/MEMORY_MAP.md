@@ -10,7 +10,7 @@ flowchart TB
   FE --> Auth[LOCAL M01: Firebase identity verification]
   Auth --> Policy[LOCAL M01: API ownership + capabilities]
   Policy --> Data[LOCAL profiles, curriculum and preferences; PENDING evidence]
-  Policy --> Roadmap[LOCAL M02: source curricula / preferences / roadmaps; release gates pending]
+  Policy --> Roadmap[COMPLETE M02: source curricula / preferences / roadmaps]
   Roadmap --> Graph[PENDING M03: evidence graph + accessible list]
   Data --> Context[PENDING M04: private context + consent + quota]
   Context --> Gemini[LOCAL connections + roadmap advice; PENDING mentor/private cache]
@@ -32,7 +32,8 @@ Implemented local modules: M01 auth/account and M02 source curricula, optional p
 provider/model connections and persisted deterministic/manual/AI/hybrid/template roadmaps.
 ROADMAP_ENGINE.md and M02_ROADMAP_ENGINE_CHECKS.md map actual behavior and current gates.
 M00/M01 exact-head CI/protected merges/remote tags are verified in machine evidence.
-M02 local acceptance passes 193 cases; publication/integration/tag gates remain. No M03 implementation.
+M02 local acceptance passes 193 cases; exact main CI/protected merges/remote tag verified.
+No M03 implementation.
 
 ADR-008/SRC-10 is the active NSCT pattern; all 40 courses/163 CLOs/778 segments are
 imported. Historical 149-topic/53-day data remains separately selectable. Checklist study

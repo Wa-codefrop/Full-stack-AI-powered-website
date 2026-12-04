@@ -48,7 +48,9 @@ class GuardTests(unittest.TestCase):
         self.assert_rejected('Invalid milestone assignment')
 
     def test_unverified_completion_is_rejected(self):
-        self.edit_json('.project/state.json', lambda d: d.update(milestoneStatus='Complete'))
+        # Also corrupt a fully verified checkpoint: simply setting Complete can be valid.
+        self.edit_json('.project/state.json', lambda d: d.update(
+            currentMilestone=d['lastVerifiedMilestone'] + 1, milestoneStatus='Complete'))
         self.assert_rejected('Unsupported completion tag/status')
 
     def test_broken_handover_link_is_rejected(self):

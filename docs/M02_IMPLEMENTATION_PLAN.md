@@ -33,7 +33,7 @@ it does not reduce scope or declare the milestone complete.
 
 No M03 work, public deployment or completion tag while any M02 gate remains open.
 
-## Implementation checkpoint — 2026-12-04
+## Pre-release implementation checkpoint — 2026-12-04
 
 Items 1–6 now have local implementation and mapped runtime checks; item 7 remains the
 release gate. Read ROADMAP_ENGINE.md and M02_ROADMAP_ENGINE_CHECKS.md for exact scope
@@ -43,3 +43,7 @@ All requested study views/exports and owner-approved rescheduling are implemente
 Diagnostic and automatic failed-assessment integration remain explicit M05 dependencies
 (shared SR-05/SR-7.4/FR-005/FR-022 mappings), not completion claims for an absent grader.
 Real vendor-account evaluation remains M04 and production/cloud proof remains M11.
+
+All M02 local and protected release gates are now passed. The annotated remote tag and
+exact main CI/tree evidence are recorded in .project/verified-milestones.json and the
+M02 report. M03 may begin next; no future-module completion or cloud readiness is implied.
