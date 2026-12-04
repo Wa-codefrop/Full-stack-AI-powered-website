@@ -379,3 +379,17 @@ export-stalled follow-up remained unverified until this clean rerun; no timeout/
 was relaxed. One test-launch approval review timed out and the allowed single retry
 succeeded. Full230 plus focused checks pass; visual review completed. Ready for staged
 review/publication and protected CI/integration/tag gates.
+
+## Verified M03 release — 2026-12-05
+
+M03 release: b36c355244faba977eb032310a5cbb4181170e85, tested tree 59feadd2d3c77a9f4d67a04cbb09cc91490609a6.
+Protected PRs #11/#12 merged; exact main CI 47432043549 passed. Annotated
+milestone-03-complete object 5031093b72e1a01f9e2b5e80182d84c09cb4b6a5 peels to that main commit remotely.
+Machine evidence: .project/verified-milestones.json. This subsequent documentation
+checkpoint records external proof; verify its own publication/CI from current GitHub
+metadata without embedding its own SHA. ADR-006 protections remain enforced.
+
+230 unique functional cases and focused graph checks pass. All critical memory modules
+meet the 90% branch target. No deployment, paid call or M04 implementation. The post-tag
+checkpoint corrects FR-025 traceability to the implemented/tested graph UI and preserves
+all 207 requirements and remaining live mentor/grading/cloud dependencies.

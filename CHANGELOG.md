@@ -68,3 +68,10 @@
   exports; preserve original source data and distinguish future mentor/grading engines.
 - Review/pin graph dependency, lock transitives and retain MIT/ISC/BSD-3-Clause notices.
   No provider cost, deployment or production learning results are claimed.
+
+## M03 verified release — 2026-12-05
+
+- Complete learning memory after 230 functional cases and focused graph checks.
+- Verify protected PRs #11/#12, exact main CI/tree and annotated remote milestone-03-complete.
+- Record release evidence and correct graph UI traceability; M04–M12 remain unstarted.
+  No deployment or paid activation.
