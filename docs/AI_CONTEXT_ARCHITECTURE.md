@@ -47,3 +47,14 @@ M00 candidates and pricing appear in TECHNOLOGY_REVIEW/COST_MANAGEMENT. No live 
 has occurred; protocol and UI QA use synthetic fixtures. External AI/file analysis remains disabled without consent and authorized
 provider/billing setup. Saved lessons, roadmaps, notes, prior assessments and memory
 remain available during outages; no fabricated replacement lesson is displayed.
+
+## M02 recommendation context actually implemented
+
+ADR-009 adds selected-provider course-order advice. External context is a 500-character
+objective, programme, public course IDs/names and chosen weak/strong/priority IDs. No
+automatic name/email/institution, private task text, dates/hours, file, conversation or
+assessment transmission occurs. Objective text is student-controlled untrusted data.
+Strict schemas and allowed-ID checks enforce output boundaries even under injection.
+Dates, coverage and completion remain deterministic backend operations. Advice cannot
+authorize an action, choose a query/tool or award mastery. Private retrieval/conversational
+mentor remains M04. ROADMAP_ENGINE.md records implementation and verification limits.

@@ -101,6 +101,27 @@ describe('source-preserving curriculum import', () => {
     expect(curriculumSchema.safeParse(d).success).toBe(false);
   });
 });
+describe('generic curriculum metadata', () => {
+  it('permits unknown source metadata for administrative content without allowing missing references on transcribed sources', () => {
+    const d = structuredClone(nsctCurriculum);
+    d.id = 'custom-outline';
+    d.sourceSha256 = null;
+    d.courses = [d.courses[0]!];
+    expect(curriculumSchema.safeParse(d).success).toBe(false);
+    d.sourceSha256 = nsctCurriculum.sourceSha256;
+    d.courses[0]!.source.page = null;
+    expect(curriculumSchema.safeParse(d).success).toBe(false);
+    d.sourceSha256 = null;
+    d.courses[0]!.source.provenance = 'administrator';
+    d.courses[0]!.topics.forEach((t) => {
+      t.source.provenance = 'administrator';
+      t.source.page = null;
+    });
+    expect(curriculumSchema.safeParse(d).success).toBe(true);
+    d.courses[0]!.weight = { numerator: 101, denominator: 1 };
+    expect(curriculumSchema.safeParse(d).success).toBe(false);
+  });
+});
 describe('optional editable learning preferences', () => {
   it('accepts skipping every question and does not manufacture a study plan or official pass score', () => {
     expect(learningPreferencesSchema.parse({})).toEqual({});

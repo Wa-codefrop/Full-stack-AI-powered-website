@@ -16,6 +16,9 @@ export default defineConfig({
       command: 'npm run start:api',
       env: {
         PORT: '3101',
+        APP_ENV: 'test',
+        FIREBASE_PROJECT_ID: 'demo-competencyprep',
+        AI_CREDENTIAL_ENCRYPTION_KEY: Buffer.alloc(32, 7).toString('base64'),
         WEB_ORIGIN: 'http://127.0.0.1:5183',
         AI_CUSTOM_PROVIDERS: JSON.stringify([
           {
@@ -32,7 +35,13 @@ export default defineConfig({
     },
     {
       command: 'npm run dev -w @competencyprep/web -- --port 5183 --bypass-lock',
-      env: { API_PROXY_TARGET: 'http://127.0.0.1:3101' },
+      env: {
+        API_PROXY_TARGET: 'http://127.0.0.1:3101',
+        VITE_USE_EMULATORS: 'true',
+        VITE_AUTH_EMULATOR_PORT: new URL(
+          `http://${process.env.FIREBASE_AUTH_EMULATOR_HOST ?? '127.0.0.1:9099'}`,
+        ).port,
+      },
       url: 'http://127.0.0.1:5183',
       reuseExistingServer: false,
       timeout: 30000,

@@ -3,6 +3,7 @@
 import argparse
 from verify_nsct_framework import verify_framework
 from verify_learning_import import verify_learning_import
+from check_tracked_artifacts import forbidden_path
 import hashlib
 import json
 import math
@@ -49,7 +50,9 @@ def repository_files(root):
     for directory, children, filenames in os.walk(root):
         children[:] = sorted(d for d in children if d not in excluded)
         for filename in sorted(filenames):
-            yield Path(directory) / filename
+            path = Path(directory) / filename
+            if not forbidden_path(path.relative_to(root).as_posix()):
+                yield path
 
 
 def verify(root):

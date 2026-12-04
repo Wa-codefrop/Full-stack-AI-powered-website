@@ -41,5 +41,6 @@ Local Google provider emulation is not a real-provider verification. No cloud pr
 KI-014 — Open source interpretation: SRC-10 Part A GA2–GA5 and Part B GA1–GA4 use
 different numbering; preserve part-scoped labels. Fractional-score band rounding,
 combined final score, global passing mark and exact MCQ count are unspecified. Do not
-invent official values. Key rules and all programme lists are reviewed; complete CLO/topic
-transcription and legacy-topic crosswalk remain incomplete. No live grader/assembler claim.
+invent official values. All programme lists, the complete 40-course/163-CLO/778-segment
+import and conservative 149-topic crosswalk are reviewed. The crosswalk does not certify
+exact equivalence. No live grader/assembler claim.

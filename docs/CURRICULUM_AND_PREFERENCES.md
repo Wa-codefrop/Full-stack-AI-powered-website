@@ -41,7 +41,7 @@ All routes require a revocation-checked Firebase ID token and the shared request
 
 | Method/path | Behavior |
 |---|---|
-| GET `/api/v1/curricula` | Source version plus up to 50 newest administrator-published versions |
+| GET `/api/v1/curricula` | Two source profiles plus up to 50 newest administrator-published versions |
 | GET `/api/v1/curricula/:id/versions/:version` | Exact immutable version; 404 if absent |
 | POST `/api/v1/admin/curriculum-versions` | Verified `curriculum:publish` capability; strict schema and acyclic prerequisites; 64 KiB request ceiling |
 | GET `/api/v1/me/preferences` | Own saved preferences, revision and timestamp; empty defaults if unanswered |
@@ -71,7 +71,12 @@ optional onboarding answers; name editing stays in Account & security. Skip and 
 editing are available. The dashboard links to preferences or curriculum based on saved
 answers. The optional diagnostic is explicitly unavailable until M05 assessments.
 
-No curriculum screen generates a schedule or proves mastery. Deterministic scheduling,
-roadmap modes/customizations/views/exports and approved rescheduling remain required
-M02 work in M02_IMPLEMENTATION_PLAN. The conservative crosswalk is not a complete
-topic-by-topic equivalence certification. No cloud/provider/deployment proof is claimed.
+Study roadmaps now consumes these immutable versions and seeds reviewable planning
+answers from optional preferences. Scheduling, modes, all requested views and approved
+rescheduling are implemented; see ROADMAP_ENGINE.md and its current test report. A
+checklist completion remains self-reported study, never assessed mastery. Generic
+administrator/AI-suggested provenance may leave page/hash unknown; source-transcribed
+records require them. The historical 149-topic runtime adapter has no invented CLOs.
+The conservative crosswalk is not topic-by-topic equivalence certification. Diagnostic
+assessment remains M05; broad curriculum administration UI remains M09. No deployed
+cloud or real vendor-account proof is claimed.

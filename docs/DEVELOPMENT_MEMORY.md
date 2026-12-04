@@ -269,3 +269,53 @@ test report for actual scope/limits. Full roadmap modes/scheduler/persistence/vi
 and approved rescheduling remain required. Diagnostics depend on M05. No M02 tag/M03.
 Prior e2d3333 push/PR CI 46874413282/46874424935 verified; this checkpoint requires
 its own exact-head publication/CI. No deployment, real vendor request or paid activation.
+
+## M02 roadmap continuation — 2026-12-03
+
+Curriculum/preferences commit 87800d3ad1c94ca4d1b39d1435bcfbb8eb4a73f4 is published;
+exact remote branch SHA matched and push 47125410233/PR 47125426171 passed. Draft PR #7
+remains unmerged. New uncommitted work adds deterministic scheduling, the historical
+149-topic/53-day adapter, owner-persisted roadmaps and approved revisioned proposals.
+Backend checks pass; new planner/views/exports are undergoing browser verification.
+Read ROADMAP_ENGINE and M02_ROADMAP_ENGINE_CHECKS for current scope and unresolved gates.
+No real AI roadmap adapter is connected yet; synthetic adapter tests do not establish
+provider integration. No M02 completion tag or M03 progression.
+
+Development Firebase emulators on 9099/8080/9199 were found running and preserved.
+QA now uses firebase.qa.json (Auth 9299, Firestore 8280/WebSocket 9250, Storage 9399,
+hub 4410, logging 4510) plus web/API/fixture 5183/3101/8181. Browser configuration is
+explicitly synthetic/test-only. Chromium cache was missing after the session resumed;
+installed the pinned Playwright Chromium 1255 into /tmp/competencyprep-playwright.
+Do not stop unrelated development services or run QA against their database.
+
+## 2026-12-04 — Full local M02 roadmap implementation and acceptance
+
+Implemented source/legacy compiler, bounded civil-date/DAG scheduling, explicit feasibility,
+owner-persisted modes/customizations, approval/revision/idempotency/history, all requested
+study views and PDF/SVG export. Selected-provider AI advice is wired behind plan consent,
+minimized context, strict output and atomic reservation quotas; actual HTTP QA uses a local
+synthetic provider. Backend final suite passes 184 cases; 99.89% lines/97.52% branches.
+Browser findings corrected pending-completion feedback, touch targets, proposal caching
+and per-owner quota contention. Local serialization retains distributed Firestore quota
+enforcement and now has true two-service concurrency coverage. Temporary Chromium cache
+was missing after resume; restored pinned v1255 and final browser regression is underway.
+
+Preserve running development emulators and logs; QA has its own firebase.qa.json ports.
+Added private/generated Git-index guards (two cases) while keeping 28 integrity guards.
+Fresh audit: no runtime/high/critical findings; 14 moderate dev-tool findings remain.
+Updated implementation docs, all M02 traceability and M05 dependency assignments without
+claiming actual diagnostics/gradebook/mentor/cloud readiness. Latest published checkpoint
+remains 87800d3 with successful exact-head CI; new full roadmap work requires its own
+commit/CI/protected integration/tag. No M02 completion tag or M03 implementation yet.
+
+Final restored-browser run passed all nine Chromium journeys with the actual fixes,
+193 total functional cases. No timeouts/assertions/coverage gates were relaxed. Desktop
+task cards and synthetic PDF full-task content were inspected; capturing the actual
+mobile prerequisite graph region completes visual review. Type/lint/format/build/secrets
+passed; fresh full/runtime audits retain 14 moderate dev-only / zero runtime findings.
+Normal protected publication/CI/integration/tag gates remain.
+
+Visual review completed: desktop task cards, full synthetic PDF task text and mobile
+prerequisite graph. The graph has an internal scrollable viewport and accessible subject
+controls; mobile axe/overflow still pass. A focused source-roadmap rerun passes after
+fixing the screenshot capture region. Local acceptance is ready for staged review/publication.

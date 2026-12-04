@@ -2,7 +2,7 @@ import type { Firestore } from 'firebase-admin/firestore';
 import { createHash } from 'node:crypto';
 import { curriculumSchema, type Curriculum } from '@competencyprep/contracts';
 import { ApiError, type Identity } from '../domain.js';
-import { nsctCurriculum } from './curricula.js';
+import { curriculumVersion, sourceCurricula } from './curricula.js';
 
 export interface CurriculumCatalogue {
   list(): Promise<{ id: string; version: string; title: string }[]>;
@@ -21,12 +21,12 @@ export function curriculumCatalogue(db: Firestore): CurriculumCatalogue {
     async list() {
       const docs = await versions.orderBy('publishedAt', 'desc').limit(50).get();
       return [
-        nsctCurriculum,
+        ...sourceCurricula,
         ...docs.docs.map((d) => curriculumSchema.parse(d.data().curriculum)),
       ].map(({ id, version, title }) => ({ id, version, title }));
     },
     async get(id, version) {
-      if (id === nsctCurriculum.id && version === nsctCurriculum.version) return nsctCurriculum;
+      if (sourceCurricula.some((c) => c.id === id)) return curriculumVersion(id, version);
       const doc = await ref(id, version).get();
       if (!doc.exists) throw new ApiError(404, 'NOT_FOUND', 'Curriculum version not found.');
       return curriculumSchema.parse(doc.data()!.curriculum);
@@ -38,7 +38,7 @@ export function curriculumCatalogue(db: Firestore): CurriculumCatalogue {
           'FORBIDDEN',
           'Curriculum publication requires a verified editor capability.',
         );
-      if (curriculum.id === nsctCurriculum.id)
+      if (sourceCurricula.some((c) => c.id === curriculum.id))
         throw new ApiError(
           409,
           'RESERVED_CURRICULUM',

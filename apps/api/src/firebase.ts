@@ -13,6 +13,10 @@ import { aiIntegrationService } from './ai/service.js';
 import { providerTransport } from './ai/transport.js';
 import { preferencesRepository } from './learning/preferences.js';
 import { curriculumCatalogue } from './learning/catalogue.js';
+import { roadmapRepository } from './roadmaps/repository.js';
+import { roadmapService } from './roadmaps/service.js';
+import { roadmapRecommendations } from './roadmaps/ai.js';
+import { serialByKey } from './serial.js';
 
 export function firebaseServices(config: AppConfig) {
   if (config.local) {
@@ -27,6 +31,7 @@ export function firebaseServices(config: AppConfig) {
     initializeApp({ projectId: config.FIREBASE_PROJECT_ID }, config.FIREBASE_PROJECT_ID);
   const auth = getAuth(app);
   const db = getFirestore(app);
+  const consumeSerial = serialByKey();
   const identities: IdentityProvider = {
     async verify(token) {
       const claims = await auth.verifyIdToken(token, true);
@@ -80,16 +85,18 @@ export function firebaseServices(config: AppConfig) {
     async consume(uid, limit) {
       const minute = Math.floor(Date.now() / 60000);
       const id = createHash('sha256').update(`${uid}:${minute}`).digest('hex');
-      return db.runTransaction(async (transaction) => {
-        const ref = db.collection('apiRateWindows').doc(id);
-        const data = (await transaction.get(ref)).data();
-        if (Number(data?.count ?? 0) >= limit) return false;
-        transaction.set(ref, {
-          count: Number(data?.count ?? 0) + 1,
-          expiresAt: Timestamp.fromMillis((minute + 2) * 60000),
-        });
-        return true;
-      });
+      return consumeSerial(id, () =>
+        db.runTransaction(async (transaction) => {
+          const ref = db.collection('apiRateWindows').doc(id);
+          const data = (await transaction.get(ref)).data();
+          if (Number(data?.count ?? 0) >= limit) return false;
+          transaction.set(ref, {
+            count: Number(data?.count ?? 0) + 1,
+            expiresAt: Timestamp.fromMillis((minute + 2) * 60000),
+          });
+          return true;
+        }),
+      );
     },
     async audit(uid, action, requestId) {
       await db.collection('auditEvents').add({
@@ -102,17 +109,27 @@ export function firebaseServices(config: AppConfig) {
     },
   };
   const key = vaultKey(config);
+  const providers = providerRegistry(config.AI_CUSTOM_PROVIDERS, config.local);
+  const credentials = integrationRepository(db);
+  const vault = key ? credentialVault(key) : undefined;
+  const transport = providerTransport();
   const aiIntegrations = aiIntegrationService({
-    providers: providerRegistry(config.AI_CUSTOM_PROVIDERS, config.local),
-    repository: integrationRepository(db),
-    vault: key ? credentialVault(key) : undefined,
-    transport: providerTransport(),
+    providers,
+    repository: credentials,
+    vault,
+    transport,
   });
+  const catalogue = curriculumCatalogue(db);
   return {
     identities,
     profiles,
     aiIntegrations,
     preferences: preferencesRepository(db),
-    catalogue: curriculumCatalogue(db),
+    catalogue,
+    roadmaps: roadmapService(
+      roadmapRepository(db),
+      catalogue,
+      roadmapRecommendations({ db, providers, credentials, vault, transport }),
+    ),
   };
 }

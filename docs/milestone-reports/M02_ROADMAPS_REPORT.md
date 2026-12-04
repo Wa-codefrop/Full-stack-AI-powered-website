@@ -1,55 +1,45 @@
-# M02 curriculum and roadmap report
+# M02 curriculum and roadmap report — 2026-12-04
 
-Status: In Progress, partial implementation. M00/M01 completion gates and remote tags
-are verified. No M02 completion tag or M03 work is permitted yet.
+Status: local acceptance passed; protected Git/CI/merge/remote-tag gates remain. M00/M01 are Complete; M03 has not started.
 
-Owner-directed work first: a provider-neutral AI integration option replaces the earlier
-Gemini-only requirement (ADR-007). /settings/ai provides provider and exact model selection,
-encrypted owner-scoped key storage, explicit consent, connection tests and credential deletion.
-OpenAI/Gemini/Anthropic and compatible Chat Completions adapters are implemented; presets
-also include OpenRouter/Groq, with additional endpoints restricted to operator registration.
-No real vendor/account integration test or universal model compatibility is claimed.
+M02 delivers the full study-planning portion of brief §§5–7 with ADR-007 provider choice
+and ADR-008 current NSCT pattern. All 40 courses/163 CLOs/778 source outline segments,
+immutable generic curriculum publication, original 149-topic historical runtime/template
+and conservative crosswalk are implemented. Source terminology and unknown metadata
+remain explicit. Optional onboarding answers can be skipped, edited or removed and seed
+reviewable plans. Name stays with Account; actual diagnostic assessment requires M05.
 
-Executed local evidence: 47 policy/protocol/schema unit tests, 11 real Firebase integration
-cases and four Chromium journeys passed. Covered API/contracts have 100% lines/statements/
-functions and 94.3% branches. See [connection test report](../test-reports/M02_AI_CONNECTIONS_CHECKS.md).
-Type/build/lint/format/secrets gates are retained; remote publication/CI is the next checkpoint.
+Study roadmaps support deterministic/manual/AI/hybrid/template modes, arbitrary bounded
+civil-date ranges, rest/study days, per-day budgets, commitments, prerequisites, weak/strong
+and priority estimates, custom subjects/topics/subtopics/milestones/revision/mock tasks,
+explicit exclusion acknowledgment and honest infeasibility. Multiple owner plans persist
+with revisions/idempotency and pause/resume/duplicate/archive. Completed records and
+history survive approved rescheduling; no dates silently change before approval.
 
-Remaining full M02 scope: versioned generic curricula and the source-preserving 149-topic
-HEC import; optional minimized editable onboarding; manual, generated, hybrid and 53-day
-template roadmaps; deterministic DAG/calendar/budget constraints; all requested edits,
-views and exports; owner persistence and optimistic revisions; approved rescheduling that
-preserves completed work/history; actual AI recommendations behind the selected provider;
-business/security/regression verification, documentation and protected Git/CI/merge/tag gates.
-Connecting a model is not a roadmap generator or mentor. No remaining scope is silently waived.
+Daily/calendar/timeline/kanban/subject/milestone/interactive graph views, countdown,
+keyboard/drag reordering, print/save PDF and escaped SVG image export are implemented.
+Dashboard next actions come from prerequisite-ready saved work. Checklist completion
+is self-reported study, not mastery or an assessed grade. No exam assembler is claimed.
 
-## Supplied NSCT framework update
+Selected-provider course-priority advice is wired with verified email, explicit consent,
+minimized context, output validation, atomic quotas and idempotency. Constraints and
+coverage remain deterministic. Rescheduling reuses labelled advice without new egress.
+Actual local HTTP integration is fixture-tested; no paid vendor/account call occurred.
 
-ADR-008 records the owner-authorized pattern change. New active exam-framework data,
-source manifest, strict runtime schemas, authenticated /exam-pattern reference and read-only
-API are implemented. Old source snapshots remain immutable. Current active profile is
-two-part, 150 minutes with approximately 50–70 MCQs and 75/25 core/domain weighting plus separately scored
-prompt writing. All programme lists and source GA/rubric policies are preserved.
-Source/reference evidence: [NSCT framework checks](../test-reports/M02_NSCT_FRAMEWORK_CHECKS.md).
-65 unit + 11 Firebase integration + five browser cases passed; covered branches 95.02%,
-lines/functions 100%. 24 guards passed. Full curriculum/CLO import, roadmap and exam-engine
-scope remains incomplete; no M02 completion tag. Prior AI checkpoint 8df0834 push/PR CI passed.
+Evidence: M02_ROADMAP_ENGINE_CHECKS, earlier AI_CONNECTIONS/NSCT_FRAMEWORK/
+CURRICULUM_PREFERENCES reports, ROADMAP_ENGINE and ADR-009. Backend acceptance passes
+184 unit/integration cases plus nine Chromium journeys (193 total), covered lines 99.89%/
+branches 97.52%, thresholds unchanged. Desktop/mobile a11y, PDF/SVG and ordering pass. Type/lint/format/build/secrets and 30 negative guards
+pass. Audit has zero runtime/high/critical findings and 14 moderate dev-tool findings.
+The Vite main chunk warning remains a later measured-performance concern.
 
-Framework/reference application checkpoint 0441338 is published with exact remote SHA
-verification and successful push/PR runs 46873821586/46873827667. PR #7 remains draft;
-M02 full scope is incomplete. This evidence update does not create a completion tag.
+Latest published checkpoint: 87800d3ad1c94ca4d1b39d1435bcfbb8eb4a73f4 with successful
+exact-head push/PR CI 47125410233/47125426171. Draft PR #7 remains for full M02 integration.
+New roadmap work needs its own reviewed commit, exact remote SHA/CI, normal protected
+develop/main merges and annotated remote tag. No partial milestone tag is permitted.
 
-## Curriculum and preferences checkpoint — 2026-12-02
-
-Implemented immutable source-backed curriculum browser/API (40 courses, 163 CLOs,
-778 outline segments), preserved legacy snapshots and a conservative 149-ID crosswalk.
-Optional preferences now persist per owner with transactional revisions, skip/edit/remove,
-and dashboard next action. Generic curriculum publication requires a verified signed
-capability, immutable version and atomic audit; no source authenticity is invented.
-All 113 unit/integration cases and six Chromium journeys pass, including desktop/mobile
-axe; covered API/contracts have 100% lines/functions and 96.09% branches. Twenty-eight
-negative guards pass. See CURRICULUM_AND_PREFERENCES and the M02_CURRICULUM_PREFERENCES
-test report for actual scope/limits. Full roadmap modes/scheduler/persistence/views/exports
-and approved rescheduling remain required. Diagnostics depend on M05. No M02 tag/M03.
-Prior e2d3333 push/PR CI 46874413282/46874424935 verified; this checkpoint requires
-its own exact-head publication/CI. No deployment, real vendor request or paid activation.
+Cross-milestone dependencies are mapped explicitly, not waived: optional diagnostics and
+automatic failed-assessment integration M05, evidence mastery M03, mentor/private context
+M04, broader admin UI M09 and cloud/performance/deployment readiness M11. Full source
+scope remains preserved. Real vendor/cloud proof, native-build limitations and unknown
+NSCT overall pass/combined/count/date/rounding policies remain visible. No deployment.

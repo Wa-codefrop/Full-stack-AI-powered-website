@@ -975,3 +975,241 @@ nav a:hover {
     grid-template-columns: 1fr;
   }
 }
+/* Persisted roadmaps and approved schedule changes */
+.planner-form {
+  display: grid;
+  gap: 1.25rem;
+}
+.planner-form label {
+  display: grid;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.planner-form textarea {
+  width: 100%;
+  font: inherit;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 0.8rem;
+}
+.planner-form fieldset {
+  min-width: 0;
+  border: 1px solid var(--line);
+  padding: 1rem;
+  border-radius: 0.7rem;
+  margin: 1rem 0;
+}
+.planner-form > fieldset.planner-controls {
+  display: grid;
+  gap: 1.25rem;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.planner-form details {
+  margin: 1rem 0;
+}
+.planner-form summary {
+  cursor: pointer;
+  padding: 0.75rem 0;
+}
+.wide-field {
+  grid-column: 1 / -1;
+}
+.planner-form .check-option,
+.check-option {
+  display: flex;
+  align-items: start;
+  gap: 0.55rem;
+}
+.check-option input {
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-top: 0.15rem;
+}
+.planner-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.8rem;
+  margin: 1rem 0;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.planner-row label {
+  flex: 1 1 140px;
+}
+.planner-subject {
+  border-top: 1px solid var(--line);
+}
+.topic-estimate {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(100px, 1fr);
+  gap: 1rem;
+}
+.topic-estimate input[type='number'] {
+  max-width: 130px;
+}
+.topic-estimate label {
+  overflow-wrap: anywhere;
+}
+.fit-report,
+.next-action {
+  margin: 1.25rem 0;
+}
+.preview-tasks li {
+  margin: 0.6rem 0;
+  overflow-wrap: anywhere;
+}
+.roadmap-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.roadmap-list a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.roadmap-screen > .card {
+  margin: 1.25rem 0;
+}
+.roadmap-view > label {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 340px;
+  margin: 1rem 0;
+}
+.study-task {
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin: 0.8rem 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  background: var(--surface);
+}
+.study-task h3 {
+  font-size: 1rem;
+  margin: 0 0 0.6rem;
+  line-height: 1.5;
+}
+.roadmap-screen summary {
+  min-height: 32px;
+  padding: 0.4rem 0;
+  cursor: pointer;
+}
+.study-task details {
+  margin: 0.6rem 0;
+}
+.task-meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.task-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.8rem;
+}
+.task-completed {
+  border-left: 4px solid var(--accent);
+}
+.task-excluded {
+  border-style: dashed;
+}
+.roadmap-kanban {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.roadmap-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.roadmap-calendar .card {
+  padding: 0.6rem;
+  overflow-wrap: anywhere;
+}
+.roadmap-calendar h3 {
+  font-size: 0.8rem;
+}
+.roadmap-calendar ul {
+  padding-left: 1rem;
+  font-size: 0.8rem;
+}
+.roadmap-graph {
+  max-height: 650px;
+  max-width: 100%;
+  overflow: auto;
+  color: var(--accent);
+  margin: 1rem 0;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+.print-roadmap {
+  display: none;
+}
+@media (max-width: 800px) {
+  .calendar-day-name {
+    display: none;
+  }
+  .roadmap-calendar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .roadmap-calendar > .card {
+    grid-column-start: auto !important;
+  }
+}
+@media (max-width: 600px) {
+  .roadmap-kanban,
+  .topic-estimate,
+  .roadmap-calendar {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  :root,
+  :root[data-theme='dark'] {
+    color: #000;
+    background: #fff;
+    --text: #000;
+    --surface: #fff;
+    --line: #aaa;
+  }
+  .sidebar,
+  .topbar,
+  .skip-link,
+  .roadmap-screen,
+  .no-print {
+    display: none !important;
+  }
+  .workspace,
+  .workspace-body,
+  .workspace-main {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+  .print-roadmap {
+    display: block;
+    font-size: 11pt;
+  }
+  .print-roadmap section {
+    break-inside: avoid;
+    border-bottom: 1px solid #aaa;
+    padding: 0.5rem 0;
+  }
+  .print-roadmap section h2 {
+    font-size: 12pt;
+  }
+}

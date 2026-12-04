@@ -105,16 +105,24 @@ export const curriculumIdSchema = z.string().regex(/^[a-z0-9][a-z0-9-]{0,79}$/);
 const sourceSchema = z
   .object({
     sourceId: text,
-    page: z.number().int().min(1).max(10000),
+    page: z.number().int().min(1).max(10000).nullable(),
     provenance: z.enum([
       'framework-hec',
       'framework-best-practice',
       'framework-unspecified',
+      'legacy-supplied-source',
       'administrator',
       'ai-suggested',
     ]),
   })
-  .strict();
+  .strict()
+  .superRefine((s, ctx) => {
+    if (s.page === null && !['administrator', 'ai-suggested'].includes(s.provenance))
+      ctx.addIssue({
+        code: 'custom',
+        message: 'A transcribed source requires its page reference.',
+      });
+  });
 const topicSchema = z
   .object({
     id: curriculumIdSchema,
@@ -135,8 +143,12 @@ export const curriculumCourseSchema = z
     section: z.enum(['core', 'domain', 'custom']),
     programme: programmeSchema.nullable(),
     weight: z
-      .object({ numerator: z.number().int().min(0), denominator: z.number().int().min(1) })
-      .strict(),
+      .object({
+        numerator: z.number().int().min(0).max(100000000),
+        denominator: z.number().int().min(1).max(1000000),
+      })
+      .strict()
+      .refine((w) => w.numerator / w.denominator <= 100, 'Course percentage cannot exceed 100.'),
     source: sourceSchema,
     creditHoursText: text,
     prerequisiteText: z.string().max(1000),
@@ -152,7 +164,7 @@ export const curriculumCourseSchema = z
           })
           .strict(),
       )
-      .min(1)
+      .min(0)
       .max(40),
     outline: z.string().min(1).max(16000),
     topics: z.array(topicSchema).min(1).max(150),
@@ -165,12 +177,20 @@ export const curriculumSchema = z
     title: text,
     status: z.literal('published'),
     sourceAuthenticityVerified: z.boolean(),
-    sourceSha256: z.string().regex(/^[a-f0-9]{64}$/),
+    sourceSha256: z
+      .string()
+      .regex(/^[a-f0-9]{64}$/)
+      .nullable(),
     estimateNotice: z.string().min(1).max(1000),
     courses: z.array(curriculumCourseSchema).min(1).max(100),
   })
   .strict()
   .superRefine((c, ctx) => {
+    if (
+      c.sourceSha256 === null &&
+      c.courses.some((s) => !['administrator', 'ai-suggested'].includes(s.source.provenance))
+    )
+      ctx.addIssue({ code: 'custom', message: 'A transcribed source requires its fingerprint.' });
     const ids = c.courses.map((s) => s.id);
     const topics = c.courses.flatMap((s) => s.topics);
     if (new Set(ids).size !== ids.length || new Set(topics.map((t) => t.id)).size !== topics.length)

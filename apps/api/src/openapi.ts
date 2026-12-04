@@ -1,5 +1,6 @@
 import { aiOpenapiPaths } from './ai/openapi.js';
 import { learningOpenapiPaths } from './learning/openapi.js';
+import { roadmapOpenapiPaths, roadmapOpenapiSchemas } from './roadmaps/openapi.js';
 const error = {
   description: 'Sanitized error envelope with error.code, error.message and requestId.',
 };
@@ -25,7 +26,7 @@ export const openapi = {
     securitySchemes: {
       firebaseIdToken: { type: 'http', scheme: 'bearer', bearerFormat: 'Firebase ID token' },
     },
-    schemas: { Profile: profile },
+    schemas: { Profile: profile, ...roadmapOpenapiSchemas },
   },
   security: [{ firebaseIdToken: [] }],
   paths: {
@@ -44,6 +45,7 @@ export const openapi = {
     },
     ...aiOpenapiPaths,
     ...learningOpenapiPaths,
+    ...roadmapOpenapiPaths,
     '/health': {
       get: {
         security: [],

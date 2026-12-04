@@ -19,6 +19,8 @@ import { activeExamFramework } from './exams/framework.js';
 import { learningRoutes } from './learning/routes.js';
 import type { PreferencesRepository } from './learning/preferences.js';
 import type { CurriculumCatalogue } from './learning/catalogue.js';
+import type { RoadmapService } from './roadmaps/service.js';
+import { roadmapRoutes } from './roadmaps/routes.js';
 
 type Dependencies = {
   config: AppConfig;
@@ -28,6 +30,7 @@ type Dependencies = {
   aiIntegrations?: AiIntegrationService;
   preferences?: PreferencesRepository;
   catalogue?: CurriculumCatalogue;
+  roadmaps?: RoadmapService;
 };
 export function createApp({
   config,
@@ -36,6 +39,7 @@ export function createApp({
   aiIntegrations,
   preferences,
   catalogue,
+  roadmaps,
   logger = pino({ level: 'info' }),
 }: Dependencies) {
   const app = express();
@@ -130,6 +134,7 @@ export function createApp({
   });
   if (aiIntegrations) protectedApi.use(aiIntegrationRoutes(aiIntegrations));
   if (preferences) protectedApi.use(learningRoutes(preferences, catalogue));
+  if (roadmaps) protectedApi.use(roadmapRoutes(roadmaps));
   app.use('/api/v1', protectedApi);
   app.use((_req, _res, next) => next(new ApiError(404, 'NOT_FOUND', 'Resource not found.')));
   app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {

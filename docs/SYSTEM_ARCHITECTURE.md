@@ -41,8 +41,10 @@ Reserve revision/mock capacity; preserve completed work. Return infeasibility wi
 remaining hours and uncovered topics, never silently drop topics. Changes are revisioned
 optimistically; major rescheduling requires a student-approved proposal and base revision.
 Generated mode may use configured-provider recommendations only after deterministic validation.
-ADR-007 adds provider-neutral connection settings at the owner’s request. Actual roadmap
-AI generation and the M04 mentor remain unimplemented until their own validation gates.
+ADR-007 adds provider-neutral connection settings at the owner’s request. M02 now
+connects bounded course-priority advice to those settings (ADR-009); the deterministic
+engine remains authoritative. The M04 mentor/retrieval remains unimplemented.
+See ROADMAP_ENGINE.md for actual modules, routes, persistence and validation limits.
 
 Assessment service issues immutable question-version snapshots with public prompts
 separate from backend answer keys. Submission, grading, evidence creation and unlocks

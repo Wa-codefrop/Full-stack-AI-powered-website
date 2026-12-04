@@ -1,3 +1,4 @@
+import { emulatorAddress } from '../fixtures/emulators.js';
 import { readFileSync } from 'node:fs';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import request from 'supertest';
@@ -47,13 +48,11 @@ beforeAll(async () => {
   rules = await initializeTestEnvironment({
     projectId,
     firestore: {
-      host: '127.0.0.1',
-      port: 8080,
+      ...emulatorAddress(config.FIRESTORE_EMULATOR_HOST),
       rules: readFileSync('infra/firebase/firestore.rules', 'utf8'),
     },
     storage: {
-      host: '127.0.0.1',
-      port: 9199,
+      ...emulatorAddress(config.FIREBASE_STORAGE_EMULATOR_HOST),
       rules: readFileSync('infra/firebase/storage.rules', 'utf8'),
     },
   });
@@ -268,6 +267,7 @@ describe('real Firebase emulator integration', () => {
     expect((await request(app).get('/api/v1/me').auth(token, { type: 'bearer' })).status).toBe(401);
   });
   it('enforces atomic limits across separate API instances', async () => {
+    const secondInstance = firebaseServices(config);
     const identity = {
       uid: `quota-${suffix}`,
       email: null,
@@ -277,7 +277,9 @@ describe('real Firebase emulator integration', () => {
       capabilities: [],
     };
     const results = await Promise.all(
-      Array.from({ length: 8 }, () => services.profiles.consume(identity.uid, 2)),
+      Array.from({ length: 8 }, (_, index) =>
+        (index % 2 ? services : secondInstance).profiles.consume(identity.uid, 2),
+      ),
     );
     expect(results.filter(Boolean)).toHaveLength(2);
   });

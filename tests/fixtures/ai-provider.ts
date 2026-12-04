@@ -27,15 +27,32 @@ const server = createServer(async (req, res) => {
   };
   if (
     req.headers.authorization !== 'Bearer synthetic-browser-provider-credential' ||
-    body.messages?.[0]?.content !== 'Reply with the single word OK. This is a connection test.' ||
     body.max_tokens !== 512
   ) {
     res.writeHead(401).end('{"error":"synthetic rejected credential"}');
     return;
   }
+  const prompt = body.messages?.[0]?.content ?? '';
+  let text = 'OK';
+  if (prompt.startsWith('ROADMAP_PRIORITIES_V1\n')) {
+    const content = prompt.split('\nDATA_JSON\n')[1]?.split('\nEND_DATA_JSON')[0];
+    const data = JSON.parse(content ?? '{}') as { courses?: { id: string }[] };
+    if (!data.courses?.length) {
+      res.writeHead(400).end('{}');
+      return;
+    }
+    text = JSON.stringify({
+      courseOrder: data.courses.slice(0, 2).map((c) => c.id),
+      explanation:
+        'Begin with the suggested foundations; prerequisites and availability remain enforced by the calendar engine.',
+    });
+  } else if (prompt !== 'Reply with the single word OK. This is a connection test.') {
+    res.writeHead(400).end('{}');
+    return;
+  }
   res.end(
     JSON.stringify({
-      choices: [{ message: { content: 'OK' } }],
+      choices: [{ message: { content: text } }],
       usage: { prompt_tokens: 15, completion_tokens: 1 },
     }),
   );

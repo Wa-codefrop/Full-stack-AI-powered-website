@@ -20,6 +20,7 @@ import { api } from '../lib/api';
 import { useSession } from '../lib/session';
 import { isLocalWorkspace } from '../lib/firebase';
 import { usePreferences } from './learning-preferences';
+import { useRoadmaps, useRoadmap } from './roadmaps/hooks';
 
 export function useProfile() {
   const { user } = useSession();
@@ -76,6 +77,10 @@ export function Workspace() {
             <BookOpen size={20} aria-hidden="true" />
             Curriculum library
           </NavLink>
+          <NavLink to="/roadmaps">
+            <BookOpen size={20} aria-hidden="true" />
+            Study roadmaps
+          </NavLink>
         </nav>
         <div className="sidebar-note">
           <BookOpen size={24} aria-hidden="true" />
@@ -128,12 +133,42 @@ export function Workspace() {
 export function Dashboard() {
   const profile = useProfile();
   const preferences = usePreferences();
+  const roadmaps = useRoadmaps();
+  const activeRoadmap = useRoadmap(roadmaps.data?.find((r) => r.status === 'active')?.id ?? '');
+  const nextTask = activeRoadmap.data?.tasks.find(
+    (t) =>
+      !['completed', 'excluded'].includes(t.status) &&
+      t.prerequisiteIds.every((id) =>
+        activeRoadmap.data!.tasks.some((p) => p.id === id && p.status === 'completed'),
+      ) &&
+      t.prerequisiteCourseIds.every(
+        (id) =>
+          activeRoadmap.data!.input.knownPrerequisiteCourseIds.includes(id) ||
+          activeRoadmap
+            .data!.tasks.filter((p) => p.courseId === id)
+            .every((p) => p.status === 'completed'),
+      ),
+  );
   const { user } = useSession();
   return (
     <>
       <p className="eyebrow">YOUR NEXT CHAPTER</p>
-      <h1>Welcome, {profile.data?.displayName ?? 'learner'}.</h1>
+      <h1>Welcome, {profile.data?.displayName ?? user?.displayName ?? 'learner'}.</h1>
       <p className="page-intro">A little focus today can take you a long way.</p>
+      {activeRoadmap.data && (
+        <section className="card next-action">
+          <h2>{nextTask ? 'Your next study task' : 'Review your learning goal'}</h2>
+          <p>
+            {nextTask?.title ??
+              'Review your completed checklist, remaining prerequisites and revision needs.'}
+          </p>
+          <Button asChild>
+            <Link to={`/roadmaps/${activeRoadmap.data.id}`}>
+              Open {activeRoadmap.data.input.title}
+            </Link>
+          </Button>
+        </section>
+      )}
       {preferences.data && (
         <section className="card next-action">
           <h2>
@@ -146,8 +181,8 @@ export function Dashboard() {
               'Choose your learning goals and review the curriculum before building your study plan.'}
           </p>
           <Button asChild>
-            <Link to={preferences.data.revision ? '/curriculum' : '/preferences'}>
-              {preferences.data.revision ? 'Explore your curriculum' : 'Set learning preferences'}
+            <Link to={preferences.data.revision ? '/roadmaps/new' : '/preferences'}>
+              {preferences.data.revision ? 'Create your study roadmap' : 'Set learning preferences'}
             </Link>
           </Button>
         </section>
@@ -155,14 +190,19 @@ export function Dashboard() {
       <section className="welcome-card">
         <div>
           <span className="eyebrow">MAKE YOURSELF AT HOME</span>
-          <h2>Your journey starts here.</h2>
+          <h2>{activeRoadmap.data ? 'Keep your goal in sight.' : 'Your journey starts here.'}</h2>
           <p>
-            Keep your account up to date and your email verified. Your study activity will appear
-            here as you learn.
+            {activeRoadmap.data
+              ? 'Return to your roadmap to review upcoming work and adjust your availability.'
+              : 'Keep your account up to date and your email verified. Your study activity will appear here as you learn.'}
           </p>
           <Button asChild>
-            <Link to="/account">
-              {user?.emailVerified ? 'Manage your account' : 'Verify your email'}
+            <Link to={activeRoadmap.data ? `/roadmaps/${activeRoadmap.data.id}` : '/account'}>
+              {activeRoadmap.data
+                ? 'Continue your study plan'
+                : user?.emailVerified
+                  ? 'Manage your account'
+                  : 'Verify your email'}
             </Link>
           </Button>
         </div>
@@ -196,10 +236,11 @@ export function Dashboard() {
           <span className="section-icon">
             <BookOpen aria-hidden="true" />
           </span>
-          <h2>A fresh start</h2>
+          <h2>{activeRoadmap.data ? 'Your study checklist' : 'A fresh start'}</h2>
           <p className="muted">
-            No study activity yet. This space will hold your progress as you build your learning
-            habits.
+            {activeRoadmap.data
+              ? `${activeRoadmap.data.tasks.filter((t) => t.status === 'completed').length} tasks completed in ${activeRoadmap.data.input.title}. Study completion is self-reported; assessed mastery is separate.`
+              : 'No study activity yet. This space will hold your progress as you build your learning habits.'}
           </p>
           <p className="quiet-note">Progress should reflect learning you can demonstrate.</p>
         </section>

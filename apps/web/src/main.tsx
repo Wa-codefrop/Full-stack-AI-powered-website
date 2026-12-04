@@ -9,6 +9,8 @@ import { AiSettings } from './pages/ai-settings';
 import { ExamPattern } from './pages/exam-pattern';
 import { LearningPreferencesPage } from './pages/learning-preferences';
 import { CurriculumPage } from './pages/curriculum';
+import { RoadmapsPage, RoadmapPage } from './pages/roadmaps';
+import { NewRoadmapPage, EditRoadmapPage } from './pages/roadmaps/editor';
 import './styles.css';
 
 document.documentElement.dataset.theme =
@@ -41,6 +43,10 @@ createRoot(document.getElementById('root')!).render(
                 <Route path="/exam-pattern" element={<ExamPattern />} />
                 <Route path="/preferences" element={<LearningPreferencesPage />} />
                 <Route path="/curriculum" element={<CurriculumPage />} />
+                <Route path="/roadmaps" element={<RoadmapsPage />} />
+                <Route path="/roadmaps/new" element={<NewRoadmapPage />} />
+                <Route path="/roadmaps/:id" element={<RoadmapPage />} />
+                <Route path="/roadmaps/:id/edit" element={<EditRoadmapPage />} />
               </Route>
             </Route>
             <Route

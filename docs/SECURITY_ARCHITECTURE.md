@@ -71,3 +71,19 @@ including connection-test endpoints, based on trusted attempt state. Hiding a bu
 normal browser cannot prove locked-client/no-internet conditions. No Part B attempt is
 implemented yet; the reference page describes the source requirements without claiming
 that enforcement or a live rubric grader. Source-embedded examiner prompts remain data.
+
+## Actual M02 roadmap boundary
+
+Owners derive exclusively from revocation-checked tokens. Strict schemas reject owner,
+role and earned-score fields. Transactional revisions/idempotency prevent stale edits
+and duplicate side effects; completion/history are retained. Proposal approval atomically
+checks owner, base revision and expiry. Bounds cover dates, tasks, payloads, saved records
+and plan count. Account-bound browser requests discard late old-account data and 401s.
+
+AI advice requires plan consent and verified email, approved endpoints and encrypted
+owner credentials. Input minimizes context; strict output allows selected course IDs
+and bounded explanation. The server alone schedules and enforces source coverage and
+prerequisites. Quota reservation precedes egress; failures retain charges and successful
+UUID retries reuse advice. Changed connections reject stale replies. Synthetic protocol,
+privacy, quota and injection cases do not prove a real vendor account or cloud IAM.
+No assessed mastery or Part B locked-exam enforcement exists before M05.

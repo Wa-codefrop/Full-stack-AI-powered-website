@@ -32,3 +32,14 @@ it does not reduce scope or declare the milestone complete.
    use protected integration/promotion and remotely verify an annotated completion tag.
 
 No M03 work, public deployment or completion tag while any M02 gate remains open.
+
+## Implementation checkpoint — 2026-12-04
+
+Items 1–6 now have local implementation and mapped runtime checks; item 7 remains the
+release gate. Read ROADMAP_ENGINE.md and M02_ROADMAP_ENGINE_CHECKS.md for exact scope
+and current results. Preferences seed reviewable plans; AI/hybrid advice is connected
+through selected providers with consent/privacy/quota/idempotency and strict output.
+All requested study views/exports and owner-approved rescheduling are implemented.
+Diagnostic and automatic failed-assessment integration remain explicit M05 dependencies
+(shared SR-05/SR-7.4/FR-005/FR-022 mappings), not completion claims for an absent grader.
+Real vendor-account evaluation remains M04 and production/cloud proof remains M11.

@@ -54,4 +54,5 @@ are simultaneously exact. No official rounding tolerance is specified in this fr
 
 The subsequent [curriculum import](CURRICULUM_AND_PREFERENCES.md) now exposes all
 40 course outlines and CLOs with source pages. The source pattern reference remains
-separate from the future exam-attempt and roadmap engines.
+separate from the future M05 exam-attempt engine. The M02 roadmap engine now uses
+the imported courses for study planning; study reservations are not exam attempts.

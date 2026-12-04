@@ -1,3 +1,4 @@
+import { authEmulatorUrl } from '../fixtures/emulators.js';
 import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { mkdir } from 'node:fs/promises';
@@ -17,7 +18,7 @@ test('AI settings persist, test a compatible model, clear keys and isolate accou
   await expect(page.getByRole('button', { name: 'Save connection' })).toBeDisabled();
   const codes = (
     await (
-      await request.get('http://127.0.0.1:9099/emulator/v1/projects/demo-competencyprep/oobCodes')
+      await request.get(`${authEmulatorUrl}/emulator/v1/projects/demo-competencyprep/oobCodes`)
     ).json()
   ).oobCodes as { email: string; oobCode: string }[];
   const code = codes.find((item) => item.email === email)!;

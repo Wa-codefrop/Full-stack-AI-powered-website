@@ -6,7 +6,7 @@ import {
 } from '@competencyprep/contracts';
 import type { Identity } from '../domain.js';
 import type { PreferencesRepository } from './preferences.js';
-import { curriculumVersion, nsctCurriculum } from './curricula.js';
+import { curriculumVersion, sourceCurricula } from './curricula.js';
 import type { CurriculumCatalogue } from './catalogue.js';
 
 export function learningRoutes(
@@ -18,7 +18,7 @@ export function learningRoutes(
     res.json({
       data: catalogue
         ? await catalogue.list()
-        : [{ id: nsctCurriculum.id, version: nsctCurriculum.version, title: nsctCurriculum.title }],
+        : sourceCurricula.map(({ id, version, title }) => ({ id, version, title })),
       requestId: res.locals.requestId,
     }),
   );

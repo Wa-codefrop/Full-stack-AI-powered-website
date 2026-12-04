@@ -31,35 +31,38 @@
     "M02-AI-CONNECTIONS-PUBLISH",
     "M02-FRAMEWORK-PUBLISH",
     "M02-CURRICULUM-IMPORT-LOCAL",
-    "M02-PREFERENCES-LOCAL"
-  ],
-  "inProgressTaskIds": [
+    "M02-PREFERENCES-LOCAL",
+    "M02-CURRICULUM-IMPORT-PUBLISH",
+    "M02-PREFERENCES-PUBLISH",
     "M02-PLAN",
     "M02-CURRICULUM",
-    "M02-ONBOARDING"
-  ],
-  "pendingTaskIds": [
+    "M02-ONBOARDING",
     "M02-SCHEDULER",
     "M02-ROADMAP-UI",
+    "M02-AI-ROADMAP-ADVICE",
     "M02-SECURITY-TESTS",
+    "M02-DOCS"
+  ],
+  "inProgressTaskIds": [
     "M02-CLOSE"
   ],
+  "pendingTaskIds": [],
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M02_CURRICULUM_PREFERENCES_CHECKS.md",
-    "scope": "96 unit +17 Firebase integration +6 Chromium journeys; covered API/contracts 100% lines/statements/functions and 96.09% branches",
-    "negativeTestsPassed": 28
+    "report": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
+    "scope": "184 unit/integration + nine Chromium cases (193 total), desktop/mobile axe/overflow, drag/keyboard ordering, PDF/SVG; covered lines 99.89%, branches 97.52%; all source/negative guards pass",
+    "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "e2d3333dc6c883b38fee27ecb4081de45fe1386d",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46874424935",
-    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46874413282"
+    "commit": "87800d3ad1c94ca4d1b39d1435bcfbb8eb4a73f4",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47125426171",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47125410233"
   },
   "previousVerifiedCommit": "028b59548d40378aaa7091088bbce0ed9afc73a2",
   "latestVerifiedMilestoneTag": "milestone-01-complete",
-  "githubSynchronizationStatus": "Prior checkpoint e2d3333 exact remote SHA and push/PR CI verified; current curriculum/preferences changes require publication and their own CI; draft PR #7 stays partial M02",
+  "githubSynchronizationStatus": "Local M02 acceptance passed (193 functional cases); reviewed full roadmap work awaiting commit/push/required CI and normal protected integration/tag. PR #7 remains draft until required CI is verified.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -81,18 +84,21 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Publish and verify curriculum/preferences checkpoint, then implement full deterministic roadmap scheduling, persistence, modes/customizations/views/exports and approved rescheduling. M02 remains incomplete.",
-  "lastUpdateTimestamp": "2026-12-02T14:31:15.964295+00:00",
+  "recommendedNextAction": "Review staged source/secrets/private paths, commit/push and verify exact remote SHA/CI; normal protected PR #7 develop and main promotion, verify main CI/tree, annotate/verify milestone-02-complete remotely. No M03 until closure.",
+  "lastUpdateTimestamp": "2026-12-04",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
     "Protected React routes; responsive account/dashboard foundation with theme",
     "Backend revocation/capability/ownership checks, atomic rate limit and deny-all client rules",
     "Owner-selected AI provider/model, encrypted per-user credentials and bounded connection testing (local protocol fixtures; real vendor validation unverified)",
-    "Source-backed NSCT 2027 two-part pattern reference/API with all programme course lists; actual exam/roadmap engine remains unimplemented",
+    "Source-backed NSCT 2027 two-part pattern reference/API with all programme course lists; actual exam engine remains M05",
     "Immutable source-backed NSCT curriculum API/browser: 40 courses, 163 CLOs, 778 outline segments; legacy sources preserved with conservative crosswalk",
     "Owner-scoped optional editable learning preferences with transactional revision conflicts and personalized curriculum next action",
-    "Capability-gated immutable generic curriculum publication API with atomic audit; source-reviewed NSCT namespace reserved"
+    "Capability-gated immutable generic curriculum publication API with atomic audit; source-reviewed NSCT namespace reserved",
+    "Deterministic owner roadmap backend with civil calendars, DAG/capacity/deadline checks, immutable completion/history, revision conflicts and explicit rescheduling approval; all requested views/exports and browser acceptance passed",
+    "Historical 149-topic runtime adapter and optional 53-day subject windows, separate from the active NSCT 2027 framework",
+    "Selected-provider AI/hybrid roadmap advice with explicit consent, minimized context, strict allowed course IDs, atomic quotas/idempotency and stale-configuration rejection; synthetic local HTTP verification only"
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-01T21:04:41.023809+00:00",

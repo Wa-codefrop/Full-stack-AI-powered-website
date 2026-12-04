@@ -1,3 +1,4 @@
+import { emulatorAddress } from '../fixtures/emulators.js';
 import { beforeAll, afterAll, describe, it, expect } from 'vitest';
 import request from 'supertest';
 import pino from 'pino';
@@ -42,8 +43,7 @@ beforeAll(async () => {
   rules = await initializeTestEnvironment({
     projectId: config.FIREBASE_PROJECT_ID,
     firestore: {
-      host: '127.0.0.1',
-      port: 8080,
+      ...emulatorAddress(config.FIRESTORE_EMULATOR_HOST),
       rules: readFileSync('infra/firebase/firestore.rules', 'utf8'),
     },
   });
@@ -185,7 +185,7 @@ describe('learning API and real transactional repositories', () => {
     expect(
       (await request(fallback).get('/api/v1/curricula').auth(a.token, { type: 'bearer' })).body
         .data,
-    ).toHaveLength(1);
+    ).toHaveLength(2);
     expect(
       (
         await request(fallback)
@@ -226,6 +226,13 @@ describe('learning API and real transactional repositories', () => {
       ).body.data,
     ).toEqual(input);
     expect((await publish({ ...input, title: 'Changed', version: 'v2' })).status).toBe(201);
+    const unknown = generic(`${id}-custom`);
+    unknown.sourceSha256 = null;
+    unknown.courses[0]!.source.page = null;
+    unknown.courses[0]!.topics.forEach((t) => {
+      t.source.page = null;
+    });
+    expect((await publish(unknown)).status).toBe(201);
     const list = await request(app)
       .get('/api/v1/curricula')
       .auth(users[0]!.token, { type: 'bearer' });
@@ -235,7 +242,7 @@ describe('learning API and real transactional repositories', () => {
       ),
     ).toBe(true);
     const audit = await db.collection('auditEvents').where('actorId', '==', editor.uid).get();
-    expect(audit.docs.filter((d) => d.data().action === 'curriculum.publish')).toHaveLength(2);
+    expect(audit.docs.filter((d) => d.data().action === 'curriculum.publish')).toHaveLength(3);
     const collisionA = generic(`${id}--extra`, 'v3'),
       collisionB = generic(id, 'extra--v3');
     expect((await publish(collisionA)).status).toBe(201);

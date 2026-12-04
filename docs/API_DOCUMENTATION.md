@@ -1,4 +1,4 @@
-# REST API architecture and implemented M01 routes
+# REST API architecture and implemented M01/M02 routes
 
 M01 implements the routes listed below. contracts/api-inventory.json and the larger inventory table remain the full design baseline; they do not claim later modules work. Authentication registration/login/Google/email verification/recovery use Firebase Auth SDK, not proxy password endpoints. Firebase ID tokens accompany protected API requests. The API verifies identity and resource/capability policy independently.
 
@@ -148,3 +148,18 @@ and the runtime OpenAPI document. Generic publication currently uses POST
 `/api/v1/admin/curriculum-versions` with a complete immutable version, a 64 KiB ceiling
 and a verified `curriculum:publish` capability. The draft/publish endpoints in the larger
 planned inventory are not implemented by that simpler local publication operation.
+
+## Implemented M02 roadmap subset
+
+The actual routes and strict DTOs are in ROADMAP_ENGINE.md and runtime OpenAPI at
+/api/v1/openapi.json: preview/create/list/get, task status, actions, proposals/approval
+and history under /roadmaps. The larger inventory above remains design-only: its older
+/items, /duplicate and /reschedule-proposals paths are not current aliases. Create,
+duplicate and propose require UUID idempotency keys; mutations require expectedRevision.
+No owner, earned score, mastery or arbitrary provider endpoint is accepted. Infeasible
+plans return a fit report without silently discarding source tasks.
+
+AI/hybrid creation requires verified email, a saved connection and plan-specific consent.
+Advice quota is five requests/day with 30-second spacing and no automatic provider retry.
+The shared API quota is unchanged. Same-key quota transactions serialize within an API
+instance to reduce contention; Firestore still enforces limits across instances.

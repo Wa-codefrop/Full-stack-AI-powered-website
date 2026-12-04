@@ -36,3 +36,17 @@
 - Add source curriculum browser and optional editable owner preferences with revision conflict protection.
 - Add immutable generic publication API with verified capability and atomic audit.
 - Validate source coverage, ownership, races, direct-rule denials and accessible browser journeys; roadmaps remain pending.
+
+## M02 roadmap local acceptance — 2026-12-04
+
+- Add deterministic/manual/AI/hybrid/historical-template planning, civil calendars, source
+  and prerequisite preservation, custom tasks and explicit feasibility reports.
+- Persist owner plans with revision conflicts, retained completion/history, pause/resume,
+  duplicate/archive and explicit proposal approval before changed dates apply.
+- Add seven views, countdown, keyboard/drag ordering, printable PDF, escaped SVG export
+  and persisted next actions; label checklist progress as self-reported study.
+- Connect selected-provider advice with consent, minimized context, strict output, quotas,
+  idempotency and stale-connection rejection; no real vendor calls.
+- Isolate QA emulator ports; reduce local quota contention while retaining cross-instance
+  enforcement. Guard private/generated Git paths without deleting development logs.
+- Protected release gates remain recorded in project state; no deployment.
