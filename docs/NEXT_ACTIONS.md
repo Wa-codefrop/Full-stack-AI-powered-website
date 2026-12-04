@@ -1,20 +1,21 @@
 # Next actions — 2026-12-04
 
-M00/M01 are Complete. M02 local acceptance passes 193 functional cases; protected release gates remain.
-No M03 implementation until M02 has verified protected integration and a remote tag.
+M00–M02 are Complete; protected PRs, main CI and annotated remote tags are verified.
+M03 is next; M03–M12 implementation has not started. Machine evidence is in
+.project/verified-milestones.json and the M02 milestone report.
 
-| ID | Priority/status | Remaining acceptance |
+| ID | Priority/status | Acceptance |
 |---|---|---|
-| M02-SECURITY-TESTS | Local acceptance passed | 184 unit/integration + nine Chromium; desktop/mobile a11y, PDF/SVG and current-source drag/keyboard ordering pass |
-| M02-DOCS | Local review | Full-brief traceability and continuation docs updated; finish visual/staged review before publication |
-| M02-CLOSE | Pending | Review staged diff/secrets/private paths, commit/push, verify exact remote SHA and CI, ready PR #7, normal protected develop/main merges and main CI, annotated completion tag verified remotely |
+| M03-PLAN | Next, Not Started | Read full brief section 8, evidence/assessment dependencies and mastery/confidence/retention distinctions; write an executable plan without scope reduction |
+| M03-MEMORY | Not Started | Owner-scoped persistent evidence and curriculum graph; no client earned-score/mastery setter |
+| M03-GRAPH | Not Started | Accessible graph/list, history, states, filters and exports; source DAG/version handling |
+| M03-VERIFY | Not Started | Meaningful evidence-policy, owner-isolation, deletion/history, a11y and prior regression checks; docs/CI/protected integration/tag |
 
-Implemented scope/evidence: ROADMAP_ENGINE.md, M02_IMPLEMENTATION_PLAN.md and
-M02_ROADMAP_ENGINE_CHECKS.md. Selected-provider AI advice is now wired and fixture-tested;
-real vendor accounts remain unverified. Preview/rescheduling do not purchase new advice.
-The current NSCT source is ADR-008; the legacy 53-day/100-question profile stays separate.
-Actual diagnostics/assessment grading and failed-assessment integration remain M05;
-mentor/private context M04; broader admin UI M09; cloud/IAM/deployment M11. No scope waiver.
+Create milestone/03-memory-map from verified develop, retaining the stable M02 main tag
+ancestry. Inspect current Git/CI before work. Deterministic M02 source/constraint behavior
+is documented in ROADMAP_ENGINE.md; self-reported study is not assessed mastery. M05
+still owns actual diagnostic/assessment/failed-assessment integration; M04 mentor retrieval,
+M09 broader admin UI and M11 cloud/performance readiness remain explicit. No scope waiver.
 
 Preserve development emulators/logs. QA uses firebase.qa.json on separate ports; install
-pinned Chromium if its temporary cache is missing. Do not deploy or enable paid services.
+pinned Chromium if its temporary cache is missing. No deployment or paid activation.

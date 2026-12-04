@@ -65,6 +65,60 @@
       ],
       "localVerification": "27 unit + 9 Firebase integration + 3 Chromium journeys; coverage 100% lines/statements/functions and 97.26% branches; main tree equals tested checkpoint",
       "policyDecision": "ADR-006"
+    },
+    {
+      "milestone": 2,
+      "status": "Complete",
+      "tag": "milestone-02-complete",
+      "tagObjectSha": "3c4c2f4e0e01470390788fa23a74ec11e952103e",
+      "commitSha": "59dda292325d5c49c67078a352439d4fe0d59ca6",
+      "treeSha": "1e8c8e3e0113e2a17f1a00d12f519d30ccdaa99e",
+      "annotated": true,
+      "remoteVerified": true,
+      "verifiedAt": "2026-12-04T15:45:05.843321+00:00",
+      "ci": [
+        {
+          "runId": 47367205582,
+          "event": "push",
+          "commitSha": "59dda292325d5c49c67078a352439d4fe0d59ca6",
+          "conclusion": "success",
+          "url": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47367205582"
+        },
+        {
+          "runId": 47366505688,
+          "event": "pull_request",
+          "commitSha": "5d840a0ba2191cd4c2189ee14fbd0717eead3a1a",
+          "conclusion": "success",
+          "url": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47366505688"
+        },
+        {
+          "runId": 47366452641,
+          "event": "push",
+          "commitSha": "5d840a0ba2191cd4c2189ee14fbd0717eead3a1a",
+          "conclusion": "success",
+          "url": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47366452641"
+        },
+        {
+          "runId": 47365656637,
+          "event": "push",
+          "commitSha": "e63fce26b07ebfd9f4969b901518250e380ecd23",
+          "conclusion": "success",
+          "url": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47365656637"
+        },
+        {
+          "runId": 47365668539,
+          "event": "pull_request",
+          "commitSha": "e63fce26b07ebfd9f4969b901518250e380ecd23",
+          "conclusion": "success",
+          "url": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47365668539"
+        }
+      ],
+      "mergedPullRequests": [
+        7,
+        8
+      ],
+      "localVerification": "184 unit/integration + nine Chromium cases; covered lines 99.89%, branches 97.52%; 30 negative guards; main tree equals tested source; desktop/mobile a11y/overflow, SVG/PDF and quota/owner/revision checks pass",
+      "policyDecision": "ADR-006"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # M02 roadmap checks — 2026-12-04
 
-Status: local acceptance passed; protected publication/CI/integration/tag gates pending. No M02 completion tag or M03 progression.
+Status: M02 local acceptance and protected publication/CI/integration/remote-tag gates passed. No M02 completion tag or M03 progression.
 
 ## Executed checks
 
@@ -106,3 +106,25 @@ Assessed mastery/evidence graph is M03, mentor retrieval M04, broad administrati
 and deployed readiness M11. Current NSCT overall pass/combined score/exact count/date/
 integer rounding are not invented. Print PDF uses the browser workflow; image export is
 standalone SVG, not PNG or a new native converter. These limits are retained in traceability.
+
+## Verified M02 release — 2026-12-04
+
+Protected PR #7 integrated develop at 5d840a0ba2191cd4c2189ee14fbd0717eead3a1a;
+PR #8 promoted main at 59dda292325d5c49c67078a352439d4fe0d59ca6. Feature push/PR CI
+47365656637/47365668539 and develop push/promotion PR CI 47366452641/47366505688
+passed. [Exact main CI 47367205582](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47367205582) passed. The main tree
+1e8c8e3e0113e2a17f1a00d12f519d30ccdaa99e matches the tested e63fce2 source exactly.
+
+Annotated milestone-02-complete object 3c4c2f4e0e01470390788fa23a74ec11e952103e was pushed and
+remotely verified; its peeled target is that exact main commit. No completion tag was
+created before these gates passed. .project/verified-milestones.json records full evidence.
+Branch protections were reread: main/develop foundation check app 15368, PRs, zero
+external approvals, admin enforcement and force/deletion blocks retained (ADR-006).
+This post-tag documentation checkpoint records prior external evidence, not its own SHA.
+M03–M12 remain Not Started; real vendor/cloud/diagnostic/assessment dependencies remain
+explicit. No deployment, paid activation or production readiness is claimed.
+
+Post-tag negative-fixture correction: after M02 became genuinely Complete, the old test
+that only set Complete no longer represented invalid state. It now advances to an
+unverified milestone and claims Complete. The unchanged validator must reject it. All
+28 integrity guards and two private-path cases remain required; no checks are skipped.
