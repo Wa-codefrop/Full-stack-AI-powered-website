@@ -21,6 +21,8 @@ import { useSession } from '../lib/session';
 import { isLocalWorkspace } from '../lib/firebase';
 import { usePreferences } from './learning-preferences';
 import { useRoadmaps, useRoadmap } from './roadmaps/hooks';
+import { useMemoryMaps } from './memory/hooks';
+import { MemoryOverview } from './memory/overview';
 
 export function useProfile() {
   const { user } = useSession();
@@ -81,6 +83,10 @@ export function Workspace() {
             <BookOpen size={20} aria-hidden="true" />
             Study roadmaps
           </NavLink>
+          <NavLink to="/memory-maps">
+            <BookOpen size={20} aria-hidden="true" />
+            Learning memory
+          </NavLink>
         </nav>
         <div className="sidebar-note">
           <BookOpen size={24} aria-hidden="true" />
@@ -134,6 +140,7 @@ export function Dashboard() {
   const profile = useProfile();
   const preferences = usePreferences();
   const roadmaps = useRoadmaps();
+  const memories = useMemoryMaps();
   const activeRoadmap = useRoadmap(roadmaps.data?.find((r) => r.status === 'active')?.id ?? '');
   const nextTask = activeRoadmap.data?.tasks.find(
     (t) =>
@@ -155,6 +162,7 @@ export function Dashboard() {
       <p className="eyebrow">YOUR NEXT CHAPTER</p>
       <h1>Welcome, {profile.data?.displayName ?? user?.displayName ?? 'learner'}.</h1>
       <p className="page-intro">A little focus today can take you a long way.</p>
+      <MemoryOverview map={memories.data?.[0]} />
       {activeRoadmap.data && (
         <section className="card next-action">
           <h2>{nextTask ? 'Your next study task' : 'Review your learning goal'}</h2>
@@ -240,7 +248,9 @@ export function Dashboard() {
           <p className="muted">
             {activeRoadmap.data
               ? `${activeRoadmap.data.tasks.filter((t) => t.status === 'completed').length} tasks completed in ${activeRoadmap.data.input.title}. Study completion is self-reported; assessed mastery is separate.`
-              : 'No study activity yet. This space will hold your progress as you build your learning habits.'}
+              : memories.data?.length
+                ? 'Your evidence and self-reported study are available in learning memory. Create a roadmap for a dated checklist.'
+                : 'No study activity yet. This space will hold your progress as you build your learning habits.'}
           </p>
           <p className="quiet-note">Progress should reflect learning you can demonstrate.</p>
         </section>

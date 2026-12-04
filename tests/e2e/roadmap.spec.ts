@@ -180,6 +180,13 @@ test('current NSCT planner warns on exclusions and infeasibility; a reordered sc
   await expect(
     page.getByRole('checkbox', { name: 'Complete Introduction to problem solving', exact: true }),
   ).toBeDisabled();
+  const initiallyVisible = await page.locator('.roadmap-kanban article.study-task').count();
+  await page.getByRole('button', { name: 'Show 50 more todo tasks', exact: true }).click();
+  expect(await page.locator('.roadmap-kanban article.study-task').count()).toBe(
+    initiallyVisible + 50,
+  );
+  await page.getByRole('button', { name: 'Show 50 fewer todo tasks', exact: true }).click();
+  await expect(page.locator('.roadmap-kanban article.study-task')).toHaveCount(initiallyVisible);
   await expect(
     page
       .getByRole('region', { name: 'Schedule feasibility' })

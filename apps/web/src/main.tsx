@@ -11,6 +11,7 @@ import { LearningPreferencesPage } from './pages/learning-preferences';
 import { CurriculumPage } from './pages/curriculum';
 import { RoadmapsPage, RoadmapPage } from './pages/roadmaps';
 import { NewRoadmapPage, EditRoadmapPage } from './pages/roadmaps/editor';
+import { MemoryMapsPage, MemoryMapPage } from './pages/memory';
 import './styles.css';
 
 document.documentElement.dataset.theme =
@@ -47,6 +48,8 @@ createRoot(document.getElementById('root')!).render(
                 <Route path="/roadmaps/new" element={<NewRoadmapPage />} />
                 <Route path="/roadmaps/:id" element={<RoadmapPage />} />
                 <Route path="/roadmaps/:id/edit" element={<EditRoadmapPage />} />
+                <Route path="/memory-maps" element={<MemoryMapsPage />} />
+                <Route path="/memory-maps/:id" element={<MemoryMapPage />} />
               </Route>
             </Route>
             <Route

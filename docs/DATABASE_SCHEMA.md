@@ -89,3 +89,19 @@ validated advice, usage and seven-day expiresAt. No API key is copied here. Expi
 metadata: cloud TTL activation/deletion is unverified. Local index declarations exclude
 large roadmap/proposal values and curriculum content. Direct browser rules deny access.
 No Firestore/IAM/index/TTL deployment or production restoration is claimed.
+
+## Actual local M03 memory storage
+
+Memory-map metadata is users/{uid}/memoryMaps/{uuid}; source version and owner are fixed.
+Sparse topics/{topicId} records contain revision, optional personal fields, cumulative
+attempt count, newest 50 scored receipts and ten AI-labelled recommendations. All graded
+receipts remain immutable below topics/{topicId}/evidence/{sourceId}. history/{id} holds
+content-free action metadata; original optional notes/advice are not copied there.
+private/memoryMapQuota bounds maps at 20. Parent graphRevision fences concurrent DAG
+edits; metadata revision protects optional title corrections. masteryPolicySettings/active and masteryPolicies/{version} hold approved
+immutable application policy and audit metadata. No policy is approved implicitly.
+
+Personal fields and derived window arrays have local index exemptions; no index/IAM
+deployment is claimed. MEMORY_MAP_ENGINE.md documents graph/document/session bounds,
+archive pagination, source namespaces, evidence policy and optional deletion behavior.
+The earlier logical entity table remains future design where actual paths differ.

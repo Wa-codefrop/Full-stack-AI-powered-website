@@ -3,6 +3,7 @@ export * from './ai.js';
 export * from './exam-framework.js';
 export * from './learning.js';
 export * from './roadmap.js';
+export * from './memory.js';
 
 export const profilePatchSchema = z
   .object({

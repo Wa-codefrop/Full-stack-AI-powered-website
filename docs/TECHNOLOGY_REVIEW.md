@@ -77,3 +77,22 @@ restriction on provider/model choice. Actual model access is user configuration 
 bounded connection test; no model/version compatibility is assumed without that check.
 Current provider API references and Anthropic version choice are in ADR-007. No live
 vendor credentials/evaluation or new dependency/license approval is claimed here.
+
+## M03 graph dependency review — 2026-12-04
+
+Selected @xyflow/react 13.0.3 (MIT, Node >=20, React/DOM/types >=18) for required
+interactive graphs. Node 24, React/DOM 19.3.1 and current types satisfy those peers.
+@xyflow/system 1.0.1, zustand 5.1.0 (resolved from the reviewed ^5.0.15 range), classcat 5.0.5 and react-compiler-runtime 1.0.0
+are MIT; D3/type transitives use permissive ISC/MIT/BSD-3-Clause licenses. Optional Zustand peers
+are not enabled. Pin the direct package exactly, lock transitives, disable lifecycle
+scripts, retain attribution and lazy-load only the memory route. Build/type/browser,
+transitive license and audit checks remain installation acceptance gates, not claims
+of production compatibility. No native build or paid React Flow Pro feature is needed.
+Official sources: https://reactflow.dev/learn and https://github.com/xyflow/xyflow/blob/main/LICENSE;
+engine/peer/license metadata inspected with npm view on the exact selected versions.
+
+M03 resolved review includes d3-ease 3.0.2 BSD-3-Clause; copyright/disclaimer and
+non-endorsement conditions are preserved with all 20 added-package notices under
+apps/web/public/THIRD_PARTY_NOTICES.txt (copied into the build). react-compiler-runtime
+1.0.0 omits a separate LICENSE in its tarball; its declared upstream React root MIT
+license is retained explicitly. Exact metadata is contracts/m03-graph-package-review.json.

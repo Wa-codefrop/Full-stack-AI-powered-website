@@ -3,9 +3,9 @@
   "projectVersion": "0.1.0",
   "projectName": "CompetencyPrep AI",
   "repositoryUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website",
-  "currentBranch": "main",
-  "currentMilestone": 2,
-  "milestoneStatus": "Complete",
+  "currentBranch": "milestone/03-memory-map",
+  "currentMilestone": 3,
+  "milestoneStatus": "In Progress",
   "lastVerifiedMilestone": 2,
   "completedTaskIds": [
     "M00-DISCOVERY",
@@ -42,22 +42,28 @@
     "M02-AI-ROADMAP-ADVICE",
     "M02-SECURITY-TESTS",
     "M02-DOCS",
-    "M02-CLOSE"
+    "M02-CLOSE",
+    "M03-PLAN",
+    "M03-MEMORY",
+    "M03-GRAPH",
+    "M03-VERIFY",
+    "M03-DOCS"
   ],
-  "inProgressTaskIds": [],
+  "inProgressTaskIds": [
+    "M03-CLOSE"
+  ],
   "pendingTaskIds": [],
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-    "scope": "184 unit/integration + nine Chromium cases (193 total), desktop/mobile axe/overflow, drag/keyboard ordering, PDF/SVG; covered lines 99.89%, branches 97.52%; all source/negative guards pass",
+    "report": "docs/test-reports/M03_MEMORY_CHECKS.md",
+    "scope": "219 unit/integration + eleven Chromium (230 unique functional cases), focused actual pan/safe text/dark follow-up passed, critical memory branches >=90%; type/lint/format/build/secrets/source guards pass",
     "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "59dda292325d5c49c67078a352439d4fe0d59ca6",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47367205582",
-    "scope": "Protected main M02 release; post-tag documentation checkpoint verifies its own CI externally"
+    "commit": "7bfbb84ffcee1b60342bd29d1d6b7225cf2323e1",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47370099807"
   },
   "previousVerifiedCommit": "59dda292325d5c49c67078a352439d4fe0d59ca6",
   "latestVerifiedMilestoneTag": "milestone-02-complete",
@@ -72,7 +78,7 @@
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/7",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/8"
   ],
-  "latestMilestoneReportPath": "docs/milestone-reports/M02_ROADMAPS_REPORT.md",
+  "latestMilestoneReportPath": "docs/milestone-reports/M03_MEMORY_REPORT.md",
   "knownIssueReferences": [
     "KI-003",
     "KI-004",
@@ -84,8 +90,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Begin M03 student memory map and learning progress from verified develop, retaining the M02 stable main tag ancestry. Read full brief section 8 and evidence/mastery policies; no deployment or paid activation.",
-  "lastUpdateTimestamp": "2026-12-04T15:45:05.843321+00:00",
+  "recommendedNextAction": "Publish tested M03 source and verify exact-head CI; protected develop/main integration, main CI, annotated remote tag and external evidence checkpoint. No M04 until closure.",
+  "lastUpdateTimestamp": "2026-12-04T18:56:51.485763+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -98,7 +104,8 @@
     "Capability-gated immutable generic curriculum publication API with atomic audit; source-reviewed NSCT namespace reserved",
     "Deterministic owner roadmap backend with civil calendars, DAG/capacity/deadline checks, immutable completion/history, revision conflicts and explicit rescheduling approval; all requested views/exports and browser acceptance passed",
     "Historical 149-topic runtime adapter and optional 53-day subject windows, separate from the active NSCT 2027 framework",
-    "Selected-provider AI/hybrid roadmap advice with explicit consent, minimized context, strict allowed course IDs, atomic quotas/idempotency and stale-configuration rejection; synthetic local HTTP verification only"
+    "Selected-provider AI/hybrid roadmap advice with explicit consent, minimized context, strict allowed course IDs, atomic quotas/idempotency and stale-configuration rejection; synthetic local HTTP verification only",
+    "Local M03 versioned memory maps, trusted evidence projection, configurable policy, editable personal memory and graph/list/export UI; 230-case local acceptance passed; protected release gates pending"
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-01T21:04:41.023809+00:00",
