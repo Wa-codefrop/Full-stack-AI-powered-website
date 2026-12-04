@@ -61,3 +61,10 @@ completion checklists, duplication/pause/archive, printable PDF and SVG image ex
 use persisted owner-scoped records. AI advice uses your saved connection only with
 explicit consent. See [roadmap implementation](docs/ROADMAP_ENGINE.md) and
 [verification and limits](docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md).
+
+**Learning memory** (/memory-maps) is the M03 implementation in local acceptance. Create
+a versioned map, explore subjects/topics in the interactive graph or accessible list,
+record optional notes/confidence/study and review evidence-based progress. Mastery is
+separate from self-reported completion and estimated retention. Missing quiz/mentor data
+is shown honestly. See [memory engine](docs/MEMORY_MAP_ENGINE.md) and
+[acceptance evidence](docs/test-reports/M03_MEMORY_CHECKS.md). Release gates remain open.

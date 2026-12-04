@@ -592,11 +592,11 @@
       "milestones": [
         3
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
     },
     {
       "id": "SR-8.1",
@@ -606,11 +606,11 @@
       "milestones": [
         3
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.1; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
     },
     {
       "id": "SR-8.2",
@@ -620,11 +620,11 @@
       "milestones": [
         3
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.2; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
     },
     {
       "id": "SR-8.3",
@@ -634,11 +634,11 @@
       "milestones": [
         3
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.3; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
     },
     {
       "id": "SR-8.4",
@@ -648,11 +648,11 @@
       "milestones": [
         3
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.4; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
     },
     {
       "id": "SR-8.5",
@@ -662,11 +662,11 @@
       "milestones": [
         3
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.5; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
     },
     {
       "id": "SR-8.6",
@@ -676,11 +676,11 @@
       "milestones": [
         3
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §8.6; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
     },
     {
       "id": "SR-09",
@@ -3049,11 +3049,11 @@
       "milestones": [
         3
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for interactive evidence-based memory map",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending"
     },
     {
       "id": "FR-007",
@@ -3064,11 +3064,11 @@
         3,
         4
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for persistent learning memory and privacy controls",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending; live mentor/grading retains later milestone dependencies"
     },
     {
       "id": "FR-008",
@@ -3343,11 +3343,11 @@
         3,
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MEMORY_MAP_ENGINE.md",
+      "implementation": "apps/api/src/memory/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for transparent mastery separate from retention",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "M03 local memory/projection/graph/personal privacy implemented; 230-case local acceptance passed; protected release gates pending; live mentor/grading retains later milestone dependencies"
     },
     {
       "id": "FR-027",
@@ -3489,10 +3489,10 @@
         3
       ],
       "designArtifact": "docs/UI_DESIGN.md",
-      "implementation": "apps/web/src/pages/workspace.tsx",
+      "implementation": "apps/web/src/pages/memory/overview.tsx",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for light/dark responsive accessible next-action dashboard",
-      "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "M01/M02 local account and persisted roadmap next action implemented; M03 evidence graph and cloud gates pending"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "Local M01–M03 responsive/theme/owner dashboard with persisted roadmap and evidence-memory next actions passes; production performance/cloud gates remain"
     },
     {
       "id": "FR-037",
@@ -3507,10 +3507,10 @@
         11
       ],
       "designArtifact": "docs/DATA_RETENTION.md",
-      "implementation": null,
+      "implementation": "apps/api/src/memory/routes.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for account export/deletion/optional memory correction",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M03_MEMORY_CHECKS.md",
+      "status": "Partial: M03 optional notes/confidence/study/AI-advice/title correction and graph export; full-account/file/analytics erasure and deployed privacy gates remain"
     },
     {
       "id": "FR-038",

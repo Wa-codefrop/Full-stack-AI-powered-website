@@ -58,3 +58,19 @@ Strict schemas and allowed-ID checks enforce output boundaries even under inject
 Dates, coverage and completion remain deterministic backend operations. Advice cannot
 authorize an action, choose a query/tool or award mastery. Private retrieval/conversational
 mentor remains M04. ROADMAP_ENGINE.md records implementation and verification limits.
+
+## M03 evidence memory actually implemented
+
+MEMORY_MAP_ENGINE.md records the now-implemented versioned memory/projection boundary.
+Objective/practical/scored revision receipts are immutable trusted-service writes; public
+confidence/study/notes cannot manufacture them. Configurable policy must be approved by
+a verified curriculum publisher. Weighted latest component evidence, recent consistency,
+exact repeated misconception labels and civil-date retention/review estimates are separate
+concepts. The current policy version is returned without rewriting historical grades.
+
+The internal AI-advice storage adapter accepts bounded provider/model-labelled text only,
+with expected revision and content-bound idempotency. Deleting optional memory clears
+advice and rejects stale replies. M03 performs no external generation, private retrieval
+or summary caching. M04 must connect those features with consent and deletion-aware
+context keys; actual assessed attempts remain M05. Synthetic adapter fixtures are not
+production learning results. Nodes preserve source/version and all original topic IDs.

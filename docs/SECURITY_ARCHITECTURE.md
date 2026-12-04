@@ -87,3 +87,20 @@ prerequisites. Quota reservation precedes egress; failures retain charges and su
 UUID retries reuse advice. Changed connections reject stale replies. Synthetic protocol,
 privacy, quota and injection cases do not prove a real vendor account or cloud IAM.
 No assessed mastery or Part B locked-exam enforcement exists before M05.
+
+## Actual M03 evidence and optional-memory boundary
+
+Memory APIs derive owners from revoked-token-checked identity and reject client grades,
+mastery/roles/source changes. Public mutations are optional personal correction/deletion,
+title correction and bounded creation. Trusted internal graded/advice adapters bind exact
+owner/map/version/topic; no student ingest route exists. Policy activation requires verified
+curriculum:publish, immutable version and optimistic pointer with atomic audit. Missing
+required evidence or unapproved policy cannot award mastery. Related links may cycle;
+prerequisites cannot, including concurrent edits fenced transactionally at the parent.
+
+Deletion clears optional fields and AI advice without rewriting graded history. Late advice
+requires the original memory revision and cannot resurrect cleared text. Query/export
+responses are owner-scoped/no-store; private caches and old-account response guards remain.
+Graph SVG escapes XML/control characters; JSON exports disclose private confidence and
+subtopics in the UI and exclude optional notes/session copies. Client database rules deny
+all direct access. No actual M04 provider/M05 grading/M11 full-account erasure is implied.

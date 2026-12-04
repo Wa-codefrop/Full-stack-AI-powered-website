@@ -2,8 +2,10 @@
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS, state JSON, MEMORY_MAP,
 the full preserved brief and ADR-006/007/008/009 before changing the repository. M00/M01/M02
-are Complete. M03–M12 are Not Started. Next is full-brief section 8 student memory
-map/progress with evidence-driven mastery; a study checkbox must not grant mastery.
+are Complete. M03 is In Progress on milestone/03-memory-map; M04–M12 are Not Started.
+Read M03_IMPLEMENTATION_PLAN, MEMORY_MAP_ENGINE and M03_MEMORY_CHECKS. A study
+checkbox or confidence report must never grant mastery. New memory code is local and
+under full acceptance; no M03 tag or M04 work.
 
 Origin is public Wa-codefrop/Full-stack-AI-powered-website. Protected PR #7 integrated
 develop (5d840a0); PR #8 promoted main 59dda292325d5c49c67078a352439d4fe0d59ca6. Main

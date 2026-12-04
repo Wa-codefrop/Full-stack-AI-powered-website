@@ -1213,3 +1213,164 @@ nav a:hover {
     font-size: 12pt;
   }
 }
+
+.memory-map-list,
+.memory-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1rem;
+}
+.memory-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: start;
+  flex-wrap: wrap;
+}
+.memory-map-list a {
+  color: var(--text);
+  text-decoration: none;
+}
+.memory-legend,
+.memory-subject-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+.memory-state {
+  --memory-color: #64748b;
+  border-left: 4px solid var(--memory-color);
+  padding: 0.35rem 0.6rem;
+  display: inline-block;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  background: color-mix(in srgb, var(--memory-color) 9%, var(--surface));
+  color: var(--text);
+  border-radius: 0.3rem;
+}
+.memory-not-started {
+  --memory-color: #64748b;
+}
+.memory-learning {
+  --memory-color: #2563eb;
+}
+.memory-needs-practice {
+  --memory-color: #ea580c;
+}
+.memory-mastered {
+  --memory-color: #16a34a;
+}
+.memory-weak {
+  --memory-color: #dc2626;
+}
+.memory-revision-due {
+  --memory-color: #9333ea;
+}
+.memory-graph {
+  height: 540px;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  margin: 1rem 0;
+  background: var(--surface);
+}
+.memory-flow-node {
+  width: 270px;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--memory-color);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: var(--surface);
+  color: var(--text);
+  display: grid;
+  gap: 0.45rem;
+}
+.memory-flow-node strong {
+  max-width: 230px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.memory-flow-node small,
+.memory-flow-node span {
+  font-size: 0.875rem;
+}
+.memory-graph .react-flow__controls-button {
+  width: 36px;
+  height: 36px;
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--line);
+}
+.memory-graph .react-flow__attribution {
+  background: var(--surface);
+  color: var(--text);
+}
+.memory-graph .react-flow__attribution a {
+  color: var(--text);
+}
+.memory-accessible-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+  max-height: 520px;
+  overflow: auto;
+}
+.memory-accessible-list button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  white-space: normal;
+  height: auto;
+  min-height: 44px;
+}
+.memory-accessible-list button > span:first-child {
+  overflow-wrap: anywhere;
+}
+.memory-accessible-list .memory-state {
+  flex-shrink: 0;
+}
+.memory-details {
+  margin: 1.5rem 0;
+  scroll-margin-top: 1rem;
+}
+.memory-details input[type='checkbox'] {
+  min-width: 24px;
+  min-height: 24px;
+}
+.memory-details textarea {
+  width: 100%;
+  min-height: 80px;
+}
+.memory-details select[multiple] {
+  min-height: 140px;
+}
+.memory-facts dt {
+  font-weight: 600;
+}
+.memory-facts dd {
+  margin: 0.35rem 0;
+  color: var(--muted);
+}
+.memory-warning {
+  border-left: 4px solid #ea580c;
+  padding: 1rem;
+  background: var(--soft);
+}
+.preserve-lines {
+  white-space: pre-wrap;
+}
+@media (max-width: 600px) {
+  .memory-graph {
+    height: 430px;
+  }
+  .memory-accessible-list button {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

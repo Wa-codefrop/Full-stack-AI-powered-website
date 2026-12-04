@@ -1,21 +1,16 @@
-# Next actions — 2026-12-04
+# Next actions — M03 release gates
 
-M00–M02 are Complete; protected PRs, main CI and annotated remote tags are verified.
-M03 is next; M03–M12 implementation has not started. Machine evidence is in
-.project/verified-milestones.json and the M02 milestone report.
+M00–M02 are verified Complete. M03 local acceptance passes 230 unique functional cases
+plus focused pan/visual checks; all critical memory modules meet the 90% branch target.
+M04–M12 remain Not Started.
 
-| ID | Priority/status | Acceptance |
-|---|---|---|
-| M03-PLAN | Next, Not Started | Read full brief section 8, evidence/assessment dependencies and mastery/confidence/retention distinctions; write an executable plan without scope reduction |
-| M03-MEMORY | Not Started | Owner-scoped persistent evidence and curriculum graph; no client earned-score/mastery setter |
-| M03-GRAPH | Not Started | Accessible graph/list, history, states, filters and exports; source DAG/version handling |
-| M03-VERIFY | Not Started | Meaningful evidence-policy, owner-isolation, deletion/history, a11y and prior regression checks; docs/CI/protected integration/tag |
+1. Finish staged diff/private-artifact/secrets review and publish the tested M03 commit.
+2. Verify exact remote SHA and required push/PR CI, normal protected develop/main PRs
+   and main CI. Create/verify the annotated M03 completion tag only after these pass.
+3. Record external tag/CI evidence in documentation/state without embedding a commit's
+   own SHA; keep handover and full requirements traceability accurate.
 
-Create milestone/03-memory-map from verified develop, retaining the stable M02 main tag
-ancestry. Inspect current Git/CI before work. Deterministic M02 source/constraint behavior
-is documented in ROADMAP_ENGINE.md; self-reported study is not assessed mastery. M05
-still owns actual diagnostic/assessment/failed-assessment integration; M04 mentor retrieval,
-M09 broader admin UI and M11 cloud/performance readiness remain explicit. No scope waiver.
-
-Preserve development emulators/logs. QA uses firebase.qa.json on separate ports; install
-pinned Chromium if its temporary cache is missing. No deployment or paid activation.
+Read MEMORY_MAP_ENGINE, M03_MEMORY_CHECKS and the M03 report for actual scope and limits.
+No M04 work/partial M03 tag. Preserve development emulators/logs; QA uses separate ports.
+Actual mentor, grading, adaptive revision, full-account erasure and cloud readiness retain
+their future gates. No deployment or paid activation.
