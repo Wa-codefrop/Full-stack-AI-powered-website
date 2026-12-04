@@ -67,3 +67,13 @@ No force downgrade to incompatible Firebase SDK/CLI versions was applied. CI fai
 high/critical; the moderate dev-tooling debt remains tracked (KI-011). A separate
 `npm audit --omit=dev` check reports zero runtime dependency findings at this checkpoint. This does not
 assert zero dependency risk or prove production supply-chain readiness.
+
+## Provider-neutral extension
+
+ADR-007 records the owner's request to integrate other AI models. Existing Node fetch,
+crypto and Zod implement four reviewed wire formats without installing new SDKs. The
+Gemini candidates above remain historical evaluation options, not global defaults or a
+restriction on provider/model choice. Actual model access is user configuration and a
+bounded connection test; no model/version compatibility is assumed without that check.
+Current provider API references and Anthropic version choice are in ADR-007. No live
+vendor credentials/evaluation or new dependency/license approval is claimed here.

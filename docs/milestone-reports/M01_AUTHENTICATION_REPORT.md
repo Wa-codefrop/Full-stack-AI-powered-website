@@ -1,9 +1,9 @@
 # M01 foundation and authentication report
 
-Status: In Progress. Implementation and final local checks passed;
-implementation push/PR CI passed; evidence-checkpoint CI, protected merges and annotated
-milestone-01-complete remain required.
-No M02 code, deployment or paid resource activation is included.
+Status: Complete. Local checks, exact-head CI, protected develop/main merges and an
+annotated remote milestone-01-complete tag are verified. Completion covers the local
+M01 foundation; real cloud/provider/native limitations below remain explicit.
+No deployment or paid resource activation occurred.
 
 ## Delivered implementation
 
@@ -44,3 +44,15 @@ Implementation 87406a04ea9118c83c6f88ec45a57e29926edc88 is published with succes
 46861692916 and PR 46861726102 runs. PR #5 targets protected develop. The subsequent
 verification-evidence checkpoint must pass its own CI; integration/promotion/tag remain
 open. See test report for canonical links and tested-tree evidence.
+
+## Verified completion
+
+Protected PR #5 merged develop at e7d44b9b6a7f0295289d17dc972f46298bdcc101;
+develop CI 46863596625 passed. Protected promotion PR #6 merged main at
+028b59548d40378aaa7091088bbce0ed9afc73a2; main CI 46864098612 passed. Main tree
+a9a5b3a349cdcc8dfe3d947306461540ae111242 exactly matched the tested evidence checkpoint.
+Annotated milestone-01-complete was pushed and checked with remote ls-remote:
+tag object 0b03bf0c53a853dee3b86ccba581d9f073be2b1c peels to that main commit.
+.project/verified-milestones.json records the canonical evidence. Earlier pending-gate
+paragraphs document the previous checkpoint; this verified completion supersedes them.
+M02 may now start; all remaining full-brief requirements remain mapped.

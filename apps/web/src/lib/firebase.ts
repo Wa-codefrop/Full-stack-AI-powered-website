@@ -33,6 +33,11 @@ if (
 }
 const app = getApps()[0] ?? initializeApp(config);
 export const auth = getAuth(app);
-if (local) connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true });
+if (local) {
+  const port = Number(import.meta.env.VITE_AUTH_EMULATOR_PORT ?? 9099);
+  if (!Number.isInteger(port) || port < 1 || port > 65535)
+    throw new Error('Invalid local Auth emulator port.');
+  connectAuthEmulator(auth, `http://127.0.0.1:${port}`, { disableWarnings: true });
+}
 export const authReady = setPersistence(auth, browserSessionPersistence);
 export const isLocalWorkspace = local;

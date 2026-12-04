@@ -180,3 +180,142 @@ targets protected develop. Push CI 46861692916 and PR CI 46861726102 both succee
 including fresh install/Java 21/browser tests and coverage. Runtime-only npm audit reports
 zero findings; 14 moderate findings are development tooling. No servers left running.
 Recording evidence before final protected merges/promotion/tag; M01 stays In Progress.
+
+## M01 complete; M02 continuation — 2026-12-02
+
+Evidence checkpoint 210f6eb push 46862500926 and PR 46862516296 passed. Protected
+PR #5 merged develop e7d44b9 (CI 46863596625); promotion PR #6 passed 46863652716
+and merged main 028b59548d40378aaa7091088bbce0ed9afc73a2. Main run 46864098612
+succeeded. Exact main tree a9a5b3a matched tested checkpoint. Created annotated
+milestone-01-complete; remote object 0b03bf0c53a853dee3b86ccba581d9f073be2b1c
+peels to that main commit. M01 Complete. Both branches retain required PR/foundation CI,
+admin enforcement, force/deletion blocks and zero external approvals; main strict=true,
+develop strict=false match saved policy. Created M02 branch from verified develop then
+fast-forwarded to stable tag. M02 full scope planning begins, no runtime claims yet.
+
+Adding the second completion record exposed a continuation-validator defect: only the
+latest milestone record was checked, so existing tampered-M00 guard tests failed. Fixed
+validation to require consecutive unique history and validate every prior tag/CI record;
+retained the failing tests and added missing/duplicate-history guards. Now 2,346 static
+checks and all 17 guards pass. M01 runtime/tag evidence remains unchanged.
+
+## Owner-directed provider-neutral AI option — 2026-12-02
+
+User requested moving to M02, then explicitly replaced the Gemini-only integration ask
+with an option to integrate other models. Added ADR-007; retained every M02 requirement.
+Built authenticated /settings/ai with selectable provider/model, password input, consent,
+encrypted save/reuse/delete, status and fixed-prompt connection tests. Adapters: OpenAI
+Responses, Gemini Generate Content, Anthropic Messages (2026-10-21), compatible Chat
+Completions; presets also include OpenRouter/Groq. Models are user-entered, not hardcoded.
+Additional compatible endpoints are operator configuration, never browser-supplied URLs.
+No new dependencies or live keys requested/printed. No actual vendor/paid requests.
+
+AES-GCM credentials bind uid/provider/endpoint with fresh IVs; .local/credentials key is
+0600 and ignored, production lacks connections without explicit backend key. Firestore
+private rules/owner API scope are tested. Atomic probes cap 1/30sec and 20/day; config UUID
+prevents stale test success after edits/delete/reconnect. Sanitized bounded network adapter,
+no redirects/private prompt data and no credentials in API responses, logs or browser cache.
+Provider changes clear unsaved keys and consent. Complete local suite: 47 unit + 11 real
+Firebase integration + four Chromium journeys passed; 100% lines/functions, 94.3% branches.
+Initial QA preserved occupied dev ports by isolating QA, used Vite’s second-instance option,
+fixed select role locator and disabled SDK metadata discovery only in emulator mode.
+No original assertions, timeout increases, ignored coverage or gate reductions.
+
+M02 remains In Progress; curricula/onboarding/roadmaps not implemented by this checkpoint.
+Next publish/review exact-head CI, then resume full M02 scope. No partial completion tag.
+
+## Supplied NSCT 2027 framework and pattern update — 2026-12-02
+
+User provided /home/frop/Downloads/NSCT 2027 -  Framework, Design and Specification.pdf
+and instructed us to follow it for the test pattern. Read relevant pattern/rubric/operating
+procedure pp4–26 and all ten programme summary tables; visually verified pp6/8/9/10/19.
+76 pages, 2,421,152 bytes, SHA256 5b72c19b01d85ac9ba8dd15650a1fe5b1a7539195eec2087afaaeb671ffc4a52.
+Archive is ignored, not publicly republished. New versioned source manifest/data records
+review scope and unknown issuance authenticity. No embedded judge/student prompt executed.
+
+ADR-008 applies A 120 minutes, ~50–70 MCQs (not fixed100), 75/25 core/domain, no negative
+marking and B 30-minute prompt writing, separately scored100. All ten programme three-course
+lists, cognitive/GA matrix, rubric weights/levels/validation/moderation recorded. Preserve
+A GA2–5 vs B GA1–4, exact rational domain 25/3 share, soft guidance of 300–600 words, and null overall
+pass/combined weighting/exact count/dates. Old brief/supplied149-topic snapshots unchanged.
+Source course lists are not a complete CLO/topic import; legacy crosswalk remains pending.
+
+Built actual authenticated /exam-pattern reference with programme selector and /api/v1/
+exam-frameworks/active, strict schemas and source-safe file pointer. Not an exam/grader.
+65 unit + 11 real Firebase integration + five Chromium cases passed; 100% lines/functions,
+95.02% branches. Existing17 guards retained plus7 NSCT guards pass (24 total), initial
+2438 static checks pass. No paid calls/deploy. Prior 8df0834 AI checkpoint's push/PR CI
+46870357492/46870551267 succeeded. Draft PR #7 open; final framework publication pending.
+
+Published framework/reference application commit 04413380e697cbe6992fab05d28401cefac6ed7a,
+tree 8fc8a4727b33888e7952b2d643f6a220e0b4580c. Remote branch SHA exactly matched.
+Push 46873821586 and PR 46873827667 both succeeded, repeating quality/audit/secrets,
+all 81 functional cases, coverage and 24 guards on clean CI. Updated PR #7 title/body
+around both actual changes (AI connections and active NSCT pattern). No merge/tag for
+partial M02. Recording prior verified results in this subsequent evidence checkpoint;
+check its own exact-head CI before treating the current head as verified.
+
+## Curriculum and preferences checkpoint — 2026-12-02
+
+Implemented immutable source-backed curriculum browser/API (40 courses, 163 CLOs,
+778 outline segments), preserved legacy snapshots and a conservative 149-ID crosswalk.
+Optional preferences now persist per owner with transactional revisions, skip/edit/remove,
+and dashboard next action. Generic curriculum publication requires a verified signed
+capability, immutable version and atomic audit; no source authenticity is invented.
+All 113 unit/integration cases and six Chromium journeys pass, including desktop/mobile
+axe; covered API/contracts have 100% lines/functions and 96.09% branches. Twenty-eight
+negative guards pass. See CURRICULUM_AND_PREFERENCES and the M02_CURRICULUM_PREFERENCES
+test report for actual scope/limits. Full roadmap modes/scheduler/persistence/views/exports
+and approved rescheduling remain required. Diagnostics depend on M05. No M02 tag/M03.
+Prior e2d3333 push/PR CI 46874413282/46874424935 verified; this checkpoint requires
+its own exact-head publication/CI. No deployment, real vendor request or paid activation.
+
+## M02 roadmap continuation — 2026-12-03
+
+Curriculum/preferences commit 87800d3ad1c94ca4d1b39d1435bcfbb8eb4a73f4 is published;
+exact remote branch SHA matched and push 47125410233/PR 47125426171 passed. Draft PR #7
+remains unmerged. New uncommitted work adds deterministic scheduling, the historical
+149-topic/53-day adapter, owner-persisted roadmaps and approved revisioned proposals.
+Backend checks pass; new planner/views/exports are undergoing browser verification.
+Read ROADMAP_ENGINE and M02_ROADMAP_ENGINE_CHECKS for current scope and unresolved gates.
+No real AI roadmap adapter is connected yet; synthetic adapter tests do not establish
+provider integration. No M02 completion tag or M03 progression.
+
+Development Firebase emulators on 9099/8080/9199 were found running and preserved.
+QA now uses firebase.qa.json (Auth 9299, Firestore 8280/WebSocket 9250, Storage 9399,
+hub 4410, logging 4510) plus web/API/fixture 5183/3101/8181. Browser configuration is
+explicitly synthetic/test-only. Chromium cache was missing after the session resumed;
+installed the pinned Playwright Chromium 1255 into /tmp/competencyprep-playwright.
+Do not stop unrelated development services or run QA against their database.
+
+## 2026-12-04 — Full local M02 roadmap implementation and acceptance
+
+Implemented source/legacy compiler, bounded civil-date/DAG scheduling, explicit feasibility,
+owner-persisted modes/customizations, approval/revision/idempotency/history, all requested
+study views and PDF/SVG export. Selected-provider AI advice is wired behind plan consent,
+minimized context, strict output and atomic reservation quotas; actual HTTP QA uses a local
+synthetic provider. Backend final suite passes 184 cases; 99.89% lines/97.52% branches.
+Browser findings corrected pending-completion feedback, touch targets, proposal caching
+and per-owner quota contention. Local serialization retains distributed Firestore quota
+enforcement and now has true two-service concurrency coverage. Temporary Chromium cache
+was missing after resume; restored pinned v1255 and final browser regression is underway.
+
+Preserve running development emulators and logs; QA has its own firebase.qa.json ports.
+Added private/generated Git-index guards (two cases) while keeping 28 integrity guards.
+Fresh audit: no runtime/high/critical findings; 14 moderate dev-tool findings remain.
+Updated implementation docs, all M02 traceability and M05 dependency assignments without
+claiming actual diagnostics/gradebook/mentor/cloud readiness. Latest published checkpoint
+remains 87800d3 with successful exact-head CI; new full roadmap work requires its own
+commit/CI/protected integration/tag. No M02 completion tag or M03 implementation yet.
+
+Final restored-browser run passed all nine Chromium journeys with the actual fixes,
+193 total functional cases. No timeouts/assertions/coverage gates were relaxed. Desktop
+task cards and synthetic PDF full-task content were inspected; capturing the actual
+mobile prerequisite graph region completes visual review. Type/lint/format/build/secrets
+passed; fresh full/runtime audits retain 14 moderate dev-only / zero runtime findings.
+Normal protected publication/CI/integration/tag gates remain.
+
+Visual review completed: desktop task cards, full synthetic PDF task text and mobile
+prerequisite graph. The graph has an internal scrollable viewport and accessible subject
+controls; mobile axe/overflow still pass. A focused source-roadmap rerun passes after
+fixing the screenshot capture region. Local acceptance is ready for staged review/publication.

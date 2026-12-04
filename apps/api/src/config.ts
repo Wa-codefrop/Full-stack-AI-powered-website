@@ -9,6 +9,8 @@ const schema = z.object({
   FIRESTORE_EMULATOR_HOST: z.string().optional(),
   FIREBASE_STORAGE_EMULATOR_HOST: z.string().optional(),
   API_RATE_LIMIT_PER_MINUTE: z.coerce.number().int().min(1).max(1000).default(120),
+  AI_CREDENTIAL_ENCRYPTION_KEY: z.string().optional(),
+  AI_CUSTOM_PROVIDERS: z.string().max(16000).optional(),
 });
 
 export function loadConfig(environment: NodeJS.ProcessEnv = process.env) {

@@ -8,7 +8,17 @@ export default defineConfig({
     hookTimeout: 30000,
     coverage: {
       provider: 'v8',
-      include: ['apps/api/src/{app,config,firebase}.ts', 'packages/contracts/src/index.ts'],
+      include: [
+        'apps/api/src/{app,config,firebase}.ts',
+        'apps/api/src/serial.ts',
+        'apps/api/src/ai/{service,vault,providers,transport,repository,routes}.ts',
+        'packages/contracts/src/{index,ai,exam-framework}.ts',
+        'apps/api/src/exams/framework.ts',
+        'packages/contracts/src/learning.ts',
+        'apps/api/src/learning/{curricula,legacy,preferences,catalogue,routes}.ts',
+        'packages/contracts/src/roadmap.ts',
+        'apps/api/src/roadmaps/{ai,calendar,compiler,scheduler,repository,service,routes}.ts',
+      ],
       reporter: ['text', 'json-summary', 'html'],
       thresholds: { branches: 90, functions: 90, lines: 90, statements: 90 },
     },

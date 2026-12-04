@@ -1,3 +1,6 @@
+import { aiOpenapiPaths } from './ai/openapi.js';
+import { learningOpenapiPaths } from './learning/openapi.js';
+import { roadmapOpenapiPaths, roadmapOpenapiSchemas } from './roadmaps/openapi.js';
 const error = {
   description: 'Sanitized error envelope with error.code, error.message and requestId.',
 };
@@ -23,10 +26,26 @@ export const openapi = {
     securitySchemes: {
       firebaseIdToken: { type: 'http', scheme: 'bearer', bearerFormat: 'Firebase ID token' },
     },
-    schemas: { Profile: profile },
+    schemas: { Profile: profile, ...roadmapOpenapiSchemas },
   },
   security: [{ firebaseIdToken: [] }],
   paths: {
+    '/exam-frameworks/active': {
+      get: {
+        summary:
+          'Active source-reviewed NSCT 2027 pattern reference; not an exam attempt or question bank',
+        responses: {
+          '200': {
+            description:
+              'Validated framework-v1 reference envelope with provenance and programme-specific course lists.',
+          },
+          ...protectedResponses,
+        },
+      },
+    },
+    ...aiOpenapiPaths,
+    ...learningOpenapiPaths,
+    ...roadmapOpenapiPaths,
     '/health': {
       get: {
         security: [],

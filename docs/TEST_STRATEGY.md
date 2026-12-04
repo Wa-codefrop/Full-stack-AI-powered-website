@@ -25,7 +25,7 @@ even when coverage meets its number. Do not disable legitimate failures.
 | 2 | All topics/weights, leap days/DST/date ranges, rest/commitments, impossible deadlines, manual/hybrid edits | Owner checks, optimistic races, completed-task/history preservation, official exclusion warning |
 | 3 | Evidence/mastery/confidence distinction, DAG cycles, graph/list states, deletion/history | No client score changes, two-user memory access, accessibility |
 | 4 | Five stages, bad JSON, timeouts, outage saved-data access, token/quota races | Injection, cross-user retrieval/cache, no answer/key leakage, provider secrets |
-| 5 | Exact 20/10/10/10/10/10/10/10/5/5 distribution, deterministic grading, rubrics, timer/reconnect/submit races | Pre-submit key protection, immutable attempts, gated unlocks, unauthorized scores |
+| 5 | Versioned NSCT 120-min approximate 50–70 MCQs/75–25 core-domain/joint cognitive-GA allocation, separate 30-min prompt rubric, deterministic grading and timer races | Pre-submit key protection, immutable attempts, gated unlocks, unauthorized scores |
 | 6 | Revision 1/3/7/14/30/adaptation, timezone, dedup reminders, analytics fixtures, interview feedback | Note isolation, label estimates/AI, regression through previous journeys |
 | 7 | Every enabled format, upload resume/quota reservation, extraction/OCR/transcription consent, delete | Signature/MIME/size mismatch, two-user downloads, quarantine, document injection |
 | 8 | Format/visual accuracy corpus, target-size honesty, retry/output validation/expiry | Egress/metadata denial, filesystem/process/CPU/memory limits, bombs/traversal/command injection |
@@ -42,3 +42,10 @@ rates. Never test another system because it is reachable.
 Production gates additionally require deployed configuration/IAM/rules checks, backup
 restoration, rollback drill, privacy/terms review, monitoring/alert verification and explicit
 deployment approval. Not-run checks remain Unverified with reasons in milestone reports.
+
+ADR-008 source guards preserve the historical 149-topic/100-MCQ snapshots but reject
+that fixed count as the active NSCT default. New pattern checks cover all ten programme
+course lists, rational 25/3 domain shares, part-scoped GA numbering, separate score
+reporting and no invented overall pass mark. Read-only pattern reference tests are not
+M05 exam assembly/grading/security completion evidence. Unknown final paper count,
+rounding/combined scoring arrangements remain explicit until supported.

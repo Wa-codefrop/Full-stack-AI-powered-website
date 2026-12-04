@@ -1,4 +1,8 @@
 import { z } from 'zod';
+export * from './ai.js';
+export * from './exam-framework.js';
+export * from './learning.js';
+export * from './roadmap.js';
 
 export const profilePatchSchema = z
   .object({

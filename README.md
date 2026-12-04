@@ -3,9 +3,11 @@
 A curriculum-based education SaaS for learning, exam preparation and technical placements.
 The full scope is preserved in [the source request](docs/source/MASTER_DEVELOPMENT_PROMPT.txt).
 
-M00 architecture is complete. M01 authentication is implemented locally and undergoing
-its final CI/integration gates. Curriculum, roadmaps, mentor, exams and file tools follow
-in later milestones; this checkpoint does not implement those features.
+M00 architecture and M01 authentication are complete with verified CI/merges/tags.
+AI connections are available under Settings: choose your provider/model and securely save
+your API key. M02 includes source-backed curricula, optional preferences and persisted
+roadmaps. Mentor, assessed mastery, timed exams and file tools follow in later milestones.
+Protected M02 release gates are tracked in the current status document.
 
 Use Node 24 (>=24.12), npm and Java >=21. No Firebase account, billing or AI key is
 needed for local development. From the repository root:
@@ -31,9 +33,30 @@ npx --no-install playwright install chromium
 npm run test:emulators
 ```
 
-The emulator test command owns its emulator processes and browser servers; stop manually
-started servers before running it. In a restricted sandbox, local socket checks need
+The test command owns separate QA emulators and browser servers. Development services
+can stay running; keep QA ports 9299/8280/9250/9399/4410/4510 and 5183/3101/8181 free. In a restricted sandbox, local socket checks need
 network/socket permission. No deployment happens on push.
 
 Read [AGENTS.md](AGENTS.md), [current status](docs/CURRENT_STATUS.md), [handover](docs/HANDOVER.md)
 and the [requirements matrix](docs/REQUIREMENTS_TRACEABILITY.md) before continuing work.
+
+AI connections support OpenAI, Gemini, Anthropic and OpenAI-compatible text services.
+See [setup and compatible endpoints](docs/ENVIRONMENT_SETUP.md) and
+[the security/test evidence](docs/test-reports/M02_AI_CONNECTIONS_CHECKS.md).
+Real provider-account validation is separate from the automated local fixture checks.
+
+The **Test pattern** page (/exam-pattern) follows the supplied NSCT 2027 framework:
+120-minute approximately 50–70 MCQ Part A plus a separate 30-minute prompt task. Browse
+programme-specific courses and marking guidance. This is a pattern reference; the full
+exam engine remains planned for M05. See [source-backed specification](docs/NSCT_2027_TEST_PATTERN.md).
+
+The **Curriculum library** (/curriculum) now includes all ten programmes’ course outlines
+and CLOs. **Learning preferences** (/preferences) are optional, editable and owner-scoped.
+See [implementation and source limits](docs/CURRICULUM_AND_PREFERENCES.md).
+**Study roadmaps** (/roadmaps) supports manual, deterministic, AI/hybrid and historical
+53-day template plans. Adjust study/rest days, budgets, commitments, prerequisites and
+custom tasks; review infeasible work; approve proposed date changes. Seven views,
+completion checklists, duplication/pause/archive, printable PDF and SVG image export
+use persisted owner-scoped records. AI advice uses your saved connection only with
+explicit consent. See [roadmap implementation](docs/ROADMAP_ENGINE.md) and
+[verification and limits](docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md).

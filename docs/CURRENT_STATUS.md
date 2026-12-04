@@ -1,26 +1,44 @@
-# Current status — 2026-12-02
+# Current status — 2026-12-04
 
-M00 Complete. M01 Foundation and authentication — In Progress.
-Branch: milestone/01-authentication. M01 implementation 87406a0 is published; push/PR CI passed (46861692916/46861726102).
-Evidence-checkpoint CI, protected PR #5 integration/main promotion and tag are pending. Do not begin M02 or create a completion tag until every M01 gate passes.
+M00/M01 Complete. M02 Curriculum and roadmaps is In Progress: local acceptance
+passed; protected publication/CI/merge/tag gates remain.
+M03–M12 are Not Started. Branch: milestone/02-roadmaps. No deployment or paid activation.
 
-React/TypeScript/Vite UI, shared Zod contracts and Express/Firebase Admin API now exist.
-Local registration/login/Google popup/logout/email verification/password recovery,
-protected routes, profile persistence and session revocation work against demo emulators.
-The dashboard shows real account state with an honest empty study-activity state.
-Backend tokens are checked for revocation, owners derive from identity, capability checks
-are server-side, Firestore/Storage browser access is denied, and quotas are transactional.
+Implemented M02: provider/model connections with encrypted owner credentials (ADR-007),
+active NSCT pattern reference (ADR-008), all 40 courses/163 CLOs/778 outline segments,
+immutable generic publication, historical 149-topic runtime profile and conservative
+crosswalk, optional editable preferences, and owner-persisted study roadmaps.
 
-Executed: strict type/lint/format/build and secret scan passed; 27 API/schema unit cases,
-nine real-emulator integration cases and three expanded browser journeys passed. V8
-API/contract coverage: 100% lines/statements/functions and 97.26% branches. See
-test-reports/M01_AUTHENTICATION_CHECKS.md for scope and limitations.
-Audit: zero high/critical and 14 moderate dev-tooling findings. KI-011/KI-012 record
-moderate findings and tar/native-tooling compatibility limits; KI-013 records unverified
-real cloud OAuth/email/IAM. No real student data, cloud deployment or paid activation.
+Roadmaps support deterministic/manual/AI/hybrid/historical-template modes, civil calendars,
+rest/budgets/commitments, prerequisites, explicit exclusions, priorities/weak-area time,
+custom tasks and infeasibility reports. Revisioned proposals require approval; completed
+work/history persist. Seven views, countdown, drag/keyboard ordering, print/save PDF,
+escaped SVG export and dashboard next actions are implemented. Checklist completion is
+self-reported study, never assessed mastery. Read ROADMAP_ENGINE.md for exact behavior.
 
-M00 completion evidence remains .project/verified-milestones.json: main merge
-45950981b846ae6bdbb74bf611878b16db900a83, successful run 46745254883, annotated
-milestone-00-complete object 893dbccace5838b85cb05199c0c5e1bbf9f0403b verified remotely.
-Protected PRs, required foundation CI and admin enforcement remain under ADR-006 with
-zero external approvals. gh/native Git work outside the restricted network sandbox.
+AI/hybrid creation now calls the saved provider through bounded transport with verified
+email, plan-specific consent, minimized context, strict output and transactional quota/
+idempotency. Tests use synthetic adapters/HTTP fixtures only; no real vendor account
+validation or universal-model compatibility is claimed. Rescheduling reuses saved advice.
+
+Latest acceptance: 184 unit/integration cases plus nine Chromium journeys (193 total),
+99.89% lines and 97.52% branches for covered API/contracts; 90% thresholds retained.
+Desktop/mobile axe and overflow, drag/keyboard ordering, PDF and SVG checks pass.
+The quota-contention/proposal-feedback fixes pass the fresh-emulator browser run.
+The current detailed report is test-reports/M02_ROADMAP_ENGINE_CHECKS.md. Do not infer
+remote success from local passing runs or create a partial M02 completion tag.
+
+Latest published checkpoint: 87800d3ad1c94ca4d1b39d1435bcfbb8eb4a73f4; exact remote SHA
+and push 47125410233 / PR 47125426171 CI verified. New roadmap work is currently local.
+Draft PR #7 targets develop. Use normal protected merges with foundation CI and admin
+enforcement under ADR-006; zero external approvals are owner-authorized. main/develop
+protection must be rechecked before merge. No force push or independent approval fiction.
+
+M01 stable main: 028b59548d40378aaa7091088bbce0ed9afc73a2; CI 46864098612 passed;
+annotated milestone-01-complete object 0b03bf0c53a853dee3b86ccba581d9f073be2b1c is
+remotely verified. M00/M01 machine evidence: .project/verified-milestones.json.
+
+Diagnostics, actual attempts/grades/failed-assessment triggers remain M05; mentor/private
+retrieval remains M04, broader admin UI M09 and cloud readiness M11. Fourteen moderate
+development-tool findings, native-tool compatibility and cloud/vendor proof remain visible
+in KNOWN_ISSUES. QA uses separate ports from development; preserve user services/logs.

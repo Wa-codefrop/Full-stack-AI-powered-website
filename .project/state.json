@@ -3,10 +3,10 @@
   "projectVersion": "0.1.0",
   "projectName": "CompetencyPrep AI",
   "repositoryUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website",
-  "currentBranch": "milestone/01-authentication",
-  "currentMilestone": 1,
+  "currentBranch": "milestone/02-roadmaps",
+  "currentMilestone": 2,
   "milestoneStatus": "In Progress",
-  "lastVerifiedMilestone": 0,
+  "lastVerifiedMilestone": 1,
   "completedTaskIds": [
     "M00-DISCOVERY",
     "M00-DESIGN",
@@ -24,36 +24,55 @@
     "M00-TAG",
     "M01-FOUNDATION",
     "M01-AUTH",
-    "M01-SECURITY-TESTS"
+    "M01-SECURITY-TESTS",
+    "M01-CLOSE",
+    "M02-AI-CONNECTIONS-LOCAL",
+    "M02-FRAMEWORK-LOCAL",
+    "M02-AI-CONNECTIONS-PUBLISH",
+    "M02-FRAMEWORK-PUBLISH",
+    "M02-CURRICULUM-IMPORT-LOCAL",
+    "M02-PREFERENCES-LOCAL",
+    "M02-CURRICULUM-IMPORT-PUBLISH",
+    "M02-PREFERENCES-PUBLISH",
+    "M02-PLAN",
+    "M02-CURRICULUM",
+    "M02-ONBOARDING",
+    "M02-SCHEDULER",
+    "M02-ROADMAP-UI",
+    "M02-AI-ROADMAP-ADVICE",
+    "M02-SECURITY-TESTS",
+    "M02-DOCS"
   ],
   "inProgressTaskIds": [
-    "M01-CLOSE"
+    "M02-CLOSE"
   ],
   "pendingTaskIds": [],
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M01_AUTHENTICATION_CHECKS.md",
-    "scope": "27 unit + 9 Firebase integration + 3 Chromium journeys; coverage: 100% lines/statements/functions and 97.26% branches; quality/build/secret checks passed",
-    "negativeTestsPassed": 15
+    "report": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
+    "scope": "184 unit/integration + nine Chromium cases (193 total), desktop/mobile axe/overflow, drag/keyboard ordering, PDF/SVG; covered lines 99.89%, branches 97.52%; all source/negative guards pass",
+    "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "87406a04ea9118c83c6f88ec45a57e29926edc88",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46861726102",
-    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/46861692916"
+    "commit": "87800d3ad1c94ca4d1b39d1435bcfbb8eb4a73f4",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47125426171",
+    "pushRunUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47125410233"
   },
-  "previousVerifiedCommit": "45950981b846ae6bdbb74bf611878b16db900a83",
-  "latestVerifiedMilestoneTag": "milestone-00-complete",
-  "githubSynchronizationStatus": "M01 implementation exact local/remote SHA verified; push and PR CI passed at 87406a0; evidence checkpoint and protected integration/tag pending",
+  "previousVerifiedCommit": "028b59548d40378aaa7091088bbce0ed9afc73a2",
+  "latestVerifiedMilestoneTag": "milestone-01-complete",
+  "githubSynchronizationStatus": "Local M02 acceptance passed (193 functional cases); reviewed full roadmap work awaiting commit/push/required CI and normal protected integration/tag. PR #7 remains draft until required CI is verified.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
   "pullRequestReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/2",
-    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/5"
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/5",
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/6",
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/7"
   ],
-  "latestMilestoneReportPath": "docs/milestone-reports/M01_AUTHENTICATION_REPORT.md",
+  "latestMilestoneReportPath": "docs/milestone-reports/M02_ROADMAPS_REPORT.md",
   "knownIssueReferences": [
     "KI-003",
     "KI-004",
@@ -62,15 +81,24 @@
     "KI-007",
     "KI-011",
     "KI-012",
-    "KI-013"
+    "KI-013",
+    "KI-014"
   ],
-  "recommendedNextAction": "Publish verification evidence, verify its exact-head CI, use normal protected PR #5 integration and main promotion, then verify merge CI and annotated M01 tag.",
-  "lastUpdateTimestamp": "2026-12-02T10:33:59.088231+00:00",
+  "recommendedNextAction": "Review staged source/secrets/private paths, commit/push and verify exact remote SHA/CI; normal protected PR #7 develop and main promotion, verify main CI/tree, annotate/verify milestone-02-complete remotely. No M03 until closure.",
+  "lastUpdateTimestamp": "2026-12-04",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
     "Protected React routes; responsive account/dashboard foundation with theme",
-    "Backend revocation/capability/ownership checks, atomic rate limit and deny-all client rules"
+    "Backend revocation/capability/ownership checks, atomic rate limit and deny-all client rules",
+    "Owner-selected AI provider/model, encrypted per-user credentials and bounded connection testing (local protocol fixtures; real vendor validation unverified)",
+    "Source-backed NSCT 2027 two-part pattern reference/API with all programme course lists; actual exam engine remains M05",
+    "Immutable source-backed NSCT curriculum API/browser: 40 courses, 163 CLOs, 778 outline segments; legacy sources preserved with conservative crosswalk",
+    "Owner-scoped optional editable learning preferences with transactional revision conflicts and personalized curriculum next action",
+    "Capability-gated immutable generic curriculum publication API with atomic audit; source-reviewed NSCT namespace reserved",
+    "Deterministic owner roadmap backend with civil calendars, DAG/capacity/deadline checks, immutable completion/history, revision conflicts and explicit rescheduling approval; all requested views/exports and browser acceptance passed",
+    "Historical 149-topic runtime adapter and optional 53-day subject windows, separate from the active NSCT 2027 framework",
+    "Selected-provider AI/hybrid roadmap advice with explicit consent, minimized context, strict allowed course IDs, atomic quotas/idempotency and stale-configuration rejection; synthetic local HTTP verification only"
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-01T21:04:41.023809+00:00",
@@ -81,5 +109,12 @@
     "requiredCheck": "foundation",
     "policy": "ADR-006 owner-approved solo-maintainer policy",
     "report": "docs/contracts/repository-policy.json"
+  },
+  "activeExamFramework": {
+    "id": "nsct-2027",
+    "version": "framework-v1",
+    "sourceId": "SRC-10",
+    "decision": "ADR-008",
+    "path": "data/exams/active.json"
   }
 }

@@ -13,17 +13,33 @@ import {
 } from './domain.js';
 import type { AppConfig } from './config.js';
 import { openapi } from './openapi.js';
+import { aiIntegrationRoutes } from './ai/routes.js';
+import type { AiIntegrationService } from './ai/types.js';
+import { activeExamFramework } from './exams/framework.js';
+import { learningRoutes } from './learning/routes.js';
+import type { PreferencesRepository } from './learning/preferences.js';
+import type { CurriculumCatalogue } from './learning/catalogue.js';
+import type { RoadmapService } from './roadmaps/service.js';
+import { roadmapRoutes } from './roadmaps/routes.js';
 
 type Dependencies = {
   config: AppConfig;
   identities: IdentityProvider;
   profiles: ProfileRepository;
   logger?: Logger;
+  aiIntegrations?: AiIntegrationService;
+  preferences?: PreferencesRepository;
+  catalogue?: CurriculumCatalogue;
+  roadmaps?: RoadmapService;
 };
 export function createApp({
   config,
   identities,
   profiles,
+  aiIntegrations,
+  preferences,
+  catalogue,
+  roadmaps,
   logger = pino({ level: 'info' }),
 }: Dependencies) {
   const app = express();
@@ -89,6 +105,7 @@ export function createApp({
   protectedApi.get('/me', async (_req, res) =>
     send(res, await profiles.get(res.locals.identity as Identity)),
   );
+  protectedApi.get('/exam-frameworks/active', (_req, res) => send(res, activeExamFramework));
   protectedApi.patch('/me', async (req, res) => {
     const patch = profilePatchSchema.parse(req.body);
     send(res, await profiles.update(res.locals.identity as Identity, patch));
@@ -115,6 +132,9 @@ export function createApp({
     }
     send(res, { status: 'ok' });
   });
+  if (aiIntegrations) protectedApi.use(aiIntegrationRoutes(aiIntegrations));
+  if (preferences) protectedApi.use(learningRoutes(preferences, catalogue));
+  if (roadmaps) protectedApi.use(roadmapRoutes(roadmaps));
   app.use('/api/v1', protectedApi);
   app.use((_req, _res, next) => next(new ApiError(404, 'NOT_FOUND', 'Resource not found.')));
   app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {

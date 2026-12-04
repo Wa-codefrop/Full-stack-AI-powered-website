@@ -5,9 +5,23 @@ import { FieldValue, Timestamp, getFirestore } from 'firebase-admin/firestore';
 import { profileSchema, type ProfilePatch } from '@competencyprep/contracts';
 import type { AppConfig } from './config.js';
 import type { Identity, IdentityProvider, ProfileRepository } from './domain.js';
+import { integrationRepository } from './ai/repository.js';
+import { providerRegistry } from './ai/providers.js';
+import { credentialVault } from './ai/vault.js';
+import { vaultKey } from './ai/key.js';
+import { aiIntegrationService } from './ai/service.js';
+import { providerTransport } from './ai/transport.js';
+import { preferencesRepository } from './learning/preferences.js';
+import { curriculumCatalogue } from './learning/catalogue.js';
+import { roadmapRepository } from './roadmaps/repository.js';
+import { roadmapService } from './roadmaps/service.js';
+import { roadmapRecommendations } from './roadmaps/ai.js';
+import { serialByKey } from './serial.js';
 
 export function firebaseServices(config: AppConfig) {
   if (config.local) {
+    // Emulator-only processes must not probe cloud metadata for credentials.
+    process.env.METADATA_SERVER_DETECTION = 'none';
     process.env.FIREBASE_AUTH_EMULATOR_HOST = config.FIREBASE_AUTH_EMULATOR_HOST;
     process.env.FIRESTORE_EMULATOR_HOST = config.FIRESTORE_EMULATOR_HOST;
     process.env.FIREBASE_STORAGE_EMULATOR_HOST = config.FIREBASE_STORAGE_EMULATOR_HOST;
@@ -17,6 +31,7 @@ export function firebaseServices(config: AppConfig) {
     initializeApp({ projectId: config.FIREBASE_PROJECT_ID }, config.FIREBASE_PROJECT_ID);
   const auth = getAuth(app);
   const db = getFirestore(app);
+  const consumeSerial = serialByKey();
   const identities: IdentityProvider = {
     async verify(token) {
       const claims = await auth.verifyIdToken(token, true);
@@ -70,16 +85,18 @@ export function firebaseServices(config: AppConfig) {
     async consume(uid, limit) {
       const minute = Math.floor(Date.now() / 60000);
       const id = createHash('sha256').update(`${uid}:${minute}`).digest('hex');
-      return db.runTransaction(async (transaction) => {
-        const ref = db.collection('apiRateWindows').doc(id);
-        const data = (await transaction.get(ref)).data();
-        if (Number(data?.count ?? 0) >= limit) return false;
-        transaction.set(ref, {
-          count: Number(data?.count ?? 0) + 1,
-          expiresAt: Timestamp.fromMillis((minute + 2) * 60000),
-        });
-        return true;
-      });
+      return consumeSerial(id, () =>
+        db.runTransaction(async (transaction) => {
+          const ref = db.collection('apiRateWindows').doc(id);
+          const data = (await transaction.get(ref)).data();
+          if (Number(data?.count ?? 0) >= limit) return false;
+          transaction.set(ref, {
+            count: Number(data?.count ?? 0) + 1,
+            expiresAt: Timestamp.fromMillis((minute + 2) * 60000),
+          });
+          return true;
+        }),
+      );
     },
     async audit(uid, action, requestId) {
       await db.collection('auditEvents').add({
@@ -91,5 +108,28 @@ export function firebaseServices(config: AppConfig) {
       });
     },
   };
-  return { identities, profiles };
+  const key = vaultKey(config);
+  const providers = providerRegistry(config.AI_CUSTOM_PROVIDERS, config.local);
+  const credentials = integrationRepository(db);
+  const vault = key ? credentialVault(key) : undefined;
+  const transport = providerTransport();
+  const aiIntegrations = aiIntegrationService({
+    providers,
+    repository: credentials,
+    vault,
+    transport,
+  });
+  const catalogue = curriculumCatalogue(db);
+  return {
+    identities,
+    profiles,
+    aiIntegrations,
+    preferences: preferencesRepository(db),
+    catalogue,
+    roadmaps: roadmapService(
+      roadmapRepository(db),
+      catalogue,
+      roadmapRecommendations({ db, providers, credentials, vault, transport }),
+    ),
+  };
 }

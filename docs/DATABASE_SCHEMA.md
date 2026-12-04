@@ -1,4 +1,4 @@
-# Firestore database architecture — design only
+# Firestore database architecture and local implementation
 
 No database or rules have been deployed. Entity details are also machine-readable in contracts/database-entities.json.
 
@@ -63,3 +63,29 @@ Use owner-scoped idempotency/{keyHash} with request hash/result/status/expiry; q
 Transactions coordinate attempt finalization→grade evidence→mastery update/unlock; quota reservation→usage reconciliation; approved roadmap proposal→revision increment; outbox creation→job enqueue state. Repeated calls return the original result. Avoid network/provider calls inside retryable Firestore transactions. Limit transaction size and use chunked idempotent work for large roadmaps/deletions. No single global hot counter; shard high-volume aggregates and reconcile from immutable events.
 
 Published curriculum/question/rubric/prompt/policy versions are immutable. Roadmaps and attempts pin their versions. Schema changes use additive fields and explicit versioned migration scripts with dry runs, backups and resumability; never silently relabel old evidence against a changed policy. Related refs must exist and belong to the same authorized scope. Prerequisite DAG cycles and dangling refs block publication. Deleting a Firestore parent does not remove its subcollections: recursive deletion jobs are required. Retention classes and restore deletion safeguards are defined in DATA_RETENTION.md.
+
+ADR-008 updates active NSCT design: immutable exam framework/version plus independently
+versioned Part A/Part B attempt policies. Part A stores nullable official exact count,
+approximate 50–70 guidance, 120-minute policy, programme/course and joint cognitive-GA
+allocation; Part B stores a separate 30-minute written artifact/rubric. Scores stay separate
+without an invented combined rule. Public prompts and private answer/rubric evidence remain
+separate. Current implementation is a read-only source reference, not persisted exam attempts.
+
+## Actual local M02 storage
+
+The entity table above is the full design contract, not a claim that all collections exist.
+Immutable generic versions use curriculumVersions/{hash(id,version)} with atomic auditEvents;
+repository source versions remain JSON. Preferences use users/{uid}/private/learningPreferences.
+Roadmaps use users/{uid}/roadmaps/{uuid}: bounded value, summary, creation hash and updatedAt.
+Tasks/allocations are inside that bounded value. Actual child collections are proposals/{uuid}
+(candidate/baseRevision/state/expiry/hash) and append-only events/{id}. Transactions cap all
+saved plans, including archives, at 50 per owner via private/roadmapQuota. Each serialized
+plan/proposal is capped at 700,000 UTF-8 bytes. Lists project summaries; proposal/history
+responses bound the newest ten/100 records while older history remains stored.
+
+AI reservations use users/{uid}/roadmapAiRequests/{uuid}; private/roadmapAiQuota holds
+day/count/lastStartedAt. Reservations store an input/configuration hash, state, provider/model,
+validated advice, usage and seven-day expiresAt. No API key is copied here. Expiry is
+metadata: cloud TTL activation/deletion is unverified. Local index declarations exclude
+large roadmap/proposal values and curriculum content. Direct browser rules deny access.
+No Firestore/IAM/index/TTL deployment or production restoration is claimed.

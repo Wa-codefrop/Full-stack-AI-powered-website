@@ -1,4 +1,4 @@
-# REST API architecture and implemented M01 routes
+# REST API architecture and implemented M01/M02 routes
 
 M01 implements the routes listed below. contracts/api-inventory.json and the larger inventory table remain the full design baseline; they do not claim later modules work. Authentication registration/login/Google/email verification/recovery use Firebase Auth SDK, not proxy password endpoints. Firebase ID tokens accompany protected API requests. The API verifies identity and resource/capability policy independently.
 
@@ -22,6 +22,29 @@ Profile-change audit and general idempotency middleware are not yet implemented.
 
 Evidence: tests/unit/security.test.ts, tests/integration/firebase.test.ts and
 test-reports/M01_AUTHENTICATION_CHECKS.md.
+
+## Owner-requested AI connection routes
+
+ADR-007 adds GET/PUT/DELETE /me/ai-integration and POST /me/ai-integration/test.
+All derive the owner from verified Firebase identity. PUT/test require verified email.
+PUT accepts only providerId, model, optional apiKey and consent=true. Omitting apiKey
+retains an existing key only for the same provider and endpoint. GET returns availability,
+registered providers and configuration metadata, never credentials/ciphertext. DELETE
+removes the owner's active credential; there is no cross-user administrative key reader.
+Test accepts no fields and sends a fixed connection prompt with no profile/study data;
+its response includes only connected/testedAt/providerId/model. Shared quotas are one
+probe per 30 seconds and 20/day, in addition to the ordinary API limit. See OpenAPI and
+[connection evidence](test-reports/M02_AI_CONNECTIONS_CHECKS.md). Real vendor accounts
+remain unverified; supported protocol mappings are tested with synthetic fixtures.
+
+## Active NSCT framework reference
+
+GET /exam-frameworks/active is authenticated/read-only and returns the validated
+owner-selected framework-v1 with source citations and programme course lists.
+It accepts no file path/programme mutation and returns no question/answer bank or attempt.
+The versioned JSON is runtime data under data/exams, independent of frontend components.
+Both source and compiled API resolve the same committed data directory; future deployment
+packaging must include these data assets. See NSCT_2027_TEST_PATTERN and ADR-008.
 
 ## Full planned inventory
 
@@ -117,3 +140,26 @@ RoadmapCreate includes mode, optional curriculum/version, start/target dates, ti
 UploadIntentInput includes filename, declared bytes/MIME and safe association IDs; server derives object ID/owner/quota reservation. Completion verifies actual generation/signature/size. FileJobInput selects an allowlisted operation and bounded settings over owned available file IDs; no command/path/URL fields. AnalyticsEvent metadata is a discriminated allowlist; LeadInput consent is purpose-specific. Admin DTOs reject roles/keys or private records outside their capability. User score/mastery setters and unrestricted AI/tool-execution routes deliberately do not exist.
 
 Backend rate limits must be shared across replicas, configured per environment and tested for races. Idempotency binds uid+operation+request hash, lasts at least the retry window (proposed 24 h) and returns 409 on changed payload. Requests reserve quota before provider/job work. Server timestamps/deadlines govern exams. Audit is content-free and append-only. OpenAPI examples use synthetic data only.
+
+## Implemented M02 curriculum/preferences subset
+
+Actual local routes and contracts are documented in [Curriculum and preferences](CURRICULUM_AND_PREFERENCES.md)
+and the runtime OpenAPI document. Generic publication currently uses POST
+`/api/v1/admin/curriculum-versions` with a complete immutable version, a 64 KiB ceiling
+and a verified `curriculum:publish` capability. The draft/publish endpoints in the larger
+planned inventory are not implemented by that simpler local publication operation.
+
+## Implemented M02 roadmap subset
+
+The actual routes and strict DTOs are in ROADMAP_ENGINE.md and runtime OpenAPI at
+/api/v1/openapi.json: preview/create/list/get, task status, actions, proposals/approval
+and history under /roadmaps. The larger inventory above remains design-only: its older
+/items, /duplicate and /reschedule-proposals paths are not current aliases. Create,
+duplicate and propose require UUID idempotency keys; mutations require expectedRevision.
+No owner, earned score, mastery or arbitrary provider endpoint is accepted. Infeasible
+plans return a fit report without silently discarding source tasks.
+
+AI/hybrid creation requires verified email, a saved connection and plan-specific consent.
+Advice quota is five requests/day with 30-second spacing and no automatic provider retry.
+The shared API quota is unchanged. Same-key quota transactions serialize within an API
+instance to reduce contention; Firestore still enforces limits across instances.
