@@ -1,3 +1,4 @@
+import { emulatorAddress } from '../fixtures/emulators.js';
 import { readFileSync } from 'node:fs';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import request from 'supertest';
@@ -14,6 +15,12 @@ import { loadConfig } from '../../apps/api/src/config.js';
 import { firebaseServices } from '../../apps/api/src/firebase.js';
 import { getApp } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
+import { getFirestore } from 'firebase-admin/firestore';
+import { randomBytes } from 'node:crypto';
+import { integrationRepository } from '../../apps/api/src/ai/repository.js';
+import { credentialVault } from '../../apps/api/src/ai/vault.js';
+import { aiIntegrationService } from '../../apps/api/src/ai/service.js';
+import { providerRegistry } from '../../apps/api/src/ai/providers.js';
 
 const projectId = 'demo-competencyprep';
 if (!process.env.FIRESTORE_EMULATOR_HOST || !process.env.FIREBASE_AUTH_EMULATOR_HOST)
@@ -41,13 +48,11 @@ beforeAll(async () => {
   rules = await initializeTestEnvironment({
     projectId,
     firestore: {
-      host: '127.0.0.1',
-      port: 8080,
+      ...emulatorAddress(config.FIRESTORE_EMULATOR_HOST),
       rules: readFileSync('infra/firebase/firestore.rules', 'utf8'),
     },
     storage: {
-      host: '127.0.0.1',
-      port: 9199,
+      ...emulatorAddress(config.FIREBASE_STORAGE_EMULATOR_HOST),
       rules: readFileSync('infra/firebase/storage.rules', 'utf8'),
     },
   });
@@ -132,6 +137,102 @@ describe('real Firebase emulator integration', () => {
       (await request(app).get('/api/v1/admin/health').auth(token, { type: 'bearer' })).status,
     ).toBe(200);
   });
+  it('stores only encrypted AI keys, denies browser access, and scopes API access to the owner', async () => {
+    const db = getFirestore(getApp(projectId));
+    const repository = integrationRepository(db);
+    const ai = aiIntegrationService({
+      providers: providerRegistry(undefined, true),
+      repository,
+      vault: credentialVault(randomBytes(32).toString('base64')),
+      transport: async () => ({ text: 'OK', inputTokens: 1, outputTokens: 1 }),
+    });
+    const api = createApp({
+      config,
+      ...services,
+      aiIntegrations: ai,
+      logger: pino({ level: 'silent' }),
+    });
+    const a = users[0]!,
+      b = users[1]!,
+      token = (await signIn(a.email)).idToken;
+    const input = {
+      providerId: 'openai',
+      model: 'any-text-model',
+      apiKey: 'synthetic-encrypted-provider-credential',
+      consent: true,
+    };
+    const saved = await request(api)
+      .put('/api/v1/me/ai-integration')
+      .auth(token, { type: 'bearer' })
+      .send(input);
+    expect(saved.status).toBe(200);
+    expect(JSON.stringify(saved.body)).not.toContain(input.apiKey);
+    const privateRef = db.collection('users').doc(a.uid).collection('private').doc('aiIntegration');
+    const stored = (await privateRef.get()).data()!;
+    expect(stored.credential.version).toBe(1);
+    expect(JSON.stringify(stored)).not.toContain(input.apiKey);
+    for (const context of [
+      rules.unauthenticatedContext(),
+      rules.authenticatedContext(a.uid),
+      rules.authenticatedContext(b.uid),
+    ]) {
+      const target = doc(context.firestore(), 'users', a.uid, 'private', 'aiIntegration');
+      await assertFails(getDoc(target));
+      await assertFails(setDoc(target, { credential: 'tampered' }));
+    }
+    expect(
+      (
+        await request(api)
+          .get(`/api/v1/me/ai-integration?uid=${a.uid}`)
+          .auth(b.token, { type: 'bearer' })
+      ).body.data.integration,
+    ).toBeNull();
+    expect(
+      (
+        await request(api)
+          .post('/api/v1/me/ai-integration/test')
+          .auth(token, { type: 'bearer' })
+          .send({})
+      ).status,
+    ).toBe(200);
+    expect(
+      (
+        await request(api)
+          .post('/api/v1/me/ai-integration/test')
+          .auth(token, { type: 'bearer' })
+          .send({})
+      ).status,
+    ).toBe(429);
+    expect(
+      await repository.markTested(a.uid, 'stale-configuration', new Date().toISOString()),
+    ).toBe(false);
+    await request(api).delete('/api/v1/me/ai-integration').auth(b.token, { type: 'bearer' });
+    expect((await privateRef.get()).exists).toBe(true);
+    await request(api).delete('/api/v1/me/ai-integration').auth(token, { type: 'bearer' });
+    expect((await privateRef.get()).exists).toBe(false);
+    expect(
+      await repository.markTested(a.uid, stored.configurationId, new Date().toISOString()),
+    ).toBe(false);
+  });
+  it('enforces shared AI probe reservations under concurrency, daily cap and day rollover', async () => {
+    const db = getFirestore(getApp(projectId)),
+      repository = integrationRepository(db),
+      uid = `ai-quota-${suffix}`;
+    const results = await Promise.all(
+      Array.from({ length: 8 }, () => repository.reserveProbe(uid)),
+    );
+    expect(results.filter(Boolean)).toHaveLength(1);
+    // Find the exact synthetic owner's hash rather than relying on collection order.
+    const { createHash } = await import('node:crypto');
+    const ref = db
+      .collection('aiProbeWindows')
+      .doc(createHash('sha256').update(`ai-probe:${uid}`).digest('hex'));
+    await ref.update({ count: 20, nextAt: 0 });
+    expect(await repository.reserveProbe(uid)).toBe(false);
+    await ref.update({ day: Math.floor(Date.now() / 86400000) - 1, count: 20, nextAt: 0 });
+    expect(await repository.reserveProbe(uid)).toBe(true);
+    expect((await ref.get()).data()!.count).toBe(1);
+  });
   it('rejects a disabled account despite a previously valid token', async () => {
     const b = users[1]!;
     await adminAuth.updateUser(b.uid, { disabled: true });
@@ -166,6 +267,7 @@ describe('real Firebase emulator integration', () => {
     expect((await request(app).get('/api/v1/me').auth(token, { type: 'bearer' })).status).toBe(401);
   });
   it('enforces atomic limits across separate API instances', async () => {
+    const secondInstance = firebaseServices(config);
     const identity = {
       uid: `quota-${suffix}`,
       email: null,
@@ -175,7 +277,9 @@ describe('real Firebase emulator integration', () => {
       capabilities: [],
     };
     const results = await Promise.all(
-      Array.from({ length: 8 }, () => services.profiles.consume(identity.uid, 2)),
+      Array.from({ length: 8 }, (_, index) =>
+        (index % 2 ? services : secondInstance).profiles.consume(identity.uid, 2),
+      ),
     );
     expect(results.filter(Boolean)).toHaveLength(2);
   });

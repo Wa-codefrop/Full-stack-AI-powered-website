@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "nsct-2027",
+  "version": "framework-v1",
+  "profileFile": "nsct-2027-framework-v1.json",
+  "authority": "Owner request to follow newly supplied NSCT 2027 framework",
+  "legacyProfiles": [
+    {
+      "path": "data/curricula/hec-provisional-v1.json",
+      "role": "immutable original brief snapshot; not active exam pattern"
+    },
+    {
+      "path": "data/curricula/hec-annex-a-source-review-v1.json",
+      "role": "immutable earlier supplied notification transcription; not active exam pattern"
+    }
+  ]
+}

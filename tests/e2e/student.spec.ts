@@ -1,3 +1,4 @@
+import { authEmulatorUrl } from '../fixtures/emulators.js';
 import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { mkdir } from 'node:fs/promises';
@@ -19,7 +20,7 @@ test('registration, verification, persistence, logout and recovery', async ({ pa
   await page.reload();
   await expect(page.getByLabel('Display name')).toHaveValue('Mariam Updated');
   const codesResponse = await request.get(
-    'http://127.0.0.1:9099/emulator/v1/projects/demo-competencyprep/oobCodes',
+    `${authEmulatorUrl}/emulator/v1/projects/demo-competencyprep/oobCodes`,
   );
   const codes = (await codesResponse.json()).oobCodes as {
     email: string;
@@ -47,7 +48,7 @@ test('registration, verification, persistence, logout and recovery', async ({ pa
   await expect(page.getByRole('status')).toContainText('If this email has an account');
   const resetCodes = (
     await (
-      await request.get('http://127.0.0.1:9099/emulator/v1/projects/demo-competencyprep/oobCodes')
+      await request.get(`${authEmulatorUrl}/emulator/v1/projects/demo-competencyprep/oobCodes`)
     ).json()
   ).oobCodes as typeof codes;
   const reset = resetCodes.find(
@@ -115,7 +116,7 @@ test('Google provider uses the local authentication popup', async ({ page }) => 
   await page.getByRole('button', { name: 'Google', exact: true }).click();
   const popup = await popupPromise;
   await popup.waitForLoadState();
-  await expect(popup).toHaveURL(/127\.0\.0\.1:9099/);
+  await expect(popup).toHaveURL(new RegExp('^' + authEmulatorUrl.replaceAll('.', '\\.')));
   await popup.getByRole('button', { name: /add new account/i }).click();
   await popup.getByLabel(/email/i).fill(`google-${Date.now()}@example.test`);
   await popup.getByRole('button', { name: /sign in/i }).click();

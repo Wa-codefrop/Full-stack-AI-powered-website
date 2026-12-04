@@ -5,6 +5,12 @@ import { QueryClientProvider } from '@tanstack/react-query';
 import { SessionProvider, queryClient, useSession } from './lib/session';
 import { AuthActionPage, AuthPage } from './pages/auth';
 import { Account, Dashboard, Workspace } from './pages/workspace';
+import { AiSettings } from './pages/ai-settings';
+import { ExamPattern } from './pages/exam-pattern';
+import { LearningPreferencesPage } from './pages/learning-preferences';
+import { CurriculumPage } from './pages/curriculum';
+import { RoadmapsPage, RoadmapPage } from './pages/roadmaps';
+import { NewRoadmapPage, EditRoadmapPage } from './pages/roadmaps/editor';
 import './styles.css';
 
 document.documentElement.dataset.theme =
@@ -33,6 +39,14 @@ createRoot(document.getElementById('root')!).render(
               <Route element={<Workspace />}>
                 <Route index element={<Dashboard />} />
                 <Route path="/account" element={<Account />} />
+                <Route path="/settings/ai" element={<AiSettings />} />
+                <Route path="/exam-pattern" element={<ExamPattern />} />
+                <Route path="/preferences" element={<LearningPreferencesPage />} />
+                <Route path="/curriculum" element={<CurriculumPage />} />
+                <Route path="/roadmaps" element={<RoadmapsPage />} />
+                <Route path="/roadmaps/new" element={<NewRoadmapPage />} />
+                <Route path="/roadmaps/:id" element={<RoadmapPage />} />
+                <Route path="/roadmaps/:id/edit" element={<EditRoadmapPage />} />
               </Route>
             </Route>
             <Route

@@ -34,9 +34,11 @@ cloud configuration and verification before release.
 
 Run npm scripts check:foundation, typecheck, lint, format:check, build, scan:secrets and
 test:unit. Install the pinned browser with `npx --no-install playwright install chromium`;
-CI also installs OS libraries using --with-deps. Run `npm run test:emulators` with ports
-3001/5173/9099/8080/9199 free. It starts isolated Firebase emulators, runs 27 unit and nine integration
-cases with security coverage, starts stable API/Vite servers for Playwright, and cleans up its own processes.
+CI also installs OS libraries using --with-deps. Run `npm run test:emulators` with QA ports
+9299/8280/9250/9399/4410/4510 and 5183/3101/8181 free. It starts isolated Firebase
+emulators, runs all unit/integration cases with security coverage, starts stable API/Vite
+servers for Playwright, and cleans up its own processes. Development services may remain
+running on their separate ports. Read the current milestone report for executed counts.
 Do not edit app files while browser tests are running (Vite hot reload can change the run).
 Local browser cache for this session is /tmp/competencyprep-playwright; set
 PLAYWRIGHT_BROWSERS_PATH to that directory when reusing it. This path is not needed in CI.
@@ -54,3 +56,45 @@ credentials. Native Git may use gh's credential helper without printing tokens.
 Protected main/develop retain required foundation CI and PRs under ADR-006 (zero
 external approvals). No automatic deploy or paid activation occurs. Separate cloud
 projects, identity, region, privacy and budget decisions remain release gates.
+
+## AI connection settings
+
+Open /settings/ai after signing in. Verify email, choose a provider and its exact text
+model ID, enter the provider key, check consent, and save. Blank key keeps the stored key
+for the same provider/endpoint. Switching providers needs a new key. Save does not make
+a provider call; Test connection sends a short fixed prompt (usage charges may apply).
+Disconnect deletes the active stored credential. Other learning features are not enabled
+by this settings page alone. Never paste keys into chat, issue bodies or Git files.
+
+Local API startup auto-creates .local/credentials/ai-vault.key with 0600 permissions;
+keep it private and intact for existing encrypted credentials. Cloud requires an explicit
+AI_CREDENTIAL_ENCRYPTION_KEY (canonical base64 encoding of 32 random bytes) from a
+backend secret facility. Never use a VITE_ prefix. Without a cloud key, settings show
+unavailable and credential operations fail closed. Lost/rotated keys require re-entry;
+production secret rotation/backup/deployment remains a future operational gate.
+
+AI_CUSTOM_PROVIDERS is a JSON array of additional operator-approved endpoints; .env.example
+shows the format. Provider IDs must be unique. Protocols: openai-responses, openai-chat,
+gemini, anthropic. API endpoints must match those wire formats, bearer/key headers and
+text outputs. This is not an adapter for every proprietary model protocol. Only operators
+can register URLs; do not include URL credentials or query parameters. HTTPS is required;
+explicit loopback HTTP is permitted only locally, e.g. a local compatible gateway.
+Native presets and actual adapters are documented in decisions/ADR-007-provider-neutral-ai-connections.md.
+
+Browser tests use web 5183, API 3101 and a synthetic provider at 8181; dev stays 5173/3001.
+The QA-only API_PROXY_TARGET environment setting configures the Vite proxy. Do not run
+multiple Firebase emulator suites against the same ports. Existing dev servers are retained.
+
+## Isolated roadmap QA — 2026-12-03
+
+`npm run emulators` retains development ports 9099/8080/9199.
+`PLAYWRIGHT_BROWSERS_PATH=/tmp/competencyprep-playwright npm run test:emulators` uses
+`firebase.qa.json` with Auth 9299, Firestore 8280 (WebSocket 9250), Storage 9399,
+hub 4410 and logging 4510. QA web/API/fixture use 5183/3101/8181. Tests discover
+emulator hosts; the browser uses the configured loopback Auth port. Development
+services can stay running. Ensure the QA ports are free; never stop unrelated processes.
+If the browser cache is missing, run `PLAYWRIGHT_BROWSERS_PATH=/tmp/competencyprep-playwright npx --no-install playwright install chromium`.
+
+The browser fixture explicitly selects APP_ENV=test, the demo project and a synthetic
+vault key. It does not inherit production provider configuration or use real credentials.
+Cloud deployments/IAM and real provider accounts remain unverified.

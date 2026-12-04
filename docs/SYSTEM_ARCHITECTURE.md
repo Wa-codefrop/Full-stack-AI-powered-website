@@ -11,7 +11,7 @@ flowchart LR
   Browser[React SPA: untrusted] --> Auth[Firebase Auth]
   Browser -->|ID token + validated request| API[Express policy boundary]
   API -->|owner-scoped repositories| DB[(Firestore)]
-  API -->|minimal context + consent| AI[Gemini adapter]
+  API -->|minimal context + consent| AI[Provider adapter: user-selected model]
   API -->|authorized upload/download| Storage[(Private object storage)]
   API --> Outbox[Transactional job outbox]
   Outbox --> Queue[Managed queue, deferred M07]
@@ -40,13 +40,18 @@ Prioritize prerequisites, weightage and weak topics with deterministic tie-break
 Reserve revision/mock capacity; preserve completed work. Return infeasibility with
 remaining hours and uncovered topics, never silently drop topics. Changes are revisioned
 optimistically; major rescheduling requires a student-approved proposal and base revision.
-Generated mode may use Gemini recommendations only after deterministic validation.
-Before M04, AI mode is disabled and manual/template/deterministic assistance remains available.
+Generated mode may use configured-provider recommendations only after deterministic validation.
+ADR-007 adds provider-neutral connection settings at the owner’s request. M02 now
+connects bounded course-priority advice to those settings (ADR-009); the deterministic
+engine remains authoritative. The M04 mentor/retrieval remains unimplemented.
+See ROADMAP_ENGINE.md for actual modules, routes, persistence and validation limits.
 
 Assessment service issues immutable question-version snapshots with public prompts
 separate from backend answer keys. Submission, grading, evidence creation and unlocks
-are idempotent, transactionally coordinated. Official 100-MCQ allocations are validated
-by code. Timers use server start/deadline timestamps; refresh/reconnect cannot reset time.
+are idempotent, transactionally coordinated. The active NSCT source profile follows ADR-008: Part A 120 minutes, approximate
+50–70 questions, 75/25 core/domain and joint cognitive/GA targets; Part B 30-minute
+prompt writing is scored separately. The current validated reference is not an exam
+assembler/grader; the future M05 engine must expose rounding and preserve all scopes. Timers use server start/deadline timestamps; refresh/reconnect cannot reset time.
 Late submissions and auto-submit races resolve to one authoritative attempt.
 
 Deployment boundaries: three independent Firebase/GCP projects (development, staging,

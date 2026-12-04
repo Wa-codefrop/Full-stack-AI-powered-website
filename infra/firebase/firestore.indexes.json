@@ -1,1 +1,1 @@
-{"indexes":[],"fieldOverrides":[{"collectionGroup":"apiRateWindows","fieldPath":"expiresAt","ttl":true,"indexes":[]}]}
+{"indexes":[],"fieldOverrides":[{"collectionGroup":"apiRateWindows","fieldPath":"expiresAt","ttl":true,"indexes":[]},{"collectionGroup":"roadmaps","fieldPath":"value","indexes":[]},{"collectionGroup":"proposals","fieldPath":"value","indexes":[]},{"collectionGroup":"curriculumVersions","fieldPath":"curriculum","indexes":[]}]}

@@ -24,9 +24,9 @@
     "test:integration": "vitest run --config vitest.integration.config.ts --coverage",
     "test:e2e": "playwright test",
     "emulators": "FIREBASE_EMULATORS_PATH=.local/firebase-emulators firebase emulators:start --project demo-competencyprep --only auth,firestore,storage",
-    "test:emulators": "FIREBASE_EMULATORS_PATH=.local/firebase-emulators firebase emulators:exec --project demo-competencyprep --only auth,firestore,storage \"npm run test:integration && npm run test:e2e\"",
+    "test:emulators": "FIREBASE_EMULATORS_PATH=.local/firebase-emulators firebase --config firebase.qa.json emulators:exec --project demo-competencyprep --only auth,firestore,storage \"npm run test:integration && npm run test:e2e\"",
     "scan:secrets": "secretlint \"**/*\"",
-    "check:foundation": "python3 scripts/verify_foundation.py && python3 scripts/test_foundation_guards.py"
+    "check:foundation": "python3 scripts/verify_foundation.py && python3 scripts/test_foundation_guards.py && python3 scripts/test_tracked_artifacts.py && python3 scripts/check_tracked_artifacts.py"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",

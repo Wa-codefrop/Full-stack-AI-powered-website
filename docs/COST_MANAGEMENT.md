@@ -64,3 +64,9 @@ Budget alerts are notifications; application admission controls enforce limits.
 Free/premium/pro/institutional entitlements are future configurable policy IDs only.
 No price, real payment integration, BigQuery service or commercial native-converter
 license has been purchased or activated.
+
+ADR-007 adds owner-selected model credentials. Existing Gemini cost scenarios remain
+illustrative calculations; they are not prices or quotas for other providers/models.
+Saving a connection makes no provider request. Testing is explicit, capped at 512 output
+tokens/request and 20 requests/day per account; users must review their provider's terms,
+usage and charges. No external paid call or account activation was performed during QA.
