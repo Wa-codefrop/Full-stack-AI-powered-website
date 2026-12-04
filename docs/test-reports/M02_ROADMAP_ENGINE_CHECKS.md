@@ -123,3 +123,8 @@ external approvals, admin enforcement and force/deletion blocks retained (ADR-00
 This post-tag documentation checkpoint records prior external evidence, not its own SHA.
 M03–M12 remain Not Started; real vendor/cloud/diagnostic/assessment dependencies remain
 explicit. No deployment, paid activation or production readiness is claimed.
+
+Post-tag negative-fixture correction: after M02 became genuinely Complete, the old test
+that only set Complete no longer represented invalid state. It now advances to an
+unverified milestone and claims Complete. The unchanged validator must reject it. All
+28 integrity guards and two private-path cases remain required; no checks are skipped.

@@ -336,3 +336,9 @@ external approvals, admin enforcement and force/deletion blocks retained (ADR-00
 This post-tag documentation checkpoint records prior external evidence, not its own SHA.
 M03–M12 remain Not Started; real vendor/cloud/diagnostic/assessment dependencies remain
 explicit. No deployment, paid activation or production readiness is claimed.
+
+Post-tag documentation checkpoint 6612f92 was pushed before its negative-guard failure
+was inspected. The guard only set milestoneStatus=Complete, which is now valid for M02,
+so it did not corrupt the fixture. Corrected it to advance to an unverified milestone and
+claim Complete; the validator still rejects that unsupported state. No guard/assertion
+was removed, source tag rewritten or failing checkpoint merged. Retest before integration.
