@@ -1,18 +1,24 @@
 # Handover — 2026-12-04
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS, state JSON, MEMORY_MAP,
-the full preserved brief and ADR-006/007/008/009 before changing the repository. M00/M01
-are Complete with verified tags; M02 local roadmap acceptance/publication is in progress.
-No M03 work until the full M02 protected merge/CI/annotated remote-tag gate passes.
+the full preserved brief and ADR-006/007/008/009 before changing the repository. M00/M01/M02
+are Complete. M03–M12 are Not Started. Next is full-brief section 8 student memory
+map/progress with evidence-driven mastery; a study checkbox must not grant mastery.
 
-Origin is public Wa-codefrop/Full-stack-AI-powered-website. Branch milestone/02-roadmaps;
-draft PR #7 targets develop. Latest published checkpoint is 87800d3 with successful
-exact-head push/PR CI 47125410233/47125426171. New roadmap changes are local. Ordinary
-commits/pushes and normal protected merges are authorized. ADR-006 requires zero external
-approvals while retaining foundation CI/admin enforcement; never bypass or force push.
-Git metadata/network operations need sandbox escalation; gh works outside the restricted
-network sandbox. Do not expose credentials. .project/verified-milestones.json records the
-M00/M01 remote tag objects, commits, tested trees and successful CI.
+Origin is public Wa-codefrop/Full-stack-AI-powered-website. Protected PR #7 integrated
+develop (5d840a0); PR #8 promoted main 59dda292325d5c49c67078a352439d4fe0d59ca6. Main
+CI 47367205582 passed and its tree matched tested e63fce2. Annotated milestone-02-complete
+object 3c4c2f4e0e01470390788fa23a74ec11e952103e peels remotely to that main release. Full
+M00–M02 evidence: .project/verified-milestones.json. A subsequent documentation checkpoint
+records these observations without self-embedding a commit SHA; verify its own current CI.
+
+For M03 create milestone/03-memory-map from verified develop, then fast-forward to the
+stable main release as needed to retain verified main ancestry. Read exact Git metadata
+and all prior gates before work. Ordinary commits/pushes and normal protected merges
+are authorized. ADR-006 retains PRs/foundation CI/admin enforcement with zero external
+approvals. Never bypass, force push or invent independent approval. Git metadata/network
+operations need sandbox escalation; gh works outside the restricted network sandbox.
+Do not expose credentials.
 
 Use Node 24 >=24.12 and Java >=21. npm ci --ignore-scripts; npm run build. Local app:
 npm run emulators plus npm run dev, http://127.0.0.1:5173, API 3001. Keep synthetic data
@@ -50,11 +56,11 @@ functional cases); desktop/mobile axe/overflow, PDF/SVG and drag/keyboard checks
 No further functional rerun is required unless code or failures justify it. Root check:foundation
 includes 28 source/state mutation guards plus two private/generated-path guard tests.
 Ignored development logs must be preserved; forced tracking of private/generated paths
-is rejected independently. Full staged diff/secrets review is required before publication.
+is rejected independently. Full staged diff/secrets review is required before each new publication.
 
 Do not claim diagnostics, assessed mastery, automatic failed-assessment triggers, mentor
 retrieval, broad admin UI or cloud/IAM/deployment readiness. These retain M03/M04/M05/
 M09/M11 dependencies. No paid resource activation or deployment is authorized. KI-011
 moderate tooling vulnerabilities, KI-012 native tar/node-gyp compatibility and KI-013
-real cloud/vendor verification remain visible. M02 closure requires exact remote SHA/CI,
-normal develop/main protected PRs, main CI and annotated tag remotely verified.
+real cloud/vendor verification remain visible. M02 closure has exact remote SHA/CI, protected develop/main PRs, main CI and annotated
+remote tag verified; future milestones retain those same gates.

@@ -50,3 +50,10 @@
 - Isolate QA emulator ports; reduce local quota contention while retaining cross-instance
   enforcement. Guard private/generated Git paths without deleting development logs.
 - Protected release gates remain recorded in project state; no deployment.
+
+## M02 verified release — 2026-12-04
+
+- Protected PRs #7/#8 and main CI 47367205582 passed; main 59dda292325d5c49c67078a352439d4fe0d59ca6
+  matches the tested source tree. Annotated milestone-02-complete was verified remotely.
+- Updated full-brief traceability, reports and continuation state with external evidence.
+  M03–M12 remain unstarted; no deployment or paid resources activated.

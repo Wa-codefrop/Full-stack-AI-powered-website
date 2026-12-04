@@ -259,7 +259,7 @@
       "implementation": "apps/web/src/pages/learning-preferences.tsx",
       "requiredTest": "Scenario coverage of every clause in brief §5; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "M02 preferences and persisted next action implemented locally; diagnostic requires M05; protected release gates pending"
+      "status": "M02 preferences and persisted next action implemented locally; diagnostic requires M05; M02 protected release verified"
     },
     {
       "id": "SR-06",
@@ -273,7 +273,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -297,7 +297,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.1; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -316,7 +316,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.2; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -335,7 +335,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.3; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -354,7 +354,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.4; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -373,7 +373,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.5; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -392,7 +392,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.6; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -411,7 +411,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.7; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -430,7 +430,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.8; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -449,7 +449,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.9; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -468,7 +468,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.10; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -487,7 +487,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Scenario coverage of every clause in brief §6.11; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -511,7 +511,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §7; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed"
     },
     {
       "id": "SR-7.1",
@@ -525,7 +525,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §7.1; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed"
     },
     {
       "id": "SR-7.2",
@@ -539,7 +539,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §7.2; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed"
     },
     {
       "id": "SR-7.3",
@@ -553,7 +553,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §7.3; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed"
     },
     {
       "id": "SR-7.4",
@@ -568,7 +568,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §7.4; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending; automatic failed-assessment integration requires M05"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed; automatic failed-assessment integration requires M05"
     },
     {
       "id": "SR-7.5",
@@ -582,7 +582,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §7.5; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed"
     },
     {
       "id": "SR-08",
@@ -2981,7 +2981,7 @@
       "implementation": "apps/web/src/pages/learning-preferences.tsx",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for student registration and onboarding",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "M02 preferences and persisted next action implemented locally; diagnostic requires M05; protected release gates pending"
+      "status": "M02 preferences and persisted next action implemented locally; diagnostic requires M05; M02 protected release verified"
     },
     {
       "id": "FR-002",
@@ -3010,7 +3010,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for personalized deterministic roadmap generation",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed"
     },
     {
       "id": "FR-004",
@@ -3024,7 +3024,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for manual and hybrid customization",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed"
     },
     {
       "id": "FR-005",
@@ -3039,7 +3039,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for student-approved intelligent rescheduling",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending; automatic failed-assessment integration requires M05"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed; automatic failed-assessment integration requires M05"
     },
     {
       "id": "FR-006",
@@ -3270,7 +3270,7 @@
       "implementation": "apps/api/src/learning/catalogue.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for versioned generic curricula and official provenance",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; protected release gates pending",
+      "status": "Implemented locally: immutable current and historical source versions, source-preserving runtime and generic publication; M02 protected release verified",
       "sourceReviewEvidence": {
         "path": "docs/source/HEC_SOURCE_COMPARISON.md",
         "status": "verified-against-supplied-scan",
@@ -3290,7 +3290,7 @@
       "implementation": "apps/web/src/pages/learning-preferences.tsx",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for optional diagnostic and adjustable preferences",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "M02 preferences and persisted next action implemented locally; diagnostic requires M05; protected release gates pending"
+      "status": "M02 preferences and persisted next action implemented locally; diagnostic requires M05; M02 protected release verified"
     },
     {
       "id": "FR-023",
@@ -3304,7 +3304,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for 53-day adjustable hec template",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed"
     },
     {
       "id": "FR-024",
@@ -3318,7 +3318,7 @@
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for all roadmap visualizations/exports/multiple objectives",
       "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance passed; protected release gates pending"
+      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed"
     },
     {
       "id": "FR-025",
