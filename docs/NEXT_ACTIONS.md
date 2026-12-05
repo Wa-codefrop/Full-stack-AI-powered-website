@@ -3,8 +3,8 @@
 M00–M03 are verified Complete. M04 is In Progress; M05–M12 are Not Started.
 Read M04_IMPLEMENTATION_PLAN, MENTOR_ENGINE, M04_MENTOR_REPORT and M04_MENTOR_CHECKS.
 
-1. M04 draft PR 15 source and emulator checkpoint ac41d6f have verified remote/push/PR CI.
-   Verify the subsequent dev startup repair from current GitHub metadata. Do not self-embed the checkpoint's own SHA. Local acceptance passes 304
+1. M04 draft PR 15 dev repair a0fef0e has verified remote/push/PR CI
+   (47505617066 / 47505620981). Verify subsequent preparation checkpoints from GitHub metadata. Do not self-embed the checkpoint's own SHA. Local acceptance passes 304
    functional cases plus focused keyboard/visual checks, unchanged thresholds/timeouts.
 2. Finish the selected real-provider/model evaluation in PROVIDER_EVALUATION.md. Owner selected Claude and Gemini;
    exact saved model IDs and secure local configuration are pending; user was asked without requesting
@@ -26,3 +26,8 @@ Dev startup is repaired: a repeated `npm run dev` reuses the healthy app without
 partial/foreign ports fail clearly, API bind failures exit one, and installed tsx watch
 avoids the reproduced native shutdown assertion. The restored preview is on 5173/3001,
 with emulators and existing records preserved. See DEV_STARTUP_CHECKS for executed proof.
+
+Provider preflight and the first bounded batch/evidence worksheet are ready in
+PROVIDER_EVALUATION.md. Wait for the exact saved model, synthetic test-account identity
+and approved spend before live calls; do not infer these from unrelated account records.
+The nine-call batch is partial matrix coverage, not a completed provider acceptance.

@@ -96,3 +96,12 @@ no M04 release/tag or M05 work.
 Post-repair full regression passed: 184 unit + 107 isolated Firebase integration + 13
 Chromium = 304 unique cases, unchanged 99.42% line/97.05% branch coverage. Type/lint/
 format/build, secret scan, foundation and 30 negative/private-artifact guards pass.
+
+
+M04 provider preflight — 2026-12-05: reverified a0fef0e remote SHA and push CI
+47505617066 / PR CI 47505620981, both successful. Compared current official Claude API
+versioning/migration/retention and Gemini terms/Generate Content usage documentation with
+the actual transport. Added a bounded nine-call first-batch plan and per-provider evidence
+worksheet in PROVIDER_EVALUATION.md; this is preparation only. Exact saved models,
+synthetic test-account identity and approved spend were requested and remain pending.
+No private account lookup or live provider call; no M04 merge/tag or M05 work.

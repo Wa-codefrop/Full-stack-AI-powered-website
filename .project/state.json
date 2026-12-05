@@ -72,12 +72,12 @@
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "ac41d6f12d612e2d63a713798328bd2f0fbef672",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47501749756"
+    "commit": "a0fef0e55d3104749355b7a39b00da4fadfe7085",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47505620981"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "M04 source and emulator checkpoint ac41d6f are remotely verified; exact push CI 47501745961 and PR CI 47501749756 passed. The subsequent dev startup repair needs its own exact remote/CI proof without self-embedding its SHA. Draft PR 15 stays open pending real Claude/Gemini evaluation; no M04 release merge/tag.",
+  "githubSynchronizationStatus": "Dev repair a0fef0e remote SHA and push CI 47505617066 / PR CI 47505620981 verified passed. Subsequent provider-preparation documentation needs its own exact remote/CI proof without self-embedding its SHA. PR 15 stays draft pending real Claude/Gemini evaluation; no release merge/tag.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -105,8 +105,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Verify dev startup repair exact remote CI; use the restored preview and existing emulators. Complete selected Claude/Gemini exact model configuration/evaluation before M04 protected release gates or M05.",
-  "lastUpdateTimestamp": "2026-12-05T09:40:26.179875+00:00",
+  "recommendedNextAction": "Complete live provider evaluation after owner supplies exact saved model, synthetic test-account identification and approved spend. Documentation preflight and nine-call first-batch worksheet are ready; do not begin M05 before M04 release gates.",
+  "lastUpdateTimestamp": "2026-12-05T12:55:22.020428+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -146,7 +146,7 @@
       "gemini"
     ],
     "modelIds": null,
-    "status": "awaiting exact saved model and secure local connection configuration",
+    "status": "official-documentation preflight and bounded first-batch worksheet ready; awaiting exact saved models, synthetic account identification and approved spend; live calls not executed",
     "source": "Owner selected Claude and Gemini on 2026-12-05; one current connection is evaluated at a time."
   },
   "latestEnvironmentCheck": {

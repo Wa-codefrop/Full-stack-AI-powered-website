@@ -43,3 +43,71 @@ Acceptance requires actual selected-model evidence and review, all functional/se
 regression/coverage/accessibility gates, accurate limitations and normal Git/CI/protected
 integration/tag verification. Until then M04 stays In Progress, no completion tag and no
 M05 implementation. See M04_MENTOR_REPORT and M04_MENTOR_CHECKS for current evidence.
+
+## Documentation preflight — 2026-12-05
+
+Completed without provider calls. The selected model, synthetic account, provider account
+service tier and owner-approved spending ceiling are still unknown. Asked the owner for
+exact saved model/test-account identification and a maximum spend; keys/passwords stay
+in the local app. No account records were searched to guess an identity or configuration.
+
+Anthropic's [versioning reference](https://platform.claude.com/docs/en/api/versioning)
+currently documents the adapter's 2026-10-21 header. The
+[migration guide](https://platform.claude.com/docs/en/api/migration-2026-10-21) rejects
+sampling parameters and some document/citation placements; our single-user-text request
+sends none of those fields. This is a documentation comparison, not a live acceptance.
+[Commercial data use](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training)
+excludes training by default, with feedback/permission exceptions. Actual account/model
+retention must be checked against the
+[retention reference](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention):
+some model families have mandatory retention and legacy zero-retention exceptions.
+Do not infer zero retention from API access alone or alter the owner's account settings.
+
+Google's [terms](https://aistudio.google.com/docs/terms), effective March 23, 2026,
+distinguish unpaid content use/review from paid-service processing; Gemini API paid status
+depends on the project's active billing association. No account tier was inferred or changed.
+Terms also specify adult use/audience and region restrictions, which need confirmation
+before selecting a real test account or offering this provider to the product's audience.
+Only synthetic curriculum context is planned. This does not approve future real student
+processing. The [Generate Content reference](https://aistudio.google.com/api-reference/generate-content)
+still documents our v1beta route, maxOutputTokens, promptTokenCount,
+candidatesTokenCount and thoughtsTokenCount. Current code excludes thought text and adds
+reported thought tokens to output usage. Exact model behavior and accepted output cap
+remain live-test observations; no Interactions API migration or universal compatibility
+is implied by this review.
+
+## First bounded batch and evidence worksheet
+
+Run only after the owner identifies the saved connection/account and approves the spend.
+Use one provider at a time and the real protected mentor routes. Check saved model identity,
+current model pricing/token semantics, remaining owner/global usage, source version,
+consent and the agreed spend before egress. A connection test is an additional provider
+call with its own quota; include its cost if one is needed. Stop after a rejection or
+unexpected usage and record the failure; no automatic retry or budget increase.
+
+Proposed first batch: five stage-generation calls, one simpler explanation, one Urdu
+follow-up, one post-submission formative feedback call, and one failed-practice reteach
+when applicable. Maximum nine mentor calls, with at most 92,160 conservative token
+reservations before reconciliation under current limits. Checkpoint submission itself
+is deterministic and makes no provider call. If the submitted checkpoint passes, record
+reteaching as unexecuted rather than rewriting immutable answers or claiming that case.
+
+Fresh checkpoint after reteaching requires four more stage calls. Other follow-up controls,
+remaining modes/languages and the second provider are subsequent batches within approved
+spend and unchanged quotas, potentially on later UTC days. Do not raise caps or rotate
+accounts to bypass the daily gate. The first batch alone cannot complete the full matrix.
+A request-count/token cap is not a dollar guarantee; estimate against the exact model's
+current billing semantics and stop within the owner's ceiling. Do not retain raw replies
+or prompts in Git; assess them in the private synthetic lesson and record findings only.
+
+| Record field | Claude | Gemini |
+|---|---|---|
+| Exact saved model / API protocol | Pending / anthropic | Pending / gemini |
+| Account tier, eligibility and applicable retention checked | Pending | Pending |
+| Approved spend / current price source / run time | Pending | Pending |
+| Source version / prompt version / content-free request IDs | Pending / mentor-v1 / none | Pending / mentor-v1 / none |
+| Stage/schema/source/teaching observations | Not executed | Not executed |
+| Language/mode/follow-up observations and omitted cases | Not executed | Not executed |
+| Checkpoint/feedback/reteach/freshness observations | Not executed | Not executed |
+| Usage metadata / reservations / observed failures | Not executed | Not executed |
+| Reviewer decision and remaining acceptance cases | Pending | Pending |
