@@ -11,6 +11,8 @@ export default defineConfig({
       include: [
         'apps/api/src/{app,config,firebase}.ts',
         'apps/api/src/serial.ts',
+        'apps/api/src/mentor/{policy,context,repository,service,routes}.ts',
+        'packages/contracts/src/mentor.ts',
         'apps/api/src/memory/{progress,topology,repository,service,routes}.ts',
         'packages/contracts/src/memory.ts',
         'apps/api/src/ai/{service,vault,providers,transport,repository,routes}.ts',

@@ -3,7 +3,8 @@
 Read this file before changing the repository. The user-supplied brief in
 `docs/source/MASTER_DEVELOPMENT_PROMPT.txt` is the scope authority. Do not reduce it
 to the MVP or claim planned functionality works. Owner-authorized ADR-007/ADR-008
-updates take precedence for provider choice and the active NSCT test pattern.
+updates take precedence for provider choice and the active NSCT test pattern. ADR-010
+records the owner instruction to defer live provider tests and continue M05.
 
 ## Resume and inspect
 
@@ -64,7 +65,9 @@ Plan → implement → relevant functional/security/regression checks → update
 memory, traceability and report → review staged diff/secrets → commit → push → verify
 exact remote SHA and required CI → PR/merge as applicable → annotated completion tag
 → verify tag remotely. Stop at a failing gate and record the reason. Do not begin the
-next milestone until the preceding one passes all gates. Do not create completion
+next milestone until the preceding one passes all gates, except the owner-authorized
+ADR-010 M05 progression while M04 live-provider verification/closure remains deferred.
+Do not create completion
 tags for partial milestones.
 
 Run meaningful business/security tests as modules arrive; see `docs/TEST_STRATEGY.md`.

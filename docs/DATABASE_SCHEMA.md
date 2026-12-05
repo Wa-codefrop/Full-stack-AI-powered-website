@@ -105,3 +105,24 @@ Personal fields and derived window arrays have local index exemptions; no index/
 deployment is claimed. MEMORY_MAP_ENGINE.md documents graph/document/session bounds,
 archive pagination, source namespaces, evidence policy and optional deletion behavior.
 The earlier logical entity table remains future design where actual paths differ.
+
+## M04 mentor persistence under verification
+
+Actual paths: users/{uid}/mentorSessions/{uuid} stores bounded private value, separate
+server-only checkpoint keys, input hash, context fence, reports, active flag and creation
+time. Public DTOs return only value. Session consent/context invalidation clears content
+in that same document, so no response-cache subcollection survives deletion. Active-only
+queries limit 50 before sorting, so tombstones cannot hide active lessons. Deletion keeps
+only an inactive ID/hash/revision/creation-time tombstone and decrements the private counter.
+
+users/{uid}/mentorRequests/{uuid} has content-free hashes, session ID, prompt/context/
+consent binding, state, timestamps, lease, 24-hour cache reuse deadline, provider/model
+metadata and token reservation/reconciliation. Its 90-day expiresAt is metadata for a
+future deployed TTL/sweeper, not proof of automatic purge. users/{uid}/private/mentorQuota
+and aiUsageWindows/mentor are atomic UTC-day usage counters; mentorSessionQuota bounds
+active sessions. All browser Firestore rules remain deny-all, including the owner.
+
+Memory graphRevision now increments on trusted graded/advice writes as well as personal
+edits, so a different prerequisite topic's evidence invalidates a concurrent mentor context.
+Immutable receipt idempotency still avoids duplicate effects. Cloud/index/TTL/backup and
+full-account erasure gates remain future verification, with no cloud changes deployed.

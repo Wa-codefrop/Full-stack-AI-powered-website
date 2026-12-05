@@ -24,6 +24,9 @@ import { roadmapRoutes } from './roadmaps/routes.js';
 import { memoryRoutes } from './memory/routes.js';
 import type { MemoryService } from './memory/service.js';
 
+import { mentorRoutes } from './mentor/routes.js';
+import type { MentorService } from './mentor/service.js';
+
 type Dependencies = {
   config: AppConfig;
   identities: IdentityProvider;
@@ -34,6 +37,7 @@ type Dependencies = {
   catalogue?: CurriculumCatalogue;
   roadmaps?: RoadmapService;
   memory?: MemoryService;
+  mentor?: MentorService;
 };
 export function createApp({
   config,
@@ -44,6 +48,7 @@ export function createApp({
   catalogue,
   roadmaps,
   memory,
+  mentor,
   logger = pino({ level: 'info' }),
 }: Dependencies) {
   const app = express();
@@ -140,6 +145,7 @@ export function createApp({
   if (preferences) protectedApi.use(learningRoutes(preferences, catalogue));
   if (roadmaps) protectedApi.use(roadmapRoutes(roadmaps));
   if (memory) protectedApi.use(memoryRoutes(memory));
+  if (mentor) protectedApi.use(mentorRoutes(mentor));
   app.use('/api/v1', protectedApi);
   app.use((_req, _res, next) => next(new ApiError(404, 'NOT_FOUND', 'Resource not found.')));
   app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {

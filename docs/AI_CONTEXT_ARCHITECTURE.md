@@ -74,3 +74,13 @@ advice and rejects stale replies. M03 performs no external generation, private r
 or summary caching. M04 must connect those features with consent and deletion-aware
 context keys; actual assessed attempts remain M05. Synthetic adapter fixtures are not
 production learning results. Nodes preserve source/version and all original topic IDs.
+
+## M04 mentor source under verification
+
+MENTOR_ENGINE.md describes the actual staged mentor, six context namespaces, prompt-v1,
+consent flags, conservative UTF-8/token limits, private response reuse and shared atomic
+usage reservations. Request cache reuse expires in 24 hours and never survives consent/
+context invalidation. Generated summaries remain conversation content, never grade evidence.
+Private lesson deletion clears all content in one document; content-free usage metadata
+remains. Uploaded materials stay absent until M07. The strict selected-model evaluation
+and normal functional/security/CI/merge/tag gates are still required; no M04 completion.

@@ -83,6 +83,10 @@ export function Workspace() {
             <BookOpen size={20} aria-hidden="true" />
             Study roadmaps
           </NavLink>
+          <NavLink to="/mentor">
+            <BookOpen size={20} aria-hidden="true" />
+            AI mentor
+          </NavLink>
           <NavLink to="/memory-maps">
             <BookOpen size={20} aria-hidden="true" />
             Learning memory

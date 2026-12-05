@@ -172,3 +172,22 @@ read/verified curriculum-publisher activation. MEMORY_MAP_ENGINE.md lists exact 
 and strict DTOs. No public graded-evidence/recommendation ingest route exists. Grade
 projection, source/DAG validation, quota/revisions/owner checks and content-free history
 are backend operations. These implemented paths do not activate the full design inventory.
+
+## M04 mentor source under verification
+
+Actual protected routes are described in apps/api/src/mentor/openapi.ts and the served
+OpenAPI document. GET/POST /api/v1/mentor/sessions list/create owner lessons; GET/DELETE
+/api/v1/mentor/sessions/{id} read/clear content. POST {id}/generate requires a UUID
+Idempotency-Key and strict expectedRevision/action/message/optional targetLanguage. The
+server chooses the stage, saved provider and bounded context; clients cannot submit a raw
+prompt, owner, model, endpoint, score or key. PUT {id}/consent replaces strict consent and
+clears derived conversation. POST {id}/checkpoint accepts one immutable set of scenario
+answers/practical response and reveals formative feedback without mastery. POST {id}/reports
+stores bounded private reports; GET /api/v1/mentor/usage returns owner UTC-day limits.
+
+All routes use common revoked-token checks, rate limits and no-store. Generation also
+requires verified email, explicit consent, current connection and atomic owner/global
+admission. Expected revisions prevent stale mutation; context/configuration/lease fences
+prevent stale publication. Keys are never in pre-submission DTOs. See MENTOR_ENGINE.md.
+Earlier generic tutor/conversation paths in the M00 design inventory remain design history;
+they are not additional working endpoints. M04 release/live-provider gates remain open.

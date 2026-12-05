@@ -206,6 +206,7 @@ export function memoryRepository(db: Firestore, now = () => new Date()) {
         });
         bounded(next);
         tx.set(topic, next);
+        tx.update(target, { graphRevision: Number(parent.data()!.graphRevision) + 1 });
         tx.create(target.collection('history').doc(), {
           at: now().toISOString(),
           action: 'recommendation.saved',
@@ -246,6 +247,7 @@ export function memoryRepository(db: Firestore, now = () => new Date()) {
         bounded(next);
         tx.create(receipt, { value: evidence, requestHash: hash(parsed) });
         tx.set(topic, next);
+        tx.update(target, { graphRevision: Number(parent.data()!.graphRevision) + 1 });
         tx.create(target.collection('history').doc(), {
           at: evidence.recordedAt,
           action: `assessed.${parsed.kind}`,

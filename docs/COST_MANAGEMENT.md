@@ -70,3 +70,14 @@ illustrative calculations; they are not prices or quotas for other providers/mod
 Saving a connection makes no provider request. Testing is explicit, capped at 512 output
 tokens/request and 20 requests/day per account; users must review their provider's terms,
 usage and charges. No external paid call or account activation was performed during QA.
+
+## M04 implemented admission, pending live evaluation
+
+The mentor has atomic per-owner and global UTC-day request/token admission, a kill switch,
+conservative 10240-token reservations, usage reconciliation and no automatic retries.
+Private completed-request reuse expires after 24 hours; saved lessons remain available
+in outages. Missing, invalid or over-budget provider usage retains the reservation.
+These application counters are not provider invoices; model-specific hidden reasoning,
+free-tier data-use terms, exact charges and selected-model quality remain required live
+evaluation. MENTOR_ENGINE and PROVIDER_EVALUATION document the actual limits and gates.
+No account purchase, paid resource activation, external paid call or deployment occurred.

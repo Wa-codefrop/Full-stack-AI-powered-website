@@ -22,3 +22,5 @@ export const profileSchema = profilePatchSchema.extend({
 export type Profile = z.infer<typeof profileSchema>;
 export type ProfilePatch = z.infer<typeof profilePatchSchema>;
 export type ApiEnvelope<T> = { data: T; requestId: string };
+
+export * from './mentor.js';

@@ -9,7 +9,20 @@ try {
   const server = createApp({ config, ...firebaseServices(config), logger }).listen(
     config.PORT,
     config.local ? '127.0.0.1' : '0.0.0.0',
-    () => {
+    (error?: Error) => {
+      if (error) {
+        logger.fatal({
+          event: 'server_start_failed',
+          code:
+            (error as NodeJS.ErrnoException).code === 'EADDRINUSE'
+              ? 'PORT_IN_USE'
+              : 'LISTEN_FAILED',
+          port: config.PORT,
+          message: 'The API could not bind its configured local port.',
+        });
+        process.exitCode = 1;
+        return;
+      }
       logger.info({ event: 'server_started', port: config.PORT, environment: config.APP_ENV });
     },
   );

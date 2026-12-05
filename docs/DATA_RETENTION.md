@@ -36,3 +36,17 @@ corrected. Action history retains only content-free metadata and never old note/
 copies. Graded receipts remain immutable for the published evidence/history boundary.
 No full-account deletion, deployed backups/TTL, provider erasure or legal retention
 certification is claimed. Those broader gates retain their original milestone assignments.
+
+## M04 local mentor content lifecycle
+
+Owner sessions retain saved responses, generated conversation summary, separate private
+checkpoint keys, formative submissions/prior practice and bounded private error reports.
+Consent changes clear this content. Included personal-memory/preferences correction clears
+derived conversation on retrieval; fenced in-flight publication cannot restore deleted
+content. Owner lesson deletion replaces the entire content document with a minimal inactive
+tombstone, rather than pretending parent deletion erases subcollections. Private response
+reuse expires in 24 hours; saved lessons remain readable without a provider.
+
+Content-free request/usage metadata records a 90-day expiry timestamp. No deployed TTL/
+sweeper, backup/provider erasure or full-account deletion is claimed. Preserve the broader
+account/file/analytics/privacy gates of later milestones. Use synthetic local fixtures only.

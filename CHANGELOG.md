@@ -75,3 +75,14 @@
 - Verify protected PRs #11/#12, exact main CI/tree and annotated remote milestone-03-complete.
 - Record release evidence and correct graph UI traceability; M04–M12 remain unstarted.
   No deployment or paid activation.
+
+## M04 mentor implementation under verification — 2026-12-05
+
+- Add owner-scoped five-stage lessons, all five learning modes, supported languages,
+  formative checkpoint/feedback/reteaching and safe saved-response presentation.
+- Add consented bounded context, prompt/source schemas, expiring private response reuse,
+  atomic owner/global token reservations and stale consent/context/configuration fences.
+- Preserve graded mastery boundaries; trusted evidence/advice changes now advance the
+  graph revision used by concurrent context readers. Add private reports and deletion.
+- Real selected-provider quality/terms/usage and protected release gates remain open;
+  no M04 completion tag, deployment, paid activation or M05 implementation.

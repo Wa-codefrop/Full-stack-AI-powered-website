@@ -32,6 +32,7 @@ const geminiReply = z.object({
     .object({
       promptTokenCount: z.number().optional(),
       candidatesTokenCount: z.number().optional(),
+      thoughtsTokenCount: z.number().optional(),
     })
     .optional(),
 });
@@ -73,6 +74,7 @@ export function decodeReply(provider: AiProvider, payload: unknown): ProviderRep
         .join('');
       input = d.usageMetadata?.promptTokenCount;
       output = d.usageMetadata?.candidatesTokenCount;
+      if (output !== undefined) output += d.usageMetadata?.thoughtsTokenCount ?? 0;
       break;
     }
     case 'anthropic': {
@@ -90,14 +92,20 @@ export function decodeReply(provider: AiProvider, payload: unknown): ProviderRep
   return { text, inputTokens: tokens(input), outputTokens: tokens(output) };
 }
 
-export function buildRequest(provider: AiProvider, key: string, model: string, prompt: string) {
+export function buildRequest(
+  provider: AiProvider,
+  key: string,
+  model: string,
+  prompt: string,
+  maxOutputTokens = 512,
+) {
   const headers: Record<string, string> = { 'Content-Type': 'application/json' };
   let path: string, body: object;
   switch (provider.protocol) {
     case 'openai-responses':
       path = '/responses';
       headers.Authorization = `Bearer ${key}`;
-      body = { model, input: prompt, max_output_tokens: 512, store: false };
+      body = { model, input: prompt, max_output_tokens: maxOutputTokens, store: false };
       break;
     case 'openai-chat':
       path = '/chat/completions';
@@ -105,7 +113,7 @@ export function buildRequest(provider: AiProvider, key: string, model: string, p
       body = {
         model,
         messages: [{ role: 'user', content: prompt }],
-        max_tokens: 512,
+        max_tokens: maxOutputTokens,
         stream: false,
       };
       break;
@@ -114,29 +122,29 @@ export function buildRequest(provider: AiProvider, key: string, model: string, p
       headers['x-goog-api-key'] = key;
       body = {
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
-        generationConfig: { maxOutputTokens: 512 },
+        generationConfig: { maxOutputTokens },
       };
       break;
     case 'anthropic':
       path = '/messages';
       headers['x-api-key'] = key;
       headers['anthropic-version'] = '2026-10-21';
-      body = { model, max_tokens: 512, messages: [{ role: 'user', content: prompt }] };
+      body = { model, max_tokens: maxOutputTokens, messages: [{ role: 'user', content: prompt }] };
       break;
   }
   return { url: provider.baseUrl + path, headers, body };
 }
 
 export function providerTransport(fetcher: typeof fetch = fetch): ProviderTransport {
-  return async (provider, key, model, prompt) => {
-    const request = buildRequest(provider, key, model, prompt);
+  return async (provider, key, model, prompt, options) => {
+    const request = buildRequest(provider, key, model, prompt, options?.maxOutputTokens ?? 512);
     try {
       const response = await fetcher(request.url, {
         method: 'POST',
         headers: request.headers,
         body: JSON.stringify(request.body),
         redirect: 'error',
-        signal: AbortSignal.timeout(15000),
+        signal: AbortSignal.timeout(options?.timeoutMs ?? 15000),
       });
       if (!response.ok) {
         await response.body?.cancel();

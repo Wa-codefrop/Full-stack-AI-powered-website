@@ -98,3 +98,45 @@ If the browser cache is missing, run `PLAYWRIGHT_BROWSERS_PATH=/tmp/competencypr
 The browser fixture explicitly selects APP_ENV=test, the demo project and a synthetic
 vault key. It does not inherit production provider configuration or use real credentials.
 Cloud deployments/IAM and real provider accounts remain unverified.
+
+## M04 mentor local configuration
+
+/mentor reuses the current owner connection from /settings/ai; no global Gemini key or
+new dependency is required. Generation defaults enabled only for local/test environments.
+Set AI_MENTOR_ENABLED=false to disable it while keeping saved lessons readable. Cloud
+defaults disabled; configuring a flag does not authorize deployment or billing activation.
+
+Validated operator caps: MENTOR_DAILY_REQUESTS=10, MENTOR_DAILY_TOKENS=100000,
+MENTOR_GLOBAL_REQUESTS=1000 and MENTOR_GLOBAL_TOKENS=10000000. The token gate conservatively
+reserves 10240 per request and reconciles only valid bounded usage; no automatic retries.
+Review actual provider/model terms, output controls and usage before real evaluation.
+Never put keys in VITE_ variables, Git, chat, fixtures or screenshots.
+
+## Duplicate emulator startup
+
+One development suite already using9099/8080/9199 prevents another from binding those
+ports. "Port is not open"/"port taken" with hub/log fallback4401/4501 indicates this
+collision in the verified local case. Keep the existing suite and open the running app;
+use firebase.qa.json and its separate ports for tests. Check host-level listeners or
+http://127.0.0.1:4400/emulators before starting another suite. The restricted executor
+uses a separate network view, so its empty listener list is not host-state evidence.
+
+Java 25 deprecation warnings are separate: a fresh startup with installed Java 21 succeeded
+without Unsafe warnings. No JDK installation or global default change was needed. Never
+restart an active suite merely to remove log noise while local accounts/keys are in use.
+See [executed startup diagnosis](test-reports/EMULATOR_STARTUP_CHECKS.md).
+
+## Development startup checks
+
+`npm run dev` checks web 5173 and API PORT (default 3001) before building. If both
+already serve CompetencyPrep, it prints the running URL and exits successfully without
+rebuilding or starting another copy. Partial occupancy or another service gives a clear
+port conflict and exits one. Stop the original dev terminal with Ctrl-C before changing
+startup settings or restarting; keep an existing emulator suite running to preserve data.
+
+Root .env remains optional and API-only: the launcher reads its PORT value but does not
+load its backend credentials into the browser process. An exported PORT overrides .env.
+The API uses the installed tsx watcher; actual bind failures now log server_start_failed
+and exit one. Successful startup alone logs server_started. The old native watcher
+shutdown assertion was reproduced and is avoided by the replacement watcher.
+See [executed dev startup checks](test-reports/DEV_STARTUP_CHECKS.md).

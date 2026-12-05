@@ -1,7 +1,14 @@
 # Current status — 2026-12-05
 
 M00–M03 are Complete with verified CI, protected merges and remote annotated tags.
-M04–M12 are Not Started. No deployment or paid activation.
+M04 is In Progress on milestone/04-ai-mentor; M05–M12 are Not Started.
+No deployment or paid activation.
+
+M04 local implementation passes 304 functional cases plus focused keyboard/visual checks:
+five-stage mentor, consented private context, usage reservations, safe lesson UI and
+formative checkpoint loop. Covered lines 99.42%/branches 97.05%; critical modules >=90%. Read
+M04_IMPLEMENTATION_PLAN and milestone-reports/M04_MENTOR_REPORT.md. Real selected-provider
+evaluation and protected release gates remain; no M04 completion tag.
 
 M03 implements versioned owner learning maps, trusted internal graded receipts and a
 full paginated evidence archive, separate confidence/study/mastery/estimated retention,
@@ -33,8 +40,51 @@ Roadmap completion remains self-reported study. AI roadmap advice uses explicit 
 minimized context, strict output and quota/idempotency with synthetic HTTP validation;
 real vendor/model compatibility is unverified. M00–M02 proofs remain in the machine record.
 
-Next: M04 mentor implementation planning after this evidence checkpoint is verified.
+Next: verify the published M04 draft checkpoint’s exact CI and complete real-model
+evaluation before protected release gates. Local acceptance is complete.
 Diagnostics/actual attempts/grades remain M05, adaptive revision M06, broader admin UI
 M09 and cloud readiness M11. Fourteen moderate development-tool findings, native-tool
 compatibility and real cloud/vendor/performance/full-account-erasure gates remain visible
 in KNOWN_ISSUES. Preserve user development emulators and logs; QA uses separate ports.
+
+Emulator diagnosis: reproduced duplicate-launch port conflicts; the existing preview
+suite remains healthy. Auth/API/Firestore/Storage synthetic operations and independent
+Java 21 QA startup pass. See test-reports/EMULATOR_STARTUP_CHECKS.md. Use the already-running
+local app; no restart/data reset is required. M04 draft PR 15 source CI is verified;
+selected Claude/Gemini model evaluation remains pending.
+
+## Dev startup repair — 2026-12-05
+
+Reproduced duplicate web port 5173, misleading Express 5 listen success on API bind
+failure, and native Node watcher assertion during controlled shutdown. Root dev now
+checks ports before rebuilding, reuses a responding existing app, and fails clearly on
+partial/foreign occupancy. API bind errors log sanitized PORT_IN_USE and exit one;
+installed tsx replaces native watch without dependency changes. Fresh start, web/API/proxy
+health, repeat without rebuild, invalid/partial configuration and clean shutdown pass.
+Only confirmed owned web/API processes were restarted; emulators/accounts/keys preserved.
+Current preview is http://127.0.0.1:5173 with log /tmp/competencyprep-dev-fixed-preview.log.
+Read test-reports/DEV_STARTUP_CHECKS.md for regression evidence. Prior emulator checkpoint
+ac41d6f exact push CI 47501745961 and PR CI 47501749756 passed; verify this repair's own
+publication externally. Draft PR 15 and real Claude/Gemini evaluation remain pending;
+no M04 release/tag or M05 work.
+
+Post-repair full regression passed: 184 unit + 107 isolated Firebase integration + 13
+Chromium = 304 unique cases, unchanged 99.42% line/97.05% branch coverage. Type/lint/
+format/build, secret scan, foundation and 30 negative/private-artifact guards pass.
+
+
+M04 provider preflight — 2026-12-05: reverified a0fef0e remote SHA and push CI
+47505617066 / PR CI 47505620981, both successful. Compared current official Claude API
+versioning/migration/retention and Gemini terms/Generate Content usage documentation with
+the actual transport. Added a bounded nine-call first-batch plan and per-provider evidence
+worksheet in PROVIDER_EVALUATION.md; this is preparation only. Exact saved models,
+synthetic test-account identity and approved spend were requested and remain pending.
+No private account lookup or live provider call; no M04 merge/tag or M05 work.
+
+
+Owner direction (ADR-010): API keys and live-model evaluation are deferred. Continue to
+M05 using synthetic providers after the normal protected M04 checkpoint merge and exact
+develop CI verification. Do not request keys/budget now. M04 stays In Progress with no
+completion tag; main remains the verified M03 release. Earlier live-key-before-M05
+instructions are superseded by this explicit owner workflow exception. All assessment
+features/security and eventual live-provider/production gates remain required.
