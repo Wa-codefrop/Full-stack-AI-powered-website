@@ -485,3 +485,33 @@ develop CI verification. Do not request keys/budget now. M04 stays In Progress w
 completion tag; main remains the verified M03 release. Earlier live-key-before-M05
 instructions are superseded by this explicit owner workflow exception. All assessment
 features/security and eventual live-provider/production gates remain required.
+
+
+## M05 initial assessment core — 2026-12-05
+
+Owner explicitly deferred keys and instructed moving on. ADR-010 records the progression
+exception without declaring M04 complete. Protected PR15 merge6ad3c84/develop CI47523261139
+passed with matching tested tree; created milestone/05-assessments from it. Main and tags
+unchanged. Added tested public contracts/private reviewed bank validation, deterministic
+objective grading, explicit practice NSCT rounding and max-flow paper selection.50 new
+cases and234 total unit cases pass; focused lines99.29/branches97.22. Initial programme
+export collision/negative-zero issues fixed; residual-reassignment fixture strengthened.
+Full regression and publication evidence live in M05_ASSESSMENT_CHECKS. No routes/bank
+persistence/attempts/mastery/Part B/UI are implied; next immutable publication with audit.
+
+
+## M05 persistent bank/rubric publication — 2026-12-05
+
+Verified core57c5946 exact remote, push CI47524229847 / PR CI47524300271 and draft PR16.
+Added protected publication/metadata APIs, immutable version/replay/audit transactions,
+normalized-stem claims, exact curriculum/topic/rubric checks and separate objective keys.
+All ten formats now have reviewed persistent definitions. Private keys/material never
+appear in responses, including for publishers. Direct rules deny all new collections.
+Source index exemptions are not cloud deployment. QA fixtures use actual emulator claims.
+
+398 unique cases passed:254 unit +131 Firebase +13 existing Chromium. First run passed
+396, but direct contract branches84.21% exposed missing boundary checks. Added direct
+selection/count cases and stronger replay/replica assertions; final contracts100%, new
+repository95.91%, overall97.12% branches. No thresholds/timeouts/functional assertions
+weakened. Strict fixture ref objects and test typing issues corrected. No package or
+provider call. See M05_PUBLICATION_CHECKS for exact scope; next trusted owner attempts.

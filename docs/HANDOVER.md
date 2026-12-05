@@ -1,3 +1,33 @@
+# Active M05 handover — 2026-12-05
+
+Read AGENTS, ADR-010, state JSON, CURRENT_STATUS, NEXT_ACTIONS, M05_IMPLEMENTATION_PLAN,
+ASSESSMENT_PUBLICATION and M05_PUBLICATION_CHECKS. Owner explicitly deferred keys/live
+provider verification; continue coding without requesting them. M04 closure remains open,
+main/tags stay verified M03. M05 branch derives from protected PR15/develop6ad3c84 whose
+exact CI47523261139 passed. No partial completion tags or deployment.
+
+M05 now has the tested grading/blueprint/assembly core AND persistent reviewed question,
+rubric and bank publication. Verified assessment:publish, source/rubric membership,
+immutable version/UUID/stem claims and audit are enforced. Metadata-only APIs never return
+questions/keys/explanations, including to publishers. Private keys are in answerKeys,
+separate from questionVersions. Firestore direct-client access remains denied. Source
+index exemptions are not deployed. No complete authored bank or publisher UI is claimed.
+
+398 unique functional cases pass:254 unit +131 Firebase +13 Chromium; overall branches
+97.12%, all critical publication modules above90%. Last tests strengthened direct public
+contract validation and replica/UUID-content scenarios without weakening assertions.
+The first browser run passed; only backend coverage was rerun after test-only additions.
+Never edit app/package files while browser checks run. Preserve live development services.
+
+Next: publish current checkpoint/exact CI/draft PR update, then implement owner attempts,
+version snapshots/server timers/submission, trusted mastery receipts and Part B/UI as
+planned. No assessed mastery or subjective grading is implied by immutable publication.
+Core57c5946 exact remote/push/PR CI verified; PR16 open. Verify current head's own proof
+from GitHub without self-embedding its SHA. ADR-010 continues to override historical
+live-key-before-M05 instructions below.
+
+## Historical implementation details (superseded gate instructions defer to ADR-010)
+
 # Handover — 2026-12-05
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS, state JSON, MEMORY_MAP,

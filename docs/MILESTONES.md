@@ -1,6 +1,6 @@
 # Milestones and acceptance gates
 
-M00–M03 are Complete (verified remote completion tags); M04 is In Progress; M05–M12 are Not Started. Source §30 defines full scope; summaries below never waive those requirements. Every milestone normally depends on previous verified completion. ADR-010 permits
+M00–M03 are Complete (verified remote completion tags); M04 live verification/closure is deferred; M05 is In Progress; M06–M12 are Not Started. Source §30 defines full scope; summaries below never waive those requirements. Every milestone normally depends on previous verified completion. ADR-010 permits
 M05 after a verified M04 development checkpoint while live-provider verification and
 M04 release closure stay deferred.
 
@@ -13,7 +13,7 @@ Shared completion gate: applicable functional/integration/E2E/security/regressio
 | M02: Curriculum and personalized roadmap engine | Active framework course/CLO/topic import and legacy-topic preservation validated; manual/hybrid/template roadmaps persist; calendar/timeline/all requested views/exports, rest days, timezone, impossible schedules, prerequisites and approved rescheduling preserve evidence. | Complete |
 | M03: Student memory map and learning progress | Graph and accessible list expose evidence-driven mastery/status/history; DAG/filter/export/deletion and two-user isolation tests pass; no client score setter. | Complete |
 | M04: AI mentor integration | Five-stage mentor, bounded owner context/private cache, model/prompt schemas, quota reservations, injection tests, outage fallback and provider usage accounting pass with authorized provider evaluation. | In Progress |
-| M05: Assessments and mock examination engine | Versioned question/rubric bank; >=80% objective checkpoint plus rubric gates; deterministic grading, immutable submission, server timer/race handling and versioned NSCT Part A approximate-count/core-domain/cognitive-GA mocks and separately assessed Part B prompt tasks pass (ADR-008). MVP staging eligibility only. | Not Started |
+| M05: Assessments and mock examination engine | Versioned question/rubric bank; >=80% objective checkpoint plus rubric gates; deterministic grading, immutable submission, server timer/race handling and versioned NSCT Part A approximate-count/core-domain/cognitive-GA mocks and separately assessed Part B prompt tasks pass (ADR-008). MVP staging eligibility only; initial internal core implemented, remaining engine/UI pending. | In Progress |
 | M06: Revision, placement and student analytics | Spaced repetition, flashcards, notes, mistakes, placement coaching, personal analytics and timezone-safe deduplicated in-app reminders pass meaningful fixtures and privacy tests. | Not Started |
 | M07: Student digital library | Each enabled document/image/audio/video format passes signature/MIME/size/quota/resume/private download/delete tests; consented extraction/OCR/transcription/grounding cites real source anchors. | Not Started |
 | M08: File conversion and compression toolkit | Requested file operations are implemented or explicitly unresolved (never silently waived); accuracy and license review pass; sandbox egress/metadata/filesystem/process/time/memory limits and cleanup proven. | Not Started |

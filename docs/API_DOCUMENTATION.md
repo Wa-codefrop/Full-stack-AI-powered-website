@@ -191,3 +191,17 @@ admission. Expected revisions prevent stale mutation; context/configuration/leas
 prevent stale publication. Keys are never in pre-submission DTOs. See MENTOR_ENGINE.md.
 Earlier generic tutor/conversation paths in the M00 design inventory remain design history;
 they are not additional working endpoints. M04 release/live-provider gates remain open.
+
+
+## M05 versioned publishing and bank metadata
+
+Implemented question/rubric/bank POST publication routes under /admin/assessment and
+publisher-only metadata GETs require verified assessment:publish. UUID replay/version
+immutability and audit are transactional. Objective answer keys/explanations are write-only
+and live in separate backend documents. Authenticated /assessment-banks listing/detail
+returns shared published metadata only. See ASSESSMENT_PUBLICATION.md and runtime OpenAPI
+for exact paths, schemas, pagination and error/status behavior. No question-preview/key-read
+API exists, including for publishers. The original M00 inventory remains design history.
+
+Student attempts/timers/submission/mastery and Part B APIs remain future M05 work. Do not
+serialize assembler's entire backend result or treat published metadata as a graded attempt.

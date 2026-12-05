@@ -1,0 +1,65 @@
+# M05 assessment implementation plan — 2026-12-05
+
+Status: In Progress. Scope is the complete brief §§11–12, related onboarding/mentor/
+memory/security clauses, ADR-008 active NSCT pattern and preserved legacy profile.
+ADR-010 authorizes M05 while live-provider verification/M04 closure remain deferred.
+Protected PR 15 integrated the M04 checkpoint into develop 6ad3c8481a72a7548a102aa07d7ad517dd870383;
+exact develop CI 47523261139 passed and its tree equals the tested PR tree. Main and
+completion tags remain M03. Branch: milestone/05-assessments. No paid call/deployment.
+
+1. Core: strict public objective questions/answers and versioned subjective rubrics,
+   private reviewed keys, duplicate checks, deterministic exact-set objective scoring,
+   explicit integer NSCT blueprint and capacity-aware randomized paper assembly. Local
+   core implemented; this alone is not an exposed assessment service or complete bank.
+2. Implemented locally: capability-gated immutable bank/question/rubric publication with atomic audit and
+   version manifests. Source/course/topic membership and AI-assisted provenance/review
+   must be validated; never label practice items as official previous papers. Include
+   single/multiple/true-false/scenario/short-answer/practical/code-output/debugging/
+   programming/interview formats. Programming remains text/rubric only; no execution.
+3. Owner-scoped immutable attempts with server timestamps/deadlines and version snapshots,
+   atomic revision/UUID handling, saved answers/flags/navigation and submit/auto-expiry
+   race convergence. Hide keys until authoritative submission. Preserve history/results,
+   total/subject/topic performance, correct/incorrect/unanswered/time and comparisons.
+4. Checkpoint >=80% objective plus configured practical rubric and trusted M03 receipts;
+   policy/capability-gated requirements, no client grades/mastery. Failed checkpoints
+   drive corrective mentor practice; passing cannot bypass other approved memory policy
+   requirements. Diagnostic data updates learning preferences through trusted evidence.
+5. Active NSCT Part A: all ten programmes, 50–70 selectable practice count, equal marks,
+   no negative marking, 120-minute server timer. Enforce course and joint cognitive/GA
+   allocations with disclosed practice rounding and actual margins. Preserve a distinct
+   historical 100-question weighted profile and configurable generic practice settings.
+6. Part B: separate 30-minute prompt phase/100 marks, no invented combined/pass rule;
+   trusted attempt-state AI denial across all provider/test/mentor/advice endpoints while
+   writing. Browser cannot prove offline/locked-client security. Versioned task/rubric,
+   exact quote evidence, two independently recorded evaluations, code-computed arithmetic,
+   flags/disagreements/low confidence/borderline/human moderation and separate GA scope.
+   AI-assisted evaluation is labelled and unavailable without a saved supported connection;
+   synthetic fixtures support development under ADR-010. Real vendor proof stays unverified.
+7. Accessible responsive exam/checkpoint/history/review/report UI, interruption/reload,
+   keyboard/mobile/dark/axe; permission, race, private-key and prior-module regressions.
+8. Full traceability/reports/resume state, reviewed commit/push, exact required CI and
+   normal protected integration. No partial M05 completion tag or production claim.
+
+## Practice rounding policy
+
+practice-largest-remainder-v1 uses integer Hamilton allocation. Allocate total questions
+between core/domain at 75/25, then equally within each section in source course order.
+Allocate the six supported cognitive/GA matrix cells independently using source integer
+percentages; tied remainders use source order. Derive cognitive/GA margins from those
+cells; do not independently round the margins and imply all targets are exact. Return
+actual counts and rational course targets. For 60 questions: core 45 (five courses 5,
+five 4), domain 15 (each 5), joint cells 15/9/9/15/10/2. This is a practice policy, not an
+official rounding rule. Exact 7.5% and25/3% per-course counts cannot all be integers in
+50–70. Overall pass and combined Part A/B score remain null.
+
+Assembly uses an integral capacity flow from course quotas to joint-cell quotas, then
+private-seed question/option ordering. It rejects insufficient reviewed coverage without
+partial output. No independent cell/course selection, silent omission, AI counting or
+unreviewed fallback. The future attempt service must generate/store a private random seed,
+persist public paper and private keys separately and enforce authorization/submission.
+
+
+Publication checkpoint: question/rubric/bank persistence, safe metadata routes, exact
+curriculum/rubric membership, duplicate-stem claims and atomic immutable UUID/audit gates
+are implemented and tested. See ASSESSMENT_PUBLICATION and M05_PUBLICATION_CHECKS. A
+complete question bank/publisher UI is not implied. Next work is step3 trusted attempts.

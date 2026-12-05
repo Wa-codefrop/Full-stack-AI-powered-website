@@ -1,0 +1,42 @@
+# M05 assessment report — initial core checkpoint
+
+Status: In Progress, not a completed exam engine. ADR-010 explicitly permits development
+while real Claude/Gemini evaluation and M04 release closure remain deferred. M00–M03
+verified release tags remain unchanged; M04 has no completion tag. Protected PR 15 M04
+checkpoint/develop 6ad3c84 CI 47523261139 passed before branching milestone/05-assessments.
+
+Implemented strict public question/answer and subjective rubric contracts; private reviewed
+key validation, safe DTOs and deterministic objective grading; source-backed NSCT integer
+blueprints and capacity-flow paper assembly with seeded question/option ordering. The
+practice rounding policy, exact targets and actual margins are explicit. No bank shortage
+is hidden by dropping courses or weakening joint cognitive/GA targets. Part B remains
+separate; no global pass mark/combined score is invented. No dependency installation.
+
+50 new cases and 234 total unit/API cases pass. New-core branches 97.22%, lines 99.29%; all
+critical modules exceed 90% branches. Type/lint/format/build passed. Full isolated regression passed 354 unique cases (341 backend + 13 Chromium); results
+are recorded in test-reports/M05_ASSESSMENT_CHECKS.md. Original assertions/timeouts remain.
+See ASSESSMENT_ENGINE.md and M05_IMPLEMENTATION_PLAN.md for implementation and boundaries.
+
+Next: capability-gated immutable bank/rubric publication and atomic audit, then owner
+attempt persistence/timers/submission/mastery, prompt-writing safeguards/evaluation and
+accessible exam/history UI. Current core is internal only; no assessment route, complete
+question bank, assessed mastery, live subjective grading, isolated code execution or cloud
+readiness is claimed. No completion tag or promotion to main for this partial checkpoint.
+Publication requires staged/secrets review, exact remote CI and a draft M05 PR.
+
+
+## Persistent publication checkpoint
+
+Question/rubric/bank versions and reviewed objective/subjective definitions now persist
+behind verified assessment:publish, with exact source/rubric membership, duplicate claims,
+transactional UUID/version/audit handling and separately stored keys. Publishers and
+students receive metadata only; no question/key-read API. All ten formats are supported
+as reviewed definitions, with programming execution still disabled. Student attempt/timer/
+submission/mastery/Part B/exam UI work remains. No complete authored bank is fabricated.
+
+M05_PUBLICATION_CHECKS records398 unique cases:254 unit +131 Firebase +13 Chromium.
+Overall lines99.42%/branches97.12%; publication policy/service/routes/contracts100% branches,
+repository95.91%. Type/lint/format/build and strict extra test typing passed. No new
+package, real provider request or deployment. Previous checkpoint57c5946 remote SHA and
+push CI47524229847/PR CI47524300271 were verified; PR16 remains draft. Verify this new
+checkpoint's own exact remote/CI metadata externally, without self-embedding its SHA.

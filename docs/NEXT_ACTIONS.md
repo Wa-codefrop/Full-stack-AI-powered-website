@@ -1,24 +1,20 @@
-# Next actions — proceed to M05 under ADR-010
+# Next actions — M05 trusted attempts
 
-The owner explicitly deferred API-key/live-provider evaluation and instructed continued
-development. Read decisions/ADR-010-defer-live-provider-verification.md. Do not request
-keys, model IDs or spend to proceed. M00–M03 remain verified Complete; M04 implementation
-passes local/CI acceptance but live verification and release closure remain deferred.
-No M04 completion tag or production claim.
+Owner ADR-010 defers API keys and real-model verification. Continue M05 with synthetic
+providers; no key/model/spend request is needed for normal coding. M04 closure remains
+unverified; main/completion tags stay M03. No deployment or partial completion tags.
 
-1. Finish exact-head CI for the owner-direction checkpoint; normal protected PR 15
-   checkpoint merge into develop, verify exact remote develop SHA/tree and required CI.
-   Do not promote this partial milestone checkpoint to main or create a completion tag.
-2. Start milestone/05-assessments from verified develop. Implement the M05 plan beginning
-   with immutable question/rubric contracts, deterministic objective grading and explicit
-   NSCT rounding/blueprint allocation, then owner attempts/timers, mastery, Part B and UI.
-3. Preserve all full-brief/ADR-008 requirements and meaningful security/regression tests.
-   AI-assisted features use synthetic fixtures during development and remain unavailable
-   without an owner connection. Real-model proof is retained in PROVIDER_EVALUATION.md
-   for later execution when the owner configures it.
+1. Review/publish current persistent-publication checkpoint and verify exact remote CI;
+   update existing draft PR 16. Prior core 57c5946 remote SHA / push CI 47524229847 /
+   PR CI 47524300271 are verified. Do not infer this checkpoint's publication from prose.
+2. Implement owner-bound version-pinned attempts and server timestamps/deadlines, revision/
+   UUID/answer/flag handling, explicit/automatic submission races and post-submit key release.
+   Question/rubric/bank versions, permissions, immutable audit and source/ref checks exist.
+3. Complete checkpoint/mastery/diagnostic evidence, legacy weighted mocks, Part B AI lock,
+   quote-evidenced double evaluation/moderation and accessible exam/history/reporting UI.
 
-Dev repair a0fef0e exact push CI 47505617066 and PR CI 47505620981 passed. Subsequent
-checkpoints need external remote/CI proof without self-embedding their own SHA. Preserve
-running demo emulators and the preview at http://127.0.0.1:5173; do not inspect private
-account data. QA uses separate ports and ignored logs. Finish builds before browser QA;
-do not edit app/package files during its run. No deployment or paid activation.
+Read M05_IMPLEMENTATION_PLAN, ASSESSMENT_PUBLICATION, ASSESSMENT_ENGINE and
+M05_PUBLICATION_CHECKS. Local 398-case acceptance passes with all critical modules above
+90% branches. No full bank, attempt/timer/grader or exam UI is claimed yet. Preserve
+existing preview/emulators and private records; QA uses separate ports/ignored logs.
+M04 real model checks remain in PROVIDER_EVALUATION for later owner configuration.
