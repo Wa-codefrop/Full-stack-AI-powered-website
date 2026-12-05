@@ -1,3 +1,23 @@
+# Active M05 handover — 2026-12-05
+
+Read AGENTS, ADR-010, state JSON, CURRENT_STATUS, NEXT_ACTIONS and M05_IMPLEMENTATION_PLAN.
+Owner explicitly deferred API keys/live model testing and instructed progression. Do not
+ask again merely to continue development. M04 checkpoint PR15 protected merge/develop
+6ad3c8481a72a7548a102aa07d7ad517dd870383 exact CI47523261139 passed. M04 remains In Progress
+for deferred live verification/closure; no completion tag or main promotion. M05 branch
+starts from that verified develop. M00–M03 remain the only verified release milestones.
+
+M05 internal core and50 new unit cases are implemented; read ASSESSMENT_ENGINE and
+M05_ASSESSMENT_CHECKS. No assessment routes or versioned repository/attempt/mastery/Part B
+service or UI yet. Next is capability-gated immutable bank/rubric publication with audit.
+Preserve all full source scope and source-backed NSCT rounding/part-specific GA namespaces.
+Real AI-assisted features remain unavailable without a connection; fixtures are synthetic.
+Do not serialize assembler's privateQuestions: only publicPaper may become a student DTO.
+Preserve the running preview/emulators; finish builds before browser QA and never edit
+app/package files during its run. No paid activation/deployment or completion tag.
+
+## Historical implementation details (superseded gate instructions defer to ADR-010)
+
 # Handover — 2026-12-05
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS, state JSON, MEMORY_MAP,

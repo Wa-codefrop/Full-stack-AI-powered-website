@@ -191,3 +191,12 @@ admission. Expected revisions prevent stale mutation; context/configuration/leas
 prevent stale publication. Keys are never in pre-submission DTOs. See MENTOR_ENGINE.md.
 Earlier generic tutor/conversation paths in the M00 design inventory remain design history;
 they are not additional working endpoints. M04 release/live-provider gates remain open.
+
+
+## M05 initial core boundary
+
+No assessment HTTP routes are implemented yet. Internal questions/blueprint/assembler
+modules and strict public assessment contracts are tested; ASSESSMENT_ENGINE.md records
+current behavior and private return values. Versioned bank/rubric publication, attempt
+ownership/submission/timer/score APIs and Part B AI denial are next work, not capabilities
+of the existing pattern-reference endpoint. Do not expose a private bank/assembler object.

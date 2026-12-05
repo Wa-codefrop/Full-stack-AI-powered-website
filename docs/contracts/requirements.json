@@ -794,11 +794,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/ASSESSMENT_ENGINE.md",
+      "implementation": "apps/api/src/assessments/questions.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_ASSESSMENT_CHECKS.md",
+      "status": "Partial M05 internal question/rubric validation, objective calculator and NSCT blueprint/assembly core tested; public bank/attempt/timer/mastery/Part B/UI integration pending"
     },
     {
       "id": "SR-11.1",
@@ -822,11 +822,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/ASSESSMENT_ENGINE.md",
+      "implementation": "apps/api/src/assessments/questions.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11.2; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_ASSESSMENT_CHECKS.md",
+      "status": "Partial M05 internal question/rubric validation, objective calculator and NSCT blueprint/assembly core tested; public bank/attempt/timer/mastery/Part B/UI integration pending"
     },
     {
       "id": "SR-11.3",
@@ -850,11 +850,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/NSCT_2027_TEST_PATTERN.md",
-      "implementation": "apps/api/src/exams/framework.ts",
+      "designArtifact": "docs/ASSESSMENT_ENGINE.md",
+      "implementation": "apps/api/src/assessments/assembler.ts",
       "requiredTest": "ADR-008 versioned NSCT Part A approximate50–70/core-domain/cognitive-GA blueprint plus separate timed prompt rubric; deterministic scoring, owner isolation, immutable submissions and quote/human-review safeguards at M05",
-      "testEvidence": "docs/test-reports/M02_NSCT_FRAMEWORK_CHECKS.md",
-      "status": "Partial: active framework reference verified locally; exam assembly/grading pending",
+      "testEvidence": "docs/test-reports/M05_ASSESSMENT_CHECKS.md",
+      "status": "Partial M05 internal question/rubric validation, objective calculator and NSCT blueprint/assembly core tested; public bank/attempt/timer/mastery/Part B/UI integration pending",
       "ownerSourceOverride": {
         "decision": "ADR-008",
         "sourceManifest": "docs/source/nsct-2027-framework.json",
@@ -3093,11 +3093,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/ASSESSMENT_ENGINE.md",
+      "implementation": "apps/api/src/assessments/questions.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for versioned assessments and deterministic grading",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_ASSESSMENT_CHECKS.md",
+      "status": "Partial M05 internal question/rubric validation, objective calculator and NSCT blueprint/assembly core tested; public bank/attempt/timer/mastery/Part B/UI integration pending"
     },
     {
       "id": "FR-010",
@@ -3107,11 +3107,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/NSCT_2027_TEST_PATTERN.md",
-      "implementation": "apps/api/src/exams/framework.ts",
+      "designArtifact": "docs/ASSESSMENT_ENGINE.md",
+      "implementation": "apps/api/src/assessments/assembler.ts",
       "requiredTest": "ADR-008 versioned NSCT Part A approximate50–70/core-domain/cognitive-GA blueprint plus separate timed prompt rubric; deterministic scoring, owner isolation, immutable submissions and quote/human-review safeguards at M05",
-      "testEvidence": "docs/test-reports/M02_NSCT_FRAMEWORK_CHECKS.md",
-      "status": "Partial: active framework reference verified locally; exam assembly/grading pending",
+      "testEvidence": "docs/test-reports/M05_ASSESSMENT_CHECKS.md",
+      "status": "Partial M05 internal question/rubric validation, objective calculator and NSCT blueprint/assembly core tested; public bank/attempt/timer/mastery/Part B/UI integration pending",
       "ownerSourceOverride": {
         "decision": "ADR-008",
         "sourceManifest": "docs/source/nsct-2027-framework.json",
@@ -3372,11 +3372,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/ASSESSMENT_ENGINE.md",
+      "implementation": "apps/api/src/assessments/questions.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for checkpoint 80% plus practical rubric gates",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_ASSESSMENT_CHECKS.md",
+      "status": "Partial M05 internal question/rubric validation, objective calculator and NSCT blueprint/assembly core tested; public bank/attempt/timer/mastery/Part B/UI integration pending"
     },
     {
       "id": "FR-029",

@@ -485,3 +485,16 @@ develop CI verification. Do not request keys/budget now. M04 stays In Progress w
 completion tag; main remains the verified M03 release. Earlier live-key-before-M05
 instructions are superseded by this explicit owner workflow exception. All assessment
 features/security and eventual live-provider/production gates remain required.
+
+
+## M05 initial assessment core — 2026-12-05
+
+Owner explicitly deferred keys and instructed moving on. ADR-010 records the progression
+exception without declaring M04 complete. Protected PR15 merge6ad3c84/develop CI47523261139
+passed with matching tested tree; created milestone/05-assessments from it. Main and tags
+unchanged. Added tested public contracts/private reviewed bank validation, deterministic
+objective grading, explicit practice NSCT rounding and max-flow paper selection.50 new
+cases and234 total unit cases pass; focused lines99.29/branches97.22. Initial programme
+export collision/negative-zero issues fixed; residual-reassignment fixture strengthened.
+Full regression and publication evidence live in M05_ASSESSMENT_CHECKS. No routes/bank
+persistence/attempts/mastery/Part B/UI are implied; next immutable publication with audit.
