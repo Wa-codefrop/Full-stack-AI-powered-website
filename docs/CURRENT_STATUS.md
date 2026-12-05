@@ -80,3 +80,11 @@ the actual transport. Added a bounded nine-call first-batch plan and per-provide
 worksheet in PROVIDER_EVALUATION.md; this is preparation only. Exact saved models,
 synthetic test-account identity and approved spend were requested and remain pending.
 No private account lookup or live provider call; no M04 merge/tag or M05 work.
+
+
+Owner direction (ADR-010): API keys and live-model evaluation are deferred. Continue to
+M05 using synthetic providers after the normal protected M04 checkpoint merge and exact
+develop CI verification. Do not request keys/budget now. M04 stays In Progress with no
+completion tag; main remains the verified M03 release. Earlier live-key-before-M05
+instructions are superseded by this explicit owner workflow exception. All assessment
+features/security and eventual live-provider/production gates remain required.

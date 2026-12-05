@@ -55,3 +55,10 @@ Local dev startup repair is included in this draft: pre-build port checks/reuse,
 Express 5 listen-error handling and installed tsx watch. Fresh startup/proxy/shutdown and
 preservation of emulator data are verified in test-reports/DEV_STARTUP_CHECKS.md. This
 maintenance work does not satisfy the pending real-model or milestone release gates.
+
+
+Owner workflow update: ADR-010 defers live-provider evaluation and permits a protected
+M04 implementation checkpoint on develop followed by M05 development with synthetic
+providers. Earlier instructions making keys/live evaluation a prerequisite to M05 are
+superseded only for this progression. M04 remains In Progress, live checks Unverified;
+no M04 completion tag or production readiness is claimed. Do not request keys now.

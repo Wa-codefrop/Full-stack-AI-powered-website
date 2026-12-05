@@ -111,3 +111,10 @@ or prompts in Git; assess them in the private synthetic lesson and record findin
 | Checkpoint/feedback/reteach/freshness observations | Not executed | Not executed |
 | Usage metadata / reservations / observed failures | Not executed | Not executed |
 | Reviewer decision and remaining acceptance cases | Pending | Pending |
+
+
+Owner workflow update: ADR-010 defers live-provider evaluation and permits a protected
+M04 implementation checkpoint on develop followed by M05 development with synthetic
+providers. Earlier instructions making keys/live evaluation a prerequisite to M05 are
+superseded only for this progression. M04 remains In Progress, live checks Unverified;
+no M04 completion tag or production readiness is claimed. Do not request keys now.

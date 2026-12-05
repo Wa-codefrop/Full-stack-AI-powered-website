@@ -1,8 +1,10 @@
 # Milestones and acceptance gates
 
-M00–M03 are Complete (verified remote completion tags); M04 is In Progress; M05–M12 are Not Started. Source §30 defines full scope; summaries below never waive those requirements. Every milestone depends on the previous verified completion.
+M00–M03 are Complete (verified remote completion tags); M04 is In Progress; M05–M12 are Not Started. Source §30 defines full scope; summaries below never waive those requirements. Every milestone normally depends on previous verified completion. ADR-010 permits
+M05 after a verified M04 development checkpoint while live-provider verification and
+M04 release closure stay deferred.
 
-Shared completion gate: applicable functional/integration/E2E/security/regression checks, builds/type/lint/format/scans where code exists; docs/memory/state/matrix/report; reviewed Git commit; verified non-force GitHub push; required CI and PR/merge; annotated remote tag. Unavailable checks stay unverified and stop progression.
+Shared completion gate: applicable functional/integration/E2E/security/regression checks, builds/type/lint/format/scans where code exists; docs/memory/state/matrix/report; reviewed Git commit; verified non-force GitHub push; required CI and PR/merge; annotated remote tag. Unavailable checks stay unverified; ADR-010 is the owner-authorized progression exception.
 
 | Milestone | Scope and acceptance | Status |
 |---|---|---|

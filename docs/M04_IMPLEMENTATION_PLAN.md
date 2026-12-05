@@ -38,3 +38,10 @@ practice MCQ result does not satisfy practical mastery or unlock a later guided 
 Current M03 approved evidence alone controls prerequisite readiness; unapproved policy
 cannot grant it. Uploaded-source citations are unavailable until M07. No public score,
 answer-key, arbitrary prompt/network/tool/query endpoint will be added.
+
+
+Owner workflow update: ADR-010 defers live-provider evaluation and permits a protected
+M04 implementation checkpoint on develop followed by M05 development with synthetic
+providers. Earlier instructions making keys/live evaluation a prerequisite to M05 are
+superseded only for this progression. M04 remains In Progress, live checks Unverified;
+no M04 completion tag or production readiness is claimed. Do not request keys now.

@@ -57,10 +57,9 @@
     "M04-DOCS",
     "M04-PUBLISH"
   ],
-  "inProgressTaskIds": [
-    "M04-PROVIDER-EVALUATION"
-  ],
+  "inProgressTaskIds": [],
   "pendingTaskIds": [
+    "M04-PROVIDER-EVALUATION",
     "M04-CLOSE"
   ],
   "blockedTaskIds": [],
@@ -72,12 +71,12 @@
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "a0fef0e55d3104749355b7a39b00da4fadfe7085",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47505620981"
+    "commit": "e37f4a905a127267fc30ec0b7702ab3e015fc26e",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47522259306"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "Dev repair a0fef0e remote SHA and push CI 47505617066 / PR CI 47505620981 verified passed. Subsequent provider-preparation documentation needs its own exact remote/CI proof without self-embedding its SHA. PR 15 stays draft pending real Claude/Gemini evaluation; no release merge/tag.",
+  "githubSynchronizationStatus": "Evaluation preparation e37f4a9 exact remote and push CI 47522254962 / PR CI 47522259306 verified passed. Subsequent owner-direction ADR-010 checkpoint needs exact remote/CI proof before protected develop integration. M04 remains unverified for live models with no completion tag; owner authorizes M05 progression.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -105,8 +104,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Complete live provider evaluation after owner supplies exact saved model, synthetic test-account identification and approved spend. Documentation preflight and nine-call first-batch worksheet are ready; do not begin M05 before M04 release gates.",
-  "lastUpdateTimestamp": "2026-12-05T12:55:22.020428+00:00",
+  "recommendedNextAction": "Apply ADR-010: protected-merge the verified M04 implementation checkpoint into develop, verify exact develop CI, start M05 assessments from it. Keep M04 live-provider verification/closure deferred; do not ask for keys now.",
+  "lastUpdateTimestamp": "2026-12-05T12:59:24.476019+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -146,12 +145,21 @@
       "gemini"
     ],
     "modelIds": null,
-    "status": "official-documentation preflight and bounded first-batch worksheet ready; awaiting exact saved models, synthetic account identification and approved spend; live calls not executed",
+    "status": "owner-deferred under ADR-010; no keys or live calls required for M05 development; real model verification remains unexecuted",
     "source": "Owner selected Claude and Gemini on 2026-12-05; one current connection is evaluated at a time."
   },
   "latestEnvironmentCheck": {
     "status": "passed",
     "report": "docs/test-reports/DEV_STARTUP_CHECKS.md",
     "finding": "Fresh dev web/API/proxy, repeated no-build reuse, invalid/partial-port rejection, API bind failure exit one and clean tsx shutdown passed. Owned web/API restarted; existing emulators/accounts/keys preserved. Emulator diagnosis remains in EMULATOR_STARTUP_CHECKS.md."
-  }
+  },
+  "deferredVerificationGates": [
+    {
+      "id": "M04-PROVIDER-EVALUATION",
+      "decision": "ADR-010",
+      "status": "owner-deferred; unverified",
+      "releaseImpact": "Required before production readiness; M04 completion tag/closure deferred",
+      "resumeTrigger": "Owner configures a connection and authorizes bounded evaluation"
+    }
+  ]
 }

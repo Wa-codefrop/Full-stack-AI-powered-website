@@ -1,33 +1,24 @@
-# Next actions — M04 real-model and release gates
+# Next actions — proceed to M05 under ADR-010
 
-M00–M03 are verified Complete. M04 is In Progress; M05–M12 are Not Started.
-Read M04_IMPLEMENTATION_PLAN, MENTOR_ENGINE, M04_MENTOR_REPORT and M04_MENTOR_CHECKS.
+The owner explicitly deferred API-key/live-provider evaluation and instructed continued
+development. Read decisions/ADR-010-defer-live-provider-verification.md. Do not request
+keys, model IDs or spend to proceed. M00–M03 remain verified Complete; M04 implementation
+passes local/CI acceptance but live verification and release closure remain deferred.
+No M04 completion tag or production claim.
 
-1. M04 draft PR 15 dev repair a0fef0e has verified remote/push/PR CI
-   (47505617066 / 47505620981). Verify subsequent preparation checkpoints from GitHub metadata. Do not self-embed the checkpoint's own SHA. Local acceptance passes 304
-   functional cases plus focused keyboard/visual checks, unchanged thresholds/timeouts.
-2. Finish the selected real-provider/model evaluation in PROVIDER_EVALUATION.md. Owner selected Claude and Gemini;
-   exact saved model IDs and secure local configuration are pending; user was asked without requesting
-   a key in chat. Synthetic tests cannot replace teaching/terms/usage/source/language proof.
-3. Only after all gates pass: update evidence, normal protected develop/main PR integration,
-   exact main CI/tree and annotated remote completion tag. No partial tag or M05 work.
+1. Finish exact-head CI for the owner-direction checkpoint; normal protected PR 15
+   checkpoint merge into develop, verify exact remote develop SHA/tree and required CI.
+   Do not promote this partial milestone checkpoint to main or create a completion tag.
+2. Start milestone/05-assessments from verified develop. Implement the M05 plan beginning
+   with immutable question/rubric contracts, deterministic objective grading and explicit
+   NSCT rounding/blueprint allocation, then owner attempts/timers, mastery, Part B and UI.
+3. Preserve all full-brief/ADR-008 requirements and meaningful security/regression tests.
+   AI-assisted features use synthetic fixtures during development and remain unavailable
+   without an owner connection. Real-model proof is retained in PROVIDER_EVALUATION.md
+   for later execution when the owner configures it.
 
-Preserve development services/logs; QA owns separate ports and its ignored log directory.
-Finish builds/checks before browser QA; no app/package edits during its run. Do not repeat
-functional checks unless changed code, failures or unresolved concerns justify it.
-No deployment or paid activation. Assessed practical grading/mastery remains M05; files
-M07; full-account/cloud readiness retain their later gates. No M04 completion is claimed.
-
-Local setup finding: another npm run emulators conflicts with the suite already running
-on 9099/8080/9199. Use the existing preview. A separate QA startup and functional synthetic
-Auth/Firestore/Storage checks passed; EMULATOR_STARTUP_CHECKS records the reproduction.
-
-Dev startup is repaired: a repeated `npm run dev` reuses the healthy app without a build;
-partial/foreign ports fail clearly, API bind failures exit one, and installed tsx watch
-avoids the reproduced native shutdown assertion. The restored preview is on 5173/3001,
-with emulators and existing records preserved. See DEV_STARTUP_CHECKS for executed proof.
-
-Provider preflight and the first bounded batch/evidence worksheet are ready in
-PROVIDER_EVALUATION.md. Wait for the exact saved model, synthetic test-account identity
-and approved spend before live calls; do not infer these from unrelated account records.
-The nine-call batch is partial matrix coverage, not a completed provider acceptance.
+Dev repair a0fef0e exact push CI 47505617066 and PR CI 47505620981 passed. Subsequent
+checkpoints need external remote/CI proof without self-embedding their own SHA. Preserve
+running demo emulators and the preview at http://127.0.0.1:5173; do not inspect private
+account data. QA uses separate ports and ignored logs. Finish builds before browser QA;
+do not edit app/package files during its run. No deployment or paid activation.

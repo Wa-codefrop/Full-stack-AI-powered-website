@@ -82,3 +82,10 @@ After the dev startup repair, the complete isolated Java 21 regression passed ag
 at lines 99.42%/branches 97.05%. Type/lint/format/build, secret scan, foundation and 30
 negative/private-artifact guards pass. Startup conflict/reuse/fresh-launch/shutdown checks
 are recorded separately in DEV_STARTUP_CHECKS; no product case count is inflated.
+
+
+Owner workflow update: ADR-010 defers live-provider evaluation and permits a protected
+M04 implementation checkpoint on develop followed by M05 development with synthetic
+providers. Earlier instructions making keys/live evaluation a prerequisite to M05 are
+superseded only for this progression. M04 remains In Progress, live checks Unverified;
+no M04 completion tag or production readiness is claimed. Do not request keys now.
