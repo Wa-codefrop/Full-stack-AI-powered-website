@@ -3,8 +3,8 @@
 M00–M03 are verified Complete. M04 is In Progress; M05–M12 are Not Started.
 Read M04_IMPLEMENTATION_PLAN, MENTOR_ENGINE, M04_MENTOR_REPORT and M04_MENTOR_CHECKS.
 
-1. Verify reviewed draft publication/exact remote SHA and required CI from current GitHub
-   metadata. Do not self-embed the checkpoint's own SHA. Local acceptance passes 304
+1. M04 draft PR 15 source 84f27f3 has verified remote/push/PR CI. Verify any subsequent
+   documentation checkpoint from current GitHub metadata. Do not self-embed the checkpoint's own SHA. Local acceptance passes 304
    functional cases plus focused keyboard/visual checks, unchanged thresholds/timeouts.
 2. Finish the selected real-provider/model evaluation in PROVIDER_EVALUATION.md. Owner selected Claude and Gemini;
    exact saved model IDs and secure local configuration are pending; user was asked without requesting
@@ -17,3 +17,7 @@ Finish builds/checks before browser QA; no app/package edits during its run. Do 
 functional checks unless changed code, failures or unresolved concerns justify it.
 No deployment or paid activation. Assessed practical grading/mastery remains M05; files
 M07; full-account/cloud readiness retain their later gates. No M04 completion is claimed.
+
+Local setup finding: another npm run emulators conflicts with the suite already running
+on 9099/8080/9199. Use the existing preview. A separate QA startup and functional synthetic
+Auth/Firestore/Storage checks passed; EMULATOR_STARTUP_CHECKS records the reproduction.

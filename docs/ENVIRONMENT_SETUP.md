@@ -111,3 +111,17 @@ MENTOR_GLOBAL_REQUESTS=1000 and MENTOR_GLOBAL_TOKENS=10000000. The token gate co
 reserves 10240 per request and reconciles only valid bounded usage; no automatic retries.
 Review actual provider/model terms, output controls and usage before real evaluation.
 Never put keys in VITE_ variables, Git, chat, fixtures or screenshots.
+
+## Duplicate emulator startup
+
+One development suite already using9099/8080/9199 prevents another from binding those
+ports. "Port is not open"/"port taken" with hub/log fallback4401/4501 indicates this
+collision in the verified local case. Keep the existing suite and open the running app;
+use firebase.qa.json and its separate ports for tests. Check host-level listeners or
+http://127.0.0.1:4400/emulators before starting another suite. The restricted executor
+uses a separate network view, so its empty listener list is not host-state evidence.
+
+Java 25 deprecation warnings are separate: a fresh startup with installed Java 21 succeeded
+without Unsafe warnings. No JDK installation or global default change was needed. Never
+restart an active suite merely to remove log noise while local accounts/keys are in use.
+See [executed startup diagnosis](test-reports/EMULATOR_STARTUP_CHECKS.md).

@@ -396,7 +396,7 @@ all 207 requirements and remaining live mentor/grading/cloud dependencies.
 
 ## M04 implementation under verification — 2026-12-05
 
-Verified final M03 main 55b20cf/CI47434301870 and annotated remote tag before creating
+Verified final M03 main 55b20cf/CI 47434301870 and annotated remote tag before creating
 milestone/04-ai-mentor from verified develop with main ancestry. Read full §§9–10,
 architecture/security/retention/test requirements and ADR-007. Added the complete M04
 contract, strict sessions/stages/context/quotas and safe UI; source/tests are uncommitted.
@@ -432,5 +432,20 @@ timed out. The changed pure renderer suite was run without socket permission ins
 remain green. No approval bypass or reduced assertion. Local development services were
 stopped when checked; started owned demo-only emulators 9099/8080/9199 and web/API
 5173/3001 with explicit local overrides for the owner's secure provider setup. Health
-checks return200. Logs live under /tmp/competencyprep-m04-preview-* and the ignored
+checks return 200. Logs live under /tmp/competencyprep-m04-preview-* and the ignored
 .local/preview/m04 directory; preserve them and the running services during evaluation.
+
+## Emulator startup diagnosis — 2026-12-05
+
+Owner supplied screenshot and requested an actual startup reproduction. Reproduced the
+second launch exit 1: Auth 9099/Firestore 8080/Storage 9199 already occupied; hub/log fallback
+4401/4501, then "Could not start Authentication Emulator, port taken." Identified owners
+as the existing preview processes. Confirmed functional Auth/API/Firestore/Storage with
+a fresh synthetic fixture and cleaned only its records. Fresh Java 21 QA startup on
+9299/8280/9399 succeeded and shut down only its own services; original preview remains.
+Java 25 Unsafe warnings are separate from the fatal port collision. No process killing,
+student/provider-record inspection, rules override, data reset or dependency installation.
+
+M04 source 84f27f361ab7d2bcc55e883c6ea778f5fbcc556a and exact push/PR CI verified;
+draft PR 15 remains pending real Claude/Gemini evaluation. Updated resume state from
+publication to provider evaluation. Detailed diagnosis: EMULATOR_STARTUP_CHECKS.

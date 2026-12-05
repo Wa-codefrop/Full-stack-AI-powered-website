@@ -63,9 +63,17 @@ and production performance explicit. KI-011/012/013 and other open issues retain
 gates. No deployment or paid activation is authorized. Review staged diff and secrets
 before every publication, then verify exact remote SHA, required CI and protected merges.
 
-Current local evaluation preview is running at http://127.0.0.1:5173/settings/ai, API3001,
+Current local evaluation preview is running at http://127.0.0.1:5173/settings/ai, API 3001,
 demo emulators9099/8080/9199. These were started after confirming all ports were free,
 with explicit local/demo overrides. Preserve them while owner configures Claude/Gemini.
 Logs: /tmp/competencyprep-m04-preview-app.log and preview-emulators.log; emulator working
 directory .local/preview/m04 is ignored. Check actual listening ports before restarting.
 Only synthetic local evaluation context is authorized; no provider key in chat or Git.
+
+2026-12-05 emulator issue reproduced: a second development-port launch fails with
+port-taken errors because the preview already owns9099/8080/9199 and hub/log 4400/4500.
+Original services remain healthy; synthetic Auth/API/Firestore/Storage operations and
+isolated Java 21 QA startup pass. Preserve the existing instance and its data; do not
+interpret the duplicate launcher's shutdown message as the original suite stopping.
+Read test-reports/EMULATOR_STARTUP_CHECKS.md. Source 84f27f3/draft PR 15 push and PR CI passed;
+real selected-model evaluation remains pending.

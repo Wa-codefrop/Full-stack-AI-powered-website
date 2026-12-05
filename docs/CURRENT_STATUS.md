@@ -46,3 +46,9 @@ Diagnostics/actual attempts/grades remain M05, adaptive revision M06, broader ad
 M09 and cloud readiness M11. Fourteen moderate development-tool findings, native-tool
 compatibility and real cloud/vendor/performance/full-account-erasure gates remain visible
 in KNOWN_ISSUES. Preserve user development emulators and logs; QA uses separate ports.
+
+Emulator diagnosis: reproduced duplicate-launch port conflicts; the existing preview
+suite remains healthy. Auth/API/Firestore/Storage synthetic operations and independent
+Java 21 QA startup pass. See test-reports/EMULATOR_STARTUP_CHECKS.md. Use the already-running
+local app; no restart/data reset is required. M04 draft PR 15 source CI is verified;
+selected Claude/Gemini model evaluation remains pending.

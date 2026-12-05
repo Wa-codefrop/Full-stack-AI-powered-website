@@ -70,3 +70,9 @@ actual usage metadata (PROVIDER_EVALUATION.md), followed by exact-head CI, norma
 integration/main CI and annotated remote completion tag. Synthetic provider fixtures do
 not establish these facts, universal model compatibility or provider invoices. No external
 paid call, paid resource activation, real student data or deployment was used.
+
+Additional local environment diagnosis on 2026-12-05 reproduced the owner's duplicate
+emulator-launch failure and confirmed a healthy original suite. Fresh synthetic Auth/
+API/Firestore/Storage operations and a clean Java 21 QA startup passed; fixtures alone
+were removed, existing services/data retained. These checks do not increase the 304-case
+product acceptance count or satisfy live-model evaluation. See EMULATOR_STARTUP_CHECKS.
