@@ -8,7 +8,8 @@ verified CI, protected merges and remote completion tags.
 AI connections are available under Settings: choose your provider/model and securely save
 your API key. M02 includes source-backed curricula, optional preferences and persisted
 roadmaps. Mentor, assessed mastery, timed exams and file tools follow in later milestones.
-M04 AI mentor is next; see the current status document.
+M04 AI mentor is implemented under verification; real-model evaluation and release gates
+remain open. See the current status document.
 
 Use Node 24 (>=24.12), npm and Java >=21. No Firebase account, billing or AI key is
 needed for local development. From the repository root:
@@ -68,3 +69,12 @@ record optional notes/confidence/study and review evidence-based progress. Maste
 separate from self-reported completion and estimated retention. Missing quiz/mentor data
 is shown honestly. See [memory engine](docs/MEMORY_MAP_ENGINE.md) and
 [acceptance evidence](docs/test-reports/M03_MEMORY_CHECKS.md). Protected merges, main CI and the annotated remote completion tag are verified.
+
+**AI mentor** (/mentor) creates saved topic lessons with everyday explanation, technical
+breakdown, examination radar, interview angle and formative scenario/practical checkpoints.
+Choose a mode/language, review private-context consent and explicitly request responses
+through your saved provider. Follow-ups, safe code/tables/math/diagrams, usage limits,
+reports and conversation deletion are implemented. Practice never grants mastery; actual
+assessed grading remains M05. Read [mentor behavior](docs/MENTOR_ENGINE.md),
+[local checks](docs/test-reports/M04_MENTOR_CHECKS.md) and
+[required real-model evaluation](docs/PROVIDER_EVALUATION.md). M04 is not Complete.

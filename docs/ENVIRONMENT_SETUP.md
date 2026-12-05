@@ -98,3 +98,16 @@ If the browser cache is missing, run `PLAYWRIGHT_BROWSERS_PATH=/tmp/competencypr
 The browser fixture explicitly selects APP_ENV=test, the demo project and a synthetic
 vault key. It does not inherit production provider configuration or use real credentials.
 Cloud deployments/IAM and real provider accounts remain unverified.
+
+## M04 mentor local configuration
+
+/mentor reuses the current owner connection from /settings/ai; no global Gemini key or
+new dependency is required. Generation defaults enabled only for local/test environments.
+Set AI_MENTOR_ENABLED=false to disable it while keeping saved lessons readable. Cloud
+defaults disabled; configuring a flag does not authorize deployment or billing activation.
+
+Validated operator caps: MENTOR_DAILY_REQUESTS=10, MENTOR_DAILY_TOKENS=100000,
+MENTOR_GLOBAL_REQUESTS=1000 and MENTOR_GLOBAL_TOKENS=10000000. The token gate conservatively
+reserves 10240 per request and reconciles only valid bounded usage; no automatic retries.
+Review actual provider/model terms, output controls and usage before real evaluation.
+Never put keys in VITE_ variables, Git, chat, fixtures or screenshots.

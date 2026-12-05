@@ -41,6 +41,7 @@ export type ProviderTransport = (
   key: string,
   model: string,
   prompt: string,
+  options?: { maxOutputTokens: number; timeoutMs: number },
 ) => Promise<ProviderReply>;
 export interface AiIntegrationService {
   state(identity: Identity): Promise<AiIntegrationState>;

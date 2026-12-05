@@ -104,3 +104,22 @@ responses are owner-scoped/no-store; private caches and old-account response gua
 Graph SVG escapes XML/control characters; JSON exports disclose private confidence and
 subtopics in the UI and exclude optional notes/session copies. Client database rules deny
 all direct access. No actual M04 provider/M05 grading/M11 full-account erasure is implied.
+
+## M04 mentor source under verification
+
+Strict protected sessions derive owner only from revoked-token identity. Prompt/stage/model/
+endpoint/score fields are not client-settable. Explicit consent covers each private context
+namespace; selected source/version/topic and optional roadmap are owner checked. Public
+stage-five content never contains stored key fields; free-form checkpoint title/body/
+summary/diagram are replaced server-side. Submitted formative answers release feedback
+without creating assessed mastery. Guided source-outline order requires trusted prior
+mastery; flexible access does not waive grade policy.
+
+Transactional owner/global reservations and leases bound egress; corrupt quotas fail closed.
+UUID retries bind canonical content, session, prompt version, consent/context/model fences
+and a 24-hour cache deadline. Late replies after deletion/consent/memory/preferences/model
+changes cannot publish. Corrected included personal context clears derived conversations.
+No AI-selected database query, authorization, tool, file or system access exists. Only
+supplied outline source IDs and bounded typed diagrams pass validation. React-only text/
+code/table/math/SVG rendering excludes raw HTML, links, embeds and script execution.
+Live-model/terms/usage quality and all release gates remain unverified until recorded.

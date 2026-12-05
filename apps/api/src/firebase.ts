@@ -20,6 +20,9 @@ import { serialByKey } from './serial.js';
 import { memoryRepository } from './memory/repository.js';
 import { memoryService } from './memory/service.js';
 
+import { mentorRepository } from './mentor/repository.js';
+import { mentorService } from './mentor/service.js';
+
 export function firebaseServices(config: AppConfig) {
   if (config.local) {
     // Emulator-only processes must not probe cloud metadata for credentials.
@@ -122,17 +125,38 @@ export function firebaseServices(config: AppConfig) {
     transport,
   });
   const catalogue = curriculumCatalogue(db);
+  const memory = memoryService(memoryRepository(db), catalogue);
+  const preferences = preferencesRepository(db);
+  const roadmaps = roadmapService(
+    roadmapRepository(db),
+    catalogue,
+    roadmapRecommendations({ db, providers, credentials, vault, transport }),
+  );
+  const mentor = mentorService({
+    repository: mentorRepository(db, () => new Date(), {
+      ownerRequests: config.MENTOR_DAILY_REQUESTS,
+      ownerTokens: config.MENTOR_DAILY_TOKENS,
+      globalRequests: config.MENTOR_GLOBAL_REQUESTS,
+      globalTokens: config.MENTOR_GLOBAL_TOKENS,
+    }),
+    memory,
+    preferences,
+    roadmaps,
+    credentials,
+    providers,
+    vault,
+    transport,
+    enabled:
+      config.AI_MENTOR_ENABLED === undefined ? config.local : config.AI_MENTOR_ENABLED === 'true',
+  });
   return {
     identities,
     profiles,
     aiIntegrations,
-    preferences: preferencesRepository(db),
+    preferences,
     catalogue,
-    memory: memoryService(memoryRepository(db), catalogue),
-    roadmaps: roadmapService(
-      roadmapRepository(db),
-      catalogue,
-      roadmapRecommendations({ db, providers, credentials, vault, transport }),
-    ),
+    memory,
+    roadmaps,
+    mentor,
   };
 }

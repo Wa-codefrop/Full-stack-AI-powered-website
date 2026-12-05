@@ -2,9 +2,9 @@
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS, state JSON, MEMORY_MAP,
 the complete preserved brief and ADR-006/007/008/009 before changes. M00–M03 are Complete;
-M04–M12 are Not Started. Read MEMORY_MAP_ENGINE, M03_MEMORY_CHECKS and the M03 report.
+M04 is In Progress on milestone/04-ai-mentor; M05–M12 are Not Started. Read MEMORY_MAP_ENGINE, M03_MEMORY_CHECKS and the M03 report.
 A study checkbox or confidence report must never grant mastery. Real M05 grader and
-M04 mentor do not exist yet; synthetic trusted adapters prove boundaries only.
+M04 mentor is under verification; synthetic provider tests do not prove real model quality.
 
 M03 release: b36c355244faba977eb032310a5cbb4181170e85, tested tree 59feadd2d3c77a9f4d67a04cbb09cc91490609a6.
 Protected PRs #11/#12 merged; exact main CI 47432043549 passed. Annotated
@@ -54,8 +54,18 @@ and 30 negative guards pass. Screenshots were visually reviewed. No functional r
 is required unless code changes or failures justify it. A shared-contract rebuild during
 a browser test caused hot reload: finish builds/checks before starting browser QA.
 
-The next task is the complete M04 mentor/context/privacy/quota plan and implementation.
+Read M04_IMPLEMENTATION_PLAN, M04_MENTOR_REPORT and M04_MENTOR_CHECKS. The next task
+is reviewed draft publication/exact CI and mandatory real selected-provider evaluation.
+M04 local acceptance passes 304 cases, focused keyboard/visual checks and all prior
+regressions; covered lines 99.42%/branches 97.05%, critical mentor branches >=90%.
 Keep missing M05 grading, M06 adaptive revision, full-account erasure, actual vendor/cloud
 and production performance explicit. KI-011/012/013 and other open issues retain their
 gates. No deployment or paid activation is authorized. Review staged diff and secrets
 before every publication, then verify exact remote SHA, required CI and protected merges.
+
+Current local evaluation preview is running at http://127.0.0.1:5173/settings/ai, API3001,
+demo emulators9099/8080/9199. These were started after confirming all ports were free,
+with explicit local/demo overrides. Preserve them while owner configures Claude/Gemini.
+Logs: /tmp/competencyprep-m04-preview-app.log and preview-emulators.log; emulator working
+directory .local/preview/m04 is ignored. Check actual listening ports before restarting.
+Only synthetic local evaluation context is authorized; no provider key in chat or Git.

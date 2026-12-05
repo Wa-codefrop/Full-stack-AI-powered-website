@@ -1,7 +1,14 @@
 # Current status — 2026-12-05
 
 M00–M03 are Complete with verified CI, protected merges and remote annotated tags.
-M04–M12 are Not Started. No deployment or paid activation.
+M04 is In Progress on milestone/04-ai-mentor; M05–M12 are Not Started.
+No deployment or paid activation.
+
+M04 local implementation passes 304 functional cases plus focused keyboard/visual checks:
+five-stage mentor, consented private context, usage reservations, safe lesson UI and
+formative checkpoint loop. Covered lines 99.42%/branches 97.05%; critical modules >=90%. Read
+M04_IMPLEMENTATION_PLAN and milestone-reports/M04_MENTOR_REPORT.md. Real selected-provider
+evaluation and protected release gates remain; no M04 completion tag.
 
 M03 implements versioned owner learning maps, trusted internal graded receipts and a
 full paginated evidence archive, separate confidence/study/mastery/estimated retention,
@@ -33,7 +40,8 @@ Roadmap completion remains self-reported study. AI roadmap advice uses explicit 
 minimized context, strict output and quota/idempotency with synthetic HTTP validation;
 real vendor/model compatibility is unverified. M00–M02 proofs remain in the machine record.
 
-Next: M04 mentor implementation planning after this evidence checkpoint is verified.
+Next: verify the published M04 draft checkpoint’s exact CI and complete real-model
+evaluation before protected release gates. Local acceptance is complete.
 Diagnostics/actual attempts/grades remain M05, adaptive revision M06, broader admin UI
 M09 and cloud readiness M11. Fourteen moderate development-tool findings, native-tool
 compatibility and real cloud/vendor/performance/full-account-erasure gates remain visible

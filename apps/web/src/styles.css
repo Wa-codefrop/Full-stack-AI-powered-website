@@ -1374,3 +1374,243 @@ nav a:hover {
     flex-direction: column;
   }
 }
+
+/* Mentor workspace: readable lesson flow with explicit private-context controls. */
+.mentor-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 21rem);
+  gap: 1.5rem;
+  align-items: start;
+}
+.mentor-layout .card {
+  padding: 1.5rem;
+  min-width: 0;
+}
+.mentor-side,
+.mentor-reading,
+.mentor-form {
+  display: grid;
+  gap: 1.25rem;
+  min-width: 0;
+}
+.mentor-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.mentor-form label,
+.mentor-controls > label,
+.mentor-question + label {
+  display: grid;
+  gap: 0.5rem;
+}
+.mentor-form input,
+.mentor-form textarea,
+.mentor-form select,
+.mentor-controls textarea {
+  width: 100%;
+  min-width: 0;
+}
+.mentor-consent {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  min-width: 0;
+}
+.mentor-consent p,
+.mentor-source-note {
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.mentor-consent .checkbox-row,
+.mentor-question .checkbox-row {
+  align-items: start;
+  margin: 0.75rem 0;
+  line-height: 1.5;
+}
+.mentor-consent input[type='checkbox'],
+.mentor-question input[type='radio'] {
+  width: 1rem;
+  min-width: 1rem;
+  height: 1rem;
+  margin-top: 0.25rem;
+}
+.mentor-stages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 2rem;
+}
+.mentor-stages li {
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.875rem;
+  background: var(--surface);
+}
+.mentor-stages li[aria-current='step'] {
+  border-color: var(--accent);
+  font-weight: 700;
+}
+.mentor-stages span {
+  margin-right: 0.5rem;
+}
+.mentor-response-label {
+  font-size: 0.875rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.mentor-content {
+  font-size: 1rem;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.mentor-content h4 {
+  font-size: 1.1rem;
+  margin-top: 1.5rem;
+}
+.mentor-content pre {
+  max-width: 100%;
+  overflow: auto;
+  padding: 1rem;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  white-space: pre;
+}
+.mentor-content figcaption {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.mentor-content figure {
+  margin: 1rem 0;
+  min-width: 0;
+}
+.mentor-table,
+.mentor-math {
+  overflow: auto;
+  max-width: 100%;
+  margin: 1rem 0;
+}
+.mentor-table table {
+  border-collapse: collapse;
+  min-width: 100%;
+}
+.mentor-table th,
+.mentor-table td {
+  border: 1px solid var(--line);
+  padding: 0.5rem;
+  text-align: start;
+}
+.mentor-diagram {
+  margin: 1rem 0;
+}
+.mentor-diagram svg {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  max-width: 24rem;
+  display: block;
+  margin-inline: auto;
+}
+.mentor-diagram line {
+  stroke: var(--muted);
+  stroke-width: 2;
+}
+.mentor-diagram rect {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+.mentor-diagram text {
+  fill: var(--text);
+  font-size: 16px;
+}
+.mentor-diagram figcaption {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.mentor-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.mentor-question {
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin: 1rem 0;
+  min-width: 0;
+}
+.mentor-question legend {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.mentor-saved {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.mentor-saved li {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.mentor-saved small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin-top: 0.3rem;
+}
+.mentor-side details summary {
+  cursor: pointer;
+  font-weight: 600;
+  min-height: 2rem;
+}
+@media (max-width: 1000px) {
+  .mentor-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mentor-form-row {
+    grid-template-columns: 1fr;
+  }
+  .mentor-stages li {
+    flex: 1 1 8rem;
+  }
+}
+.memory-details p a,
+.mentor-layout p a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.mentor-layout .checkbox-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-weight: 400;
+}
+.mentor-layout .checkbox-row input {
+  width: 1rem;
+  min-width: 1rem;
+  height: 1rem;
+  flex: none;
+  margin-top: 0.25rem;
+}
+.mentor-content p {
+  font-size: 1rem;
+}
+.mentor-layout textarea {
+  width: 100%;
+  min-height: 5rem;
+  max-width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}

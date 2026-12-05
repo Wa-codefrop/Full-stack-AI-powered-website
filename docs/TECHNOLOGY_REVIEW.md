@@ -96,3 +96,20 @@ non-endorsement conditions are preserved with all 20 added-package notices under
 apps/web/public/THIRD_PARTY_NOTICES.txt (copied into the build). react-compiler-runtime
 1.0.0 omits a separate LICENSE in its tarball; its declared upstream React root MIT
 license is retained explicitly. Exact metadata is contracts/m03-graph-package-review.json.
+
+## M04 mentor extension — 2026-12-05
+
+No dependency/version installation. Existing React/TypeScript/Zod/Firestore/Node fetch
+implement the mentor, text-only Markdown subset, bounded native MathML and typed SVG
+diagrams. No untrusted HTML/TeX/Mermaid/code execution or external image embeds. Prior
+React Flow attribution/license notices remain unchanged. Provider adapters retain existing
+wire protocols with optional internal 2,048-token/45-second mentor bounds; connection
+probes/roadmap advice retain 512-token/15-second defaults. Gemini reported thought tokens
+are included in output accounting when supplied. Unknown/out-of-bound usage retains the
+full conservative reservation; no universal billing/model-quality claim.
+
+Primary protocol references checked during implementation:
+https://developers.openai.com/api/reference/resources/responses/methods/create,
+https://aistudio.google.com/api-reference/generate-content,
+https://platform.claude.com/docs/en/api/messages.
+Selected real provider/model/terms/usage evaluation remains mandatory in PROVIDER_EVALUATION.

@@ -10,6 +10,11 @@ const schema = z.object({
   FIREBASE_STORAGE_EMULATOR_HOST: z.string().optional(),
   API_RATE_LIMIT_PER_MINUTE: z.coerce.number().int().min(1).max(1000).default(120),
   AI_CREDENTIAL_ENCRYPTION_KEY: z.string().optional(),
+  AI_MENTOR_ENABLED: z.enum(['true', 'false']).optional(),
+  MENTOR_DAILY_REQUESTS: z.coerce.number().int().min(1).max(100).default(10),
+  MENTOR_DAILY_TOKENS: z.coerce.number().int().min(10240).max(1000000).default(100000),
+  MENTOR_GLOBAL_REQUESTS: z.coerce.number().int().min(1).max(100000).default(1000),
+  MENTOR_GLOBAL_TOKENS: z.coerce.number().int().min(10240).max(100000000).default(10000000),
   AI_CUSTOM_PROVIDERS: z.string().max(16000).optional(),
 });
 

@@ -393,3 +393,44 @@ metadata without embedding its own SHA. ADR-006 protections remain enforced.
 meet the 90% branch target. No deployment, paid call or M04 implementation. The post-tag
 checkpoint corrects FR-025 traceability to the implemented/tested graph UI and preserves
 all 207 requirements and remaining live mentor/grading/cloud dependencies.
+
+## M04 implementation under verification — 2026-12-05
+
+Verified final M03 main 55b20cf/CI47434301870 and annotated remote tag before creating
+milestone/04-ai-mentor from verified develop with main ancestry. Read full §§9–10,
+architecture/security/retention/test requirements and ADR-007. Added the complete M04
+contract, strict sessions/stages/context/quotas and safe UI; source/tests are uncommitted.
+No dependency installation or real provider request. Formative practice never grants mastery.
+
+178 unit/HTTP cases pass with socket permission. Focused emulator fixture base64 corrected;
+39/40 then passed, with one invalid cyclic-prerequisite test corrected to be acyclic. Full
+corrected emulator/coverage/browser/visual/security/source and real-provider gates remain.
+No assertions/timeouts/thresholds relaxed. QA logs are separated from development logs.
+
+M04 final full local acceptance passed 291 backend (184 unit +107 real Firebase integration)
+and thirteen Chromium journeys, 304 total. Focused explicit keyboard/visual follow-up
+passed both mentor journeys without counting them twice. Lines99.42/branches97.05;
+context/policy/routes/contracts100, repository96.24, service95.45 branches. The first full
+browser run caught an actual dark-mode inline-link underline problem in memory details;
+fixed and old assertions pass. Checkbox/radio visual layout corrected. Normalized fresh
+checkpoint scenarios, 24-hour request cache expiry, guided application outline-order gates
+and trusted evidence/advice graph revision fencing are verified. No new dependencies.
+
+Fresh audit: zero runtime/high/critical, fourteen known moderate dev-tool findings. Real
+selected-model quality/terms/usage remains pending; owner was asked provider/exact model
+and secure local configuration, never a key in chat. Prepare reviewed draft publication,
+exact remote CI and external PR evidence. No M04 completion tag, merge or M05 work.
+
+Owner selected Claude (Anthropic) and Gemini for real evaluation. Exact model IDs and
+secure local connection setup remain unknown; asked which is configured first without
+requesting a key in chat. Existing settings use one selected connection at a time; each
+provider/model gets separate evaluation evidence. No automatic provider routing was implied.
+
+A final optional full unit rerun was not launched because automatic permission review
+timed out. The changed pure renderer suite was run without socket permission instead:
+21/21 passed; the previous full 291-backend/13-browser run and final focused browser checks
+remain green. No approval bypass or reduced assertion. Local development services were
+stopped when checked; started owned demo-only emulators 9099/8080/9199 and web/API
+5173/3001 with explicit local overrides for the owner's secure provider setup. Health
+checks return200. Logs live under /tmp/competencyprep-m04-preview-* and the ignored
+.local/preview/m04 directory; preserve them and the running services during evaluation.

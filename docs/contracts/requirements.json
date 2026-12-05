@@ -691,11 +691,11 @@
         4,
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MENTOR_ENGINE.md",
+      "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
+      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
     },
     {
       "id": "SR-9.1",
@@ -706,11 +706,11 @@
         4,
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MENTOR_ENGINE.md",
+      "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9.1; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
+      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
     },
     {
       "id": "SR-9.2",
@@ -721,11 +721,11 @@
         4,
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MENTOR_ENGINE.md",
+      "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9.2; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
+      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
     },
     {
       "id": "SR-9.3",
@@ -736,11 +736,11 @@
         4,
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MENTOR_ENGINE.md",
+      "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9.3; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
+      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
     },
     {
       "id": "SR-9.4",
@@ -751,11 +751,11 @@
         4,
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MENTOR_ENGINE.md",
+      "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9.4; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
+      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
     },
     {
       "id": "SR-9.5",
@@ -766,11 +766,11 @@
         4,
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MENTOR_ENGINE.md",
+      "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9.5; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
+      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
     },
     {
       "id": "SR-10",
@@ -780,11 +780,11 @@
       "milestones": [
         4
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MENTOR_ENGINE.md",
+      "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §10; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
+      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
     },
     {
       "id": "SR-11",
@@ -3079,11 +3079,11 @@
         4,
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MENTOR_ENGINE.md",
+      "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for five-stage ai mentor and learning modes",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
+      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
     },
     {
       "id": "FR-009",
@@ -3358,11 +3358,11 @@
         4,
         7
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/MENTOR_ENGINE.md",
+      "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for private ai retrieval/summaries/cache/usage",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
+      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
     },
     {
       "id": "FR-028",

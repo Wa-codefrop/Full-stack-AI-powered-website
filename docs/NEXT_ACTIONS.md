@@ -1,19 +1,19 @@
-# Next actions — after verified M03
+# Next actions — M04 real-model and release gates
 
-M00–M03 are Complete. M04–M12 remain Not Started. M03 passed 230 unique functional
-cases plus focused graph checks, protected PRs #11/#12, exact main CI/tree and annotated
-remote milestone-03-complete verification. See .project/verified-milestones.json.
+M00–M03 are verified Complete. M04 is In Progress; M05–M12 are Not Started.
+Read M04_IMPLEMENTATION_PLAN, MENTOR_ENGINE, M04_MENTOR_REPORT and M04_MENTOR_CHECKS.
 
-1. Verify this post-tag evidence checkpoint's exact remote SHA, required CI and normal
-   protected develop/main integration from current GitHub metadata. Never self-embed its SHA.
-2. Resume M04 on milestone/04-ai-mentor from verified develop, retaining main ancestry.
-   Read the complete brief mentor/context/security requirements, architecture and ADR-007;
-   write the implementation and meaningful verification plan before changes.
-3. Implement five-stage mentor, bounded owner context/private cache, consent, schemas,
-   quotas/usage accounting, injection defenses and outage fallback. Reuse saved provider
-   selection and honestly distinguish synthetic tests from authorized real evaluation.
+1. Verify reviewed draft publication/exact remote SHA and required CI from current GitHub
+   metadata. Do not self-embed the checkpoint's own SHA. Local acceptance passes 304
+   functional cases plus focused keyboard/visual checks, unchanged thresholds/timeouts.
+2. Finish the selected real-provider/model evaluation in PROVIDER_EVALUATION.md. Owner selected Claude and Gemini;
+   exact saved model IDs and secure local configuration are pending; user was asked without requesting
+   a key in chat. Synthetic tests cannot replace teaching/terms/usage/source/language proof.
+3. Only after all gates pass: update evidence, normal protected develop/main PR integration,
+   exact main CI/tree and annotated remote completion tag. No partial tag or M05 work.
 
-Read MEMORY_MAP_ENGINE, M03_MEMORY_CHECKS and the M03 report for actual scope and limits.
-Preserve development emulators/logs; QA uses separate ports. Actual grading, adaptive
-revision, full-account erasure and cloud readiness retain future gates. No deployment
-or paid activation. No M04 implementation has begun in this checkpoint.
+Preserve development services/logs; QA owns separate ports and its ignored log directory.
+Finish builds/checks before browser QA; no app/package edits during its run. Do not repeat
+functional checks unless changed code, failures or unresolved concerns justify it.
+No deployment or paid activation. Assessed practical grading/mastery remains M05; files
+M07; full-account/cloud readiness retain their later gates. No M04 completion is claimed.

@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react';
+import { Link } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import type {
   MemoryNode,
@@ -299,8 +300,8 @@ function MemoryDetailEditor({
         </>
       ) : (
         <p>
-          No topic mentor recommendations yet. The consented mentor is not available yet. No AI
-          request occurs on this page.
+          No topic mentor recommendations yet. <Link to="/mentor">Open your AI mentor</Link> to
+          create a consented lesson. No AI request occurs on this page.
         </p>
       )}
       <form onSubmit={submit}>
