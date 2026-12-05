@@ -12,10 +12,10 @@ five level descriptions and minimum levels; no subjective grader is implied by a
 
 Private bank validation checks referenced unique keys, exactly one correct option for
 single-answer formats, publication review metadata, normalized duplicate prompts and
-bounded manifests. Review metadata validation is not capability authorization: no bank
-publication API/database exists yet. Public DTO construction validates and clones only
+bounded manifests. Actual capability-gated immutable publication and metadata access
+now exist; see ASSESSMENT_PUBLICATION.md. Public DTO construction validates and clones only
 the nested public question; keys/explanations/reviewer metadata remain in API-only types.
-A future versioned repository must enforce immutable publication and role/audit policies.
+The publication repository enforces immutable versions and atomic role-bound audit.
 
 Objective grading uses exact option-ID sets, all-or-nothing multi-select credit and integer
 ten-thousandths of a mark. Unanswered is zero, a wrong answer uses configured 0–10000
@@ -32,8 +32,8 @@ Private-seed hashing randomizes candidate/question/option order deterministicall
 retries. Keys, reviewer metadata and seed never enter publicPaper. The backend return
 also contains privateQuestions: NEVER serialize that entire internal result to a client.
 
-Not implemented: assessment HTTP routes, persisted question/rubric versions/manifests,
-authenticated attempts, timers/submission, assessed memory receipts, Part B evaluation/
+Publication APIs and persisted versions/manifests are implemented. Not implemented:
+authenticated student attempts, timers/submission, assessed memory receipts, Part B evaluation/
 AI lock, user question reports and exam UI/history. The shipped bank has no fabricated
 official questions; all current assessment examples are synthetic test fixtures. Existing
 Firestore client deny rules remain. No private student/provider data, live model call,

@@ -126,3 +126,15 @@ Memory graphRevision now increments on trusted graded/advice writes as well as p
 edits, so a different prerequisite topic's evidence invalidates a concurrent mentor context.
 Immutable receipt idempotency still avoids duplicate effects. Cloud/index/TTL/backup and
 full-account erasure gates remain future verification, with no cloud changes deployed.
+
+
+## Actual M05 publication storage
+
+questionVersions and answerKeys are now separate immutable transactional records, joined
+only inside the API. assessmentRubricVersions and assessmentBankVersions hold reviewed
+immutable scope-bound definitions/manifests. assessmentPromptClaims enforces normalized
+stem ownership; assessmentPublicationRequests binds actor/UUID/content for safe replay.
+Publication creates a content-free auditEvents record in the same transaction. All are
+client-denied; only safe bank metadata and publisher-only publication metadata have APIs.
+See ASSESSMENT_PUBLICATION.md for exact payloads, integrity and source-only index exemptions.
+The earlier entity table is the full design baseline; attempts remain unimplemented.

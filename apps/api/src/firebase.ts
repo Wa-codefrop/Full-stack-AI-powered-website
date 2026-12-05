@@ -22,6 +22,8 @@ import { memoryService } from './memory/service.js';
 
 import { mentorRepository } from './mentor/repository.js';
 import { mentorService } from './mentor/service.js';
+import { assessmentBankRepository } from './assessments/bank-repository.js';
+import { assessmentBankService } from './assessments/bank-service.js';
 
 export function firebaseServices(config: AppConfig) {
   if (config.local) {
@@ -125,6 +127,7 @@ export function firebaseServices(config: AppConfig) {
     transport,
   });
   const catalogue = curriculumCatalogue(db);
+  const assessmentBanks = assessmentBankService(assessmentBankRepository(db), catalogue);
   const memory = memoryService(memoryRepository(db), catalogue);
   const preferences = preferencesRepository(db);
   const roadmaps = roadmapService(
@@ -158,5 +161,6 @@ export function firebaseServices(config: AppConfig) {
     memory,
     roadmaps,
     mentor,
+    assessmentBanks,
   };
 }

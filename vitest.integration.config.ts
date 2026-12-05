@@ -11,7 +11,7 @@ export default defineConfig({
       include: [
         'apps/api/src/{app,config,firebase}.ts',
         'apps/api/src/serial.ts',
-        'apps/api/src/assessments/{questions,blueprint,assembler}.ts',
+        'apps/api/src/assessments/{questions,blueprint,assembler,publication-policy,bank-service,bank-repository,bank-routes}.ts',
         'packages/contracts/src/assessment.ts',
         'apps/api/src/mentor/{policy,context,repository,service,routes}.ts',
         'packages/contracts/src/mentor.ts',

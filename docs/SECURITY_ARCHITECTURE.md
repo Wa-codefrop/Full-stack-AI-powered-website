@@ -123,3 +123,17 @@ No AI-selected database query, authorization, tool, file or system access exists
 supplied outline source IDs and bounded typed diagrams pass validation. React-only text/
 code/table/math/SVG rendering excludes raw HTML, links, embeds and script execution.
 Live-model/terms/usage quality and all release gates remain unverified until recorded.
+
+
+## M05 versioned publication boundary
+
+Revocation-checked identity and verified assessment:publish protect all publishing and
+publisher metadata operations; curriculum-only or generic operations capabilities do not
+qualify. Strict scoped inputs reject owner/reviewer/score fields. Exact curriculum/topic
+and rubric references are checked; all version, stem-claim, UUID/content-binding and audit
+writes are atomic. Question keys/explanations are stored separately and never returned,
+including to publishers. Shared published-bank metadata is available to authenticated users
+without private question previews. Client rules deny all new records. Corrupt or missing
+private content fails closed. See M05_PUBLICATION_CHECKS for actual two-user/role, rules,
+replay and independent-replica verification. Attempt/Part B/mastery security is not yet
+implemented by this publication module; no paid provider or deployment gate was waived.

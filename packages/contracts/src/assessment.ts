@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { programmeSchema } from './learning.js';
+import { curriculumIdSchema, programmeSchema } from './learning.js';
 
 export const assessmentIdSchema = z.string().regex(/^[a-z0-9][a-z0-9-]{0,95}$/);
 export const nsctBlueprintInputSchema = z
@@ -91,3 +91,79 @@ export const assessmentRubricSchema = z
 export type ObjectiveQuestion = z.infer<typeof objectiveQuestionSchema>;
 export type ObjectiveAnswer = z.infer<typeof objectiveAnswerSchema>;
 export type AssessmentRubric = z.infer<typeof assessmentRubricSchema>;
+
+export const assessmentVersionRefSchema = z
+  .object({ id: assessmentIdSchema, version: assessmentIdSchema })
+  .strict();
+export const assessmentCurriculumRefSchema = z
+  .object({ id: curriculumIdSchema, version: curriculumIdSchema })
+  .strict();
+export const subjectiveQuestionSchema = z
+  .object({
+    id: assessmentIdSchema,
+    version: assessmentIdSchema,
+    courseId: assessmentIdSchema,
+    topicId: assessmentIdSchema,
+    kind: z.enum(['short-answer', 'practical', 'programming', 'interview']),
+    prompt: z.string().trim().min(10).max(6000),
+    maxMarks: z.number().int().min(1).max(100),
+    cognitiveLevel: cognitiveLevelSchema,
+    graduateAttribute: partAGraduateAttributeSchema,
+    provenance: z.enum(['authored-practice', 'ai-assisted-practice']),
+    rubric: assessmentVersionRefSchema,
+  })
+  .strict();
+export const assessmentQuestionSchema = z.union([
+  objectiveQuestionSchema,
+  subjectiveQuestionSchema,
+]);
+export const rubricPublicationSchema = z
+  .object({
+    curriculum: assessmentCurriculumRefSchema,
+    courseId: assessmentIdSchema,
+    topicId: assessmentIdSchema,
+    rubric: assessmentRubricSchema,
+    reviewed: z.literal(true),
+  })
+  .strict();
+export const bankPublicationSchema = z
+  .object({
+    id: assessmentIdSchema,
+    version: assessmentIdSchema,
+    title: z.string().trim().min(1).max(160),
+    curriculum: assessmentCurriculumRefSchema,
+    questions: z.array(assessmentVersionRefSchema).min(1).max(250),
+    reviewed: z.literal(true),
+  })
+  .strict()
+  .superRefine((value, context) => {
+    if (new Set(value.questions.map((item) => item.id)).size !== value.questions.length)
+      context.addIssue({
+        code: 'custom',
+        message: 'A bank may contain only one version of each question.',
+      });
+  });
+export const assessmentPublicationMetadataSchema = z
+  .object({
+    id: assessmentIdSchema,
+    version: assessmentIdSchema,
+    curriculum: assessmentCurriculumRefSchema,
+    publishedAt: z.string().datetime(),
+  })
+  .strict();
+export const assessmentBankMetadataSchema = assessmentPublicationMetadataSchema
+  .extend({
+    title: z.string().min(1).max(160),
+    questionCount: z.number().int().min(1).max(250),
+    objectiveCount: z.number().int().min(0).max(250),
+    subjectiveCount: z.number().int().min(0).max(250),
+  })
+  .superRefine((value, context) => {
+    if (value.objectiveCount + value.subjectiveCount !== value.questionCount)
+      context.addIssue({ code: 'custom', message: 'Invalid bank counts.' });
+  });
+export type AssessmentQuestion = z.infer<typeof assessmentQuestionSchema>;
+export type RubricPublication = z.infer<typeof rubricPublicationSchema>;
+export type BankPublication = z.infer<typeof bankPublicationSchema>;
+export type AssessmentPublicationMetadata = z.infer<typeof assessmentPublicationMetadataSchema>;
+export type AssessmentBankMetadata = z.infer<typeof assessmentBankMetadataSchema>;

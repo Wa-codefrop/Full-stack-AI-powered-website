@@ -57,15 +57,16 @@
     "M04-DOCS",
     "M04-PUBLISH",
     "M05-PLAN",
-    "M05-CORE-LOCAL"
+    "M05-CORE-LOCAL",
+    "M05-CORE-PUBLISH",
+    "M05-BANK-LOCAL"
   ],
   "inProgressTaskIds": [
-    "M05-CORE-PUBLISH"
+    "M05-BANK-PUBLISHING"
   ],
   "pendingTaskIds": [
     "M04-PROVIDER-EVALUATION",
     "M04-CLOSE",
-    "M05-BANK-PUBLISHING",
     "M05-ATTEMPTS",
     "M05-CHECKPOINT-MASTERY",
     "M05-NSCT-PART-B",
@@ -76,18 +77,18 @@
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M05_ASSESSMENT_CHECKS.md",
-    "scope": "Initial M05 core: 50 new cases; 234 unit +107 real Firebase integration +13 Chromium =354 unique functional cases passed. Overall lines99.41%, branches97.06%; focused new core lines99.29%, branches97.22%; attempts/publication/mastery/Part B/UI pending; live model checks owner-deferred.",
+    "report": "docs/test-reports/M05_PUBLICATION_CHECKS.md",
+    "scope": "Persistent publication: 44 new cases; 254 unit +131 Firebase integration +13 Chromium =398 unique cases. Overall lines99.42%, branches97.12%; publication policy/service/routes/contracts100%, repository95.91% branches. Attempt/timer/mastery/Part B/UI and live-provider gates remain.",
     "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "6ad3c8481a72a7548a102aa07d7ad517dd870383",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47523261139"
+    "commit": "57c5946b687d1bc8deef5d003349bfcd7e555829",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47524300271"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "M04 checkpoint6b81900 passed exact push/PR CI47522742925/47522748025 and protected PR15 merged to develop6ad3c84, exact CI47523261139 passed with matching tree. M05 branches from that verified develop under ADR-010; current core publication/CI pending. Main and completion tags remain M03.",
+  "githubSynchronizationStatus": "Core57c5946 exact remote and push CI47524229847 / PR CI47524300271 verified. Draft PR16 remains open. Current publication checkpoint needs its own reviewed commit/push/exact remote CI proof; do not self-embed its SHA. Main/tags remain M03; M04 live evaluation/closure owner-deferred under ADR-010.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -101,7 +102,8 @@
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/10",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/11",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/12",
-    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/15"
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/15",
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/16"
   ],
   "latestMilestoneReportPath": "docs/milestone-reports/M05_ASSESSMENT_REPORT.md",
   "knownIssueReferences": [
@@ -115,8 +117,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Publish verified M05 core checkpoint/exact CI/draft PR, then implement immutable capability-gated bank/rubric publication and atomic audit; follow M05_IMPLEMENTATION_PLAN. Do not request API keys to continue; M04 live verification remains owner-deferred.",
-  "lastUpdateTimestamp": "2026-12-05T13:14:40.461482+00:00",
+  "recommendedNextAction": "Verify current publication checkpoint exact remote CI and draft PR16 update, then implement version-pinned owner attempts with server deadlines/answer/submission races and safe post-submit results. No API keys required; retain all M05/ADR-008 scope and owner-deferred live verification.",
+  "lastUpdateTimestamp": "2026-12-05T16:20:10.713984+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -132,7 +134,8 @@
     "Selected-provider AI/hybrid roadmap advice with explicit consent, minimized context, strict allowed course IDs, atomic quotas/idempotency and stale-configuration rejection; synthetic local HTTP verification only",
     "M03 versioned memory maps, trusted evidence projection, publisher-controlled policy, editable personal memory, graph/list/export and dashboard; 230-case acceptance, protected merges, exact main CI/tree and annotated remote tag verified",
     "M04 mentor local acceptance: owner-bound staged lessons, minimized consented context, conservative atomic usage/cache/lease controls, safe lesson UI and formative checkpoints; 304 cases pass; live selected-provider evaluation and release gates pending",
-    "M05 internal question/answer/rubric contracts, reviewed private key validation, deterministic objective grading and NSCT integer blueprint/capacity-flow paper assembly; 50-case core acceptance; persisted bank/attempts/mastery/Part B/UI pending"
+    "M05 internal question/answer/rubric contracts, reviewed private key validation, deterministic objective grading and NSCT integer blueprint/capacity-flow paper assembly; 50-case core acceptance; persisted bank/attempts/mastery/Part B/UI pending",
+    "M05 persistent capability-gated immutable objective/subjective question, rubric and bank publication; separate keys, source/rubric validation, atomic UUID/stem/audit gates and metadata-only APIs; 398-case acceptance; attempts/timers/mastery/Part B/UI pending"
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-04T21:52:34.831073+00:00",

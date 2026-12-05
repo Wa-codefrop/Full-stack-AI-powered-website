@@ -11,7 +11,7 @@ completion tags remain M03. Branch: milestone/05-assessments. No paid call/deplo
    private reviewed keys, duplicate checks, deterministic exact-set objective scoring,
    explicit integer NSCT blueprint and capacity-aware randomized paper assembly. Local
    core implemented; this alone is not an exposed assessment service or complete bank.
-2. Capability-gated immutable bank/question/rubric publication with atomic audit and
+2. Implemented locally: capability-gated immutable bank/question/rubric publication with atomic audit and
    version manifests. Source/course/topic membership and AI-assisted provenance/review
    must be validated; never label practice items as official previous papers. Include
    single/multiple/true-false/scenario/short-answer/practical/code-output/debugging/
@@ -57,3 +57,9 @@ private-seed question/option ordering. It rejects insufficient reviewed coverage
 partial output. No independent cell/course selection, silent omission, AI counting or
 unreviewed fallback. The future attempt service must generate/store a private random seed,
 persist public paper and private keys separately and enforce authorization/submission.
+
+
+Publication checkpoint: question/rubric/bank persistence, safe metadata routes, exact
+curriculum/rubric membership, duplicate-stem claims and atomic immutable UUID/audit gates
+are implemented and tested. See ASSESSMENT_PUBLICATION and M05_PUBLICATION_CHECKS. A
+complete question bank/publisher UI is not implied. Next work is step3 trusted attempts.

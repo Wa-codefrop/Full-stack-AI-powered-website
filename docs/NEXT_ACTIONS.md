@@ -1,21 +1,20 @@
-# Next actions — M05 assessments
+# Next actions — M05 trusted attempts
 
-ADR-010 records the owner's instruction to proceed without API keys. M04's tested
-checkpoint merged through protected PR 15; develop 6ad3c84 exact CI 47523261139 passed.
-No M04 completion tag; real-provider verification/closure remain deferred. Do not block
-M05 coding on credentials/model/spend. Main remains the verified M03 release.
+Owner ADR-010 defers API keys and real-model verification. Continue M05 with synthetic
+providers; no key/model/spend request is needed for normal coding. M04 closure remains
+unverified; main/completion tags stay M03. No deployment or partial completion tags.
 
-1. Finish M05 initial-core regression, evidence and staged/secrets review; commit/push,
-   verify exact remote required CI and create a draft PR. No milestone completion claim.
-2. Implement capability-gated immutable question/rubric/bank publication and atomic audit,
-   membership/provenance/duplicate validation. Then persist owner-bound attempts/version
-   snapshots, server timer/expiry/answer/flag/submission races and post-submit key release.
-3. Continue complete M05 plan: trusted checkpoint/mastery/diagnostic evidence, legacy
-   weighted profile, Part B AI lock/double-evaluation/quote/flag/moderation, all exam and
-   history UI, content reporting and meaningful security/accessibility/regression gates.
+1. Review/publish current persistent-publication checkpoint and verify exact remote CI;
+   update existing draft PR 16. Prior core 57c5946 remote SHA / push CI 47524229847 /
+   PR CI 47524300271 are verified. Do not infer this checkpoint's publication from prose.
+2. Implement owner-bound version-pinned attempts and server timestamps/deadlines, revision/
+   UUID/answer/flag handling, explicit/automatic submission races and post-submit key release.
+   Question/rubric/bank versions, permissions, immutable audit and source/ref checks exist.
+3. Complete checkpoint/mastery/diagnostic evidence, legacy weighted mocks, Part B AI lock,
+   quote-evidenced double evaluation/moderation and accessible exam/history/reporting UI.
 
-Read M05_IMPLEMENTATION_PLAN, ASSESSMENT_ENGINE, M05_ASSESSMENT_REPORT and
-M05_ASSESSMENT_CHECKS. New core is internal, not an implemented HTTP exam service.
-Preserve development services/private records; QA ports are separate. No app/package
-edits during browser runs. M04 live evaluation remains in PROVIDER_EVALUATION for when
-owner configures it later. No paid activation, deployment, partial tags or main promotion.
+Read M05_IMPLEMENTATION_PLAN, ASSESSMENT_PUBLICATION, ASSESSMENT_ENGINE and
+M05_PUBLICATION_CHECKS. Local 398-case acceptance passes with all critical modules above
+90% branches. No full bank, attempt/timer/grader or exam UI is claimed yet. Preserve
+existing preview/emulators and private records; QA uses separate ports/ignored logs.
+M04 real model checks remain in PROVIDER_EVALUATION for later owner configuration.

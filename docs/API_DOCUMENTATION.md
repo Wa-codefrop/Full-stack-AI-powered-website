@@ -193,10 +193,15 @@ Earlier generic tutor/conversation paths in the M00 design inventory remain desi
 they are not additional working endpoints. M04 release/live-provider gates remain open.
 
 
-## M05 initial core boundary
+## M05 versioned publishing and bank metadata
 
-No assessment HTTP routes are implemented yet. Internal questions/blueprint/assembler
-modules and strict public assessment contracts are tested; ASSESSMENT_ENGINE.md records
-current behavior and private return values. Versioned bank/rubric publication, attempt
-ownership/submission/timer/score APIs and Part B AI denial are next work, not capabilities
-of the existing pattern-reference endpoint. Do not expose a private bank/assembler object.
+Implemented question/rubric/bank POST publication routes under /admin/assessment and
+publisher-only metadata GETs require verified assessment:publish. UUID replay/version
+immutability and audit are transactional. Objective answer keys/explanations are write-only
+and live in separate backend documents. Authenticated /assessment-banks listing/detail
+returns shared published metadata only. See ASSESSMENT_PUBLICATION.md and runtime OpenAPI
+for exact paths, schemas, pagination and error/status behavior. No question-preview/key-read
+API exists, including for publishers. The original M00 inventory remains design history.
+
+Student attempts/timers/submission/mastery and Part B APIs remain future M05 work. Do not
+serialize assembler's entire backend result or treat published metadata as a graded attempt.
