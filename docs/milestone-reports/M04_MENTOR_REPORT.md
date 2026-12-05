@@ -50,3 +50,8 @@ Real selected-provider quality, language accuracy, strict-output reliability, so
 usage/charges and provider terms evaluation remain a mandatory separate gate. Synthetic
 fixtures cannot establish those facts. No private real student data, paid service activation
 or cloud deployment has occurred. No M04 release/production readiness is claimed.
+
+Local dev startup repair is included in this draft: pre-build port checks/reuse, correct
+Express 5 listen-error handling and installed tsx watch. Fresh startup/proxy/shutdown and
+preservation of emulator data are verified in test-reports/DEV_STARTUP_CHECKS.md. This
+maintenance work does not satisfy the pending real-model or milestone release gates.

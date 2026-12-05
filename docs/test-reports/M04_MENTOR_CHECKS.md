@@ -76,3 +76,9 @@ emulator-launch failure and confirmed a healthy original suite. Fresh synthetic 
 API/Firestore/Storage operations and a clean Java 21 QA startup passed; fixtures alone
 were removed, existing services/data retained. These checks do not increase the 304-case
 product acceptance count or satisfy live-model evaluation. See EMULATOR_STARTUP_CHECKS.
+
+After the dev startup repair, the complete isolated Java 21 regression passed again:
+291 backend cases and thirteen Chromium journeys, 304 unique cases; coverage unchanged
+at lines 99.42%/branches 97.05%. Type/lint/format/build, secret scan, foundation and 30
+negative/private-artifact guards pass. Startup conflict/reuse/fresh-launch/shutdown checks
+are recorded separately in DEV_STARTUP_CHECKS; no product case count is inflated.

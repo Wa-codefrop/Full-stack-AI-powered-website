@@ -125,3 +125,18 @@ Java 25 deprecation warnings are separate: a fresh startup with installed Java 2
 without Unsafe warnings. No JDK installation or global default change was needed. Never
 restart an active suite merely to remove log noise while local accounts/keys are in use.
 See [executed startup diagnosis](test-reports/EMULATOR_STARTUP_CHECKS.md).
+
+## Development startup checks
+
+`npm run dev` checks web 5173 and API PORT (default 3001) before building. If both
+already serve CompetencyPrep, it prints the running URL and exits successfully without
+rebuilding or starting another copy. Partial occupancy or another service gives a clear
+port conflict and exits one. Stop the original dev terminal with Ctrl-C before changing
+startup settings or restarting; keep an existing emulator suite running to preserve data.
+
+Root .env remains optional and API-only: the launcher reads its PORT value but does not
+load its backend credentials into the browser process. An exported PORT overrides .env.
+The API uses the installed tsx watcher; actual bind failures now log server_start_failed
+and exit one. Successful startup alone logs server_started. The old native watcher
+shutdown assertion was reproduced and is avoided by the replacement watcher.
+See [executed dev startup checks](test-reports/DEV_STARTUP_CHECKS.md).

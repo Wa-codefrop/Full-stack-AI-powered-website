@@ -13,7 +13,7 @@ flowchart TB
   Policy --> Roadmap[COMPLETE M02: source curricula / preferences / roadmaps]
   Roadmap --> Graph[COMPLETE M03: evidence memory / graph / accessible list]
   Data --> Context[IN PROGRESS M04: private context / consent / quota / mentor]
-  Context --> Gemini[LOCAL connections + roadmap advice; PENDING mentor/private cache]
+  Context --> Gemini[LOCAL connections, roadmap advice, mentor/private cache; PENDING real-model evaluation]
   Graph --> Grade[PENDING M05: checkpoint / mock / mastery]
   Grade --> Revision[PENDING M06: revision / placement / personal analytics]
   Policy --> Files[PENDING M07: private quarantine / Storage / metadata]

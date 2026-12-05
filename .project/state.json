@@ -67,17 +67,17 @@
   "latestLocalTestStatus": {
     "status": "passed",
     "report": "docs/test-reports/M04_MENTOR_CHECKS.md",
-    "scope": "184 unit + 107 real Firebase integration + 13 Chromium = 304 unique functional cases; focused keyboard/visual follow-up passed; lines 99.42%, branches 97.05%; all critical mentor modules >=90% branches; live-provider/release gates pending",
+    "scope": "Dev startup repair: full isolated 184 unit + 107 real Firebase integration + 13 Chromium = 304 unique functional cases passed again; startup/duplicate/conflict/shutdown checks passed; coverage unchanged at lines 99.42%, branches 97.05%; live-provider/release gates pending",
     "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "84f27f361ab7d2bcc55e883c6ea778f5fbcc556a",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47499197747"
+    "commit": "ac41d6f12d612e2d63a713798328bd2f0fbef672",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47501749756"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "M04 source 84f27f361ab7d2bcc55e883c6ea778f5fbcc556a is remotely verified; push CI 47499197747 and PR CI 47499246569 passed. Draft PR 15 remains open pending selected real-model evaluation. This subsequent emulator-diagnosis documentation checkpoint needs its own exact remote/CI proof without self-embedding its SHA. No M04 release merge/tag.",
+  "githubSynchronizationStatus": "M04 source and emulator checkpoint ac41d6f are remotely verified; exact push CI 47501745961 and PR CI 47501749756 passed. The subsequent dev startup repair needs its own exact remote/CI proof without self-embedding its SHA. Draft PR 15 stays open pending real Claude/Gemini evaluation; no M04 release merge/tag.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -105,8 +105,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Use the healthy existing local emulator suite; duplicate development-port startup was reproduced and isolated QA startup passed. Complete selected Claude/Gemini model configuration/evaluation in PROVIDER_EVALUATION.md before M04 protected release gates or M05.",
-  "lastUpdateTimestamp": "2026-12-05T08:55:26.465879+00:00",
+  "recommendedNextAction": "Verify dev startup repair exact remote CI; use the restored preview and existing emulators. Complete selected Claude/Gemini exact model configuration/evaluation before M04 protected release gates or M05.",
+  "lastUpdateTimestamp": "2026-12-05T09:40:26.179875+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -151,7 +151,7 @@
   },
   "latestEnvironmentCheck": {
     "status": "passed",
-    "report": "docs/test-reports/EMULATOR_STARTUP_CHECKS.md",
-    "finding": "Duplicate emulator launch conflicts with the active preview ports; existing Auth/Firestore/Storage operations and isolated Java 21 QA startup pass. Development services and existing records preserved."
+    "report": "docs/test-reports/DEV_STARTUP_CHECKS.md",
+    "finding": "Fresh dev web/API/proxy, repeated no-build reuse, invalid/partial-port rejection, API bind failure exit one and clean tsx shutdown passed. Owned web/API restarted; existing emulators/accounts/keys preserved. Emulator diagnosis remains in EMULATOR_STARTUP_CHECKS.md."
   }
 }

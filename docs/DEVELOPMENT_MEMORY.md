@@ -449,3 +449,22 @@ student/provider-record inspection, rules override, data reset or dependency ins
 M04 source 84f27f361ab7d2bcc55e883c6ea778f5fbcc556a and exact push/PR CI verified;
 draft PR 15 remains pending real Claude/Gemini evaluation. Updated resume state from
 publication to provider evaluation. Detailed diagnosis: EMULATOR_STARTUP_CHECKS.
+
+## Dev startup repair — 2026-12-05
+
+Reproduced duplicate web port 5173, misleading Express 5 listen success on API bind
+failure, and native Node watcher assertion during controlled shutdown. Root dev now
+checks ports before rebuilding, reuses a responding existing app, and fails clearly on
+partial/foreign occupancy. API bind errors log sanitized PORT_IN_USE and exit one;
+installed tsx replaces native watch without dependency changes. Fresh start, web/API/proxy
+health, repeat without rebuild, invalid/partial configuration and clean shutdown pass.
+Only confirmed owned web/API processes were restarted; emulators/accounts/keys preserved.
+Current preview is http://127.0.0.1:5173 with log /tmp/competencyprep-dev-fixed-preview.log.
+Read test-reports/DEV_STARTUP_CHECKS.md for regression evidence. Prior emulator checkpoint
+ac41d6f exact push CI 47501745961 and PR CI 47501749756 passed; verify this repair's own
+publication externally. Draft PR 15 and real Claude/Gemini evaluation remain pending;
+no M04 release/tag or M05 work.
+
+Post-repair full regression passed: 184 unit + 107 isolated Firebase integration + 13
+Chromium = 304 unique cases, unchanged 99.42% line/97.05% branch coverage. Type/lint/
+format/build, secret scan, foundation and 30 negative/private-artifact guards pass.
