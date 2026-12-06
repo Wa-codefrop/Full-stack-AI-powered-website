@@ -502,7 +502,7 @@ persistence/attempts/mastery/Part B/UI are implied; next immutable publication w
 
 ## M05 persistent bank/rubric publication — 2026-12-05
 
-Verified core57c5946 exact remote, push CI47524229847 / PR CI47524300271 and draft PR16.
+Verified core57c5946 exact remote, push CI47524229847 / PR CI47524300271 and draft PR 16.
 Added protected publication/metadata APIs, immutable version/replay/audit transactions,
 normalized-stem claims, exact curriculum/topic/rubric checks and separate objective keys.
 All ten formats now have reviewed persistent definitions. Private keys/material never
@@ -511,7 +511,7 @@ Source index exemptions are not cloud deployment. QA fixtures use actual emulato
 
 398 unique cases passed:254 unit +131 Firebase +13 existing Chromium. First run passed
 396, but direct contract branches84.21% exposed missing boundary checks. Added direct
-selection/count cases and stronger replay/replica assertions; final contracts100%, new
+selection/count cases and stronger replay/replica assertions; final contracts 100%, new
 repository95.91%, overall97.12% branches. No thresholds/timeouts/functional assertions
 weakened. Strict fixture ref objects and test typing issues corrected. No package or
 provider call. See M05_PUBLICATION_CHECKS for exact scope; next trusted owner attempts.
@@ -582,3 +582,31 @@ using disjoint references reached the intended422 rejection. Expectations were r
 the full rerun passed on unchanged app code. Foundation3903/30 negative-private guards,
 secrets and high-severity audit passed. Known 14 moderate tooling findings/build warnings
 remain. No source/app/package edit during browser QA; exact current CI remains external.
+
+
+## M05 owner checkpoint sessions — 2026-12-06
+
+Verified approved definitions 570d79a exact remote and CI 47632558888/47632563058. Added
+separate owner session contracts/store/APIs with actual approved source and owned-memory
+map/prerequisite checks, pinned questions/rubrics/keys, UUID/revision response saves,
+fixed server timing and transactional immutable objective submission. Practical review
+stays pending and no M03 receipt/mastery/unlock is emitted. Source validation is shared
+without impersonating a curriculum admin. Common response/immutable-paper helpers now
+accept the two explicit domain state types; practice's public flags/policy stay unchanged.
+
+369 unit cases pass; first actual backend572 cases pass (203 Firebase),38 new. Type/lint/
+format/build/extra test typing pass after Supertest helper types were narrowed to object.
+Browser/final review is running, including existing memory-map identifier semantics.
+Exact results/findings belong in M05_CHECKPOINT_SESSION_CHECKS. Private fixtures only,
+no provider key/call, new dependency, deployment or code execution. Next trusted practical
+evaluator/results and atomic M03 receipts; all remaining M05 scope stays explicit.
+
+Final owner-session acceptance passes 586 unique cases (369 unit + 204 Firebase +13
+Chromium), 39 new. Source/policy/routes/contracts 100%; service 96.96% branches/100% lines;
+repository 93.33% branches/97.36% lines; global 99.26% lines/96.87% branches. Review caught
+lowercasing of M03 map IDs; preserving the existing opaque ID fixed compatibility. A real
+uppercase-map issue/read/retry/rebinding regression passes. Individually valid large
+questions exercise aggregate paper bounds. First full 585 passed before the fix; final
+full 586 passed afterward. All static/secret/dependency gates passed. No app/package edit
+during browser QA, private record access, dependency/provider call or deployment. New
+exact remote/CI evidence must remain external to its own commit; PR 16 stays draft.

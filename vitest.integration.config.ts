@@ -17,6 +17,8 @@ export default defineConfig({
         'packages/contracts/src/checkpoint.ts',
         'apps/api/src/assessments/checkpoint-grading.ts',
         'apps/api/src/assessments/checkpoint-{policy,repository,service,routes}.ts',
+        'apps/api/src/assessments/checkpoint-session-{policy,repository,service,routes}.ts',
+        'packages/contracts/src/checkpoint-session.ts',
         'apps/api/src/assessments/attempt-{paper,policy,repository,service,routes}.ts',
         'apps/api/src/mentor/{policy,context,repository,service,routes}.ts',
         'packages/contracts/src/mentor.ts',

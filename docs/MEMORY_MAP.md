@@ -14,7 +14,7 @@ flowchart TB
   Roadmap --> Graph[COMPLETE M03: evidence memory / graph / accessible list]
   Data --> Context[IN PROGRESS M04: private context / consent / quota / mentor]
   Context --> Gemini[LOCAL connections, roadmap advice, mentor/private cache; PENDING real-model evaluation]
-  Graph --> Grade[IN PROGRESS M05: banks + timed practice + checkpoint grading / approved definitions; trusted receipts and Part B pending]
+  Graph --> Grade[IN PROGRESS M05: banks + practice + approved owner checkpoint sessions; practical receipts and Part B pending]
   Grade --> Revision[PENDING M06: revision / placement / personal analytics]
   Policy --> Files[PENDING M07: private quarantine / Storage / metadata]
   Files --> Worker[PENDING M08: queue / supervisor / restricted converter]

@@ -2,7 +2,8 @@
 
 M05 now persists immutable curriculum-approved checkpoint definitions. This connects the
 previous grading core's requirement validation to protected publication/inspection APIs
-and safe shared metadata. It does not issue student checkpoints, grade submitted work,
+and safe shared metadata. Owner checkpoint session APIs are now documented in CHECKPOINT_SESSIONS.md. This
+publication module does not grade practical work,
 call a provider, write M03 evidence or unlock topics. Existing practice stays ineligible
 for mastery. The full remainder stays in M05_IMPLEMENTATION_PLAN.
 
@@ -57,7 +58,7 @@ orphan request/audit records fail closed. Direct client Firestore access remains
 even to publishers. Definition payload index exemption is source configuration only;
 no cloud indexes, deployment, paid resources, provider request or code execution occurred.
 
-Next implement protected owner checkpoint issuance and pinned snapshots, authorized
+Owner checkpoint issuance/pinned snapshots now exist. Next implement authorized
 immutable evaluator records/results and atomic M03 evidence receipts. Calculation pass
 alone cannot bypass M03 approved policy, scored revision, consistency or prerequisites.
 Evidence: test-reports/M05_CHECKPOINT_PUBLICATION_CHECKS.md.

@@ -32,6 +32,8 @@ import { assessmentAttemptRoutes } from './assessments/attempt-routes.js';
 import type { AssessmentAttemptService } from './assessments/attempt-service.js';
 import { checkpointRoutes } from './assessments/checkpoint-routes.js';
 import type { CheckpointService } from './assessments/checkpoint-service.js';
+import { checkpointSessionRoutes } from './assessments/checkpoint-session-routes.js';
+import type { CheckpointSessionService } from './assessments/checkpoint-session-service.js';
 
 type Dependencies = {
   config: AppConfig;
@@ -47,6 +49,7 @@ type Dependencies = {
   assessmentBanks?: AssessmentBankService;
   assessmentAttempts?: AssessmentAttemptService;
   checkpoints?: CheckpointService;
+  checkpointSessions?: CheckpointSessionService;
 };
 export function createApp({
   config,
@@ -61,6 +64,7 @@ export function createApp({
   assessmentBanks,
   assessmentAttempts,
   checkpoints,
+  checkpointSessions,
   logger = pino({ level: 'info' }),
 }: Dependencies) {
   const app = express();
@@ -161,6 +165,7 @@ export function createApp({
   if (assessmentBanks) protectedApi.use(assessmentBankRoutes(assessmentBanks));
   if (assessmentAttempts) protectedApi.use(assessmentAttemptRoutes(assessmentAttempts));
   if (checkpoints) protectedApi.use(checkpointRoutes(checkpoints));
+  if (checkpointSessions) protectedApi.use(checkpointSessionRoutes(checkpointSessions));
   app.use('/api/v1', protectedApi);
   app.use((_req, _res, next) => next(new ApiError(404, 'NOT_FOUND', 'Resource not found.')));
   app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {

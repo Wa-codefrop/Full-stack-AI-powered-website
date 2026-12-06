@@ -28,6 +28,8 @@ import { attemptRepository } from './assessments/attempt-repository.js';
 import { assessmentAttemptService } from './assessments/attempt-service.js';
 import { checkpointRepository } from './assessments/checkpoint-repository.js';
 import { checkpointService } from './assessments/checkpoint-service.js';
+import { checkpointSessionRepository } from './assessments/checkpoint-session-repository.js';
+import { checkpointSessionService } from './assessments/checkpoint-session-service.js';
 
 export function firebaseServices(config: AppConfig) {
   if (config.local) {
@@ -133,13 +135,21 @@ export function firebaseServices(config: AppConfig) {
   const catalogue = curriculumCatalogue(db);
   const assessmentBankStore = assessmentBankRepository(db);
   const assessmentBanks = assessmentBankService(assessmentBankStore, catalogue);
-  const checkpoints = checkpointService(checkpointRepository(db), assessmentBankStore, catalogue);
+  const checkpointDefinitions = checkpointRepository(db);
+  const checkpoints = checkpointService(checkpointDefinitions, assessmentBankStore, catalogue);
   const assessmentAttempts = assessmentAttemptService(
     attemptRepository(db),
     assessmentBankStore,
     catalogue,
   );
   const memory = memoryService(memoryRepository(db), catalogue);
+  const checkpointSessions = checkpointSessionService(
+    checkpointSessionRepository(db),
+    checkpointDefinitions,
+    assessmentBankStore,
+    catalogue,
+    memory,
+  );
   const preferences = preferencesRepository(db);
   const roadmaps = roadmapService(
     roadmapRepository(db),
@@ -175,5 +185,6 @@ export function firebaseServices(config: AppConfig) {
     assessmentBanks,
     assessmentAttempts,
     checkpoints,
+    checkpointSessions,
   };
 }

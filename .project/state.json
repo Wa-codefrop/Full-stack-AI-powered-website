@@ -65,7 +65,9 @@
     "M05-ATTEMPTS-PUBLISH",
     "M05-CHECKPOINT-CORE-LOCAL",
     "M05-CHECKPOINT-CORE-PUBLISH",
-    "M05-CHECKPOINT-DEFINITIONS-LOCAL"
+    "M05-CHECKPOINT-DEFINITIONS-LOCAL",
+    "M05-CHECKPOINT-DEFINITIONS-PUBLISH",
+    "M05-CHECKPOINT-SESSIONS-LOCAL"
   ],
   "inProgressTaskIds": [
     "M05-CHECKPOINT-MASTERY"
@@ -82,18 +84,18 @@
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M05_CHECKPOINT_PUBLICATION_CHECKS.md",
-    "scope": "Approved checkpoint definitions: 24 new cases; 353 unit +181 Firebase integration +13 Chromium =547 unique cases. Critical publication modules100%; global lines99.27%, branches97%. Type/lint/format/build/strict test typing, foundation3903/30 guards/secrets/high-severity audit pass. Owner checkpoint issuance/evaluator/results/M03 receipts/UI remain pending.",
+    "report": "docs/test-reports/M05_CHECKPOINT_SESSION_CHECKS.md",
+    "scope": "Owner checkpoint sessions: 39 new cases; 369 unit +204 Firebase +13 Chromium =586 unique cases. Global lines99.26%, branches96.87%; policy/routes/contracts100%, repository93.33% branches, service96.96%. Full type/lint/format/build/strict typing, foundation3929/30 guards/secrets/high-severity audit pass. Exact M03 map-ID compatibility tested; practical evaluation/M03 receipts/UI remain pending.",
     "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "e3ee2b0a3cc768a0bfc8466a765a9febc5b0774a",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47624249196"
+    "commit": "570d79a9162cb6df2be72768238d4d060adc181b",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47632563058"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "Checkpoint grading core e3ee2b0 exact remote/tree and push/PR CI 47624244737/47624249196 passed. Current approved-definition checkpoint needs its own tested review/commit/push/exact CI on draft PR 16. Main/tags remain M03; M04 live proof owner-deferred.",
+  "githubSynchronizationStatus": "Approved definitions 570d79a exact remote/tree and push/PR CI47632558888/47632563058 verified. New owner checkpoint sessions need their own local acceptance/staged review/commit/push/exact CI on draft PR16. Main/tags remain M03; M04 live proof owner-deferred.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -122,8 +124,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Verify/publish approved checkpoint definitions, then implement owner-bound checkpoint issuance, immutable evaluator/results persistence and atomic M03 evidence receipts. Keep practice mastery-ineligible; actual corrective lessons/unlocks, Part B/legacy/UI remain.",
-  "lastUpdateTimestamp": "2026-12-06T09:18:19.375821+00:00",
+  "recommendedNextAction": "Finish/publish owner checkpoint session acceptance, then add authorized practical evaluation/results and atomic M03 evidence receipts; no direct mastery from submission. Preserve practice isolation and full remediation/unlock/legacy/Part B/UI scope.",
+  "lastUpdateTimestamp": "2026-12-06T10:49:38.332229+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -143,7 +145,8 @@
     "M05 persistent capability-gated immutable objective/subjective question, rubric and bank publication; separate keys, source/rubric validation, atomic UUID/stem/audit gates and metadata-only APIs; 398-case publication acceptance; timed-practice follow-on module now implemented, mastery/Part B/UI pending",
     "M05 owner-bound timed mixed-format and NSCT Part A-only practice attempts; pinned paper/key/result snapshots, saved answer/flag UUID/revision controls, server deadlines and transactional immutable objective submission/results; subjective grading/mastery/Part B/UI remain pending",
     "M05 internal checkpoint requirement/material validation and deterministic objective/practical criterion arithmetic; exact response/quote/version binding, human/AI labels and pending/corrective decisions; 523-case acceptance, no checkpoint APIs or memory receipts yet",
-    "M05 immutable curriculum-approved checkpoint definition publication/inspection and safe shared metadata/list APIs; exact source validation, canonical actor/UUID/version integrity and atomic approval audit; 547-case local acceptance, no owner checkpoint issuance/evaluation/M03 receipts yet"
+    "M05 immutable curriculum-approved checkpoint definition publication/inspection and safe shared metadata/list APIs; exact source validation, canonical actor/UUID/version integrity and atomic approval audit; 547-case local acceptance, no owner checkpoint issuance/evaluation/M03 receipts yet",
+    "M05 approved owner checkpoint issue/read/history/save/submit with owned M03 map/topic/prerequisite checks, pinned private/public material, fixed server deadlines and immutable objective results; 586-case acceptance, no practical grade/mastery/M03 receipt yet"
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-04T21:52:34.831073+00:00",

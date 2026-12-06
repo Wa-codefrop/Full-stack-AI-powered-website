@@ -31,16 +31,21 @@ export const checkpointResponseDigest = (text: string) =>
   createHash('sha256').update(text, 'utf16le').digest('hex');
 const invalid = () =>
   new ApiError(422, 'CHECKPOINT_MATERIAL_INVALID', 'Checkpoint questions or rubrics do not match.');
-function validateMaterial(input: CheckpointMaterial): CheckpointMaterial {
-  const definition = checkpointDefinitionSchema.parse(input.definition),
-    objective = z.array(bankQuestionSchema).min(1).max(50).parse(input.objective),
-    practical = z
-      .array(
-        z.object({ question: subjectiveQuestionSchema, rubric: assessmentRubricSchema }).strict(),
-      )
-      .min(1)
-      .max(10)
-      .parse(input.practical);
+export function validateCheckpointMaterial(input: unknown): CheckpointMaterial {
+  const parsed = z
+    .object({
+      definition: checkpointDefinitionSchema,
+      objective: z.array(bankQuestionSchema).min(1).max(50),
+      practical: z
+        .array(
+          z.object({ question: subjectiveQuestionSchema, rubric: assessmentRubricSchema }).strict(),
+        )
+        .min(1)
+        .max(10),
+    })
+    .strict()
+    .parse(input);
+  const { definition, objective, practical } = parsed;
   const all = [...objective, ...practical].map((entry) => entry.question);
   if (
     objective.length !== definition.objectiveQuestions.length ||
@@ -75,6 +80,14 @@ export function prepareCheckpoint(
   snapshot: Snapshot,
 ): CheckpointMaterial {
   requireCheckpointPublisher(identity);
+  return loadCheckpointMaterial(input, source, snapshot);
+}
+// Internal source validation; callers obtain definitions from the approved repository.
+export function loadCheckpointMaterial(
+  input: unknown,
+  source: unknown,
+  snapshot: Snapshot,
+): CheckpointMaterial {
   const definition = checkpointDefinitionSchema.parse(input),
     curriculum = curriculumSchema.safeParse(source);
   if (
@@ -122,7 +135,7 @@ export function prepareCheckpoint(
       throw invalid();
     return { question, rubric: found.rubric };
   });
-  return validateMaterial({ definition, objective, practical });
+  return validateCheckpointMaterial({ definition, objective, practical });
 }
 
 export function gradePractical(
@@ -188,7 +201,7 @@ export function gradeCheckpoint(
   answersInput: unknown,
   evaluationsInput: unknown,
 ) {
-  const { definition, objective, practical } = validateMaterial(material),
+  const { definition, objective, practical } = validateCheckpointMaterial(material),
     answers = checkpointAnswersSchema.parse(answersInput),
     evaluations = checkpointEvaluationsSchema.parse(evaluationsInput);
   for (const answer of answers) {

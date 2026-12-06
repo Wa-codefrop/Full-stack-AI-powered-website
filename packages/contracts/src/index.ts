@@ -27,3 +27,4 @@ export * from './mentor.js';
 export * from './assessment.js';
 export * from './assessment-attempt.js';
 export * from './checkpoint.js';
+export * from './checkpoint-session.js';

@@ -794,11 +794,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
-      "implementation": "apps/api/src/assessments/attempt-service.ts",
+      "designArtifact": "docs/CHECKPOINT_SESSIONS.md",
+      "implementation": "apps/api/src/assessments/checkpoint-session-service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11; see TEST_STRATEGY and milestone gate",
-      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
-      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending"
+      "testEvidence": "docs/test-reports/M05_CHECKPOINT_SESSION_CHECKS.md",
+      "status": "Partial M05: approved owner checkpoint issue/save/server timing/immutable objective submissions and isolated practice implemented; trusted practical evaluator/results/M03 receipts/corrective mentor/unlocks/UI pending"
     },
     {
       "id": "SR-11.1",
@@ -808,11 +808,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/CHECKPOINT_PUBLICATION.md",
-      "implementation": "apps/api/src/assessments/checkpoint-service.ts",
+      "designArtifact": "docs/CHECKPOINT_SESSIONS.md",
+      "implementation": "apps/api/src/assessments/checkpoint-session-service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11.1; see TEST_STRATEGY and milestone gate",
-      "testEvidence": "docs/test-reports/M05_CHECKPOINT_PUBLICATION_CHECKS.md",
-      "status": "Partial M05: immutable curriculum-approved checkpoint requirements/audit, safe metadata/inspection and internal objective/practical calculation tested; owner issuance/evaluator persistence/M03 receipts/corrective mentor/unlocks/UI pending"
+      "testEvidence": "docs/test-reports/M05_CHECKPOINT_SESSION_CHECKS.md",
+      "status": "Partial M05: approved owner checkpoint issue/save/server timing/immutable objective submissions and isolated practice implemented; trusted practical evaluator/results/M03 receipts/corrective mentor/unlocks/UI pending"
     },
     {
       "id": "SR-11.2",
@@ -822,11 +822,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
-      "implementation": "apps/api/src/assessments/attempt-service.ts",
+      "designArtifact": "docs/CHECKPOINT_SESSIONS.md",
+      "implementation": "apps/api/src/assessments/checkpoint-session-service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11.2; see TEST_STRATEGY and milestone gate",
-      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
-      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending"
+      "testEvidence": "docs/test-reports/M05_CHECKPOINT_SESSION_CHECKS.md",
+      "status": "Partial M05: approved owner checkpoint issue/save/server timing/immutable objective submissions and isolated practice implemented; trusted practical evaluator/results/M03 receipts/corrective mentor/unlocks/UI pending"
     },
     {
       "id": "SR-11.3",
@@ -3093,11 +3093,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
-      "implementation": "apps/api/src/assessments/attempt-service.ts",
+      "designArtifact": "docs/CHECKPOINT_SESSIONS.md",
+      "implementation": "apps/api/src/assessments/checkpoint-session-service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for versioned assessments and deterministic grading",
-      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
-      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending"
+      "testEvidence": "docs/test-reports/M05_CHECKPOINT_SESSION_CHECKS.md",
+      "status": "Partial M05: approved owner checkpoint issue/save/server timing/immutable objective submissions and isolated practice implemented; trusted practical evaluator/results/M03 receipts/corrective mentor/unlocks/UI pending"
     },
     {
       "id": "FR-010",
@@ -3372,11 +3372,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/CHECKPOINT_PUBLICATION.md",
-      "implementation": "apps/api/src/assessments/checkpoint-service.ts",
+      "designArtifact": "docs/CHECKPOINT_SESSIONS.md",
+      "implementation": "apps/api/src/assessments/checkpoint-session-service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for checkpoint 80% plus practical rubric gates",
-      "testEvidence": "docs/test-reports/M05_CHECKPOINT_PUBLICATION_CHECKS.md",
-      "status": "Partial M05: immutable curriculum-approved checkpoint requirements/audit, safe metadata/inspection and internal objective/practical calculation tested; owner issuance/evaluator persistence/M03 receipts/corrective mentor/unlocks/UI pending"
+      "testEvidence": "docs/test-reports/M05_CHECKPOINT_SESSION_CHECKS.md",
+      "status": "Partial M05: approved owner checkpoint issue/save/server timing/immutable objective submissions and isolated practice implemented; trusted practical evaluator/results/M03 receipts/corrective mentor/unlocks/UI pending"
     },
     {
       "id": "FR-029",

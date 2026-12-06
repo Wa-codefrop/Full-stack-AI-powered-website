@@ -161,3 +161,6 @@ transactional M03 receipts remain required integration gates. See CHECKPOINT_GRA
 
 
 Approved checkpoint publication derives authority from verified curriculum:publish in both service and repository. Immutable definition/UUID binding/content-free audit commit atomically; retries preserve original approval. Safe shared metadata omits question references and private content; protected inspection exposes requirement references only. Stored integrity and direct-client denial are tested. See CHECKPOINT_PUBLICATION.md. Student issuance/assessment receipts still require separate trusted integration.
+
+
+Owner checkpoint issuance loads only approved definitions and verifies owned M03 map/source/topic/prerequisite context; publishers have no private override. Students cannot set requirement/timer/grade fields. Private material is separate; state/material/submission integrity binds owner, pinned paper and responses. Server deadlines/revisions/UUIDs converge to one immutable objective result, with no active keys, practical grade or memory write. Direct-client denial and real Firebase race/ownership tests are in M05_CHECKPOINT_SESSION_CHECKS.

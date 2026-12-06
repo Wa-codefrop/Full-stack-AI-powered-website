@@ -6,6 +6,7 @@ import { memoryOpenapiPaths } from './memory/openapi.js';
 import { assessmentBankOpenapiPaths } from './assessments/bank-openapi.js';
 import { attemptOpenapiPaths } from './assessments/attempt-openapi.js';
 import { checkpointOpenapiPaths } from './assessments/checkpoint-openapi.js';
+import { checkpointSessionOpenapiPaths } from './assessments/checkpoint-session-openapi.js';
 const error = {
   description: 'Sanitized error envelope with error.code, error.message and requestId.',
 };
@@ -56,6 +57,7 @@ export const openapi = {
     ...assessmentBankOpenapiPaths,
     ...attemptOpenapiPaths,
     ...checkpointOpenapiPaths,
+    ...checkpointSessionOpenapiPaths,
     '/health': {
       get: {
         security: [],

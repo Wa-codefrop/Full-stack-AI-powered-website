@@ -36,8 +36,8 @@ students receive metadata only; no question/key-read API. All ten formats are su
 as reviewed definitions, with programming execution still disabled. Student attempt/timer/
 submission/mastery/Part B/exam UI work remains. No complete authored bank is fabricated.
 
-M05_PUBLICATION_CHECKS records398 unique cases:254 unit +131 Firebase +13 Chromium.
-Overall lines99.42%/branches97.12%; publication policy/service/routes/contracts100% branches,
+M05_PUBLICATION_CHECKS records398 unique cases:254 unit +131 Firebase + 13 Chromium.
+Overall lines99.42%/branches97.12%; publication policy/service/routes/contracts 100% branches,
 repository95.91%. Type/lint/format/build and strict extra test typing passed. No new
 package, real provider request or deployment. Previous checkpoint57c5946 remote SHA and
 push CI47524229847/PR CI47524300271 were verified; PR 16 remains draft. Verify this new
@@ -86,4 +86,16 @@ Approved-definition local acceptance passes 547 unique cases (353 unit + 181 Fir
 99.27%/branches97%. Full type/build/format/lint, strict test typing, foundation3903/30 guards,
 secrets and high-severity audit gates pass. Test-fixture correction and automatic-review
 timeout/retry are recorded, without lowered gates. Current exact remote CI must be
-verified externally after publication; PR16 stays draft and no partial tag is created.
+verified externally after publication; PR 16 stays draft and no partial tag is created.
+
+
+## Owner checkpoint session lifecycle — 2026-12-06
+
+Approved definitions 570d79a remote/tree and push/PR CI 47632558888/47632563058 passed. New protected owner sessions bind approved source to owned M03 map/topic/prerequisites, pin private/public material, save responses and enforce deadlines with immutable objective submission. Practical review stays pending; no memory write or mastery is claimed. First572 backend cases pass (369 unit + 203 Firebase),38 new; browser/final review is running. M05_CHECKPOINT_SESSION_CHECKS records evidence; remaining evaluator/receipt/remediation/legacy/Part B/UI scope stays explicit.
+
+Owner-session final acceptance passes 586 unique cases (369 unit + 204 Firebase +13
+Chromium), 39 new, on the memory-map identifier compatibility correction. New policy/
+routes/contracts 100% coverage; repository 93.33% branches and service 96.96%; global lines
+99.26%/branches 96.87%. Type/lint/format/build, strict test typing, foundation 3929/30 guards,
+secrets and high-severity audit pass. Existing tooling/chunk warnings remain explicit;
+full checkpoint grading/M03 receipts/remediation/Part B/legacy/UI scope is not complete.

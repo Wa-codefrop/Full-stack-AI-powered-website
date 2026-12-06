@@ -153,3 +153,6 @@ Part B, legacy profiles and later retention/erasure behavior in the design inven
 
 
 Actual checkpointDefinitionVersions now stores immutable canonical definition, hashes, safe metadata and private approval binding. checkpointDefinitionRequests binds actor/lowercase UUID to resource/content. Both and one auditEvents entry are transactional; direct client access denied. CHECKPOINT_PUBLICATION.md distinguishes implemented approval storage from future owner sessions/evaluations/receipts. Definition index exemption is source-only, not deployed.
+
+
+Actual users/{uid}/checkpointSessions, checkpointSessionMaterial and checkpointSessionSubmissions now persist immutable issued paper/private source and objective submission. Nested operations/events plus private/checkpointSessionQuota coordinate UUID/revision/time races, one active/100 saved sessions. All client reads/writes remain denied. State/material/result bindings are backend-only. Source index exemptions are not deployed; M03 evidence writes remain future integration. See CHECKPOINT_SESSIONS.md.

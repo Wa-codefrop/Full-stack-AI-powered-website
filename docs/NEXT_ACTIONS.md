@@ -1,20 +1,19 @@
 # Next actions — complete M05 assessments
 
-Owner ADR-010 defers API keys/live-model proof. Continue synthetic/local development;
-main/tags remain M03, M04 closure deferred. No deployment or partial completion tags.
+ADR-010 defers keys/live-model proof while coding continues. Main/tags remain M03;
+M04 closure deferred. No deployment or partial completion tag.
 
-1. Publish the verified approved-definition checkpoint (547 cases): staged review, commit/push
-   and exact CI on existing draft PR 16. Prior core e3ee2b0 exact remote/tree and push/PR
-   CI 47624244737/47624249196 passed. Read CHECKPOINT_PUBLICATION and its check report.
-2. Issue protected owner checkpoints from approved versions with immutable public/private
-   snapshots, server timing/saved responses, authorized evaluator/results persistence and
-   atomic M03 evidence receipts. Never promote practice or client grades to mastery.
-   Corrective mentor/practice and guided unlocks must respect all M03 approved-policy,
-   scored-revision, consistency and prerequisite criteria.
-3. Complete legacy weighted 100-question mocks, full Part B writing/AI denial/double-
-   evaluation/moderation safeguards, accessible exam/checkpoint/history/review UI,
-   diagnostics/content reporting and full security/accessibility/regression acceptance.
+1. Publish the verified owner-session checkpoint (586 cases): docs/staged secret review,
+   commit/push and exact CI on existing draft PR 16. Approved definitions 570d79a exact
+   remote/tree and push/PR CI 47632558888/47632563058 passed. Read CHECKPOINT_SESSIONS and
+   M05_CHECKPOINT_SESSION_CHECKS for working endpoints, storage and current limitations.
+2. Persist authorized practical evaluation provenance/consent/results with exact response/
+   version bindings and atomic M03 evidence receipts. Objective session submission alone
+   must never grant mastery. Preserve approved-policy, scored-revision, consistency and
+   prerequisite requirements; wire actual corrective mentor/practice and guided unlocks.
+3. Finish legacy weighted 100-question mocks and full Part B writing/AI denial/double-
+   evaluation/moderation, question reports, accessible exam/checkpoint/history UI and
+   complete security/accessibility/regression verification. Full scope stays in the plan.
 
-Definitions approve requirements; they do not issue, evaluate, remediate or unlock. Exact
-quote alignment is not semantic grading-quality proof. Preserve dev/private records and
-use separate QA ports/synthetic fixtures. Full scope remains in M05_IMPLEMENTATION_PLAN.
+Keep practice separate. Preserve private development records, isolated QA ports and
+unexecuted real-provider/cloud/privacy/restore/performance gates. No student code execution.

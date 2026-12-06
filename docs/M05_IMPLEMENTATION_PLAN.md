@@ -85,3 +85,6 @@ to continue development; real subjective model quality remains unverified under 
 
 
 Approved definitions checkpoint: protected immutable curriculum-publisher publication, audit/retry integrity and safe shared metadata/inspection now exist (CHECKPOINT_PUBLICATION). These persist requirements only; next implement protected owner issuance/timing, trusted evaluator/results and atomic M03 receipts. Full remedial/unlock/Part B/legacy/UI scope remains pending.
+
+
+Owner-session checkpoint: approved source/memory-map/prerequisite validation, pinned public/private questions/rubrics, server deadlines, saved responses/flags and immutable objective submissions now exist (CHECKPOINT_SESSIONS). Practical evaluation/results, atomic M03 receipts and actual remediation/unlocks remain next. Existing practice is not promoted to trusted checkpoint evidence. Full legacy/Part B/UI/report scope remains pending.

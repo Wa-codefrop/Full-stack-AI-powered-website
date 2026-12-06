@@ -5,13 +5,19 @@ import {
   type AttemptPatch,
   type AttemptResult,
   type AttemptState,
+  type AssessmentQuestion,
 } from '@competencyprep/contracts';
 import { ApiError } from '../domain.js';
 import { gradeObjective, type BankQuestion } from './questions.js';
 
 export const attemptDigest = (value: unknown) =>
   createHash('sha256').update(JSON.stringify(value)).digest('hex');
-export function immutableAttempt(state: AttemptState) {
+export function immutableAttempt<
+  T extends Pick<
+    AttemptState,
+    'answers' | 'flaggedQuestionIds' | 'revision' | 'status' | 'submittedAt' | 'submissionReason'
+  >,
+>(state: T) {
   const {
     answers: _a,
     flaggedQuestionIds: _f,
@@ -37,7 +43,13 @@ export function canonicalAttemptPatch(input: AttemptPatch) {
   result.flaggedQuestionIds?.sort();
   return result;
 }
-export function patchAttempt(state: AttemptState, input: AttemptPatch) {
+export function patchAttempt<
+  T extends {
+    questions: AssessmentQuestion[];
+    answers: AttemptAnswer[];
+    flaggedQuestionIds: string[];
+  },
+>(state: T, input: AttemptPatch) {
   const answers = new Map(state.answers.map((answer) => [answer.questionId, answer]));
   for (const answer of input.answers ?? []) {
     const q = state.questions.find((question) => question.id === answer.questionId);

@@ -1,25 +1,25 @@
 # Active M05 handover — 2026-12-06
 
-Read AGENTS, ADR-010, state JSON, CURRENT_STATUS, NEXT_ACTIONS, M05_IMPLEMENTATION_PLAN,
-CHECKPOINT_PUBLICATION and M05_CHECKPOINT_PUBLICATION_CHECKS. No API keys are required
-to continue. M04 real proof/closure stays deferred; main/tags remain verified M03.
+Read AGENTS, ADR-010, state JSON, CURRENT_STATUS, NEXT_ACTIONS, CHECKPOINT_SESSIONS,
+M05_CHECKPOINT_SESSION_CHECKS and M05_IMPLEMENTATION_PLAN. Continue without API keys;
+M04 real verification/closure stays deferred. Main/tags remain M03; no deployment/tag.
 
-Checkpoint core e3ee2b0 exact remote/tree and push/PR CI 47624244737/47624249196 passed;
-draft PR 16 remains open. Banks/timed practice/internal grading work with explicit
-practice/mastery boundaries. The new approved-definition module persists immutable
-curriculum-publisher requirements with one atomic audit and actor/UUID/content binding.
-Protected inspection returns exact requirement references; shared metadata hides question
-content/references, approval identities and internal hashes. All direct client DB access
-remains denied. Full acceptance passes 547 cases (353 unit + 181 Firebase + 13 Chromium);
-publication modules100% coverage, global lines99.27%/branches97%. Type/lint/format/build,
-strict test typing, foundation/negative/private-file/secrets/high-severity audit pass. Record exact new CI externally.
+Approved definitions 570d79a exact remote/tree and push/PR CI 47632558888/47632563058 passed,
+draft PR 16. Owner checkpoint session implementation now pins approved question/rubric/
+private material and maps it to an owned M03 source/topic with prerequisites satisfied.
+Answers/flags, revision/UUID controls, fixed deadline expiry and immutable objective
+submission now exist. Practical review remains pending and no M03 evidence/unlock is
+written. Practice remains separate and mastery-ineligible.
 
-Next implement protected owner checkpoint issuance/timing, trusted evaluation/results
-persistence and atomic M03 receipts; passing arithmetic alone never grants mastery or
-bypasses M03 revision/consistency/prerequisites. Actual corrective lessons/unlocks, full
-Part B/legacy/UI remain. Preserve local private files/services, never edit app/package
-files during browser QA, and never create partial M04/M05 completion tags. Historical
-live-key-before-M05 instructions below are superseded by owner ADR-010.
+Final acceptance 586 cases (369 unit + 204 Firebase + 13 Chromium), 39 new, passes. Global
+lines 99.26%/branches 96.87%; new policy/routes/contracts 100%, repository 93.33% and service
+96.96% branches. Full type/lint/format/build/strict typing and required static/security gates
+pass. Preserve M03 map IDs exactly; do not case-fold foreign resource identifiers.
+Finish local evidence/staged review/commit/push/exact CI; then trusted practical evaluator/
+results and atomic M03 receipts. Keep policy/revision/consistency/prerequisite gates and
+full remedial/unlock/legacy/Part B/UI scope. Never edit app/package files during browser
+QA or touch private dev records. Historical live-key-before-M05 instructions below are
+superseded by owner ADR-010.
 
 ## Historical implementation details (superseded gate instructions defer to ADR-010)
 

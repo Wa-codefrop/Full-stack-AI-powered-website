@@ -225,3 +225,6 @@ See CHECKPOINT_GRADING.md for the calculator and pending integration boundaries.
 
 
 Approved checkpoint definition APIs now exist: publication/inspection under /admin/assessment/checkpoint-versions and safe metadata/discovery under /checkpoint-versions. Verified curriculum:publish gates approval/inspection; all four operations require token verification. CHECKPOINT_PUBLICATION.md and runtime OpenAPI document exact shapes/retries/errors. No checkpoint issuance/evaluation/score setter was added.
+
+
+Owner checkpoint sessions now expose five authenticated operations under /checkpoint-sessions: issue, read/history, save responses and submit. Inputs select an approved definition and owned memory map; the server owns requirements/timing/objective scores. Keys stay hidden while active; practical evaluation/M03 receipts are not enabled. See CHECKPOINT_SESSIONS.md and runtime OpenAPI.

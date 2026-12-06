@@ -66,8 +66,8 @@ route can submit them, no remediation lesson is automatically generated and no s
 memory is written. masteryAwarded remains false even for passed. M03 still requires its
 approved policy, revision evidence, consistency and prerequisite checks before mastery.
 
-Administrator publication/audit is now implemented. Next integrate owner-bound checkpoint issuance
-and timing, authorized evaluator provenance/consent, durable immutable results and atomic
+Administrator publication/audit and owner checkpoint sessions/timing are now implemented.
+Next integrate authorized evaluator provenance/consent, durable practical results and atomic
 M03 evidence receipts. Failed checkpoints need corrective mentor/practice orchestration;
 guided unlocks must respect all M03 criteria. Keep practice mastery-ineligible. Complete
 Part B/legacy mocks, reports and accessible exam/checkpoint UI remain in the M05 plan.

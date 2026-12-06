@@ -1,26 +1,28 @@
 # Current status — 2026-12-06
 
 M05 is In Progress on milestone/05-assessments. M00–M03 are verified Complete. Owner
-ADR-010 defers M04 real-provider verification/closure; main/tags remain M03. No deployment,
-paid activation or M04/M05 completion tag. Continue without requesting API keys.
+ADR-010 defers M04 live-provider verification/closure; main/tags remain M03. No paid
+activation, deployment or partial completion tag. Continue development without API keys.
 
-Checkpoint grading core e3ee2b0 exact remote/tree and push/PR CI 47624244737/47624249196
-passed, including 523 functional cases. Reviewed banks and owner timed-practice APIs
-remain implemented. Internal objective/practical grading never directly grants mastery.
+Approved definitions 570d79a exact remote/tree and push/PR CI 47632558888/47632563058 passed.
+Reviewed banks, separate practice APIs, grading core and curriculum-approved requirements
+are implemented. Draft PR 16 remains open; prior acceptance547 cases passed.
 
-Approved checkpoint definitions now persist behind verified curriculum:publish, with
-immutable versions, exact source/key/rubric validation, canonical actor/UUID/content
-bindings and one atomic approval audit. Four protected operations publish/inspect and
-share safe metadata/list results; no prompts, keys, approval identities or private
-bindings leave the API. See CHECKPOINT_PUBLICATION and CHECKPOINT_GRADING.
+New checkpoint session APIs issue approved material for an owned M03 map with source/
+topic/prerequisite checks. Papers/private keys/rubrics are pinned, answers/flags persist
+under revision/UUID controls, server deadlines are fixed and submission records one
+immutable objective result. Practical review stays pending and no M03 write/unlock occurs.
+Practice remains separate. See CHECKPOINT_SESSIONS and M05_IMPLEMENTATION_PLAN.
 
-Local acceptance passes 547 unique cases (353 unit + 181 Firebase + 13 Chromium),
-including 24 new cases. Publication modules measure 100% coverage; global lines99.27%/
-branches97%. Type/lint/format/build, strict test typing, foundation/negative/private-file/
-secrets/high-severity audit pass. M05_CHECKPOINT_PUBLICATION_CHECKS records setup findings. No app/package edits during browser QA; preserve private local files/services.
+Final acceptance passes 586 cases (369 unit + 204 Firebase + 13 Chromium), 39 new.
+Global lines 99.26%/branches 96.87%; session policy/routes/contracts 100%, service 96.96%
+branches and repository 93.33% branches. Full type/lint/format/build, strict test typing,
+foundation 3929/30 guards, secrets and high-severity audit pass. Existing-map UUID case is
+preserved; its actual M03 regression passes. M05_CHECKPOINT_SESSION_CHECKS records scope. No app/package
+edits during browser QA. Preserve private files/services and use isolated synthetic QA.
 
-Next integrate protected owner checkpoint issuance, saved responses/timing, trusted
-evaluation/results persistence and atomic M03 receipts. Practice remains mastery-ineligible;
-publication is not an issued/graded checkpoint. Actual corrective mentor/unlocks, legacy
-mocks, Part B safeguards, content reports and accessible exam UI retain their full scope.
-Known cloud/privacy/restore/performance and real-model quality gates remain unverified.
+Next add authorized immutable practical evaluation/results and atomic M03 receipts, then
+actual corrective mentor/unlocks, legacy 100-question mocks, full Part B safeguards,
+content reporting and accessible exam/history UI. Submission alone cannot satisfy M03
+approved-policy/revision/consistency/mastery criteria. Real-model/cloud/privacy/restore/
+performance gates retain explicit later verification; no production-readiness claim.
