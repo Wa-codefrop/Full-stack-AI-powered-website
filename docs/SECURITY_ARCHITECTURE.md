@@ -164,3 +164,27 @@ Approved checkpoint publication derives authority from verified curriculum:publi
 
 
 Owner checkpoint issuance loads only approved definitions and verifies owned M03 map/source/topic/prerequisite context; publishers have no private override. Students cannot set requirement/timer/grade fields. Private material is separate; state/material/submission integrity binds owner, pinned paper and responses. Server deadlines/revisions/UUIDs converge to one immutable objective result, with no active keys, practical grade or memory write. Direct-client denial and real Firebase race/ownership tests are in M05_CHECKPOINT_SESSION_CHECKS.
+
+
+## M05 evaluation and writing boundaries
+
+ASSESSMENT_EVALUATION and NSCT_PROMPT_EXAMS supersede earlier pending-M05 statements.
+Trusted submitted snapshots, consent, bounded selected-provider jobs and configuration
+fences produce labelled rubric observations; code computes marks. Immutable final
+checkpoint results and M03 receipts/topic/history/graph writes are atomic. Explicit
+checkpoint gate provenance prevents stricter rubric/threshold failures being treated as
+mastery by a more permissive numeric policy. Objective scoring never calls AI.
+
+One transactional private owner gate fences writing issuance against outbound AI leases
+across probes, mentor, roadmaps, grading and drafting. Candidate deadlines cannot be
+reset. Sampling is a private server draw, not a candidate-predictable identifier hash.
+Separate verified assessment:grade reviewers can inspect specified submitted assessment
+material through audited routes and cannot review themselves; personal notes/credentials/
+unrelated records remain outside that scope. Generic support/operations grants do not
+authorize these routes. Required moderation preserves original writing and both AI runs.
+
+Question reports bind issued owner/version IDs and never rewrite prior grades. Diagnostic
+preferences are backend-derived and preserved across editable preference replacement.
+All new collections retain denied direct client reads/writes and safe no-content logging.
+Local test evidence is M05_FINAL_ENGINE_CHECKS; live quality/human calibration, cloud IAM,
+account erasure/retention and locked-examination certification remain external gates.

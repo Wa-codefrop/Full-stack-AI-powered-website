@@ -114,6 +114,22 @@ function PreferencesForm({ state, onSaved }: { state: PreferencesState; onSaved:
       className="card preferences-form"
     >
       <h2>Your goals and availability</h2>
+      {state.diagnostic && (
+        <section>
+          <h3>Latest objective diagnostic</h3>
+          <p>{state.diagnostic.notice}</p>
+          <ul>
+            {state.diagnostic.byCourse.map((c) => (
+              <li key={c.id}>
+                {c.id}: {c.percentage ?? 'Pending'}%
+              </li>
+            ))}
+          </ul>
+          <Link to={`/assessments/practice/${state.diagnostic.attemptId}`}>
+            Review diagnostic paper
+          </Link>
+        </section>
+      )}
       <p>
         Every answer is optional. Leave a field blank to remove its saved answer.{' '}
         <Link to="/account">Edit your name in Account & security.</Link>

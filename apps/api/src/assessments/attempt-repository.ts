@@ -26,7 +26,7 @@ const rootSchema = z
   })
   .strict();
 const keysSchema = z
-  .object({ seed: hash, paperHash: hash, keys: z.array(bankQuestionSchema).max(70) })
+  .object({ seed: hash, paperHash: hash, keys: z.array(bankQuestionSchema).max(100) })
   .strict();
 const resultSchema = z
   .object({ result: attemptResultSchema, submitHash: hash.nullable() })

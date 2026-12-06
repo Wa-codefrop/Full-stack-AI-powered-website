@@ -71,6 +71,9 @@ export const evidenceInputSchema = z
     misconceptions: z.array(z.string().trim().min(1).max(200)).max(10),
     mistakes: z.array(z.string().trim().min(1).max(200)).max(10),
     gradingPolicyVersion: curriculumIdSchema,
+    // Trusted assessment services may record a failed stricter threshold/criterion gate.
+    // Omitted on older evidence; no student-facing API accepts graded evidence.
+    gateSatisfied: z.boolean().optional(),
   })
   .strict();
 export const memoryEvidenceSchema = evidenceInputSchema

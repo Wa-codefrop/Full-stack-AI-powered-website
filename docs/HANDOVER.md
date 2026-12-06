@@ -1,3 +1,36 @@
+# Active M05 handover — 2026-12-07
+
+Read AGENTS, ADR-010, state, CURRENT_STATUS, NEXT_ACTIONS, ASSESSMENT_EVALUATION,
+NSCT_PROMPT_EXAMS and M05_FINAL_ENGINE_CHECKS. Owner requested full M05. Remaining
+local workflows are implemented and accepted:665 unique cases (649 backend +16 Chromium),
+lines98.96% /branches96.33%; all new security/business modules exceed90% branches. Full
+build/strict typing/lint/format/foundation/guards/artifact/secrets/high-severity audit pass.
+Existing14 moderate tooling advisories and build warnings remain; no new dependencies.
+
+Full16-journey browser regression and final affected three journeys passed. Program/code
+question/answer/evidence indentation is preserved. Local QA logs: /tmp/m05-final-acceptance4.log,
+/tmp/m05-release-browser7.log, /tmp/m05-full-acceptance2.log. Screenshots are ignored in
+.local/diagnostics/screenshots. No app/package edits occurred during browser runs.
+
+Service entry points: checkpoint-evaluation, memory/checkpoint-evidence, ai/access/jobs,
+practice-evaluation, prompt-exam/grading, content-service and remediation. New record-digest
+sorts map keys while preserving arrays/exact text; old hashes/foreign M03 IDs remain intact.
+Stricter checkpoint gate flags survive policy changes without falsifying raw grades. The
+UI separates immutable objective submission from subsequent rubric/human feedback.
+
+Finish staged/secrets review, commit/push, exact head/tree/required CI and protected PR16
+integration. Prior c971a49 and PR CI47641780796 are verified; develop6ad3c84 is the M04
+checkpoint. Main/develop protections still enforce administrators/foundation with0 external
+approvals. Current GitHub refs/checks remain authoritative for documentation follow-ups.
+
+M04 live verification and M05 source human calibration/semantic-quality proof remain
+unexecuted; no completion tag, main release, paid activation/deployment or M06 start.
+Owner will add keys later; do not repeatedly ask. Source locked-client/no-internet
+certification and later cloud/privacy/restore/load gates are not proven by normal browser
+QA. No fabricated human labels or official question bank. Programming remains text-only.
+
+## Historical checkpoint notes (superseded by active status above)
+
 # Active M05 handover — 2026-12-06
 
 Read AGENTS, ADR-010, state JSON, CURRENT_STATUS, NEXT_ACTIONS, CHECKPOINT_SESSIONS,

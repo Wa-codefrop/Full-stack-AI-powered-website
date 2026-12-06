@@ -219,6 +219,20 @@ export function checkpointSessionRepository(db: Firestore, now = () => new Date(
   }
   return {
     get,
+    async submitted(tx: Transaction, uid: string, id: string) {
+      const bundle = await read(tx, uid, id);
+      if (bundle.record.state.status !== 'submitted')
+        throw new ApiError(
+          409,
+          'CHECKPOINT_ACTIVE',
+          'Submit this checkpoint before requesting evaluation.',
+        );
+      return {
+        state: bundle.record.state,
+        material: bundle.secret.material,
+        submissionHash: bundle.record.submissionHash!,
+      };
+    },
     async existing(uid: string, id: string, issueHash: string) {
       const doc = await target(uid, id).get();
       if (!doc.exists) return null;

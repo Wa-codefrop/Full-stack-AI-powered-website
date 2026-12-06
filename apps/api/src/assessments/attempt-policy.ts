@@ -106,7 +106,9 @@ const percentage = (score: Score) => ({
 export function gradeAttempt(state: AttemptState, keys: BankQuestion[]): AttemptResult {
   const total = empty(),
     courses = new Map<string, Score>(),
-    topics = new Map<string, Score>();
+    topics = new Map<string, Score>(),
+    attributes = new Map<string, Score>(),
+    levels = new Map<string, Score>();
   const answers = new Map<string, AttemptAnswer>(
     state.answers.map((answer) => [answer.questionId, answer]),
   );
@@ -134,6 +136,8 @@ export function gradeAttempt(state: AttemptState, keys: BankQuestion[]): Attempt
     for (const [map, id] of [
       [courses, question.courseId],
       [topics, question.topicId],
+      [attributes, question.graduateAttribute],
+      [levels, question.cognitiveLevel],
     ] as const) {
       const score = map.get(id) ?? empty();
       score.earnedUnits += grade.earnedUnits;
@@ -165,6 +169,8 @@ export function gradeAttempt(state: AttemptState, keys: BankQuestion[]): Attempt
       ...percentage(total),
       byCourse: [...courses].map(([id, score]) => ({ id, ...percentage(score) })),
       byTopic: [...topics].map(([id, score]) => ({ id, ...percentage(score) })),
+      byGraduateAttribute: [...attributes].map(([ga, score]) => ({ ga, ...percentage(score) })),
+      byCognitiveLevel: [...levels].map(([level, score]) => ({ level, ...percentage(score) })),
     },
     pendingSubjectiveCount,
     questions: reviews,

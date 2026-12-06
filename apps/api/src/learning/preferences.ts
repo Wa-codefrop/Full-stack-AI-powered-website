@@ -39,6 +39,7 @@ export function preferencesRepository(
         const next = preferencesStateSchema.parse({
           revision: previous.revision + 1,
           preferences: input.preferences,
+          ...(previous.diagnostic ? { diagnostic: previous.diagnostic } : {}),
           updatedAt: now(),
         });
         tx.set(ref(uid), next);

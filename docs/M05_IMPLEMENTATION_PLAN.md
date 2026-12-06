@@ -1,6 +1,6 @@
 # M05 assessment implementation plan — 2026-12-05
 
-Status: In Progress. Scope is the complete brief §§11–12, related onboarding/mentor/
+Status: local items1–7 implemented and accepted; publication/external closure In Progress. Scope is the complete brief §§11–12, related onboarding/mentor/
 memory/security clauses, ADR-008 active NSCT pattern and preserved legacy profile.
 ADR-010 authorizes M05 while live-provider verification/M04 closure remain deferred.
 Protected PR 15 integrated the M04 checkpoint into develop 6ad3c8481a72a7548a102aa07d7ad517dd870383;
@@ -88,3 +88,14 @@ Approved definitions checkpoint: protected immutable curriculum-publisher public
 
 
 Owner-session checkpoint: approved source/memory-map/prerequisite validation, pinned public/private questions/rubrics, server deadlines, saved responses/flags and immutable objective submissions now exist (CHECKPOINT_SESSIONS). Practical evaluation/results, atomic M03 receipts and actual remediation/unlocks remain next. Existing practice is not promoted to trusted checkpoint evidence. Full legacy/Part B/UI/report scope remains pending.
+
+
+## Final local integration — 2026-12-07
+
+Items1–7 now have actual service/UI/storage and mapped acceptance in
+ASSESSMENT_EVALUATION, NSCT_PROMPT_EXAMS and M05_FINAL_ENGINE_CHECKS.665 unique cases
+passed (649 backend +16 Chromium), with final affected browser reruns and strict static/
+security gates. Historical checkpoint notes above describe earlier partial delivery only.
+Normal protected publication/exact CI remains next. Live vendor/human calibration and
+release closure are unexecuted; no M05 completion tag, main promotion or M06 progression
+is implied. ADR-010 does not waive source requirements.

@@ -14,7 +14,7 @@ flowchart TB
   Roadmap --> Graph[COMPLETE M03: evidence memory / graph / accessible list]
   Data --> Context[IN PROGRESS M04: private context / consent / quota / mentor]
   Context --> Gemini[LOCAL connections, roadmap advice, mentor/private cache; PENDING real-model evaluation]
-  Graph --> Grade[IN PROGRESS M05: banks + practice + approved owner checkpoint sessions; practical receipts and Part B pending]
+  Graph --> Grade[IN PROGRESS M05: LOCAL M05: evaluation / memory gates / legacy and Part B / exam UI accepted; publication and external calibration pending]
   Grade --> Revision[PENDING M06: revision / placement / personal analytics]
   Policy --> Files[PENDING M07: private quarantine / Storage / metadata]
   Files --> Worker[PENDING M08: queue / supervisor / restricted converter]
@@ -40,3 +40,8 @@ ADR-008/SRC-10 is the active NSCT pattern; all 40 courses/163 CLOs/778 segments 
 imported. Historical 149-topic/53-day data remains separately selectable. Checklist study
 completion does not award mastery. M03 evidence graph is complete; M04 mentor is under verification; M05 actual diagnostic/
 exam/grading integration and later cloud resources remain pending. No deployment claim.
+
+
+2026-12-07: remaining local M05 workflows accepted across665 unique cases. See
+ASSESSMENT_EVALUATION, NSCT_PROMPT_EXAMS and M05_FINAL_ENGINE_CHECKS. No M05 completion
+tag or M06 start while required source/live closure proof remains unexecuted.

@@ -228,3 +228,36 @@ Approved checkpoint definition APIs now exist: publication/inspection under /adm
 
 
 Owner checkpoint sessions now expose five authenticated operations under /checkpoint-sessions: issue, read/history, save responses and submit. Inputs select an approved definition and owned memory map; the server owns requirements/timing/objective scores. Keys stay hidden while active; practical evaluation/M03 receipts are not enabled. See CHECKPOINT_SESSIONS.md and runtime OpenAPI.
+
+
+## M05 evaluation and examination integration — 2026-12-07
+
+ASSESSMENT_EVALUATION.md / NSCT_PROMPT_EXAMS.md supersede earlier pending-integration
+notes above. Runtime OpenAPI describes the implemented contracts. All routes use verified
+Firebase identity, no-store responses, strict bounded inputs and distributed API limits.
+
+- Own checkpoint evaluation GET {session}/evaluation and consented POST {session}/evaluate.
+  A verified distinct assessment:grade reviewer has audited GET review-material?ownerUid
+  and POST review under /admin/checkpoint-sessions/{id}. No student rating/score setter.
+- POST {session}/roadmap-proposal derives corrective work from a trusted failed checkpoint,
+  a matching own roadmap/revision and resume date. Normal roadmap approval remains required.
+- Own written-practice evaluation GET/POST and POST {attempt}/diagnostic under
+  /assessment-attempts; diagnostic summaries are server-derived. GET {attempt}/comparison
+  compares equivalent historical settings and explicitly preserves practice/official scope.
+- /prompt-tasks lists safe reviewed metadata; assessment:publish POST /admin/prompt-tasks
+  publishes immutable reviewed task/version/descriptors. POST /prompt-attempts starts a
+  trusted writing phase. Own GET/list, PUT {id}/responses and POST {id}/submit preserve
+  revisions/UUIDs/deadlines. GET/POST {id}/evaluation/evaluate operates only after submission.
+- Own GET /prompt-attempts/{id}/moderation returns an immutable human decision when present.
+  Verified assessment:grade GET /admin/prompt-moderation-queue and audited GET
+  /admin/prompt-attempts/{id}/review-material?ownerUid support separate human moderation;
+  POST /admin/prompt-attempts/{id}/moderation recomputes grades from human indicators.
+- Own POST/GET /assessment-reports accepts only an issued question reference. Verified
+  assessment:publish GET/PUT /admin/assessment/reports[/id] supports bounded review.
+  POST /admin/assessment/question-drafts requires explicit provider consent and returns
+  validated unreviewed proposals; original publication review/version/audit gates remain.
+
+AI requests may return423 WRITING_AI_LOCKED. Writing issuance can return409 AI_REQUEST_ACTIVE.
+No model, API key, URL, owner override, arbitrary timer, grades or mastery flag can be supplied
+through student evaluation/start inputs. Assessment job/day/token and writing/save/record
+limits are documented in ASSESSMENT_EVALUATION. No paid/live call was made during development.

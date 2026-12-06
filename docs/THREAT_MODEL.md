@@ -27,3 +27,12 @@ compromised dependency, AI provider failure and accidental operator error.
 Risk scoring uses likelihood/impact (low/medium/high), not unsupported quantitative
 claims. Every control remains unverified until its milestone tests execute. Revisit
 this model on new providers, public endpoints, formats, permissions and deployments.
+
+
+M05 revisits TM-02/03/06/09/14/15/16 with submitted owner snapshots, no student rating/score
+setter, independently computed grades, atomic memory receipts and explicit stricter-gate
+provenance. Shared writing/outbound transactions close start-versus-egress races. Private
+server moderation draws prevent candidate UUID choice bypassing sampling; required human
+review is capability-gated, distinct from the owner and audited. Versioned reports cannot
+rewrite grades. M05_FINAL_ENGINE_CHECKS maps local proof and explicitly unexecuted live
+model/human-calibration/locked-client/cloud/privacy/restore gates.

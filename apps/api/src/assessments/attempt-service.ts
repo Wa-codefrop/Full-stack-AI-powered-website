@@ -123,6 +123,44 @@ export function assessmentAttemptService(
           : null,
       };
     },
+    async compare(uid: string, id: unknown) {
+      const current = await repository.get(uid, z.string().uuid().parse(id));
+      if (!current.result)
+        throw new ApiError(409, 'ATTEMPT_ACTIVE', 'Submit the paper before comparing results.');
+      const page = await repository.list(uid, 100),
+        candidates = [];
+      for (const item of page.items) {
+        if (
+          item.id === current.id ||
+          item.status !== 'submitted' ||
+          item.startedAt >= current.startedAt
+        )
+          continue;
+        const previous = await repository.get(uid, item.id);
+        if (
+          previous.bank.id === current.bank.id &&
+          previous.bank.version === current.bank.version &&
+          previous.mode === current.mode &&
+          previous.programme === current.programme &&
+          previous.questions.length === current.questions.length &&
+          previous.durationSeconds === current.durationSeconds &&
+          previous.wrongAnswerPenaltyBps === current.wrongAnswerPenaltyBps
+        )
+          candidates.push(previous);
+      }
+      candidates.sort((a, b) => b.startedAt.localeCompare(a.startedAt));
+      const previous = candidates[0],
+        a = current.result.objective.percentage,
+        b = previous?.result?.objective.percentage;
+      return {
+        currentId: current.id,
+        previousId: previous?.id ?? null,
+        percentagePointChange:
+          a !== null && b !== null && b !== undefined ? Math.round((a - b) * 100) / 100 : null,
+        notice:
+          'Practice comparison requires the same bank/version, mode, programme, count, duration and penalty; randomized questions can still differ. A score change is not a measured change in mastery.',
+      };
+    },
   };
 }
 export type AssessmentAttemptService = ReturnType<typeof assessmentAttemptService>;

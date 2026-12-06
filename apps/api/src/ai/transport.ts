@@ -98,6 +98,7 @@ export function buildRequest(
   model: string,
   prompt: string,
   maxOutputTokens = 512,
+  temperature?: 0,
 ) {
   const headers: Record<string, string> = { 'Content-Type': 'application/json' };
   let path: string, body: object;
@@ -132,12 +133,24 @@ export function buildRequest(
       body = { model, max_tokens: maxOutputTokens, messages: [{ role: 'user', content: prompt }] };
       break;
   }
+  if (temperature !== undefined) {
+    if (provider.protocol === 'gemini')
+      body = { ...body, generationConfig: { maxOutputTokens, temperature } };
+    else body = { ...body, temperature };
+  }
   return { url: provider.baseUrl + path, headers, body };
 }
 
 export function providerTransport(fetcher: typeof fetch = fetch): ProviderTransport {
   return async (provider, key, model, prompt, options) => {
-    const request = buildRequest(provider, key, model, prompt, options?.maxOutputTokens ?? 512);
+    const request = buildRequest(
+      provider,
+      key,
+      model,
+      prompt,
+      options?.maxOutputTokens ?? 512,
+      options?.temperature,
+    );
     try {
       const response = await fetcher(request.url, {
         method: 'POST',

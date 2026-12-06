@@ -41,6 +41,7 @@ export function TopicDetails({
           Close details
         </Button>
         <h2>{node.name}</h2>
+        <Link to="/assessments">Take a reviewed assessment</Link>
         <p>{node.progress.explanation}</p>
         <p>
           {node.progress.studyMinutes} self-reported study minutes · {node.progress.attempts} scored
@@ -199,6 +200,7 @@ function MemoryDetailEditor({
       </dl>
       <h3>Recommended next action</h3>
       <p>{p.nextAction}</p>
+      <Link to="/assessments">Take a reviewed checkpoint or revision paper</Link>
       <h3>Prerequisites</h3>
       {detail.prerequisites.length ? (
         <ul>

@@ -1,3 +1,5 @@
+import { AssessmentsPage, AssessmentAttemptPage, PromptAttemptPage } from './pages/assessments';
+import { AssessmentAdminPage } from './pages/assessments/admin';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Navigate, Outlet, Route, Routes } from 'react-router-dom';
@@ -42,6 +44,10 @@ createRoot(document.getElementById('root')!).render(
                 <Route index element={<Dashboard />} />
                 <Route path="/account" element={<Account />} />
                 <Route path="/settings/ai" element={<AiSettings />} />
+                <Route path="/assessments" element={<AssessmentsPage />} />
+                <Route path="/assessments/admin" element={<AssessmentAdminPage />} />
+                <Route path="/assessments/prompt/:id" element={<PromptAttemptPage />} />
+                <Route path="/assessments/:kind/:id" element={<AssessmentAttemptPage />} />
                 <Route path="/exam-pattern" element={<ExamPattern />} />
                 <Route path="/preferences" element={<LearningPreferencesPage />} />
                 <Route path="/curriculum" element={<CurriculumPage />} />

@@ -1,3 +1,4 @@
+import { ownerTransport, type AiAccess } from '../ai/access.js';
 import type {
   AiProvider,
   MentorCreate,
@@ -32,6 +33,7 @@ export function mentorService(deps: {
   providers: AiProvider[];
   vault?: CredentialVault;
   transport: ProviderTransport;
+  access?: AiAccess;
   enabled?: boolean;
   now?: () => Date;
 }) {
@@ -194,10 +196,16 @@ export function mentorService(deps: {
             'Save your provider credential again.',
           );
         }
-        const response = await deps.transport(provider, key, connection.model, context.prompt, {
-          maxOutputTokens: limits.outputTokens,
-          timeoutMs: 45000,
-        });
+        const response = await ownerTransport(deps.access, identity.uid, deps.transport)(
+          provider,
+          key,
+          connection.model,
+          context.prompt,
+          {
+            maxOutputTokens: limits.outputTokens,
+            timeoutMs: 45000,
+          },
+        );
         const reply = validateReply(
           response.text,
           stage,

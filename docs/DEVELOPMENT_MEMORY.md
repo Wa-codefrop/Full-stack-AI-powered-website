@@ -616,3 +616,34 @@ Made the mixed-case fixture deterministic with a valid leading hex A, avoiding r
 on random UUID letters. No runtime code changed; full 586 local cases reran successfully
 (573 backend, 13 browser; 131.85 seconds/2.0 minutes). Test-only follow-up needs final exact
 head CI proof externally. Resume practical evaluator/results and atomic M03 receipts.
+
+
+## 2026-12-07 — complete local M05 workflows; final publication pending
+
+Owner explicitly requested full M05 completion. Implemented practical/human evaluations
+and atomic objective/practical/repeat-revision receipts, stricter checkpoint gate provenance
+in memory projection, corrective mentor/approval-based roadmap links, separate historical100
+and diagnostic modes, written-practice evaluation, Part B task/writing/AI lock/double evaluation/
+private moderation sampling/assessor queue, question proposals/reports and exam/history UI.
+The full intermediate635-backend/16-browser run passed. Dark inline links, navigation response
+handling and test locator races were fixed and tested. New recursive map-order digests keep
+Firestore ordering from invalidating new records; legacy hashes/foreign map IDs stay intact.
+Final post-review suite log is /tmp/m05-final-acceptance3.log. Record measured final coverage
+and publish only after all required local gates pass. M04 real provider proof remains owner-
+deferred; source human calibration/locked-client/cloud proof remains unexecuted. No fabricated
+ratings/official questions, no paid call/deployment, no M04/M05 completion tag or M06 start.
+
+
+Final local M05 acceptance:649 backend cases and16 prior/full browser journeys passed;
+final affected M05 journeys passed again with rubric evidence and code indentation.
+Unique total665, global lines98.96%/branches96.33%; critical new module branches92.30–100%.
+Legacy100 persistence/penalty/expiry, stricter memory gates, canonical map-order hashing,
+AI locks/budgets/races and audited distinct human moderation are real tested code. Final
+source build/strict typing/lint/format/static/security gates pass. Publishing/exact CI/
+protected PR16 integration remains next; no external calibration/tag/production claim.
+
+Staged review additionally corrected lastSuccessfulAt/revision scheduling: a numerical
+score that failed its explicit checkpoint gate no longer resets a successful revision date.
+The final full backend run passed649 cases (33 files), global branches96.33%; the final
+three affected browser journeys passed, with665 unique cases including the full prior16
+browser regression. Source/private-artifact/secrets review is complete; publish next.

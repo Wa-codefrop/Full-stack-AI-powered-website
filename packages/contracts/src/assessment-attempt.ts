@@ -14,6 +14,23 @@ export const attemptCreateSchema = z.discriminatedUnion('mode', [
   z
     .object({
       bank: assessmentVersionRefSchema,
+      mode: z.literal('diagnostic'),
+      questionCount: z.number().int().min(1).max(70),
+      durationMinutes: z.number().int().min(1).max(180),
+      wrongAnswerPenaltyBps: z.literal(0).default(0),
+    })
+    .strict(),
+  z
+    .object({
+      bank: assessmentVersionRefSchema,
+      mode: z.literal('legacy-weighted-mock'),
+      durationMinutes: z.number().int().min(1).max(180),
+      wrongAnswerPenaltyBps: z.number().int().min(0).max(10000).optional(),
+    })
+    .strict(),
+  z
+    .object({
+      bank: assessmentVersionRefSchema,
       mode: z.literal('practice'),
       questionCount: z.number().int().min(1).max(70),
       durationMinutes: z.number().int().min(1).max(180),
@@ -45,7 +62,7 @@ const patch = {
   expectedRevision: z.number().int().min(0).max(1001),
   answers: z
     .array(attemptAnswerSchema)
-    .max(70)
+    .max(100)
     .refine(
       (answers) => new Set(answers.map((a) => a.questionId)).size === answers.length,
       'Duplicate question response.',
@@ -53,7 +70,7 @@ const patch = {
     .optional(),
   flaggedQuestionIds: z
     .array(assessmentIdSchema)
-    .max(70)
+    .max(100)
     .refine((ids) => new Set(ids).size === ids.length, 'Duplicate question flag.')
     .optional(),
 };
@@ -91,7 +108,7 @@ export const attemptStateSchema = z
     bank: assessmentVersionRefSchema,
     curriculum: assessmentCurriculumRefSchema,
     title: z.string().min(1).max(160),
-    mode: z.enum(['practice', 'nsct-part-a-practice']),
+    mode: z.enum(['practice', 'nsct-part-a-practice', 'legacy-weighted-mock', 'diagnostic']),
     programme: programmeSchema.nullable(),
     blueprint: attemptBlueprintSchema.nullable(),
     policyVersion: z.literal('objective-practice-v1'),
@@ -105,10 +122,10 @@ export const attemptStateSchema = z
     submittedAt: z.string().datetime().nullable(),
     submissionReason: z.enum(['manual', 'deadline']).nullable(),
     revision: z.number().int().min(0).max(1001),
-    questions: z.array(assessmentQuestionSchema).min(1).max(70),
-    rubrics: z.array(assessmentRubricSchema).max(70),
-    answers: z.array(attemptAnswerSchema).max(70),
-    flaggedQuestionIds: z.array(assessmentIdSchema).max(70),
+    questions: z.array(assessmentQuestionSchema).min(1).max(100),
+    rubrics: z.array(assessmentRubricSchema).max(100),
+    answers: z.array(attemptAnswerSchema).max(100),
+    flaggedQuestionIds: z.array(assessmentIdSchema).max(100),
   })
   .strict();
 const aggregate = z
@@ -130,10 +147,18 @@ export const attemptResultSchema = z
     masteryAwarded: z.literal(false),
     overallPass: z.null(),
     objective: aggregate.extend({
-      byCourse: z.array(aggregate.extend({ id: assessmentIdSchema })).max(70),
-      byTopic: z.array(aggregate.extend({ id: assessmentIdSchema })).max(70),
+      byCourse: z.array(aggregate.extend({ id: assessmentIdSchema })).max(100),
+      byTopic: z.array(aggregate.extend({ id: assessmentIdSchema })).max(100),
+      byGraduateAttribute: z
+        .array(aggregate.extend({ ga: partAGraduateAttributeSchema }))
+        .max(4)
+        .optional(),
+      byCognitiveLevel: z
+        .array(aggregate.extend({ level: cognitiveLevelSchema }))
+        .max(4)
+        .optional(),
     }),
-    pendingSubjectiveCount: z.number().int().min(0).max(70),
+    pendingSubjectiveCount: z.number().int().min(0).max(100),
     questions: z
       .array(
         z
@@ -148,7 +173,7 @@ export const attemptResultSchema = z
           .strict(),
       )
       .min(1)
-      .max(70),
+      .max(100),
   })
   .strict();
 // Review fields exist only on an authoritative submitted attempt, never on bank/active DTOs.

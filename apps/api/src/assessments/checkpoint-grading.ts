@@ -61,7 +61,7 @@ export function validateCheckpointMaterial(input: unknown): CheckpointMaterial {
     ) ||
     practical.some(
       ({ question, rubric }) =>
-        !['practical', 'programming'].includes(question.kind) ||
+        !['practical', 'programming', 'interview'].includes(question.kind) ||
         !definition.practicalQuestions.some((ref) => same(ref, question)) ||
         !same(question.rubric, rubric) ||
         question.kind !== rubric.kind,

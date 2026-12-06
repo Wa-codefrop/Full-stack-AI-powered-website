@@ -1,3 +1,38 @@
+# M05 assessment report — local implementation accepted
+
+Date:2026-12-07. Status: local feature/security/regression implementation passed; overall
+M05 release closure In Progress. ADR-010 defers real Claude/Gemini testing and M04 closure;
+source human calibration/locked-client proof is unexecuted. Main/completion tags remain
+M03. No dependency install, paid provider call, deployment or next-milestone start.
+
+Students can take/reload/save/submit/review practice, historical100 and active NSCT papers.
+Approved topic checkpoints now record practical/human observations and atomic M03 evidence
+with explicit stricter gate provenance; guided unlocking retains policy/revision/consistency/
+prerequisite requirements. Failures provide rubric/answer feedback, corrective mentor links
+and source-bound roadmap proposals needing normal owner approval. Diagnostics preserve
+editable preferences. Questions/reports remain reviewed/versioned/audited and owner scoped.
+
+Part B pins reviewed task/descriptors, enforces a separate30-minute server phase and linked
+150-minute cap, fences all provider egress while writing, records two independent evaluations
+and recomputes source rubric levels/marks. Required human moderation includes flagged/borderline/
+privately sampled scripts; distinct assessor reads/decisions are audited. Official combined/pass
+rules are not invented. Normal browsers do not certify offline/locked examination conditions.
+
+M05_FINAL_ENGINE_CHECKS records665 unique passing cases, final backend649 plus16 browser
+journeys, and subsequent affected UI reruns. Global lines98.96%/branches96.33%; all new
+security/business modules exceed90% branches. Build/strict typing/lint/format, foundation/
+negative/artifact guards, secrets and high-severity audit pass. Existing14 moderate tooling
+advisories and bundle/compiler warnings remain. Canonical new-record hashes handle map order
+without rewriting old attempt/M03 hashes. Code/evidence whitespace is preserved in the UI.
+
+PR16 carries the complete local work; exact remote SHA/tree/required CI and normal protected
+integration remain publishing gates. Separate source/live/human-calibration closure proof
+remains unverified, and must not be replaced by a completion tag or synthetic observations.
+ASSESSMENT_EVALUATION, NSCT_PROMPT_EXAMS and ASSESSMENT_AUTHORING define actual APIs/storage/
+roles/limits and operating steps. Historical checkpoint evidence follows for audit context.
+
+## Historical checkpoint reports (superseded by current scope above)
+
 # M05 assessment report — core, publication and timed practice checkpoints
 
 Status: In Progress, not a completed exam engine. ADR-010 explicitly permits development

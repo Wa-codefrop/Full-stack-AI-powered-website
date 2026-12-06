@@ -1,3 +1,4 @@
+import { legacyCurriculum } from '../learning/legacy.js';
 import {
   assessmentQuestionSchema,
   type AttemptCreate,
@@ -49,7 +50,41 @@ export function prepareAttemptPaper(
   );
   let questions: AssessmentQuestion[],
     blueprint: AttemptState['blueprint'] = null;
-  if (input.mode === 'nsct-part-a-practice') {
+  if (input.mode === 'legacy-weighted-mock') {
+    if (
+      snapshot.bank.curriculum.id !== legacyCurriculum.id ||
+      snapshot.bank.curriculum.version !== legacyCurriculum.version
+    )
+      throw new ApiError(
+        400,
+        'LEGACY_SOURCE_REQUIRED',
+        'Historical weighted mocks require the separate legacy curriculum.',
+      );
+    questions = legacyCurriculum.courses.flatMap((course) => {
+      const count = course.weight.numerator / course.weight.denominator;
+      const candidates = objective.filter(
+        (q) => q.question.courseId === course.id && q.question.maxMarks === 1,
+      );
+      if (!Number.isInteger(count) || candidates.length < count)
+        throw new ApiError(
+          422,
+          'ASSESSMENT_COVERAGE_INSUFFICIENT',
+          'The bank cannot satisfy all ten historical subject quotas.',
+        );
+      return ordered(candidates, seed, (q) => q.question.id)
+        .slice(0, count)
+        .map((q) => q.question);
+    });
+    if (questions.length !== 100)
+      throw new ApiError(
+        503,
+        'LEGACY_PROFILE_INVALID',
+        'The historical course allocation is unavailable.',
+      );
+    questions = ordered(questions, seed, (q) => q.id).map((q) =>
+      'options' in q ? { ...q, options: ordered(q.options, seed, (o) => `${q.id}:${o.id}`) } : q,
+    );
+  } else if (input.mode === 'nsct-part-a-practice') {
     if (
       snapshot.bank.curriculum.id !== nsctCurriculum.id ||
       snapshot.bank.curriculum.version !== nsctCurriculum.version
@@ -85,14 +120,18 @@ export function prepareAttemptPaper(
       partBIncluded: false,
     };
   } else {
-    if (snapshot.entries.length < input.questionCount)
+    const candidates =
+      input.mode === 'diagnostic'
+        ? snapshot.entries.filter((e) => 'key' in e.publication)
+        : snapshot.entries;
+    if (candidates.length < input.questionCount)
       throw new ApiError(
         422,
         'ASSESSMENT_BANK_TOO_SMALL',
         'The reviewed bank has fewer questions than requested.',
       );
     questions = ordered(
-      snapshot.entries,
+      candidates,
       seed,
       (e) => `${e.publication.question.id}:${e.publication.question.version}`,
     )
@@ -108,6 +147,12 @@ export function prepareAttemptPaper(
         return question;
       });
   }
+  if (questions.filter((q) => 'rubric' in q).length > 10)
+    throw new ApiError(
+      422,
+      'SUBJECTIVE_PAPER_LIMIT',
+      'Choose at most ten written questions per paper for bounded evaluation.',
+    );
   const keys = questions.flatMap((q) => {
     const key = objective.find((entry) => entry.question.id === q.id);
     return key ? [bankQuestionSchema.parse({ ...key, question: q })] : [];
@@ -133,8 +178,11 @@ export function prepareAttemptPaper(
       policyVersion: 'objective-practice-v1',
       practiceOnly: true,
       masteryEligible: false,
-      durationSeconds: input.mode === 'practice' ? input.durationMinutes * 60 : 7200,
-      wrongAnswerPenaltyBps: input.mode === 'practice' ? input.wrongAnswerPenaltyBps : 0,
+      durationSeconds: input.mode !== 'nsct-part-a-practice' ? input.durationMinutes * 60 : 7200,
+      wrongAnswerPenaltyBps:
+        input.mode === 'practice' || input.mode === 'legacy-weighted-mock'
+          ? (input.wrongAnswerPenaltyBps ?? 0)
+          : 0,
       questions,
       rubrics,
     },

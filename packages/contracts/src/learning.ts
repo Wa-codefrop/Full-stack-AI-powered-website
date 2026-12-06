@@ -90,11 +90,26 @@ export const preferencesUpdateSchema = z
     preferences: learningPreferencesSchema,
   })
   .strict();
+export const diagnosticSummarySchema = z
+  .object({
+    attemptId: z.string().uuid(),
+    recordedAt: z.string().datetime(),
+    curriculum: z.object({ id: z.string(), version: z.string() }).strict(),
+    bank: z.object({ id: z.string(), version: z.string() }).strict(),
+    byCourse: z
+      .array(
+        z.object({ id: z.string(), percentage: z.number().min(0).max(100).nullable() }).strict(),
+      )
+      .max(100),
+    notice: z.string().max(1000),
+  })
+  .strict();
 export const preferencesStateSchema = z
   .object({
     revision: z.number().int().min(0),
     preferences: learningPreferencesSchema,
     updatedAt: z.string().datetime().nullable(),
+    diagnostic: diagnosticSummarySchema.optional(),
   })
   .strict();
 export type LearningPreferences = z.infer<typeof learningPreferencesSchema>;

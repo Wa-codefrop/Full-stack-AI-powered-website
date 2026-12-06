@@ -15,6 +15,13 @@ import {
 import { checkpointFixture } from '../fixtures/checkpoint.js';
 
 describe('checkpoint definition and source binding', () => {
+  it('accepts an approved interview rubric as the practical checkpoint component without executing work', () => {
+    const f = checkpointFixture(),
+      p = f.material.practical[0]!;
+    p.question.kind = 'interview';
+    p.rubric.kind = 'interview';
+    expect(gradeCheckpoint(f.material, f.answers, [f.evaluationEntry]).outcome).toBe('passed');
+  });
   it('uses explicit defaults and verified curriculum authority without modifying source inputs', () => {
     const f = checkpointFixture(),
       before = structuredClone({
@@ -434,8 +441,8 @@ describe('checkpoint decision cannot itself award mastery', () => {
     if (fault === 'rubric-version') p.rubric.version = 'v2';
     if (fault === 'rubric-kind') p.rubric.kind = 'short-answer';
     if (fault === 'non-practical') {
-      p.question.kind = 'interview';
-      p.rubric.kind = 'interview';
+      p.question.kind = 'short-answer';
+      p.rubric.kind = 'short-answer';
     }
     expect(() => gradeCheckpoint(m, f.answers, [])).toThrow(
       expect.objectContaining({ code: 'CHECKPOINT_MATERIAL_INVALID' }),

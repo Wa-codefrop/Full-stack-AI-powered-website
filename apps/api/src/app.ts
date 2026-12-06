@@ -1,3 +1,21 @@
+import {
+  assessmentRemediationRoutes,
+  type assessmentRemediationService,
+} from './assessments/remediation.js';
+import {
+  practiceEvaluationRoutes,
+  type practiceEvaluationService,
+} from './assessments/practice-evaluation.js';
+import {
+  assessmentContentRoutes,
+  type assessmentContentService,
+} from './assessments/content-service.js';
+import {
+  checkpointEvaluationRoutes,
+  type checkpointEvaluationService,
+} from './assessments/checkpoint-evaluation.js';
+import { promptExamRoutes, type promptExamService } from './assessments/prompt-exam.js';
+import type { AiAccess } from './ai/access.js';
 import { randomUUID } from 'node:crypto';
 import express, { type Request, type Response, type NextFunction } from 'express';
 import cors from 'cors';
@@ -50,6 +68,12 @@ type Dependencies = {
   assessmentAttempts?: AssessmentAttemptService;
   checkpoints?: CheckpointService;
   checkpointSessions?: CheckpointSessionService;
+  checkpointEvaluations?: ReturnType<typeof checkpointEvaluationService>;
+  promptExams?: ReturnType<typeof promptExamService>;
+  aiAccess?: AiAccess;
+  assessmentContent?: ReturnType<typeof assessmentContentService>;
+  practiceEvaluations?: ReturnType<typeof practiceEvaluationService>;
+  assessmentRemediation?: ReturnType<typeof assessmentRemediationService>;
 };
 export function createApp({
   config,
@@ -65,6 +89,12 @@ export function createApp({
   assessmentAttempts,
   checkpoints,
   checkpointSessions,
+  checkpointEvaluations,
+  promptExams,
+  aiAccess,
+  assessmentContent,
+  practiceEvaluations,
+  assessmentRemediation,
   logger = pino({ level: 'info' }),
 }: Dependencies) {
   const app = express();
@@ -157,6 +187,21 @@ export function createApp({
     }
     send(res, { status: 'ok' });
   });
+  if (aiAccess)
+    protectedApi.use(async (req, res, next) => {
+      if (
+        req.path.startsWith('/mentor') ||
+        req.path === '/me/ai-integration/test' ||
+        (req.method === 'POST' && req.path.startsWith('/roadmaps') && req.body?.aiConsent === true)
+      )
+        await aiAccess.assertAllowed((res.locals.identity as Identity).uid);
+      next();
+    });
+  if (assessmentRemediation) protectedApi.use(assessmentRemediationRoutes(assessmentRemediation));
+  if (practiceEvaluations) protectedApi.use(practiceEvaluationRoutes(practiceEvaluations));
+  if (assessmentContent) protectedApi.use(assessmentContentRoutes(assessmentContent));
+  if (checkpointEvaluations) protectedApi.use(checkpointEvaluationRoutes(checkpointEvaluations));
+  if (promptExams) protectedApi.use(promptExamRoutes(promptExams));
   if (aiIntegrations) protectedApi.use(aiIntegrationRoutes(aiIntegrations));
   if (preferences) protectedApi.use(learningRoutes(preferences, catalogue));
   if (roadmaps) protectedApi.use(roadmapRoutes(roadmaps));

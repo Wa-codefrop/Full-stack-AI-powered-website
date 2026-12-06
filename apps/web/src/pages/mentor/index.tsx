@@ -99,7 +99,7 @@ export function MentorPage() {
     [topicId, setTopicId] = useState(search.get('topicId') ?? ''),
     [mode, setMode] = useState<MentorCreate['mode']>('flexible'),
     [language, setLanguage] = useState<MentorCreate['language']>('English'),
-    [objective, setObjective] = useState(''),
+    [objective, setObjective] = useState(search.get('objective') ?? ''),
     [roadmapId, setRoadmapId] = useState(''),
     [consent, setConsent] = useState(initialConsent),
     [error, setError] = useState(''),
@@ -415,6 +415,13 @@ function Lesson({
             Reload saved lesson
           </Button>
         </div>
+      )}
+      {s.stage === 5 && (
+        <p className="notice">
+          To update assessed learning memory, take an approved{' '}
+          <Link to="/assessments">topic checkpoint</Link>. This lesson’s formative exercise provides
+          practice feedback.
+        </p>
       )}
       <div className="mentor-layout">
         <section className="mentor-reading" aria-label="Saved lesson responses">

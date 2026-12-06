@@ -25,6 +25,12 @@ export function assessmentAttemptRoutes(service: AssessmentAttemptService) {
       requestId: res.locals.requestId,
     }),
   );
+  router.get('/assessment-attempts/:id/comparison', async (req, res) =>
+    res.json({
+      data: await service.compare((res.locals.identity as Identity).uid, req.params.id),
+      requestId: res.locals.requestId,
+    }),
+  );
   router.put('/assessment-attempts/:id/responses', async (req, res) =>
     res.json({
       data: await service.change(

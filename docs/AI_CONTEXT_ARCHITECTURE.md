@@ -84,3 +84,13 @@ context invalidation. Generated summaries remain conversation content, never gra
 Private lesson deletion clears all content in one document; content-free usage metadata
 remains. Uploaded materials stay absent until M07. The strict selected-model evaluation
 and normal functional/security/CI/merge/tag gates are still required; no M04 completion.
+
+
+M05 now evaluates submitted checkpoint/written practice from only pinned question/rubric
+and exact answer data after explicit consent. It does not transmit personal notes, email,
+profiles or conversations. Owner/namespace/request and submission hashes fence private
+cache entries; selected configuration identity is rechecked at commit. Assessment-specific
+request/token limits are documented in ASSESSMENT_EVALUATION and are independent of the
+mentor budget. Writing locks every provider egress path. AI observations cannot set marks,
+mastery, roles or queries. Exact quote validation does not establish semantic judgment
+quality; actual provider compatibility and human calibration remain deferred/unverified.
