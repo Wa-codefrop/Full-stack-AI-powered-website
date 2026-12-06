@@ -794,11 +794,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/ASSESSMENT_PUBLICATION.md",
-      "implementation": "apps/api/src/assessments/bank-service.ts",
+      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
+      "implementation": "apps/api/src/assessments/attempt-service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11; see TEST_STRATEGY and milestone gate",
-      "testEvidence": "docs/test-reports/M05_PUBLICATION_CHECKS.md",
-      "status": "Partial M05: persistent reviewed question/rubric/bank publication, private keys, atomic audit/replay/source guards, objective calculator and NSCT assembly tested; student attempts/timers/mastery/Part B/UI pending"
+      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
+      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending"
     },
     {
       "id": "SR-11.1",
@@ -822,11 +822,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/ASSESSMENT_PUBLICATION.md",
-      "implementation": "apps/api/src/assessments/bank-service.ts",
+      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
+      "implementation": "apps/api/src/assessments/attempt-service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11.2; see TEST_STRATEGY and milestone gate",
-      "testEvidence": "docs/test-reports/M05_PUBLICATION_CHECKS.md",
-      "status": "Partial M05: persistent reviewed question/rubric/bank publication, private keys, atomic audit/replay/source guards, objective calculator and NSCT assembly tested; student attempts/timers/mastery/Part B/UI pending"
+      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
+      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending"
     },
     {
       "id": "SR-11.3",
@@ -850,11 +850,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/ASSESSMENT_PUBLICATION.md",
-      "implementation": "apps/api/src/assessments/assembler.ts",
+      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
+      "implementation": "apps/api/src/assessments/attempt-service.ts",
       "requiredTest": "ADR-008 versioned NSCT Part A approximate50–70/core-domain/cognitive-GA blueprint plus separate timed prompt rubric; deterministic scoring, owner isolation, immutable submissions and quote/human-review safeguards at M05",
-      "testEvidence": "docs/test-reports/M05_PUBLICATION_CHECKS.md",
-      "status": "Partial M05: persistent reviewed question/rubric/bank publication, private keys, atomic audit/replay/source guards, objective calculator and NSCT assembly tested; student attempts/timers/mastery/Part B/UI pending",
+      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
+      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending",
       "ownerSourceOverride": {
         "decision": "ADR-008",
         "sourceManifest": "docs/source/nsct-2027-framework.json",
@@ -3093,11 +3093,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/ASSESSMENT_PUBLICATION.md",
-      "implementation": "apps/api/src/assessments/bank-service.ts",
+      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
+      "implementation": "apps/api/src/assessments/attempt-service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for versioned assessments and deterministic grading",
-      "testEvidence": "docs/test-reports/M05_PUBLICATION_CHECKS.md",
-      "status": "Partial M05: persistent reviewed question/rubric/bank publication, private keys, atomic audit/replay/source guards, objective calculator and NSCT assembly tested; student attempts/timers/mastery/Part B/UI pending"
+      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
+      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending"
     },
     {
       "id": "FR-010",
@@ -3107,11 +3107,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/ASSESSMENT_PUBLICATION.md",
-      "implementation": "apps/api/src/assessments/assembler.ts",
+      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
+      "implementation": "apps/api/src/assessments/attempt-service.ts",
       "requiredTest": "ADR-008 versioned NSCT Part A approximate50–70/core-domain/cognitive-GA blueprint plus separate timed prompt rubric; deterministic scoring, owner isolation, immutable submissions and quote/human-review safeguards at M05",
-      "testEvidence": "docs/test-reports/M05_PUBLICATION_CHECKS.md",
-      "status": "Partial M05: persistent reviewed question/rubric/bank publication, private keys, atomic audit/replay/source guards, objective calculator and NSCT assembly tested; student attempts/timers/mastery/Part B/UI pending",
+      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
+      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending",
       "ownerSourceOverride": {
         "decision": "ADR-008",
         "sourceManifest": "docs/source/nsct-2027-framework.json",
@@ -3372,11 +3372,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/ASSESSMENT_PUBLICATION.md",
-      "implementation": "apps/api/src/assessments/bank-service.ts",
+      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
+      "implementation": "apps/api/src/assessments/attempt-service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for checkpoint 80% plus practical rubric gates",
-      "testEvidence": "docs/test-reports/M05_PUBLICATION_CHECKS.md",
-      "status": "Partial M05: persistent reviewed question/rubric/bank publication, private keys, atomic audit/replay/source guards, objective calculator and NSCT assembly tested; student attempts/timers/mastery/Part B/UI pending"
+      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
+      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending"
     },
     {
       "id": "FR-029",

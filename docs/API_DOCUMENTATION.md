@@ -203,5 +203,16 @@ returns shared published metadata only. See ASSESSMENT_PUBLICATION.md and runtim
 for exact paths, schemas, pagination and error/status behavior. No question-preview/key-read
 API exists, including for publishers. The original M00 inventory remains design history.
 
-Student attempts/timers/submission/mastery and Part B APIs remain future M05 work. Do not
+Timed practice attempts now exist; trusted checkpoint/mastery and Part B APIs remain future M05 work. Do not
 serialize assembler's entire backend result or treat published metadata as a graded attempt.
+
+
+## M05 timed owner practice attempts
+
+Five authenticated create/read/history/save/submit operations under /assessment-attempts
+now use version-pinned private/public snapshots, server deadlines and transactional result/
+quota/replay handling. Creation requires verified email. Keys/explanations are available
+only after authoritative manual/deadline submission; subjective responses remain pending.
+No trusted mastery is awarded by practice. See ASSESSMENT_ATTEMPTS.md and runtime OpenAPI
+for exact schemas, owner cursors, flags, revisions, quotas, error behavior and lazy expiry.
+The earlier publishing section does not represent the full current attempt capability.

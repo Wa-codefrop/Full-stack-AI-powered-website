@@ -515,3 +515,22 @@ selection/count cases and stronger replay/replica assertions; final contracts100
 repository95.91%, overall97.12% branches. No thresholds/timeouts/functional assertions
 weakened. Strict fixture ref objects and test typing issues corrected. No package or
 provider call. See M05_PUBLICATION_CHECKS for exact scope; next trusted owner attempts.
+
+
+## M05 timed practice attempts — 2026-12-05
+
+Verified publishing ee1406b exact remote and CI 47541810222/47541815042, existing draft PR 16.
+Added version-pinned owner practice attempts, fixed NSCT Part A-only/generic policies,
+separate key/result snapshots, saved answer/flag revision/UUID control, server deadlines,
+transactional finalization/quotas/events, safe post-submit review and own history/cursors.
+Practice never awards mastery; subjective work stays pending. No proactive expiry worker,
+exam UI, Part B or trusted checkpoint grade is implied. No provider key/call or dependency.
+
+First full run passed 431 backend/13 Chromium. Service coverage gaps prompted controlled
+real-database create-interleaving/source-corruption cases and a same-version curriculum
+topic integrity guard. Final backend acceptance passes 433 cases; accompanying browser
+traces exposed ERR_NETWORK_CHANGED during bootstrap for two journeys. Fresh full browser
+rerun passed all 13 journeys: 446 unique cases overall, lines 99.21%/branches 96.69%.
+M05_ATTEMPT_CHECKS records the interruption and successful rerun. Strict grading outcome types, test Identity import and
+Vitest each-table shape were corrected; assertions/timeouts/thresholds retained. Next full
+trusted checkpoint/mastery, legacy/Part B/UI work remains in the M05 implementation plan.

@@ -4,6 +4,7 @@ import { roadmapOpenapiPaths, roadmapOpenapiSchemas } from './roadmaps/openapi.j
 import { mentorOpenapiPaths } from './mentor/openapi.js';
 import { memoryOpenapiPaths } from './memory/openapi.js';
 import { assessmentBankOpenapiPaths } from './assessments/bank-openapi.js';
+import { attemptOpenapiPaths } from './assessments/attempt-openapi.js';
 const error = {
   description: 'Sanitized error envelope with error.code, error.message and requestId.',
 };
@@ -52,6 +53,7 @@ export const openapi = {
     ...memoryOpenapiPaths,
     ...mentorOpenapiPaths,
     ...assessmentBankOpenapiPaths,
+    ...attemptOpenapiPaths,
     '/health': {
       get: {
         security: [],

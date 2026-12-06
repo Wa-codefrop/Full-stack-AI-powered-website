@@ -55,11 +55,20 @@ official rounding rule. Exact 7.5% and25/3% per-course counts cannot all be inte
 Assembly uses an integral capacity flow from course quotas to joint-cell quotas, then
 private-seed question/option ordering. It rejects insufficient reviewed coverage without
 partial output. No independent cell/course selection, silent omission, AI counting or
-unreviewed fallback. The future attempt service must generate/store a private random seed,
-persist public paper and private keys separately and enforce authorization/submission.
+unreviewed fallback. The timed-practice service generates/stores a private random seed, persists public
+paper and private keys separately and enforces ownership/deadlines/submission. Trusted
+checkpoint, legacy mock and Part B policies remain separate work.
 
 
 Publication checkpoint: question/rubric/bank persistence, safe metadata routes, exact
 curriculum/rubric membership, duplicate-stem claims and atomic immutable UUID/audit gates
 are implemented and tested. See ASSESSMENT_PUBLICATION and M05_PUBLICATION_CHECKS. A
-complete question bank/publisher UI is not implied. Next work is step3 trusted attempts.
+complete question bank/publisher UI is not implied. Timed-practice issuance is described below; trusted checkpoint/mastery work remains.
+
+
+Timed-practice checkpoint: owner-bound snapshot issuance, generic mixed-format and NSCT
+Part A-only policy, saved answers/flags, server deadline/revision/UUID races, immutable
+objective grading and post-submit review now exist (ASSESSMENT_ATTEMPTS). This does not
+complete the trusted checkpoint/mastery, legacy100-question, Part B or exam UI scope. No
+proactive background expiry worker was enabled; valid server access materializes expiry
+using only accepted answers and the original deadline. Next steps retain the full plan.

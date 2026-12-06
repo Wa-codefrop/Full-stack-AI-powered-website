@@ -2,7 +2,8 @@
 
 M05 now persists reviewed question, rubric and bank versions. The source-backed assembler
 and deterministic calculator remain in ASSESSMENT_ENGINE.md. This is publication and
-metadata access, not an implemented student attempt/timer/grading UI.
+metadata access. Timed-practice APIs are documented in ASSESSMENT_ATTEMPTS.md;
+the student exam UI remains future work.
 
 ## API and permissions
 
@@ -74,5 +75,5 @@ Client Firestore rules continue to deny all access, including publishers. Releva
 index exemptions are source configuration only; no cloud indexes/rules were deployed.
 The M00 API/database inventories remain immutable design-baseline status documents; actual
 runtime routes and this storage supplement distinguish working code from planned entities.
-See test-reports/M05_PUBLICATION_CHECKS.md. Next is owner-bound attempts/timing/submission,
-not automatic mastery from a publication or a successful formative lesson.
+See test-reports/M05_PUBLICATION_CHECKS.md. Owner-bound timed practice attempts now use
+these versions (ASSESSMENT_ATTEMPTS.md); trusted mastery/Part B and exam UI remain next.

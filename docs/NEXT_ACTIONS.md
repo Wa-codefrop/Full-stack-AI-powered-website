@@ -1,20 +1,21 @@
-# Next actions — M05 trusted attempts
+# Next actions — complete M05 assessments
 
-Owner ADR-010 defers API keys and real-model verification. Continue M05 with synthetic
-providers; no key/model/spend request is needed for normal coding. M04 closure remains
-unverified; main/completion tags stay M03. No deployment or partial completion tags.
+Owner ADR-010 defers API keys/live-model proof. Continue with synthetic providers, retain
+that verification as unexecuted, and do not block coding on keys/model/spend. Main/tags
+stay M03; M04 closure remains deferred. No deployment or partial completion tag.
 
-1. Review/publish current persistent-publication checkpoint and verify exact remote CI;
-   update existing draft PR 16. Prior core 57c5946 remote SHA / push CI 47524229847 /
-   PR CI 47524300271 are verified. Do not infer this checkpoint's publication from prose.
-2. Implement owner-bound version-pinned attempts and server timestamps/deadlines, revision/
-   UUID/answer/flag handling, explicit/automatic submission races and post-submit key release.
-   Question/rubric/bank versions, permissions, immutable audit and source/ref checks exist.
-3. Complete checkpoint/mastery/diagnostic evidence, legacy weighted mocks, Part B AI lock,
-   quote-evidenced double evaluation/moderation and accessible exam/history/reporting UI.
+1. Publish the locally verified practice-attempt checkpoint (446 cases): staged review,
+   commit/push and exact required CI; update existing draft PR 16. Prior publishing ee1406b exact push/PR CI
+   47541810222/47541815042 passed. Verify the current checkpoint from GitHub metadata.
+2. Implement trusted checkpoint/practical rubric grading and M03 evidence/mastery integration
+   without promoting practice self-report, then legacy weighted 100-question mocks and full
+   Part B writing/AI denial/double-evaluation/quote/moderation safeguards.
+3. Build accessible exam/checkpoint/history/review UI, countdown/navigation/flags, diagnostics,
+   content reporting and complete security/accessibility/regression acceptance. Timed practice
+   backend now works, but no exam workspace or complete authored bank is claimed.
 
-Read M05_IMPLEMENTATION_PLAN, ASSESSMENT_PUBLICATION, ASSESSMENT_ENGINE and
-M05_PUBLICATION_CHECKS. Local 398-case acceptance passes with all critical modules above
-90% branches. No full bank, attempt/timer/grader or exam UI is claimed yet. Preserve
-existing preview/emulators and private records; QA uses separate ports/ignored logs.
-M04 real model checks remain in PROVIDER_EVALUATION for later owner configuration.
+Read M05_IMPLEMENTATION_PLAN, ASSESSMENT_ATTEMPTS, M05_ATTEMPT_CHECKS and the M05 report.
+Protect private key snapshots and never return them from active attempts. Expiry uses the
+original server deadline and last accepted answers; late save errors still commit expiry.
+Preserve development services/private records; QA uses separate ports/ignored logs. Full
+vendor/cloud/privacy/restore/performance gates retain their explicit later scope.

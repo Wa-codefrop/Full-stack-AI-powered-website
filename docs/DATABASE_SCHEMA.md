@@ -137,4 +137,16 @@ stem ownership; assessmentPublicationRequests binds actor/UUID/content for safe 
 Publication creates a content-free auditEvents record in the same transaction. All are
 client-denied; only safe bank metadata and publisher-only publication metadata have APIs.
 See ASSESSMENT_PUBLICATION.md for exact payloads, integrity and source-only index exemptions.
-The earlier entity table is the full design baseline; attempts remain unimplemented.
+The earlier entity table is the full design baseline; actual timed-practice storage is
+documented below. Trusted checkpoint/Part B storage remains future work.
+
+
+## Actual M05 practice attempt storage
+
+users/{uid}/assessmentAttempts now holds owner paper/state and server-only integrity
+bindings, with separate assessmentAttemptKeys and immutable assessmentAttemptResults.
+Nested operations/events keep content-free UUID/lifecycle metadata; private/assessmentAttemptQuota
+coordinates one active/100 saved records atomically. No mastery writes occur. All direct
+client access remains denied; source-only payload index exemptions were added, not deployed.
+ASSESSMENT_ATTEMPTS.md distinguishes actual practice storage from planned checkpoint,
+Part B, legacy profiles and later retention/erasure behavior in the design inventory above.

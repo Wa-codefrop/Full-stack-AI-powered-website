@@ -1,9 +1,11 @@
-# M05 assessment report — initial core checkpoint
+# M05 assessment report — core, publication and timed practice checkpoints
 
 Status: In Progress, not a completed exam engine. ADR-010 explicitly permits development
 while real Claude/Gemini evaluation and M04 release closure remain deferred. M00–M03
 verified release tags remain unchanged; M04 has no completion tag. Protected PR 15 M04
 checkpoint/develop 6ad3c84 CI 47523261139 passed before branching milestone/05-assessments.
+
+## Core checkpoint (historical scope)
 
 Implemented strict public question/answer and subjective rubric contracts; private reviewed
 key validation, safe DTOs and deterministic objective grading; source-backed NSCT integer
@@ -25,7 +27,7 @@ readiness is claimed. No completion tag or promotion to main for this partial ch
 Publication requires staged/secrets review, exact remote CI and a draft M05 PR.
 
 
-## Persistent publication checkpoint
+## Persistent publication checkpoint (historical scope)
 
 Question/rubric/bank versions and reviewed objective/subjective definitions now persist
 behind verified assessment:publish, with exact source/rubric membership, duplicate claims,
@@ -38,5 +40,23 @@ M05_PUBLICATION_CHECKS records398 unique cases:254 unit +131 Firebase +13 Chromi
 Overall lines99.42%/branches97.12%; publication policy/service/routes/contracts100% branches,
 repository95.91%. Type/lint/format/build and strict extra test typing passed. No new
 package, real provider request or deployment. Previous checkpoint57c5946 remote SHA and
-push CI47524229847/PR CI47524300271 were verified; PR16 remains draft. Verify this new
+push CI47524229847/PR CI47524300271 were verified; PR 16 remains draft. Verify this new
 checkpoint's own exact remote/CI metadata externally, without self-embedding its SHA.
+
+
+## Timed practice attempt checkpoint
+
+Practice attempts now issue owner-bound immutable question/rubric/key snapshots with a
+private random seed, save compatible answers/flags under UUID/revision controls and enforce
+server deadlines. Manual final edits and deadline finalization converge transactionally to
+one immutable result, quota release and lifecycle event. Objective totals/course/topic
+scores and post-submit review are backend-derived; subjective marks remain pending and
+practice never grants mastery. NSCT Part A-only practice fixes 120 minutes/no negative marks;
+Part B and overall pass/combined scoring are not invented. API/expiry details are in
+ASSESSMENT_ATTEMPTS.md. Actual exam UI/trusted checkpoint/Part B/legacy policies remain.
+
+M05_ATTEMPT_CHECKS records 446 unique cases (274 unit + 159 Firebase + 13 Chromium),
+99.21% lines/96.69% branches, full local gates and the browser interruption/rerun evidence.
+Previous publication ee1406b exact remote and push CI 47541810222 / PR CI 47541815042 passed;
+PR 16 remains draft. Verify this checkpoint's own external remote/CI proof after publication.
+No dependency, provider call, deployment, paid activation or partial completion tag.

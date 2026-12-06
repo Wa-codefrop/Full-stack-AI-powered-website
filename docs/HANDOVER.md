@@ -1,30 +1,26 @@
 # Active M05 handover — 2026-12-05
 
 Read AGENTS, ADR-010, state JSON, CURRENT_STATUS, NEXT_ACTIONS, M05_IMPLEMENTATION_PLAN,
-ASSESSMENT_PUBLICATION and M05_PUBLICATION_CHECKS. Owner explicitly deferred keys/live
-provider verification; continue coding without requesting them. M04 closure remains open,
-main/tags stay verified M03. M05 branch derives from protected PR15/develop6ad3c84 whose
-exact CI47523261139 passed. No partial completion tags or deployment.
+ASSESSMENT_ATTEMPTS and M05_ATTEMPT_CHECKS. Continue development without API keys as the
+owner explicitly requested. M04 closure remains deferred; main/tags remain verified M03.
+M05 derives from protected PR 15/develop 6ad3c84 with exact CI 47523261139 passed.
 
-M05 now has the tested grading/blueprint/assembly core AND persistent reviewed question,
-rubric and bank publication. Verified assessment:publish, source/rubric membership,
-immutable version/UUID/stem claims and audit are enforced. Metadata-only APIs never return
-questions/keys/explanations, including to publishers. Private keys are in answerKeys,
-separate from questionVersions. Firestore direct-client access remains denied. Source
-index exemptions are not deployed. No complete authored bank or publisher UI is claimed.
+Publishing is verified (ee1406b remote/push/PR CI 47541810222/47541815042, draft PR 16).
+Current practice attempt implementation pins paper/keys/policy, saves answers/flags under
+owner/revision/UUID controls, enforces deadlines and stores one immutable objective result.
+Active responses hide keys. Expiry finalizes on valid server access, not a background
+worker. Subjective work is pending and no mastery evidence/unlock is created. No exam UI,
+trusted practical grader, Part B AI lock/evaluation or legacy 100-question profile yet.
 
-398 unique functional cases pass:254 unit +131 Firebase +13 Chromium; overall branches
-97.12%, all critical publication modules above90%. Last tests strengthened direct public
-contract validation and replica/UUID-content scenarios without weakening assertions.
-The first browser run passed; only backend coverage was rerun after test-only additions.
-Never edit app/package files while browser checks run. Preserve live development services.
-
-Next: publish current checkpoint/exact CI/draft PR update, then implement owner attempts,
-version snapshots/server timers/submission, trusted mastery receipts and Part B/UI as
-planned. No assessed mastery or subjective grading is implied by immutable publication.
-Core57c5946 exact remote/push/PR CI verified; PR16 open. Verify current head's own proof
-from GitHub without self-embedding its SHA. ADR-010 continues to override historical
-live-key-before-M05 instructions below.
+Local acceptance: 446 unique cases, lines 99.21%/branches 96.69%; the trace-confirmed
+localhost interruption and successful full browser rerun are in M05_ATTEMPT_CHECKS.
+After finishing exact remote CI verification/publication,
+continue trusted checkpoint/mastery, complete Part B/legacy and UI scope. Do not serialize
+private snapshots, grade from client fields or reset deadlines on reload. All client
+Firestore access stays denied. Preserve preview/emulators/private records; finish builds
+before browser tests and never edit app/package files during their run. No paid activation,
+deployment or partial completion tags. Verify exact current head CI externally without
+self-embedding its SHA. Historical live-key-before-M05 instructions below are superseded.
 
 ## Historical implementation details (superseded gate instructions defer to ADR-010)
 

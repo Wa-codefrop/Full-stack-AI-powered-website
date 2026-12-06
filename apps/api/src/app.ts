@@ -28,6 +28,8 @@ import { mentorRoutes } from './mentor/routes.js';
 import type { MentorService } from './mentor/service.js';
 import { assessmentBankRoutes } from './assessments/bank-routes.js';
 import type { AssessmentBankService } from './assessments/bank-service.js';
+import { assessmentAttemptRoutes } from './assessments/attempt-routes.js';
+import type { AssessmentAttemptService } from './assessments/attempt-service.js';
 
 type Dependencies = {
   config: AppConfig;
@@ -41,6 +43,7 @@ type Dependencies = {
   memory?: MemoryService;
   mentor?: MentorService;
   assessmentBanks?: AssessmentBankService;
+  assessmentAttempts?: AssessmentAttemptService;
 };
 export function createApp({
   config,
@@ -53,6 +56,7 @@ export function createApp({
   memory,
   mentor,
   assessmentBanks,
+  assessmentAttempts,
   logger = pino({ level: 'info' }),
 }: Dependencies) {
   const app = express();
@@ -151,6 +155,7 @@ export function createApp({
   if (memory) protectedApi.use(memoryRoutes(memory));
   if (mentor) protectedApi.use(mentorRoutes(mentor));
   if (assessmentBanks) protectedApi.use(assessmentBankRoutes(assessmentBanks));
+  if (assessmentAttempts) protectedApi.use(assessmentAttemptRoutes(assessmentAttempts));
   app.use('/api/v1', protectedApi);
   app.use((_req, _res, next) => next(new ApiError(404, 'NOT_FOUND', 'Resource not found.')));
   app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {

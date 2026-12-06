@@ -58,7 +58,15 @@ export function validatePublishedBank(input: unknown) {
 
 // Integer ten-thousandths of a mark avoid floating arithmetic in negative marking.
 // Persistence, submission authorization and final-score policy are separate M05 work.
-export function gradeObjective(input: unknown, submitted: unknown, wrongAnswerPenaltyBps = 0) {
+export function gradeObjective(
+  input: unknown,
+  submitted: unknown,
+  wrongAnswerPenaltyBps = 0,
+): {
+  outcome: 'correct' | 'incorrect' | 'unanswered';
+  earnedUnits: number;
+  possibleUnits: number;
+} {
   const bank = bankQuestionSchema.parse(input);
   if (bank.review.status !== 'published') throw new Error('Unreviewed question cannot be graded.');
   const answer = objectiveAnswerSchema.parse(submitted);

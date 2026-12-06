@@ -376,6 +376,25 @@ export function assessmentBankRepository(db: Firestore, now = () => new Date()) 
     async getBank(reference: Ref) {
       return readBank(await ref('bank', reference).get(), reference).metadata;
     },
+    // Backend issuance only. No route serializes this private content snapshot.
+    async loadForAttempt(reference: Ref) {
+      return db.runTransaction(async (tx) => {
+        const bank = readBank(await tx.get(ref('bank', reference)), reference);
+        const entries = [];
+        const rubrics = new Map<string, RubricPublication>();
+        for (const question of bank.value.questions) {
+          const entry = await readQuestion(tx, question);
+          if (!same(entry.value.curriculum, bank.value.curriculum)) throw invalid();
+          entries.push({ publication: entry.value, review: entry.row.review });
+          if ('rubric' in entry.value.question) {
+            const reference = entry.value.question.rubric;
+            if (!rubrics.has(assessmentResourceId(reference)))
+              rubrics.set(assessmentResourceId(reference), (await readRubric(tx, reference)).value);
+          }
+        }
+        return { bank: bank.value, entries, rubrics: [...rubrics.values()] };
+      });
+    },
     async listBanks(limit: number, cursor?: string) {
       let query = db
         .collection(collection.bank)

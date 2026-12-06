@@ -33,8 +33,15 @@ retries. Keys, reviewer metadata and seed never enter publicPaper. The backend r
 also contains privateQuestions: NEVER serialize that entire internal result to a client.
 
 Publication APIs and persisted versions/manifests are implemented. Not implemented:
-authenticated student attempts, timers/submission, assessed memory receipts, Part B evaluation/
+trusted assessed memory receipts, Part B evaluation/
 AI lock, user question reports and exam UI/history. The shipped bank has no fabricated
 official questions; all current assessment examples are synthetic test fixtures. Existing
 Firestore client deny rules remain. No private student/provider data, live model call,
 new dependency, isolated code executor or deployment was used.
+
+
+Timed mixed-format practice and NSCT Part A-only practice attempts now persist issued
+snapshots, saved answers/flags, server deadlines and immutable objective results. They
+remain practiceOnly/mastery-ineligible; subjective results are pending. See
+ASSESSMENT_ATTEMPTS.md and M05_ATTEMPT_CHECKS.md for actual APIs, races and limitations.
+Exam UI and full trusted checkpoint/Part B/legacy exam policies remain future work.

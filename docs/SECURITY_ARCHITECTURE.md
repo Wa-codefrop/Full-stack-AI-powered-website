@@ -137,3 +137,16 @@ without private question previews. Client rules deny all new records. Corrupt or
 private content fails closed. See M05_PUBLICATION_CHECKS for actual two-user/role, rules,
 replay and independent-replica verification. Attempt/Part B/mastery security is not yet
 implemented by this publication module; no paid provider or deployment gate was waived.
+
+
+## M05 owner attempt boundary
+
+Practice issuance/mutations derive uid only from revocation-checked identity; creation is
+email-verified. Even assessment publishers have no private attempt override. Issued public
+paper, separate keys and final results are pinned/bound to the owner. Active DTOs never
+contain review keys; deadline/manual submission is transactional and immutable, with no
+client clock/score/deadline/seed fields. UUID/revision conflicts, limits and history cursors
+are owner-scoped. Late save rejection occurs after expiry commits. Corrupt snapshots or
+quotas fail closed. Client rules deny all attempt/key/result/event/replay records.
+Results remain practice-only, subjective-pending and mastery-ineligible. Full checkpoint,
+Part B AI denial and production readiness retain their later gates. See M05_ATTEMPT_CHECKS.
