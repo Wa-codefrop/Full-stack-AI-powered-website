@@ -24,8 +24,11 @@ New canonical map-order digests apply only to new M05 records; existing attempt 
 and opaque M03 map identifiers remain intact. Screenshots/logs use ignored synthetic QA
 artifacts. No app/package edits during browser QA; private dev records/services preserved.
 
-PR16 is the protected development integration vehicle. Prior c971a49/PR CI47641780796 is
-verified; new code publication/CI is next. Current GitHub refs/checks are authoritative.
+Implementation checkpoint3f9f7ab1abf545c91ee3274a1d28ae24e19454ac is published with
+matching remote tree c8a5efc2a856f0f86e34a95c8ecd48c6608e7f32. Push CI47700277669
+and PR CI47700283033 passed; CI reran all649 backend cases and16 browser journeys.
+PR16 is the protected development integration vehicle. Inspect its current refs, merge
+state and develop CI for this documentation follow-up; GitHub remains authoritative.
 Main/develop retain zero external approvals, admin enforcement and required foundation.
 No M05 completion tag substitutes for live quality/human calibration or locked-client,
 cloud/privacy/restore/load proof. Continue without requesting keys until the owner is ready.

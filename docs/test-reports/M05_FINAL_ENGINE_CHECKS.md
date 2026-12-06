@@ -73,13 +73,20 @@ explicitly preserves lone-surrogate/emoji/whitespace distinctions.
 
 ## Repository gate
 
-Prior c971a49 exact remote and required PR CI47641780796 passed. Main/develop protections
-were rechecked:0 required external approvals, administrator enforcement and foundation
-required. PR16 carries the full local implementation. Commit/push and exact head/tree/CI
-verification must precede protected integration. No completion tag or main promotion
-while required external closure proof is missing. Updated GitHub metadata remains the
-authority for a subsequent documentation head and merge state; do not self-embed a
-commit's own SHA.
+Implementation3f9f7ab1abf545c91ee3274a1d28ae24e19454ac and remote tree
+c8a5efc2a856f0f86e34a95c8ecd48c6608e7f32 match the reviewed local source. Push
+[CI47700277669](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47700277669)
+and [PR CI47700283033](https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47700283033)
+passed. The complete CI run confirms649 backend cases across33 files and16 Chromium
+journeys at that exact implementation head; the earlier403 policy cases are included
+in649, not additional cases. Private filtered source log: /tmp/m05-ci-code-push.log.
+
+Main/develop protections were rechecked:0 required external approvals, administrator
+enforcement and foundation required. PR16 carries the full implementation and subsequent
+documentation evidence. Verify its current head/checks, normal protected merge and develop
+CI externally. No completion tag or main promotion while required external closure proof
+is missing. GitHub metadata remains authoritative for subsequent documentation/merge
+commits; this snapshot does not self-embed its own commit SHA.
 
 ## Deliberately unexecuted external checks
 

@@ -25,8 +25,10 @@ negative/artifact guards, secrets and high-severity audit pass. Existing14 moder
 advisories and bundle/compiler warnings remain. Canonical new-record hashes handle map order
 without rewriting old attempt/M03 hashes. Code/evidence whitespace is preserved in the UI.
 
-PR16 carries the complete local work; exact remote SHA/tree/required CI and normal protected
-integration remain publishing gates. Separate source/live/human-calibration closure proof
+PR16 carries the complete local work. Implementation3f9f7ab has a matching remote tree
+and passing push/PR CI47700277669/47700283033, rerunning all665 cases. Inspect current
+PR16 head/checks, protected merge and develop CI for later documentation/integration.
+Separate source/live/human-calibration closure proof
 remains unverified, and must not be replaced by a completion tag or synthetic observations.
 ASSESSMENT_EVALUATION, NSCT_PROMPT_EXAMS and ASSESSMENT_AUTHORING define actual APIs/storage/
 roles/limits and operating steps. Historical checkpoint evidence follows for audit context.

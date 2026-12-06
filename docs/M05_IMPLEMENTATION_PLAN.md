@@ -96,6 +96,8 @@ Items1–7 now have actual service/UI/storage and mapped acceptance in
 ASSESSMENT_EVALUATION, NSCT_PROMPT_EXAMS and M05_FINAL_ENGINE_CHECKS.665 unique cases
 passed (649 backend +16 Chromium), with final affected browser reruns and strict static/
 security gates. Historical checkpoint notes above describe earlier partial delivery only.
-Normal protected publication/exact CI remains next. Live vendor/human calibration and
+Implementation3f9f7ab is published with matching remote tree and passing push/PR
+CI47700277669/47700283033 (all649 backend and16 browser cases). Inspect current PR16
+head/merge state and develop CI for subsequent documentation and integration. Live vendor/human calibration and
 release closure are unexecuted; no M05 completion tag, main promotion or M06 progression
 is implied. ADR-010 does not waive source requirements.

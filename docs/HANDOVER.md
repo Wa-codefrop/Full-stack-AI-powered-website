@@ -8,7 +8,7 @@ build/strict typing/lint/format/foundation/guards/artifact/secrets/high-severity
 Existing14 moderate tooling advisories and build warnings remain; no new dependencies.
 
 Full16-journey browser regression and final affected three journeys passed. Program/code
-question/answer/evidence indentation is preserved. Local QA logs: /tmp/m05-final-acceptance4.log,
+question/answer/evidence indentation is preserved. Local QA logs: /tmp/m05-release-backend5.log,
 /tmp/m05-release-browser7.log, /tmp/m05-full-acceptance2.log. Screenshots are ignored in
 .local/diagnostics/screenshots. No app/package edits occurred during browser runs.
 
@@ -18,10 +18,12 @@ sorts map keys while preserving arrays/exact text; old hashes/foreign M03 IDs re
 Stricter checkpoint gate flags survive policy changes without falsifying raw grades. The
 UI separates immutable objective submission from subsequent rubric/human feedback.
 
-Finish staged/secrets review, commit/push, exact head/tree/required CI and protected PR16
-integration. Prior c971a49 and PR CI47641780796 are verified; develop6ad3c84 is the M04
-checkpoint. Main/develop protections still enforce administrators/foundation with0 external
-approvals. Current GitHub refs/checks remain authoritative for documentation follow-ups.
+Published implementation3f9f7ab1abf545c91ee3274a1d28ae24e19454ac matches remote tree
+c8a5efc2a856f0f86e34a95c8ecd48c6608e7f32. Push CI47700277669 and PR CI47700283033
+passed, rerunning all649 backend cases and16 browser journeys at the implementation head.
+Inspect current PR16 refs/merge state and develop CI; finish protected integration if
+still open. Main/develop protections still enforce administrators/foundation with0 external
+approvals. GitHub remains authoritative for subsequent documentation/merge commits.
 
 M04 live verification and M05 source human calibration/semantic-quality proof remain
 unexecuted; no completion tag, main release, paid activation/deployment or M06 start.

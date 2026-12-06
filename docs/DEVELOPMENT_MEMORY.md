@@ -647,3 +647,15 @@ score that failed its explicit checkpoint gate no longer resets a successful rev
 The final full backend run passed649 cases (33 files), global branches96.33%; the final
 three affected browser journeys passed, with665 unique cases including the full prior16
 browser regression. Source/private-artifact/secrets review is complete; publish next.
+
+
+## M05 implementation publication — 2026-12-07
+
+Implementation3f9f7ab1abf545c91ee3274a1d28ae24e19454ac was committed/pushed after
+staged whitespace/private-artifact/secrets review. GitHub confirms matching tree
+c8a5efc2a856f0f86e34a95c8ecd48c6608e7f32. Push CI47700277669 and PR CI47700283033
+passed; the complete run reran649 backend cases and16 Chromium journeys (665 unique).
+PR16 was rewritten around the complete local implementation and marked ready. Current
+PR refs/checks, protected merge and develop CI are authoritative for this documentation
+follow-up. Main/tags remain M03; M04 live proof and M05 source human/semantic calibration
+remain unexecuted. Do not repeat completed modules or request keys before owner readiness.
