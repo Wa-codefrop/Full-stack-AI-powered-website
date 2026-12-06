@@ -226,7 +226,7 @@ const answers = () => [
 describe('trusted-source owner checkpoint session lifecycle', () => {
   it('preserves an existing uppercase M03 map identifier exactly instead of targeting another record', async () => {
     const f = await fixture(),
-      mapId = randomUUID().toUpperCase(),
+      mapId = `A${randomUUID().slice(1).toUpperCase()}`,
       id = randomUUID();
     await memory.create(f.owner.identity.uid, mapId, {
       title: 'Existing opaque UUID',

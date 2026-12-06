@@ -1,9 +1,10 @@
 # M05 checkpoint session checks — 2026-12-06
 
 Status: final acceptance passes 586 unique cases: 369 unit + 204 Firebase integration +
-13 Chromium. This adds 39 cases (16 unit + 23 integration). Backend 573 passed in 129.89
-seconds; full browser 13 passed in 1.7 minutes, exit zero, after the map-ID correction. First full acceptance passed 585 cases before that final correction; cases are counted
-once, not per run. Type/lint/format/build and strict extra test typing pass. No M05 completion claim.
+13 Chromium. This adds 39 cases (16 unit + 23 integration). Backend 573 passed in 131.85
+seconds; full browser 13 passed in 2.0 minutes, exit zero, including the deterministic
+mixed-case map-ID regression. First full acceptance passed 585 cases before the map-ID
+compatibility fix; both post-fix full runs passed 586. Cases are counted once, not per run. Type/lint/format/build and strict extra test typing pass. No M05 completion claim.
 
 Tests exercise approved exact snapshot material, private key/seed separation, owner-map/
 source/topic/prerequisite binding, verified creation, incompatible/privileged fields,
@@ -47,3 +48,9 @@ raw/206.59 kB gzip, no performance or cloud-readiness claim. No app/package edit
 during either browser run; private development records were not accessed.
 
 Final QA services shut down cleanly; no preview restart/private-record inspection was needed.
+
+Implementation ce50351 matches remote/tree and exact push/PR CI 47640815110/47640820014
+passed. A test-only follow-up guarantees a mixed-case UUID by using a valid leading hex
+A rather than relying on random hex letters. Application code is unchanged; full 586-case
+local acceptance reran successfully with the same thresholds. Verify the follow-up's own
+exact remote/CI proof externally; no partial milestone tag or main promotion.

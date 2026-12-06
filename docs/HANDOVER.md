@@ -21,6 +21,11 @@ full remedial/unlock/legacy/Part B/UI scope. Never edit app/package files during
 QA or touch private dev records. Historical live-key-before-M05 instructions below are
 superseded by owner ADR-010.
 
+Implementation ce50351 exact remote/tree and push/PR CI 47640815110/47640820014 passed.
+The following test-only mixed-case fixture change also passed full 586-case local acceptance;
+verify its final head CI externally. Runtime code remains identical to ce50351. Resume
+practical evaluator/results and atomic M03 receipt integration after this publication gate.
+
 ## Historical implementation details (superseded gate instructions defer to ADR-010)
 
 # Handover — 2026-12-05

@@ -67,7 +67,8 @@
     "M05-CHECKPOINT-CORE-PUBLISH",
     "M05-CHECKPOINT-DEFINITIONS-LOCAL",
     "M05-CHECKPOINT-DEFINITIONS-PUBLISH",
-    "M05-CHECKPOINT-SESSIONS-LOCAL"
+    "M05-CHECKPOINT-SESSIONS-LOCAL",
+    "M05-CHECKPOINT-SESSIONS-PUBLISH"
   ],
   "inProgressTaskIds": [
     "M05-CHECKPOINT-MASTERY"
@@ -90,12 +91,12 @@
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "570d79a9162cb6df2be72768238d4d060adc181b",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47632563058"
+    "commit": "ce503516c96b9085ab41303b4bbeb1650edf5717",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47640820014"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "Approved definitions 570d79a exact remote/tree and push/PR CI47632558888/47632563058 verified. New owner checkpoint sessions need their own local acceptance/staged review/commit/push/exact CI on draft PR16. Main/tags remain M03; M04 live proof owner-deferred.",
+  "githubSynchronizationStatus": "Owner sessions ce50351 exact remote/tree and push/PR CI47640815110/47640820014 passed. Test-only deterministic-case follow-up has identical runtime and full586-case local acceptance, but requires its own exact final head CI on draft PR16. Main/tags remain M03; M04 real proof owner-deferred.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -124,8 +125,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Finish/publish owner checkpoint session acceptance, then add authorized practical evaluation/results and atomic M03 evidence receipts; no direct mastery from submission. Preserve practice isolation and full remediation/unlock/legacy/Part B/UI scope.",
-  "lastUpdateTimestamp": "2026-12-06T10:49:38.332229+00:00",
+  "recommendedNextAction": "Verify the final test-only follow-up CI, then implement authorized practical evaluation/results and atomic M03 evidence receipts. Keep policy/revision/consistency/prerequisite gates, practice isolation and full remediation/legacy/Part B/UI scope.",
+  "lastUpdateTimestamp": "2026-12-06T11:02:26.698560+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",

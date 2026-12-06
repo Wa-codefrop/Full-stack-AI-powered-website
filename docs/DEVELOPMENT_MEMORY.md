@@ -610,3 +610,9 @@ questions exercise aggregate paper bounds. First full 585 passed before the fix;
 full 586 passed afterward. All static/secret/dependency gates passed. No app/package edit
 during browser QA, private record access, dependency/provider call or deployment. New
 exact remote/CI evidence must remain external to its own commit; PR 16 stays draft.
+
+Implementation ce50351 exact remote/tree and push/PR CI 47640815110/47640820014 passed.
+Made the mixed-case fixture deterministic with a valid leading hex A, avoiding reliance
+on random UUID letters. No runtime code changed; full 586 local cases reran successfully
+(573 backend, 13 browser; 131.85 seconds/2.0 minutes). Test-only follow-up needs final exact
+head CI proof externally. Resume practical evaluator/results and atomic M03 receipts.
