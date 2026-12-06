@@ -222,3 +222,6 @@ Checkpoint grading core adds no HTTP endpoints. Its definitions/evaluator contra
 internal future-service inputs; clients cannot set checkpoint grades or memory. Current
 public assessment routes remain bank metadata/publication and owner practice only.
 See CHECKPOINT_GRADING.md for the calculator and pending integration boundaries.
+
+
+Approved checkpoint definition APIs now exist: publication/inspection under /admin/assessment/checkpoint-versions and safe metadata/discovery under /checkpoint-versions. Verified curriculum:publish gates approval/inspection; all four operations require token verification. CHECKPOINT_PUBLICATION.md and runtime OpenAPI document exact shapes/retries/errors. No checkpoint issuance/evaluation/score setter was added.

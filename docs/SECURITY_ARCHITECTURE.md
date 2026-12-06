@@ -158,3 +158,6 @@ flag alone is not approval. It revalidates pinned private material, exact respon
 bindings, bounded criterion levels and exact quotes. Quote alignment is not semantic
 rating-quality proof. Authorized evaluator persistence, approval audit, owner issuance and
 transactional M03 receipts remain required integration gates. See CHECKPOINT_GRADING.md.
+
+
+Approved checkpoint publication derives authority from verified curriculum:publish in both service and repository. Immutable definition/UUID binding/content-free audit commit atomically; retries preserve original approval. Safe shared metadata omits question references and private content; protected inspection exposes requirement references only. Stored integrity and direct-client denial are tested. See CHECKPOINT_PUBLICATION.md. Student issuance/assessment receipts still require separate trusted integration.

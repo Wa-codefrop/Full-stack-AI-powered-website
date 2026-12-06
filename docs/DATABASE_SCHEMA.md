@@ -150,3 +150,6 @@ coordinates one active/100 saved records atomically. No mastery writes occur. Al
 client access remains denied; source-only payload index exemptions were added, not deployed.
 ASSESSMENT_ATTEMPTS.md distinguishes actual practice storage from planned checkpoint,
 Part B, legacy profiles and later retention/erasure behavior in the design inventory above.
+
+
+Actual checkpointDefinitionVersions now stores immutable canonical definition, hashes, safe metadata and private approval binding. checkpointDefinitionRequests binds actor/lowercase UUID to resource/content. Both and one auditEvents entry are transactional; direct client access denied. CHECKPOINT_PUBLICATION.md distinguishes implemented approval storage from future owner sessions/evaluations/receipts. Definition index exemption is source-only, not deployed.

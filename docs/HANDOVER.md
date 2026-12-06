@@ -1,29 +1,25 @@
 # Active M05 handover — 2026-12-06
 
 Read AGENTS, ADR-010, state JSON, CURRENT_STATUS, NEXT_ACTIONS, M05_IMPLEMENTATION_PLAN,
-CHECKPOINT_GRADING and M05_CHECKPOINT_CORE_CHECKS. Continue without API keys as requested.
-M04 closure remains deferred; main/tags remain verified M03. No deployment/completion tag.
+CHECKPOINT_PUBLICATION and M05_CHECKPOINT_PUBLICATION_CHECKS. No API keys are required
+to continue. M04 real proof/closure stays deferred; main/tags remain verified M03.
 
-Timed practice 3fcd0ed remote SHA/tree and exact push/PR CI 47614611503/47614614369 passed;
-draft PR 16 is updated. Publishing and timed-practice APIs work, including owner-pinned
-paper/keys, saved answers/flags, server expiry and immutable results. Practice never grants
-mastery; subjective practice marks remain pending. Private local files were untouched; development services were already stopped on resume.
+Checkpoint core e3ee2b0 exact remote/tree and push/PR CI 47624244737/47624249196 passed;
+draft PR 16 remains open. Banks/timed practice/internal grading work with explicit
+practice/mastery boundaries. The new approved-definition module persists immutable
+curriculum-publisher requirements with one atomic audit and actor/UUID/content binding.
+Protected inspection returns exact requirement references; shared metadata hides question
+content/references, approval identities and internal hashes. All direct client DB access
+remains denied. Full acceptance passes 547 cases (353 unit + 181 Firebase + 13 Chromium);
+publication modules100% coverage, global lines99.27%/branches97%. Type/lint/format/build,
+strict test typing, foundation/negative/private-file/secrets/high-severity audit pass. Record exact new CI externally.
 
-The new checkpoint core checks verified curriculum-publisher configuration, pinned material,
-80% objective default and per-practical/per-criterion gates with exact response/quote
-binding. Missing practical reviews remain pending; failed components request correction.
-This is a calculation module, not persisted approval/issuance, provider/evaluator routing,
-trusted results/receipts, actual corrective lessons or guided unlocks. Positive calculations
-still cannot award mastery or bypass M03 policy/revision/consistency requirements.
-
-523 unique cases pass (351 unit + 159 Firebase + 13 Chromium), including 77 new cases.
-Core/contracts coverage is 100%; overall lines 99.24%/branches 96.88%. Type/lint/format/
-build, strict test typing and foundation/negative/private-file/secrets/security gates pass. After publication/exact CI, integrate
-immutable administrator approval/audit, protected owner checkpoint issuance, authorized
-evaluation persistence and atomic evidence receipts, then full Part B/legacy/UI scope.
-Never edit app/package files during browser QA. Preserve emulators/accounts/vault and
-record external exact CI proof without self-embedding a commit's SHA. Historical live-key-
-before-M05 instructions below are superseded by owner ADR-010.
+Next implement protected owner checkpoint issuance/timing, trusted evaluation/results
+persistence and atomic M03 receipts; passing arithmetic alone never grants mastery or
+bypasses M03 revision/consistency/prerequisites. Actual corrective lessons/unlocks, full
+Part B/legacy/UI remain. Preserve local private files/services, never edit app/package
+files during browser QA, and never create partial M04/M05 completion tags. Historical
+live-key-before-M05 instructions below are superseded by owner ADR-010.
 
 ## Historical implementation details (superseded gate instructions defer to ADR-010)
 

@@ -26,6 +26,8 @@ import { assessmentBankRepository } from './assessments/bank-repository.js';
 import { assessmentBankService } from './assessments/bank-service.js';
 import { attemptRepository } from './assessments/attempt-repository.js';
 import { assessmentAttemptService } from './assessments/attempt-service.js';
+import { checkpointRepository } from './assessments/checkpoint-repository.js';
+import { checkpointService } from './assessments/checkpoint-service.js';
 
 export function firebaseServices(config: AppConfig) {
   if (config.local) {
@@ -131,6 +133,7 @@ export function firebaseServices(config: AppConfig) {
   const catalogue = curriculumCatalogue(db);
   const assessmentBankStore = assessmentBankRepository(db);
   const assessmentBanks = assessmentBankService(assessmentBankStore, catalogue);
+  const checkpoints = checkpointService(checkpointRepository(db), assessmentBankStore, catalogue);
   const assessmentAttempts = assessmentAttemptService(
     attemptRepository(db),
     assessmentBankStore,
@@ -171,5 +174,6 @@ export function firebaseServices(config: AppConfig) {
     mentor,
     assessmentBanks,
     assessmentAttempts,
+    checkpoints,
   };
 }

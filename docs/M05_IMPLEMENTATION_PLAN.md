@@ -82,3 +82,6 @@ No checkpoint publication/issuance API, evaluator orchestration, durable receipt
 remediation or guided unlock is implemented by this core. Integrate those next; M03's
 approved policy/revision/consistency requirements remain mandatory. No API key is needed
 to continue development; real subjective model quality remains unverified under ADR-010.
+
+
+Approved definitions checkpoint: protected immutable curriculum-publisher publication, audit/retry integrity and safe shared metadata/inspection now exist (CHECKPOINT_PUBLICATION). These persist requirements only; next implement protected owner issuance/timing, trusted evaluator/results and atomic M03 receipts. Full remedial/unlock/Part B/legacy/UI scope remains pending.

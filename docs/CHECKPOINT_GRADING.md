@@ -3,16 +3,17 @@
 M05 now has a working internal calculation and material-validation module in
 apps/api/src/assessments/checkpoint-grading.ts, with shared strict contracts in
 packages/contracts/src/checkpoint.ts. This is the next foundation after timed practice.
-It does not yet expose checkpoint policy publication, student issuance, evaluator calls,
-trusted memory receipts, guided unlocks or a checkpoint UI. Practice remains unchanged.
+Approved policy publication now exists (CHECKPOINT_PUBLICATION.md). This core does not
+expose student issuance, evaluator calls, trusted memory receipts, guided unlocks or a
+checkpoint UI. Practice remains unchanged.
 
 ## Definition and authority
 
 prepareCheckpoint requires a verified curriculum:publish identity before accepting a
 proposed definition. assessment:publish or operations:read alone is insufficient. This
-is an internal authorization check, not a persisted approval or public configuration API.
-The future publishing service must verify tokens, persist immutable versions and audit
-approval transactionally. A parsed definition or reviewed:true flag alone grants no authority.
+is the shared authorization check used by actual protected publication, which verifies
+tokens and persists immutable versions with transactional approval audit. A parsed
+definition or reviewed:true flag alone grants no authority.
 
 A definition pins curriculum/course/topic, bank and distinct objective/practical question
 versions. It selects 1–50 one-mark objective questions and 1–10 practical/programming text
@@ -65,7 +66,7 @@ route can submit them, no remediation lesson is automatically generated and no s
 memory is written. masteryAwarded remains false even for passed. M03 still requires its
 approved policy, revision evidence, consistency and prerequisite checks before mastery.
 
-Next integrate immutable administrator publication/audit, owner-bound checkpoint issuance
+Administrator publication/audit is now implemented. Next integrate owner-bound checkpoint issuance
 and timing, authorized evaluator provenance/consent, durable immutable results and atomic
 M03 evidence receipts. Failed checkpoints need corrective mentor/practice orchestration;
 guided unlocks must respect all M03 criteria. Keep practice mastery-ineligible. Complete

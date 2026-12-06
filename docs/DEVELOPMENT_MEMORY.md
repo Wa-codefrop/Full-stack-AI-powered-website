@@ -556,3 +556,29 @@ development preview/emulators were already stopped when health was checked.
 No new dependency/provider call, student code execution or database mutation is introduced.
 Next persist approved definitions/owner checkpoint issuance and durable grading/evidence
 receipts; real subjective quality, remediation/unlocks and full M05 scope stay explicit.
+
+
+## M05 approved checkpoint definitions — 2026-12-06
+
+Verified core e3ee2b0 remote and CI 47624244737/47624249196, draft PR 16. Added actual
+immutable definition publication/inspection and safe shared metadata/list operations.
+Verified curriculum capability is checked in service/repository; source banks/keys/rubrics
+are validated but never serialized. Canonical references/defaults and lowercase actor-
+scoped UUIDs bind immutable content. Version/request/approval audit are transactional;
+exact retry preserves original approval, including across replicas or lost source records.
+Corrupt definition/metadata/binding/approval and orphan audit/request state fail closed.
+
+Type/lint/format/build and strict extra test typing pass. Tests needed explicit string UUID
+and JSON-body helper types to express tampering. Automatic review timed out before QA
+launch; one allowed retry started isolated acceptance. Full results belong in the new
+M05_CHECKPOINT_PUBLICATION_CHECKS. No provider key/call, code execution, paid activation or
+cloud index deployment. Next trusted owner issuance/evaluator/result/evidence integration;
+practice/mastery and complete milestone scope remain unchanged.
+
+Publication final acceptance: 353 unit + 181 Firebase + 13 Chromium = 547 unique cases,
+24 new. Critical publication modules100% coverage; global lines99.27%/branches97%.
+The first run's wrong-kind fixture also duplicated an ID across objective/practical lists;
+using disjoint references reached the intended422 rejection. Expectations were retained;
+the full rerun passed on unchanged app code. Foundation3903/30 negative-private guards,
+secrets and high-severity audit passed. Known 14 moderate tooling findings/build warnings
+remain. No source/app/package edit during browser QA; exact current CI remains external.

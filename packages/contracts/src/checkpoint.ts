@@ -98,3 +98,22 @@ export const checkpointEvaluationsSchema = z
 export type CheckpointDefinition = z.infer<typeof checkpointDefinitionSchema>;
 export type PracticalEvaluation = z.infer<typeof practicalEvaluationSchema>;
 export type CheckpointOutcome = 'needs-corrective-practice' | 'pending-practical-review' | 'passed';
+
+const fields = checkpointDefinitionSchema.shape;
+export const checkpointMetadataSchema = z
+  .object({
+    id: fields.id,
+    version: fields.version,
+    curriculum: fields.curriculum,
+    courseId: fields.courseId,
+    topicId: fields.topicId,
+    bank: fields.bank,
+    minimumObjectivePercentage: fields.minimumObjectivePercentage,
+    minimumPracticalPercentage: fields.minimumPracticalPercentage,
+    durationMinutes: fields.durationMinutes,
+    objectiveCount: z.number().int().min(1).max(50),
+    practicalCount: z.number().int().min(1).max(10),
+    approvedAt: z.string().datetime(),
+  })
+  .strict();
+export type CheckpointMetadata = z.infer<typeof checkpointMetadataSchema>;

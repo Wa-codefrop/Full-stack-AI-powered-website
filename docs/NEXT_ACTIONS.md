@@ -1,22 +1,20 @@
 # Next actions — complete M05 assessments
 
-Owner ADR-010 defers API keys/live-model proof. Continue with synthetic providers. Main/
-tags stay M03; M04 closure remains deferred. No deployment or partial completion tag.
+Owner ADR-010 defers API keys/live-model proof. Continue synthetic/local development;
+main/tags remain M03, M04 closure deferred. No deployment or partial completion tags.
 
-1. Publish the verified checkpoint core (523 cases): staged review, commit/push/exact CI;
-   update draft PR 16. Prior timed practice 3fcd0ed exact remote/tree and push/PR CI
-   47614611503/47614614369 passed. The core validates/calculates; no checkpoint API or
-   trusted memory write is claimed.
-2. Persist immutable curriculum-approved checkpoint definitions/audits and issue protected
-   owner-bound, version-pinned checkpoints. Integrate authorized evaluator provenance,
-   response/version binding and immutable grading with atomic M03 evidence receipts.
-   Keep existing practice mastery-ineligible. Corrective mentor/practice and guided unlocks
-   must respect all M03 policy, revision, consistency and prerequisite conditions.
-3. Implement legacy weighted 100-question mocks and full Part B writing/AI denial/double-
-   evaluation/quote/moderation safeguards. Build accessible exam/checkpoint/history/review
-   UI, diagnostics and content reporting; complete security/accessibility/regression gates.
+1. Publish the verified approved-definition checkpoint (547 cases): staged review, commit/push
+   and exact CI on existing draft PR 16. Prior core e3ee2b0 exact remote/tree and push/PR
+   CI 47624244737/47624249196 passed. Read CHECKPOINT_PUBLICATION and its check report.
+2. Issue protected owner checkpoints from approved versions with immutable public/private
+   snapshots, server timing/saved responses, authorized evaluator/results persistence and
+   atomic M03 evidence receipts. Never promote practice or client grades to mastery.
+   Corrective mentor/practice and guided unlocks must respect all M03 approved-policy,
+   scored-revision, consistency and prerequisite criteria.
+3. Complete legacy weighted 100-question mocks, full Part B writing/AI denial/double-
+   evaluation/moderation safeguards, accessible exam/checkpoint/history/review UI,
+   diagnostics/content reporting and full security/accessibility/regression acceptance.
 
-Read CHECKPOINT_GRADING, M05_CHECKPOINT_CORE_CHECKS, ASSESSMENT_ATTEMPTS, the M05 report
-and implementation plan. Quote spans do not prove rating quality. Do not expose keys,
-accept client grades, activate live code execution or reset server deadlines on reload.
-Preserve development services/private data; QA uses separate ports and synthetic fixtures.
+Definitions approve requirements; they do not issue, evaluate, remediate or unlock. Exact
+quote alignment is not semantic grading-quality proof. Preserve dev/private records and
+use separate QA ports/synthetic fixtures. Full scope remains in M05_IMPLEMENTATION_PLAN.

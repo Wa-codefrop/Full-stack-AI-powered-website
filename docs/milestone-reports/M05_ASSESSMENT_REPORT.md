@@ -75,3 +75,15 @@ New core/contracts coverage is 100%; overall lines 99.24%/branches 96.88%. Full 
 acceptance, required gates and setup findings are in M05_CHECKPOINT_CORE_CHECKS. CHECKPOINT_GRADING distinguishes this calculation from
 unimplemented checkpoint publication/issuance, evaluator orchestration, durable grading/
 M03 receipts, actual corrective mentor lessons/unlocks and UI. Full M05 remains In Progress.
+
+
+## Approved checkpoint definitions — 2026-12-06
+
+Core e3ee2b0 exact remote and push/PR CI 47624244737/47624249196 passed. Approved requirements now persist with verified curriculum authority, exact reviewed source validation, immutable actor/UUID/version gates and atomic audit. Safe metadata is shared; protected inspection reveals only configuration references. New acceptance/findings are in M05_CHECKPOINT_PUBLICATION_CHECKS. This is not owner checkpoint issuance, evaluator persistence, M03 receipts or UI; full M05 remains In Progress.
+
+Approved-definition local acceptance passes 547 unique cases (353 unit + 181 Firebase +
+13 Chromium), with 24 new tests. Critical publication modules100% coverage; global lines
+99.27%/branches97%. Full type/build/format/lint, strict test typing, foundation3903/30 guards,
+secrets and high-severity audit gates pass. Test-fixture correction and automatic-review
+timeout/retry are recorded, without lowered gates. Current exact remote CI must be
+verified externally after publication; PR16 stays draft and no partial tag is created.

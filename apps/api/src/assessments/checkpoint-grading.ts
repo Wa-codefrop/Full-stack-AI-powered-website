@@ -16,6 +16,7 @@ import {
 import { ApiError, type Identity } from '../domain.js';
 import type { AssessmentBankRepository } from './bank-repository.js';
 import { bankQuestionSchema, gradeObjective, type BankQuestion } from './questions.js';
+import { requireCheckpointPublisher } from './checkpoint-policy.js';
 
 type Ref = { id: string; version: string };
 type Snapshot = Awaited<ReturnType<AssessmentBankRepository['loadForAttempt']>>;
@@ -73,8 +74,7 @@ export function prepareCheckpoint(
   source: unknown,
   snapshot: Snapshot,
 ): CheckpointMaterial {
-  if (!identity.emailVerified || !identity.capabilities.includes('curriculum:publish'))
-    throw new ApiError(403, 'FORBIDDEN', 'A verified curriculum publisher is required.');
+  requireCheckpointPublisher(identity);
   const definition = checkpointDefinitionSchema.parse(input),
     curriculum = curriculumSchema.safeParse(source);
   if (

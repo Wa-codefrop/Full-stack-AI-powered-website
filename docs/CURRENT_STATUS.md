@@ -1,30 +1,26 @@
 # Current status — 2026-12-06
 
-M05 is In Progress on milestone/05-assessments. M00–M03 remain verified Complete; M04
-live verification/closure is owner-deferred under ADR-010. Main/completion tags remain M03.
-No M04/M05 completion tag, deployment or paid activation.
+M05 is In Progress on milestone/05-assessments. M00–M03 are verified Complete. Owner
+ADR-010 defers M04 real-provider verification/closure; main/tags remain M03. No deployment,
+paid activation or M04/M05 completion tag. Continue without requesting API keys.
 
-Timed-practice commit 3fcd0ed matches the remote SHA/tree; exact push CI 47614611503 and
-PR CI 47614614369 passed. Draft PR 16 is updated. The 446-case checkpoint includes reviewed
-bank/rubric publication, owner-pinned practice papers/keys, saved answers/flags, fixed server
-deadlines and immutable objective results. Practice remains mastery-ineligible; subjective
-practice grading is pending. Preserve existing preview/emulators/private records.
+Checkpoint grading core e3ee2b0 exact remote/tree and push/PR CI 47624244737/47624249196
+passed, including 523 functional cases. Reviewed banks and owner timed-practice APIs
+remain implemented. Internal objective/practical grading never directly grants mastery.
 
-Next checkpoint grading core now validates curriculum-publisher authority and exact source/
-question/rubric versions, computes objective and criterion-level practical gates, verifies
-exact evidence/response bindings and distinguishes pending review from corrective practice.
-It is internal calculation only: no checkpoint publishing/issuance/evaluator API, score or
-M03 write is enabled. See CHECKPOINT_GRADING and M05_IMPLEMENTATION_PLAN.
+Approved checkpoint definitions now persist behind verified curriculum:publish, with
+immutable versions, exact source/key/rubric validation, canonical actor/UUID/content
+bindings and one atomic approval audit. Four protected operations publish/inspect and
+share safe metadata/list results; no prompts, keys, approval identities or private
+bindings leave the API. See CHECKPOINT_PUBLICATION and CHECKPOINT_GRADING.
 
-Local acceptance passes 523 unique cases (351 unit + 159 Firebase + 13 Chromium),
-including 77 new cases. Overall lines 99.24%/branches 96.88%; checkpoint core/contracts
-measure 100%. Type/lint/format/build, strict test typing, foundation/negative/private-file/
-secret/high-severity dependency gates pass. M05_CHECKPOINT_CORE_CHECKS records setup
-findings and exact limitations. No app/package edits during browser QA or gate reduction.
-Development preview/emulators were already stopped on resume; isolated QA shut down cleanly.
+Local acceptance passes 547 unique cases (353 unit + 181 Firebase + 13 Chromium),
+including 24 new cases. Publication modules measure 100% coverage; global lines99.27%/
+branches97%. Type/lint/format/build, strict test typing, foundation/negative/private-file/
+secrets/high-severity audit pass. M05_CHECKPOINT_PUBLICATION_CHECKS records setup findings. No app/package edits during browser QA; preserve private local files/services.
 
-Next integrate immutable administrator approval/audit, owner-bound checkpoint issuance,
-trusted evaluator persistence and atomic M03 receipts, then corrective mentor/unlocks,
-legacy 100-question mocks, full Part B safeguards and accessible exam/history UI. Quotes
-prove alignment, not semantic rating quality; no real-provider quality claim or API key
-request. Known tooling/cloud/privacy/backup/performance gates remain visible.
+Next integrate protected owner checkpoint issuance, saved responses/timing, trusted
+evaluation/results persistence and atomic M03 receipts. Practice remains mastery-ineligible;
+publication is not an issued/graded checkpoint. Actual corrective mentor/unlocks, legacy
+mocks, Part B safeguards, content reports and accessible exam UI retain their full scope.
+Known cloud/privacy/restore/performance and real-model quality gates remain unverified.

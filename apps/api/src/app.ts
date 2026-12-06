@@ -30,6 +30,8 @@ import { assessmentBankRoutes } from './assessments/bank-routes.js';
 import type { AssessmentBankService } from './assessments/bank-service.js';
 import { assessmentAttemptRoutes } from './assessments/attempt-routes.js';
 import type { AssessmentAttemptService } from './assessments/attempt-service.js';
+import { checkpointRoutes } from './assessments/checkpoint-routes.js';
+import type { CheckpointService } from './assessments/checkpoint-service.js';
 
 type Dependencies = {
   config: AppConfig;
@@ -44,6 +46,7 @@ type Dependencies = {
   mentor?: MentorService;
   assessmentBanks?: AssessmentBankService;
   assessmentAttempts?: AssessmentAttemptService;
+  checkpoints?: CheckpointService;
 };
 export function createApp({
   config,
@@ -57,6 +60,7 @@ export function createApp({
   mentor,
   assessmentBanks,
   assessmentAttempts,
+  checkpoints,
   logger = pino({ level: 'info' }),
 }: Dependencies) {
   const app = express();
@@ -156,6 +160,7 @@ export function createApp({
   if (mentor) protectedApi.use(mentorRoutes(mentor));
   if (assessmentBanks) protectedApi.use(assessmentBankRoutes(assessmentBanks));
   if (assessmentAttempts) protectedApi.use(assessmentAttemptRoutes(assessmentAttempts));
+  if (checkpoints) protectedApi.use(checkpointRoutes(checkpoints));
   app.use('/api/v1', protectedApi);
   app.use((_req, _res, next) => next(new ApiError(404, 'NOT_FOUND', 'Resource not found.')));
   app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {
