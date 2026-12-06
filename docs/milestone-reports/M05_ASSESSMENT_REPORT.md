@@ -60,3 +60,18 @@ M05_ATTEMPT_CHECKS records 446 unique cases (274 unit + 159 Firebase + 13 Chromi
 Previous publication ee1406b exact remote and push CI 47541810222 / PR CI 47541815042 passed;
 PR 16 remains draft. Verify this checkpoint's own external remote/CI proof after publication.
 No dependency, provider call, deployment, paid activation or partial completion tag.
+
+
+## Checkpoint grading core — 2026-12-06
+
+Timed practice 3fcd0ed exact remote/tree and push/PR CI 47614611503/47614614369 passed.
+The next internal core validates curriculum-publisher requirements/source material and
+computes deterministic objective plus every-practical/every-criterion gates. Exact quote/
+response/version binding and human/AI attribution are strict. Missing practical reviews
+stay pending; failed components request correction; no outcome awards mastery.
+
+523 unique cases (351 unit + 159 Firebase + 13 Chromium) include 77 new checkpoint cases.
+New core/contracts coverage is 100%; overall lines 99.24%/branches 96.88%. Full local
+acceptance, required gates and setup findings are in M05_CHECKPOINT_CORE_CHECKS. CHECKPOINT_GRADING distinguishes this calculation from
+unimplemented checkpoint publication/issuance, evaluator orchestration, durable grading/
+M03 receipts, actual corrective mentor lessons/unlocks and UI. Full M05 remains In Progress.

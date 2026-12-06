@@ -808,11 +808,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/CHECKPOINT_GRADING.md",
+      "implementation": "apps/api/src/assessments/checkpoint-grading.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11.1; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_CHECKPOINT_CORE_CHECKS.md",
+      "status": "Partial M05: internal curriculum-publisher/source validation, default80% objective and practical criterion gates, response/quote/version binding tested; checkpoint publication/issuance, evaluator persistence, M03 receipts, corrective mentor/unlocks and UI pending"
     },
     {
       "id": "SR-11.2",
@@ -3372,11 +3372,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
-      "implementation": "apps/api/src/assessments/attempt-service.ts",
+      "designArtifact": "docs/CHECKPOINT_GRADING.md",
+      "implementation": "apps/api/src/assessments/checkpoint-grading.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for checkpoint 80% plus practical rubric gates",
-      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
-      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending"
+      "testEvidence": "docs/test-reports/M05_CHECKPOINT_CORE_CHECKS.md",
+      "status": "Partial M05: internal curriculum-publisher/source validation, default80% objective and practical criterion gates, response/quote/version binding tested; checkpoint publication/issuance, evaluator persistence, M03 receipts, corrective mentor/unlocks and UI pending"
     },
     {
       "id": "FR-029",

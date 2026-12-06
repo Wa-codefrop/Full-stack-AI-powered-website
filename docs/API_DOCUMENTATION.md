@@ -216,3 +216,9 @@ only after authoritative manual/deadline submission; subjective responses remain
 No trusted mastery is awarded by practice. See ASSESSMENT_ATTEMPTS.md and runtime OpenAPI
 for exact schemas, owner cursors, flags, revisions, quotas, error behavior and lazy expiry.
 The earlier publishing section does not represent the full current attempt capability.
+
+
+Checkpoint grading core adds no HTTP endpoints. Its definitions/evaluator contracts are
+internal future-service inputs; clients cannot set checkpoint grades or memory. Current
+public assessment routes remain bank metadata/publication and owner practice only.
+See CHECKPOINT_GRADING.md for the calculator and pending integration boundaries.

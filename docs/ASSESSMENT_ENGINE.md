@@ -45,3 +45,10 @@ snapshots, saved answers/flags, server deadlines and immutable objective results
 remain practiceOnly/mastery-ineligible; subjective results are pending. See
 ASSESSMENT_ATTEMPTS.md and M05_ATTEMPT_CHECKS.md for actual APIs, races and limitations.
 Exam UI and full trusted checkpoint/Part B/legacy exam policies remain future work.
+
+
+Checkpoint configuration/material validation and objective/practical arithmetic now have
+an internal core: CHECKPOINT_GRADING.md. It verifies response/quote/version bindings and
+never writes scores or mastery. Student checkpoint issuance, approved policy persistence,
+evaluation orchestration, trusted M03 receipts and remediation/unlocks remain integration
+work; the existing practice result is not promoted to a trusted checkpoint.

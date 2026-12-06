@@ -1,27 +1,30 @@
-# Current status — 2026-12-05
+# Current status — 2026-12-06
 
 M05 is In Progress on milestone/05-assessments. M00–M03 remain verified Complete; M04
 live verification/closure is owner-deferred under ADR-010. Main/completion tags remain M03.
 No M04/M05 completion tag, deployment or paid activation.
 
-Question/rubric/bank publishing and the objective grading/NSCT allocation core are followed
-by working timed practice attempt APIs: owner-pinned immutable paper/keys, random issuance,
-saved answers/flags, server deadlines, revision/UUID controls, one active attempt, private
-history and immutable backend objective results. Subjective responses remain pending;
-practice is mastery-ineligible. See ASSESSMENT_ATTEMPTS and M05_IMPLEMENTATION_PLAN.
+Timed-practice commit 3fcd0ed matches the remote SHA/tree; exact push CI 47614611503 and
+PR CI 47614614369 passed. Draft PR 16 is updated. The 446-case checkpoint includes reviewed
+bank/rubric publication, owner-pinned practice papers/keys, saved answers/flags, fixed server
+deadlines and immutable objective results. Practice remains mastery-ineligible; subjective
+practice grading is pending. Preserve existing preview/emulators/private records.
 
-Local acceptance passes 446 unique cases (274 unit + 159 Firebase + 13 Chromium), with
-99.21% lines and 96.69% branches. Fresh browser regression passed after two trace-confirmed
-localhost network interruptions. M05_ATTEMPT_CHECKS records exact scope and limitations. Type/lint/format/build and extra test typing pass.
-No app/package edits occurred during browser QA. Preserve development services/data.
+Next checkpoint grading core now validates curriculum-publisher authority and exact source/
+question/rubric versions, computes objective and criterion-level practical gates, verifies
+exact evidence/response bindings and distinguishes pending review from corrective practice.
+It is internal calculation only: no checkpoint publishing/issuance/evaluator API, score or
+M03 write is enabled. See CHECKPOINT_GRADING and M05_IMPLEMENTATION_PLAN.
 
-Next: finish this checkpoint/exact CI, then trusted checkpoint/practical/mastery integration,
-legacy 100-question mocks, Part B writing/AI denial/double evaluation/moderation and the
-accessible exam/history UI. Expiry is enforced on valid server access and pinned to the
-original deadline; no offline background worker is claimed. Real AI testing remains
-owner-deferred; do not request keys for normal development.
+Local acceptance passes 523 unique cases (351 unit + 159 Firebase + 13 Chromium),
+including 77 new cases. Overall lines 99.24%/branches 96.88%; checkpoint core/contracts
+measure 100%. Type/lint/format/build, strict test typing, foundation/negative/private-file/
+secret/high-severity dependency gates pass. M05_CHECKPOINT_CORE_CHECKS records setup
+findings and exact limitations. No app/package edits during browser QA or gate reduction.
+Development preview/emulators were already stopped on resume; isolated QA shut down cleanly.
 
-Prior publication ee1406b exact remote/push CI 47541810222 and PR CI 47541815042 passed;
-draft PR 16 is open. Current checkpoint needs external exact CI proof. Preview 5173/API 3001
-and original emulators 9099/8080/9199 are retained. Source index exemptions are not a cloud
-deployment. Known tooling/cloud/privacy/backup/performance gates remain visible.
+Next integrate immutable administrator approval/audit, owner-bound checkpoint issuance,
+trusted evaluator persistence and atomic M03 receipts, then corrective mentor/unlocks,
+legacy 100-question mocks, full Part B safeguards and accessible exam/history UI. Quotes
+prove alignment, not semantic rating quality; no real-provider quality claim or API key
+request. Known tooling/cloud/privacy/backup/performance gates remain visible.

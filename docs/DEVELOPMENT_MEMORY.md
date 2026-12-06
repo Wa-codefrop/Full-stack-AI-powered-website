@@ -534,3 +534,25 @@ rerun passed all 13 journeys: 446 unique cases overall, lines 99.21%/branches 96
 M05_ATTEMPT_CHECKS records the interruption and successful rerun. Strict grading outcome types, test Identity import and
 Vitest each-table shape were corrected; assertions/timeouts/thresholds retained. Next full
 trusted checkpoint/mastery, legacy/Part B/UI work remains in the M05 implementation plan.
+
+
+## M05 checkpoint grading core — 2026-12-06
+
+Verified timed practice 3fcd0ed remote/tree and push CI 47614611503 / PR CI 47614614369;
+updated draft PR 16. Started the next required checkpoint work with strict bounded versioned
+definitions, verified curriculum-publisher configuration checks and exact reviewed material
+binding. Deterministic objective gates default to 80%; practical integer-weighted levels
+require every criterion and every question to pass. Human/AI attribution, exact untrimmed
+UTF-16 quote spans, entire-response hashes and unique evaluation bindings are validated.
+Calculation returns correction/pending/pass but never writes memory or grants mastery.
+
+351 unit checks (77 new) pass. An unprivileged run exposed existing HTTP listener EPERM;
+socket-enabled regression passed without changing assertions. Type/lint/format/build and
+strict extra test typing pass. The cleared temporary QA config/cache required reconstruction
+and restoring the pinned Chromium build. Final acceptance passes 523 cases (351 unit + 159 Firebase + 13 Chromium), with core/
+contracts 100% coverage and overall lines 99.24%/branches 96.88%; full browser 1.6 minutes.
+M05_CHECKPOINT_CORE_CHECKS records setup findings, all remaining gates and the fact that
+development preview/emulators were already stopped when health was checked.
+No new dependency/provider call, student code execution or database mutation is introduced.
+Next persist approved definitions/owner checkpoint issuance and durable grading/evidence
+receipts; real subjective quality, remediation/unlocks and full M05 scope stay explicit.

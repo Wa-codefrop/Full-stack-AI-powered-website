@@ -1,26 +1,29 @@
-# Active M05 handover — 2026-12-05
+# Active M05 handover — 2026-12-06
 
 Read AGENTS, ADR-010, state JSON, CURRENT_STATUS, NEXT_ACTIONS, M05_IMPLEMENTATION_PLAN,
-ASSESSMENT_ATTEMPTS and M05_ATTEMPT_CHECKS. Continue development without API keys as the
-owner explicitly requested. M04 closure remains deferred; main/tags remain verified M03.
-M05 derives from protected PR 15/develop 6ad3c84 with exact CI 47523261139 passed.
+CHECKPOINT_GRADING and M05_CHECKPOINT_CORE_CHECKS. Continue without API keys as requested.
+M04 closure remains deferred; main/tags remain verified M03. No deployment/completion tag.
 
-Publishing is verified (ee1406b remote/push/PR CI 47541810222/47541815042, draft PR 16).
-Current practice attempt implementation pins paper/keys/policy, saves answers/flags under
-owner/revision/UUID controls, enforces deadlines and stores one immutable objective result.
-Active responses hide keys. Expiry finalizes on valid server access, not a background
-worker. Subjective work is pending and no mastery evidence/unlock is created. No exam UI,
-trusted practical grader, Part B AI lock/evaluation or legacy 100-question profile yet.
+Timed practice 3fcd0ed remote SHA/tree and exact push/PR CI 47614611503/47614614369 passed;
+draft PR 16 is updated. Publishing and timed-practice APIs work, including owner-pinned
+paper/keys, saved answers/flags, server expiry and immutable results. Practice never grants
+mastery; subjective practice marks remain pending. Private local files were untouched; development services were already stopped on resume.
 
-Local acceptance: 446 unique cases, lines 99.21%/branches 96.69%; the trace-confirmed
-localhost interruption and successful full browser rerun are in M05_ATTEMPT_CHECKS.
-After finishing exact remote CI verification/publication,
-continue trusted checkpoint/mastery, complete Part B/legacy and UI scope. Do not serialize
-private snapshots, grade from client fields or reset deadlines on reload. All client
-Firestore access stays denied. Preserve preview/emulators/private records; finish builds
-before browser tests and never edit app/package files during their run. No paid activation,
-deployment or partial completion tags. Verify exact current head CI externally without
-self-embedding its SHA. Historical live-key-before-M05 instructions below are superseded.
+The new checkpoint core checks verified curriculum-publisher configuration, pinned material,
+80% objective default and per-practical/per-criterion gates with exact response/quote
+binding. Missing practical reviews remain pending; failed components request correction.
+This is a calculation module, not persisted approval/issuance, provider/evaluator routing,
+trusted results/receipts, actual corrective lessons or guided unlocks. Positive calculations
+still cannot award mastery or bypass M03 policy/revision/consistency requirements.
+
+523 unique cases pass (351 unit + 159 Firebase + 13 Chromium), including 77 new cases.
+Core/contracts coverage is 100%; overall lines 99.24%/branches 96.88%. Type/lint/format/
+build, strict test typing and foundation/negative/private-file/secrets/security gates pass. After publication/exact CI, integrate
+immutable administrator approval/audit, protected owner checkpoint issuance, authorized
+evaluation persistence and atomic evidence receipts, then full Part B/legacy/UI scope.
+Never edit app/package files during browser QA. Preserve emulators/accounts/vault and
+record external exact CI proof without self-embedding a commit's SHA. Historical live-key-
+before-M05 instructions below are superseded by owner ADR-010.
 
 ## Historical implementation details (superseded gate instructions defer to ADR-010)
 

@@ -72,3 +72,13 @@ objective grading and post-submit review now exist (ASSESSMENT_ATTEMPTS). This d
 complete the trusted checkpoint/mastery, legacy100-question, Part B or exam UI scope. No
 proactive background expiry worker was enabled; valid server access materializes expiry
 using only accepted answers and the original deadline. Next steps retain the full plan.
+
+
+Checkpoint grading core: prepareCheckpoint validates a verified curriculum publisher's
+proposed requirements against the reviewed exact bank/source versions. Internal calculation
+now enforces objective and every practical/criterion gate, strict evaluator attribution,
+exact response/quote binding and pending/corrective outcomes (CHECKPOINT_GRADING).
+No checkpoint publication/issuance API, evaluator orchestration, durable receipts, automatic
+remediation or guided unlock is implemented by this core. Integrate those next; M03's
+approved policy/revision/consistency requirements remain mandatory. No API key is needed
+to continue development; real subjective model quality remains unverified under ADR-010.

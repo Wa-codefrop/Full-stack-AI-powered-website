@@ -150,3 +150,11 @@ are owner-scoped. Late save rejection occurs after expiry commits. Corrupt snaps
 quotas fail closed. Client rules deny all attempt/key/result/event/replay records.
 Results remain practice-only, subjective-pending and mastery-ineligible. Full checkpoint,
 Part B AI denial and production readiness retain their later gates. See M05_ATTEMPT_CHECKS.
+
+
+Checkpoint core is internal validation/calculation, with no grade-setting API or storage
+write. Requirement preparation checks verified curriculum:publish; a schema or reviewed
+flag alone is not approval. It revalidates pinned private material, exact response/version
+bindings, bounded criterion levels and exact quotes. Quote alignment is not semantic
+rating-quality proof. Authorized evaluator persistence, approval audit, owner issuance and
+transactional M03 receipts remain required integration gates. See CHECKPOINT_GRADING.md.

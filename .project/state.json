@@ -61,15 +61,16 @@
     "M05-CORE-PUBLISH",
     "M05-BANK-LOCAL",
     "M05-BANK-PUBLISH",
-    "M05-ATTEMPTS-LOCAL"
+    "M05-ATTEMPTS-LOCAL",
+    "M05-ATTEMPTS-PUBLISH",
+    "M05-CHECKPOINT-CORE-LOCAL"
   ],
   "inProgressTaskIds": [
-    "M05-ATTEMPTS-PUBLISH"
+    "M05-CHECKPOINT-MASTERY"
   ],
   "pendingTaskIds": [
     "M04-PROVIDER-EVALUATION",
     "M04-CLOSE",
-    "M05-CHECKPOINT-MASTERY",
     "M05-NSCT-PART-B",
     "M05-EXAM-UI",
     "M05-SECURITY-TESTS",
@@ -79,18 +80,18 @@
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
-    "scope": "Timed practice: 48 new cases; 274 unit +159 Firebase integration +13 Chromium =446 unique cases. Lines99.21%, branches96.69%; paper/policy/routes/contracts100% branches, repository91.91%, service96.66%. Fresh complete browser rerun passed after trace-confirmed localhost ERR_NETWORK_CHANGED interrupted two journeys. No gate relaxation. Trusted mastery/Part B/legacy/UI remain pending.",
+    "report": "docs/test-reports/M05_CHECKPOINT_CORE_CHECKS.md",
+    "scope": "Checkpoint grading core: 77 new cases; 351 unit +159 Firebase integration +13 Chromium =523 unique cases. New grading/contracts100% coverage; global lines99.24%, branches96.88%. Full local type/lint/format/build/strict test typing, foundation/30 negative-private guards/secrets/high-severity audit passed. No checkpoint issuance/evaluation persistence/M03 receipts or UI yet.",
     "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "ee1406bc36247ffbbf0a26fc1339571c965b212e",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47541815042"
+    "commit": "3fcd0ed3d4e37cd2b2dfa189b338642941204a6d",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47614614369"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "Publication ee1406b exact remote and push/PR CI 47541810222/47541815042 verified. Timed-practice checkpoint needs reviewed commit/push/exact remote CI proof. PR 16 stays draft; main/tags stay M03 and live-model/M04 closure remains owner-deferred.",
+  "githubSynchronizationStatus": "Timed practice 3fcd0ed exact remote/tree and push CI 47614611503 / PR CI 47614614369 passed. Draft PR 16 updated. Current checkpoint-grading core requires its own acceptance/review/commit/push/exact CI. Main/tags remain M03; M04 live verification stays owner-deferred.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -119,8 +120,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Publish the locally verified timed-practice checkpoint with staged review, commit/push and exact remote CI/draft PR 16 evidence; then implement trusted checkpoint/practical/mastery integration, legacy mock/Part B policies and exam UI. Practice is mastery-ineligible; API keys are not needed to continue coding.",
-  "lastUpdateTimestamp": "2026-12-06T05:44:45.805722+00:00",
+  "recommendedNextAction": "Verify and publish checkpoint grading core, then integrate immutable curriculum-approved definitions, owner-bound checkpoint issuance, trusted evaluation persistence and atomic M03 evidence receipts. Keep practice mastery-ineligible; full corrective mentor/unlocks/Part B/legacy/UI remain.",
+  "lastUpdateTimestamp": "2026-12-06T07:41:49.792617+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -138,7 +139,8 @@
     "M04 mentor local acceptance: owner-bound staged lessons, minimized consented context, conservative atomic usage/cache/lease controls, safe lesson UI and formative checkpoints; 304 cases pass; live selected-provider evaluation and release gates pending",
     "M05 internal question/answer/rubric contracts, reviewed private key validation, deterministic objective grading and NSCT integer blueprint/capacity-flow paper assembly; 50-case core acceptance; reviewed bank and timed-practice follow-on modules now implemented; mastery/Part B/UI pending",
     "M05 persistent capability-gated immutable objective/subjective question, rubric and bank publication; separate keys, source/rubric validation, atomic UUID/stem/audit gates and metadata-only APIs; 398-case publication acceptance; timed-practice follow-on module now implemented, mastery/Part B/UI pending",
-    "M05 owner-bound timed mixed-format and NSCT Part A-only practice attempts; pinned paper/key/result snapshots, saved answer/flag UUID/revision controls, server deadlines and transactional immutable objective submission/results; subjective grading/mastery/Part B/UI remain pending"
+    "M05 owner-bound timed mixed-format and NSCT Part A-only practice attempts; pinned paper/key/result snapshots, saved answer/flag UUID/revision controls, server deadlines and transactional immutable objective submission/results; subjective grading/mastery/Part B/UI remain pending",
+    "M05 internal checkpoint requirement/material validation and deterministic objective/practical criterion arithmetic; exact response/quote/version binding, human/AI labels and pending/corrective decisions; 523-case acceptance, no checkpoint APIs or memory receipts yet"
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-04T21:52:34.831073+00:00",

@@ -1,6 +1,7 @@
 # M05 timed practice attempt checks — 2026-12-05
 
-Status: local acceptance passed; exact remote CI remains a publication gate.
+Status: local acceptance and publication passed. Timed-practice commit 3fcd0ed matches
+the remote/tree; exact push CI 47614611503 and PR CI 47614614369 succeeded.
 No M05 completion claim. Live-provider verification remains owner-deferred (ADR-010).
 
 Final isolated Java 21 acceptance passes 446 unique cases: 274 unit + 159 Firebase

@@ -14,6 +14,8 @@ export default defineConfig({
         'apps/api/src/assessments/{questions,blueprint,assembler,publication-policy,bank-service,bank-repository,bank-routes}.ts',
         'packages/contracts/src/assessment.ts',
         'packages/contracts/src/assessment-attempt.ts',
+        'packages/contracts/src/checkpoint.ts',
+        'apps/api/src/assessments/checkpoint-grading.ts',
         'apps/api/src/assessments/attempt-{paper,policy,repository,service,routes}.ts',
         'apps/api/src/mentor/{policy,context,repository,service,routes}.ts',
         'packages/contracts/src/mentor.ts',

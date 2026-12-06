@@ -26,3 +26,4 @@ export type ApiEnvelope<T> = { data: T; requestId: string };
 export * from './mentor.js';
 export * from './assessment.js';
 export * from './assessment-attempt.js';
+export * from './checkpoint.js';
