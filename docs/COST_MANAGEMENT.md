@@ -81,3 +81,12 @@ These application counters are not provider invoices; model-specific hidden reas
 free-tier data-use terms, exact charges and selected-model quality remain required live
 evaluation. MENTOR_ENGINE and PROVIDER_EVALUATION document the actual limits and gates.
 No account purchase, paid resource activation, external paid call or deployment occurred.
+
+
+M05 local assessment limits: selected-owner credentials only, explicit consent, ten evaluation/
+draft jobs per owner/UTC day and100 globally; three attempts per job; ten provider calls/job;
+45-second timeout and6000 requested output tokens/call. Each call conservatively reserves
+UTF-8 prompt bytes plus6000 against200000 owner /2000000 global daily token budgets before
+egress. Failures retain reservations; writing blocks all outbound AI. These are implemented
+limits, not measured pricing, vendor token reconciliation, billing ceilings or approval to
+activate paid resources. Actual model compatibility/usage/cost remains deferred by ADR-010.

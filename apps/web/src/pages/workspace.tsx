@@ -67,6 +67,10 @@ export function Workspace() {
             <PlugZap size={20} aria-hidden="true" />
             AI connections
           </NavLink>
+          <NavLink to="/assessments">
+            <FileText size={20} aria-hidden="true" />
+            Assessments
+          </NavLink>
           <NavLink to="/exam-pattern">
             <FileText size={20} aria-hidden="true" />
             Test pattern

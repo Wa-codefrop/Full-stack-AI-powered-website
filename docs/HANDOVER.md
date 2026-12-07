@@ -1,3 +1,68 @@
+# Active M05 handover — 2026-12-07
+
+Read AGENTS, ADR-010, state, CURRENT_STATUS, NEXT_ACTIONS, ASSESSMENT_EVALUATION,
+NSCT_PROMPT_EXAMS and M05_FINAL_ENGINE_CHECKS. Owner requested full M05. Remaining
+local workflows are implemented and accepted:665 unique cases (649 backend +16 Chromium),
+lines98.96% /branches96.33%; all new security/business modules exceed90% branches. Full
+build/strict typing/lint/format/foundation/guards/artifact/secrets/high-severity audit pass.
+Existing14 moderate tooling advisories and build warnings remain; no new dependencies.
+
+Full16-journey browser regression and final affected three journeys passed. Program/code
+question/answer/evidence indentation is preserved. Local QA logs: /tmp/m05-release-backend5.log,
+/tmp/m05-release-browser7.log, /tmp/m05-full-acceptance2.log. Screenshots are ignored in
+.local/diagnostics/screenshots. No app/package edits occurred during browser runs.
+
+Service entry points: checkpoint-evaluation, memory/checkpoint-evidence, ai/access/jobs,
+practice-evaluation, prompt-exam/grading, content-service and remediation. New record-digest
+sorts map keys while preserving arrays/exact text; old hashes/foreign M03 IDs remain intact.
+Stricter checkpoint gate flags survive policy changes without falsifying raw grades. The
+UI separates immutable objective submission from subsequent rubric/human feedback.
+
+Published implementation3f9f7ab1abf545c91ee3274a1d28ae24e19454ac matches remote tree
+c8a5efc2a856f0f86e34a95c8ecd48c6608e7f32. Push CI47700277669 and PR CI47700283033
+passed, rerunning all649 backend cases and16 browser journeys at the implementation head.
+Inspect current PR16 refs/merge state and develop CI; finish protected integration if
+still open. Main/develop protections still enforce administrators/foundation with0 external
+approvals. GitHub remains authoritative for subsequent documentation/merge commits.
+
+M04 live verification and M05 source human calibration/semantic-quality proof remain
+unexecuted; no completion tag, main release, paid activation/deployment or M06 start.
+Owner will add keys later; do not repeatedly ask. Source locked-client/no-internet
+certification and later cloud/privacy/restore/load gates are not proven by normal browser
+QA. No fabricated human labels or official question bank. Programming remains text-only.
+
+## Historical checkpoint notes (superseded by active status above)
+
+# Active M05 handover — 2026-12-06
+
+Read AGENTS, ADR-010, state JSON, CURRENT_STATUS, NEXT_ACTIONS, CHECKPOINT_SESSIONS,
+M05_CHECKPOINT_SESSION_CHECKS and M05_IMPLEMENTATION_PLAN. Continue without API keys;
+M04 real verification/closure stays deferred. Main/tags remain M03; no deployment/tag.
+
+Approved definitions 570d79a exact remote/tree and push/PR CI 47632558888/47632563058 passed,
+draft PR 16. Owner checkpoint session implementation now pins approved question/rubric/
+private material and maps it to an owned M03 source/topic with prerequisites satisfied.
+Answers/flags, revision/UUID controls, fixed deadline expiry and immutable objective
+submission now exist. Practical review remains pending and no M03 evidence/unlock is
+written. Practice remains separate and mastery-ineligible.
+
+Final acceptance 586 cases (369 unit + 204 Firebase + 13 Chromium), 39 new, passes. Global
+lines 99.26%/branches 96.87%; new policy/routes/contracts 100%, repository 93.33% and service
+96.96% branches. Full type/lint/format/build/strict typing and required static/security gates
+pass. Preserve M03 map IDs exactly; do not case-fold foreign resource identifiers.
+Finish local evidence/staged review/commit/push/exact CI; then trusted practical evaluator/
+results and atomic M03 receipts. Keep policy/revision/consistency/prerequisite gates and
+full remedial/unlock/legacy/Part B/UI scope. Never edit app/package files during browser
+QA or touch private dev records. Historical live-key-before-M05 instructions below are
+superseded by owner ADR-010.
+
+Implementation ce50351 exact remote/tree and push/PR CI 47640815110/47640820014 passed.
+The following test-only mixed-case fixture change also passed full 586-case local acceptance;
+verify its final head CI externally. Runtime code remains identical to ce50351. Resume
+practical evaluator/results and atomic M03 receipt integration after this publication gate.
+
+## Historical implementation details (superseded gate instructions defer to ADR-010)
+
 # Handover — 2026-12-05
 
 Read AGENTS.md, actual Git/files, CURRENT_STATUS, NEXT_ACTIONS, state JSON, MEMORY_MAP,

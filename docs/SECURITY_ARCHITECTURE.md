@@ -123,3 +123,68 @@ No AI-selected database query, authorization, tool, file or system access exists
 supplied outline source IDs and bounded typed diagrams pass validation. React-only text/
 code/table/math/SVG rendering excludes raw HTML, links, embeds and script execution.
 Live-model/terms/usage quality and all release gates remain unverified until recorded.
+
+
+## M05 versioned publication boundary
+
+Revocation-checked identity and verified assessment:publish protect all publishing and
+publisher metadata operations; curriculum-only or generic operations capabilities do not
+qualify. Strict scoped inputs reject owner/reviewer/score fields. Exact curriculum/topic
+and rubric references are checked; all version, stem-claim, UUID/content-binding and audit
+writes are atomic. Question keys/explanations are stored separately and never returned,
+including to publishers. Shared published-bank metadata is available to authenticated users
+without private question previews. Client rules deny all new records. Corrupt or missing
+private content fails closed. See M05_PUBLICATION_CHECKS for actual two-user/role, rules,
+replay and independent-replica verification. Attempt/Part B/mastery security is not yet
+implemented by this publication module; no paid provider or deployment gate was waived.
+
+
+## M05 owner attempt boundary
+
+Practice issuance/mutations derive uid only from revocation-checked identity; creation is
+email-verified. Even assessment publishers have no private attempt override. Issued public
+paper, separate keys and final results are pinned/bound to the owner. Active DTOs never
+contain review keys; deadline/manual submission is transactional and immutable, with no
+client clock/score/deadline/seed fields. UUID/revision conflicts, limits and history cursors
+are owner-scoped. Late save rejection occurs after expiry commits. Corrupt snapshots or
+quotas fail closed. Client rules deny all attempt/key/result/event/replay records.
+Results remain practice-only, subjective-pending and mastery-ineligible. Full checkpoint,
+Part B AI denial and production readiness retain their later gates. See M05_ATTEMPT_CHECKS.
+
+
+Checkpoint core is internal validation/calculation, with no grade-setting API or storage
+write. Requirement preparation checks verified curriculum:publish; a schema or reviewed
+flag alone is not approval. It revalidates pinned private material, exact response/version
+bindings, bounded criterion levels and exact quotes. Quote alignment is not semantic
+rating-quality proof. Authorized evaluator persistence, approval audit, owner issuance and
+transactional M03 receipts remain required integration gates. See CHECKPOINT_GRADING.md.
+
+
+Approved checkpoint publication derives authority from verified curriculum:publish in both service and repository. Immutable definition/UUID binding/content-free audit commit atomically; retries preserve original approval. Safe shared metadata omits question references and private content; protected inspection exposes requirement references only. Stored integrity and direct-client denial are tested. See CHECKPOINT_PUBLICATION.md. Student issuance/assessment receipts still require separate trusted integration.
+
+
+Owner checkpoint issuance loads only approved definitions and verifies owned M03 map/source/topic/prerequisite context; publishers have no private override. Students cannot set requirement/timer/grade fields. Private material is separate; state/material/submission integrity binds owner, pinned paper and responses. Server deadlines/revisions/UUIDs converge to one immutable objective result, with no active keys, practical grade or memory write. Direct-client denial and real Firebase race/ownership tests are in M05_CHECKPOINT_SESSION_CHECKS.
+
+
+## M05 evaluation and writing boundaries
+
+ASSESSMENT_EVALUATION and NSCT_PROMPT_EXAMS supersede earlier pending-M05 statements.
+Trusted submitted snapshots, consent, bounded selected-provider jobs and configuration
+fences produce labelled rubric observations; code computes marks. Immutable final
+checkpoint results and M03 receipts/topic/history/graph writes are atomic. Explicit
+checkpoint gate provenance prevents stricter rubric/threshold failures being treated as
+mastery by a more permissive numeric policy. Objective scoring never calls AI.
+
+One transactional private owner gate fences writing issuance against outbound AI leases
+across probes, mentor, roadmaps, grading and drafting. Candidate deadlines cannot be
+reset. Sampling is a private server draw, not a candidate-predictable identifier hash.
+Separate verified assessment:grade reviewers can inspect specified submitted assessment
+material through audited routes and cannot review themselves; personal notes/credentials/
+unrelated records remain outside that scope. Generic support/operations grants do not
+authorize these routes. Required moderation preserves original writing and both AI runs.
+
+Question reports bind issued owner/version IDs and never rewrite prior grades. Diagnostic
+preferences are backend-derived and preserved across editable preference replacement.
+All new collections retain denied direct client reads/writes and safe no-content logging.
+Local test evidence is M05_FINAL_ENGINE_CHECKS; live quality/human calibration, cloud IAM,
+account erasure/retention and locked-examination certification remain external gates.

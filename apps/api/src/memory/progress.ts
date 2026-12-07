@@ -49,9 +49,13 @@ export function projectProgress(
     ]),
   ) as Record<MemoryEvidence['kind'], number | null>;
   const complete = Object.values(componentScores).every((v) => v !== null);
+  const gatesSatisfied = (['objective', 'practical', 'revision'] as const).every(
+    (kind) => evidence.filter((e) => e.kind === kind).at(-1)?.gateSatisfied !== false,
+  );
   const recent = evidence.slice(-policy.consistencyWindow);
   const consistency = recent.length
-    ? recent.filter((e) => e.score >= policy.componentThreshold).length / recent.length
+    ? recent.filter((e) => e.score >= policy.componentThreshold && e.gateSatisfied !== false)
+        .length / recent.length
     : null;
   const counts = new Map<string, number>();
   for (const e of recent)
@@ -67,7 +71,7 @@ export function projectProgress(
   const score =
     approved && raw !== null
       ? Math.round(
-          (repeated || consistency! < policy.consistencyThreshold
+          (!gatesSatisfied || repeated || consistency! < policy.consistencyThreshold
             ? Math.min(raw, policy.masteryThreshold - 1)
             : raw) * 100,
         ) / 100
@@ -77,9 +81,11 @@ export function projectProgress(
     score >= policy.masteryThreshold &&
     Object.values(componentScores).every((v) => v! >= policy.componentThreshold) &&
     !repeated &&
+    gatesSatisfied &&
     consistency! >= policy.consistencyThreshold;
   const lastSuccessfulAt =
-    evidence.filter((e) => e.score >= policy.componentThreshold).at(-1)?.recordedAt ?? null;
+    evidence.filter((e) => e.score >= policy.componentThreshold && e.gateSatisfied !== false).at(-1)
+      ?.recordedAt ?? null;
   const successDay = lastSuccessfulAt ? todayInZone(new Date(lastSuccessfulAt), zone) : null;
   const today = todayInZone(now, zone);
   const nextRevisionOn = successDay ? addDays(successDay, policy.revisionDays) : null;
@@ -127,11 +133,13 @@ export function projectProgress(
       ? 'Mastery policy awaits curriculum administrator approval. Study and confidence are self-reported.'
       : !complete
         ? 'Insufficient evidence: objective, practical and scored revision results are all required.'
-        : repeated
-          ? 'Repeated misconceptions cap mastery below the threshold.'
-          : consistency! < policy.consistencyThreshold
-            ? 'Inconsistent recent assessments cap mastery below the threshold.'
-            : `Weighted evidence: objective ${policy.weights.objective}%, practical ${policy.weights.practical}%, scored revision ${policy.weights.revision}%. Each component must reach ${policy.componentThreshold}% and the total ${policy.masteryThreshold}%. Retention is an estimate, not a measurement.`,
+        : !gatesSatisfied
+          ? 'A required checkpoint threshold or practical criterion was not met. Corrective practice and a successful reassessment are required, even when the numeric component score is high.'
+          : repeated
+            ? 'Repeated misconceptions cap mastery below the threshold.'
+            : consistency! < policy.consistencyThreshold
+              ? 'Inconsistent recent assessments cap mastery below the threshold.'
+              : `Weighted evidence: objective ${policy.weights.objective}%, practical ${policy.weights.practical}%, scored revision ${policy.weights.revision}%. Each component must reach ${policy.componentThreshold}% and the total ${policy.masteryThreshold}%. Retention is an estimate, not a measurement.`,
     nextAction: weak
       ? 'Revisit the identified mistakes and practise with a different example.'
       : revisionDue

@@ -1,24 +1,17 @@
-# Next actions — proceed to M05 under ADR-010
+# Next actions — M05 external closure
 
-The owner explicitly deferred API-key/live-provider evaluation and instructed continued
-development. Read decisions/ADR-010-defer-live-provider-verification.md. Do not request
-keys, model IDs or spend to proceed. M00–M03 remain verified Complete; M04 implementation
-passes local/CI acceptance but live verification and release closure remain deferred.
-No M04 completion tag or production claim.
+1. On resume, inspect PR16's current head, protected merge state and develop CI; finish
+   protected integration if still open. The full implementation3f9f7ab has a verified
+   remote tree and passing push/PR CI47700277669/47700283033, including all665 cases.
+   Current GitHub refs/checks remain authoritative for subsequent documentation commits.
+2. Resume bounded real-provider quality/compatibility and source human calibration only
+   when the owner configures a connection/authorizes evaluation and genuine independent
+   labels are available. M04/M05 completion tags and production readiness remain open.
+3. Record genuine calibration outcomes and resolve failures before release closure.
+   Required foundation/admin enforcement/solo-maintainer policy remain unchanged.
 
-1. Finish exact-head CI for the owner-direction checkpoint; normal protected PR 15
-   checkpoint merge into develop, verify exact remote develop SHA/tree and required CI.
-   Do not promote this partial milestone checkpoint to main or create a completion tag.
-2. Start milestone/05-assessments from verified develop. Implement the M05 plan beginning
-   with immutable question/rubric contracts, deterministic objective grading and explicit
-   NSCT rounding/blueprint allocation, then owner attempts/timers, mastery, Part B and UI.
-3. Preserve all full-brief/ADR-008 requirements and meaningful security/regression tests.
-   AI-assisted features use synthetic fixtures during development and remain unavailable
-   without an owner connection. Real-model proof is retained in PROVIDER_EVALUATION.md
-   for later execution when the owner configures it.
-
-Dev repair a0fef0e exact push CI 47505617066 and PR CI 47505620981 passed. Subsequent
-checkpoints need external remote/CI proof without self-embedding their own SHA. Preserve
-running demo emulators and the preview at http://127.0.0.1:5173; do not inspect private
-account data. QA uses separate ports and ignored logs. Finish builds before browser QA;
-do not edit app/package files during its run. No deployment or paid activation.
+The full remaining local M05 workflows are implemented; do not repeat completed modules
+or ask for API keys to continue ordinary code/documentation work. Local acceptance is665
+unique cases (649 backend +16 Chromium), global branches96.33%. See M05_FINAL_ENGINE_CHECKS.
+Do not begin M06 while M05 gates remain open without new explicit owner direction. No
+student code execution, paid activation, public deployment or main promotion is authorized.

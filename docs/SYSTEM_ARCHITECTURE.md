@@ -72,3 +72,11 @@ internal graded/advice adapters. A lazy React Flow graph and accessible list sha
 server-derived states. Mastery is unavailable without approved policy/required evidence;
 retention stays an estimate. See MEMORY_MAP_ENGINE.md for actual routes/storage/bounds
 and M03_MEMORY_CHECKS for executed gates. Later mentor/grading/cloud modules remain pending.
+
+
+M05 implementation update: ASSESSMENT_EVALUATION and NSCT_PROMPT_EXAMS describe the actual
+checkpoint practical evaluator/atomic M03 receipts, legacy and diagnostic modes, owner
+exam UI, corrective roadmap proposals and separate Part B phase/evaluation/moderation.
+The original reference-only statements above are historical. Source-backed definitions
+and server policies remain authoritative. M04 live proof and source human calibration
+are unexecuted; no deployment, next-milestone start or completed release is implied.

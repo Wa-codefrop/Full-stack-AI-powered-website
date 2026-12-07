@@ -25,10 +25,11 @@ const server = createServer(async (req, res) => {
   const body = JSON.parse(Buffer.concat(chunks).toString('utf8')) as {
     messages?: { content?: string }[];
     max_tokens?: number;
+    temperature?: number;
   };
   if (
     req.headers.authorization !== 'Bearer synthetic-browser-provider-credential' ||
-    ![512, 2048].includes(body.max_tokens ?? 0)
+    ![512, 2048, 6000].includes(body.max_tokens ?? 0)
   ) {
     res.writeHead(401).end('{"error":"synthetic rejected credential"}');
     return;
@@ -54,6 +55,51 @@ const server = createServer(async (req, res) => {
     );
     reply.citations = [`curriculum:${data.officialCurriculum?.topic?.id}`];
     text = JSON.stringify(reply);
+  } else if (
+    prompt.startsWith('CHECKPOINT_RUBRIC_V1') ||
+    prompt.startsWith('PRACTICE_RUBRIC_V1') ||
+    prompt.startsWith('NSCT_PROMPT_EVALUATION_V1')
+  ) {
+    if (body.max_tokens !== 6000 || body.temperature !== 0) {
+      res.writeHead(400).end('{}');
+      return;
+    }
+    const data = JSON.parse(prompt.split('DATA_JSON\n')[1]!.split('\nEND_DATA_JSON')[0]!) as {
+      response: string;
+      rubric: { criteria: { id: string; indicators?: string[] }[] };
+    };
+    text = JSON.stringify(
+      prompt.startsWith('NSCT_PROMPT')
+        ? {
+            criteria: data.rubric.criteria.map((c) => ({
+              criterionId: c.id,
+              indicators: data.response.trim()
+                ? (c.indicators ?? []).map((indicatorId) => ({
+                    indicatorId,
+                    start: 0,
+                    end: 7,
+                    quote: data.response.slice(0, 7),
+                  }))
+                : [],
+              clearTechnicalError: false,
+              genericOnly: false,
+              confidence: 1,
+              explanation: 'Synthetic browser evidence; no real-model quality claim.',
+            })),
+            offTopic: false,
+            examinerDirectedText: false,
+          }
+        : {
+            ratings: data.rubric.criteria.map((c) => ({
+              criterionId: c.id,
+              level: data.response.trim() ? 4 : 0,
+              explanation: 'Synthetic browser rubric protocol evidence.',
+              evidence: data.response.trim()
+                ? [{ start: 0, end: data.response.length, quote: data.response }]
+                : [],
+            })),
+          },
+    );
   } else if (prompt.startsWith('ROADMAP_PRIORITIES_V1\n')) {
     const content = prompt.split('\nDATA_JSON\n')[1]?.split('\nEND_DATA_JSON')[0];
     const data = JSON.parse(content ?? '{}') as { courses?: { id: string }[] };

@@ -191,3 +191,73 @@ admission. Expected revisions prevent stale mutation; context/configuration/leas
 prevent stale publication. Keys are never in pre-submission DTOs. See MENTOR_ENGINE.md.
 Earlier generic tutor/conversation paths in the M00 design inventory remain design history;
 they are not additional working endpoints. M04 release/live-provider gates remain open.
+
+
+## M05 versioned publishing and bank metadata
+
+Implemented question/rubric/bank POST publication routes under /admin/assessment and
+publisher-only metadata GETs require verified assessment:publish. UUID replay/version
+immutability and audit are transactional. Objective answer keys/explanations are write-only
+and live in separate backend documents. Authenticated /assessment-banks listing/detail
+returns shared published metadata only. See ASSESSMENT_PUBLICATION.md and runtime OpenAPI
+for exact paths, schemas, pagination and error/status behavior. No question-preview/key-read
+API exists, including for publishers. The original M00 inventory remains design history.
+
+Timed practice attempts now exist; trusted checkpoint/mastery and Part B APIs remain future M05 work. Do not
+serialize assembler's entire backend result or treat published metadata as a graded attempt.
+
+
+## M05 timed owner practice attempts
+
+Five authenticated create/read/history/save/submit operations under /assessment-attempts
+now use version-pinned private/public snapshots, server deadlines and transactional result/
+quota/replay handling. Creation requires verified email. Keys/explanations are available
+only after authoritative manual/deadline submission; subjective responses remain pending.
+No trusted mastery is awarded by practice. See ASSESSMENT_ATTEMPTS.md and runtime OpenAPI
+for exact schemas, owner cursors, flags, revisions, quotas, error behavior and lazy expiry.
+The earlier publishing section does not represent the full current attempt capability.
+
+
+Checkpoint grading core adds no HTTP endpoints. Its definitions/evaluator contracts are
+internal future-service inputs; clients cannot set checkpoint grades or memory. Current
+public assessment routes remain bank metadata/publication and owner practice only.
+See CHECKPOINT_GRADING.md for the calculator and pending integration boundaries.
+
+
+Approved checkpoint definition APIs now exist: publication/inspection under /admin/assessment/checkpoint-versions and safe metadata/discovery under /checkpoint-versions. Verified curriculum:publish gates approval/inspection; all four operations require token verification. CHECKPOINT_PUBLICATION.md and runtime OpenAPI document exact shapes/retries/errors. No checkpoint issuance/evaluation/score setter was added.
+
+
+Owner checkpoint sessions now expose five authenticated operations under /checkpoint-sessions: issue, read/history, save responses and submit. Inputs select an approved definition and owned memory map; the server owns requirements/timing/objective scores. Keys stay hidden while active; practical evaluation/M03 receipts are not enabled. See CHECKPOINT_SESSIONS.md and runtime OpenAPI.
+
+
+## M05 evaluation and examination integration — 2026-12-07
+
+ASSESSMENT_EVALUATION.md / NSCT_PROMPT_EXAMS.md supersede earlier pending-integration
+notes above. Runtime OpenAPI describes the implemented contracts. All routes use verified
+Firebase identity, no-store responses, strict bounded inputs and distributed API limits.
+
+- Own checkpoint evaluation GET {session}/evaluation and consented POST {session}/evaluate.
+  A verified distinct assessment:grade reviewer has audited GET review-material?ownerUid
+  and POST review under /admin/checkpoint-sessions/{id}. No student rating/score setter.
+- POST {session}/roadmap-proposal derives corrective work from a trusted failed checkpoint,
+  a matching own roadmap/revision and resume date. Normal roadmap approval remains required.
+- Own written-practice evaluation GET/POST and POST {attempt}/diagnostic under
+  /assessment-attempts; diagnostic summaries are server-derived. GET {attempt}/comparison
+  compares equivalent historical settings and explicitly preserves practice/official scope.
+- /prompt-tasks lists safe reviewed metadata; assessment:publish POST /admin/prompt-tasks
+  publishes immutable reviewed task/version/descriptors. POST /prompt-attempts starts a
+  trusted writing phase. Own GET/list, PUT {id}/responses and POST {id}/submit preserve
+  revisions/UUIDs/deadlines. GET/POST {id}/evaluation/evaluate operates only after submission.
+- Own GET /prompt-attempts/{id}/moderation returns an immutable human decision when present.
+  Verified assessment:grade GET /admin/prompt-moderation-queue and audited GET
+  /admin/prompt-attempts/{id}/review-material?ownerUid support separate human moderation;
+  POST /admin/prompt-attempts/{id}/moderation recomputes grades from human indicators.
+- Own POST/GET /assessment-reports accepts only an issued question reference. Verified
+  assessment:publish GET/PUT /admin/assessment/reports[/id] supports bounded review.
+  POST /admin/assessment/question-drafts requires explicit provider consent and returns
+  validated unreviewed proposals; original publication review/version/audit gates remain.
+
+AI requests may return423 WRITING_AI_LOCKED. Writing issuance can return409 AI_REQUEST_ACTIVE.
+No model, API key, URL, owner override, arbitrary timer, grades or mastery flag can be supplied
+through student evaluation/start inputs. Assessment job/day/token and writing/save/record
+limits are documented in ASSESSMENT_EVALUATION. No paid/live call was made during development.

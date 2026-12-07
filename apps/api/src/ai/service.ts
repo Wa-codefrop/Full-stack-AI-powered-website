@@ -1,3 +1,4 @@
+import { ownerTransport, type AiAccess } from '../ai/access.js';
 import type { AiProvider, AiIntegrationState, AiIntegrationInput } from '@competencyprep/contracts';
 import { randomUUID } from 'node:crypto';
 import { ApiError, type Identity } from '../domain.js';
@@ -14,6 +15,7 @@ export function aiIntegrationService(dependencies: {
   repository: IntegrationRepository;
   vault?: CredentialVault;
   transport: ProviderTransport;
+  access?: AiAccess;
   now?: () => Date;
 }): AiIntegrationService {
   const { providers, repository, vault, transport, now = () => new Date() } = dependencies;
@@ -122,7 +124,7 @@ export function aiIntegrationService(dependencies: {
           'Your saved API key is unavailable. Save it again.',
         );
       }
-      await transport(
+      await ownerTransport(dependencies.access, identity.uid, transport)(
         provider,
         key,
         current.model,

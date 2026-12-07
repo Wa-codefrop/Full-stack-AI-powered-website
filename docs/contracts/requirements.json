@@ -258,8 +258,8 @@
       "designArtifact": "docs/SYSTEM_ARCHITECTURE.md",
       "implementation": "apps/web/src/pages/learning-preferences.tsx",
       "requiredTest": "Scenario coverage of every clause in brief §5; see TEST_STRATEGY and milestone gate",
-      "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "M02 preferences and persisted next action implemented locally; diagnostic requires M05; M02 protected release verified"
+      "testEvidence": "docs/test-reports/M05_FINAL_ENGINE_CHECKS.md",
+      "status": "M02 preferences/release verified; M05 trusted optional diagnostic summaries preserve editable preferences and cannot award mastery;665-case local acceptance passed."
     },
     {
       "id": "SR-06",
@@ -567,14 +567,14 @@
       "designArtifact": "docs/ROADMAP_ENGINE.md",
       "implementation": "apps/api/src/roadmaps/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §7.4; see TEST_STRATEGY and milestone gate",
-      "testEvidence": "docs/test-reports/M02_ROADMAP_ENGINE_CHECKS.md",
-      "status": "Implemented locally: M02 modes, constraints, persistence, proposals and views; 193-case local acceptance and protected M02 release gates passed; automatic failed-assessment integration requires M05"
+      "testEvidence": "docs/test-reports/M05_FINAL_ENGINE_CHECKS.md",
+      "status": "M02 scheduling/release verified; M05 failed-checkpoint corrective roadmap proposals preserve completed history and require owner approval;665-case local acceptance passed."
     },
     {
       "id": "SR-7.5",
       "title": "7.5 Roadmap Visualization",
       "sourceSection": "7.5",
-      "sourceLine": 664,
+      "sourceLine": 665,
       "milestones": [
         2
       ],
@@ -695,7 +695,7 @@
       "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
-      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
+      "status": "M04 staged mentor and M05 assessed checkpoint/corrective/guided-policy integration accepted locally. Live Claude/Gemini quality and M04 closure remain owner-deferred (ADR-010); source human calibration is unverified and uploaded context remains M07."
     },
     {
       "id": "SR-9.1",
@@ -710,7 +710,7 @@
       "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9.1; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
-      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
+      "status": "M04 staged mentor and M05 assessed checkpoint/corrective/guided-policy integration accepted locally. Live Claude/Gemini quality and M04 closure remain owner-deferred (ADR-010); source human calibration is unverified and uploaded context remains M07."
     },
     {
       "id": "SR-9.2",
@@ -725,7 +725,7 @@
       "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9.2; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
-      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
+      "status": "M04 staged mentor and M05 assessed checkpoint/corrective/guided-policy integration accepted locally. Live Claude/Gemini quality and M04 closure remain owner-deferred (ADR-010); source human calibration is unverified and uploaded context remains M07."
     },
     {
       "id": "SR-9.3",
@@ -740,7 +740,7 @@
       "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9.3; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
-      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
+      "status": "M04 staged mentor and M05 assessed checkpoint/corrective/guided-policy integration accepted locally. Live Claude/Gemini quality and M04 closure remain owner-deferred (ADR-010); source human calibration is unverified and uploaded context remains M07."
     },
     {
       "id": "SR-9.4",
@@ -755,7 +755,7 @@
       "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9.4; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
-      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
+      "status": "M04 staged mentor and M05 assessed checkpoint/corrective/guided-policy integration accepted locally. Live Claude/Gemini quality and M04 closure remain owner-deferred (ADR-010); source human calibration is unverified and uploaded context remains M07."
     },
     {
       "id": "SR-9.5",
@@ -770,7 +770,7 @@
       "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §9.5; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
-      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
+      "status": "M04 staged mentor and M05 assessed checkpoint/corrective/guided-policy integration accepted locally. Live Claude/Gemini quality and M04 closure remain owner-deferred (ADR-010); source human calibration is unverified and uploaded context remains M07."
     },
     {
       "id": "SR-10",
@@ -784,7 +784,7 @@
       "implementation": "apps/api/src/mentor/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §10; see TEST_STRATEGY and milestone gate",
       "testEvidence": "docs/test-reports/M04_MENTOR_CHECKS.md",
-      "status": "M04 staged mentor/context/consent/cache/quota and safe UI implemented with 304-case local acceptance passed; real selected-provider evaluation and protected release gates pending; M05 assessed grading and M07 uploaded context remain future dependencies"
+      "status": "M04 staged mentor and M05 assessed checkpoint/corrective/guided-policy integration accepted locally. Live Claude/Gemini quality and M04 closure remain owner-deferred (ADR-010); source human calibration is unverified and uploaded context remains M07."
     },
     {
       "id": "SR-11",
@@ -794,11 +794,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/ASSESSMENT_EVALUATION.md",
+      "implementation": "apps/api/src/assessments/checkpoint-evaluation.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_FINAL_ENGINE_CHECKS.md",
+      "status": "Local M05 implementation accepted: trusted rubric/atomic memory gates/corrective proposals, historical100 and active NSCT two-part practice, reports and exam UI;665-case local acceptance. Live semantic/human calibration and release closure remain unverified under ADR-010."
     },
     {
       "id": "SR-11.1",
@@ -808,11 +808,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/ASSESSMENT_EVALUATION.md",
+      "implementation": "apps/api/src/assessments/checkpoint-evaluation.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11.1; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_FINAL_ENGINE_CHECKS.md",
+      "status": "Local M05 implementation accepted: trusted rubric/atomic memory gates/corrective proposals, historical100 and active NSCT two-part practice, reports and exam UI;665-case local acceptance. Live semantic/human calibration and release closure remain unverified under ADR-010."
     },
     {
       "id": "SR-11.2",
@@ -822,11 +822,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/ASSESSMENT_EVALUATION.md",
+      "implementation": "apps/api/src/assessments/checkpoint-evaluation.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11.2; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_FINAL_ENGINE_CHECKS.md",
+      "status": "Local M05 implementation accepted: trusted rubric/atomic memory gates/corrective proposals, historical100 and active NSCT two-part practice, reports and exam UI;665-case local acceptance. Live semantic/human calibration and release closure remain unverified under ADR-010."
     },
     {
       "id": "SR-11.3",
@@ -836,11 +836,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/ASSESSMENT_EVALUATION.md",
+      "implementation": "apps/api/src/assessments/checkpoint-grading.ts",
       "requiredTest": "Scenario coverage of every clause in brief §11.3; see TEST_STRATEGY and milestone gate",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_FINAL_ENGINE_CHECKS.md",
+      "status": "Programming stays text/rubric-only with no live execution; local security/regression acceptance passed; isolated execution remains disabled."
     },
     {
       "id": "SR-12",
@@ -850,11 +850,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/NSCT_2027_TEST_PATTERN.md",
-      "implementation": "apps/api/src/exams/framework.ts",
+      "designArtifact": "docs/ASSESSMENT_EVALUATION.md",
+      "implementation": "apps/api/src/assessments/prompt-exam.ts",
       "requiredTest": "ADR-008 versioned NSCT Part A approximate50–70/core-domain/cognitive-GA blueprint plus separate timed prompt rubric; deterministic scoring, owner isolation, immutable submissions and quote/human-review safeguards at M05",
-      "testEvidence": "docs/test-reports/M02_NSCT_FRAMEWORK_CHECKS.md",
-      "status": "Partial: active framework reference verified locally; exam assembly/grading pending",
+      "testEvidence": "docs/test-reports/M05_FINAL_ENGINE_CHECKS.md",
+      "status": "Local M05 implementation accepted: trusted rubric/atomic memory gates/corrective proposals, historical100 and active NSCT two-part practice, reports and exam UI;665-case local acceptance. Live semantic/human calibration and release closure remain unverified under ADR-010.",
       "ownerSourceOverride": {
         "decision": "ADR-008",
         "sourceManifest": "docs/source/nsct-2027-framework.json",
@@ -3093,11 +3093,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/CHECKPOINT_SESSIONS.md",
+      "implementation": "apps/api/src/assessments/checkpoint-session-service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for versioned assessments and deterministic grading",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_CHECKPOINT_SESSION_CHECKS.md",
+      "status": "Partial M05: approved owner checkpoint issue/save/server timing/immutable objective submissions and isolated practice implemented; trusted practical evaluator/results/M03 receipts/corrective mentor/unlocks/UI pending"
     },
     {
       "id": "FR-010",
@@ -3107,11 +3107,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/NSCT_2027_TEST_PATTERN.md",
-      "implementation": "apps/api/src/exams/framework.ts",
+      "designArtifact": "docs/ASSESSMENT_ATTEMPTS.md",
+      "implementation": "apps/api/src/assessments/attempt-service.ts",
       "requiredTest": "ADR-008 versioned NSCT Part A approximate50–70/core-domain/cognitive-GA blueprint plus separate timed prompt rubric; deterministic scoring, owner isolation, immutable submissions and quote/human-review safeguards at M05",
-      "testEvidence": "docs/test-reports/M02_NSCT_FRAMEWORK_CHECKS.md",
-      "status": "Partial: active framework reference verified locally; exam assembly/grading pending",
+      "testEvidence": "docs/test-reports/M05_ATTEMPT_CHECKS.md",
+      "status": "Partial M05: reviewed immutable bank/rubric publication plus owner-bound timed practice, saved answers/flags, backend objective results and post-submit review tested; trusted practical/mastery, legacy mock, Part B and UI pending",
       "ownerSourceOverride": {
         "decision": "ADR-008",
         "sourceManifest": "docs/source/nsct-2027-framework.json",
@@ -3310,7 +3310,7 @@
       "id": "FR-024",
       "title": "All roadmap visualizations/exports/multiple objectives",
       "sourceSection": "7.5",
-      "sourceLine": 664,
+      "sourceLine": 665,
       "milestones": [
         2
       ],
@@ -3372,11 +3372,11 @@
       "milestones": [
         5
       ],
-      "designArtifact": "docs/AI_CONTEXT_ARCHITECTURE.md",
-      "implementation": null,
+      "designArtifact": "docs/CHECKPOINT_SESSIONS.md",
+      "implementation": "apps/api/src/assessments/checkpoint-session-service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for checkpoint 80% plus practical rubric gates",
-      "testEvidence": null,
-      "status": "Planned"
+      "testEvidence": "docs/test-reports/M05_CHECKPOINT_SESSION_CHECKS.md",
+      "status": "Partial M05: approved owner checkpoint issue/save/server timing/immutable objective submissions and isolated practice implemented; trusted practical evaluator/results/M03 receipts/corrective mentor/unlocks/UI pending"
     },
     {
       "id": "FR-029",

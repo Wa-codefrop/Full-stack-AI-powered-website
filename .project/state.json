@@ -3,8 +3,8 @@
   "projectVersion": "0.1.0",
   "projectName": "CompetencyPrep AI",
   "repositoryUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website",
-  "currentBranch": "milestone/04-ai-mentor",
-  "currentMilestone": 4,
+  "currentBranch": "milestone/05-assessments",
+  "currentMilestone": 5,
   "milestoneStatus": "In Progress",
   "lastVerifiedMilestone": 3,
   "completedTaskIds": [
@@ -55,28 +55,53 @@
     "M04-UI",
     "M04-SECURITY-TESTS",
     "M04-DOCS",
-    "M04-PUBLISH"
+    "M04-PUBLISH",
+    "M05-PLAN",
+    "M05-CORE-LOCAL",
+    "M05-CORE-PUBLISH",
+    "M05-BANK-LOCAL",
+    "M05-BANK-PUBLISH",
+    "M05-ATTEMPTS-LOCAL",
+    "M05-ATTEMPTS-PUBLISH",
+    "M05-CHECKPOINT-CORE-LOCAL",
+    "M05-CHECKPOINT-CORE-PUBLISH",
+    "M05-CHECKPOINT-DEFINITIONS-LOCAL",
+    "M05-CHECKPOINT-DEFINITIONS-PUBLISH",
+    "M05-CHECKPOINT-SESSIONS-LOCAL",
+    "M05-CHECKPOINT-SESSIONS-PUBLISH",
+    "M05-CHECKPOINT-MASTERY-LOCAL",
+    "M05-REMEDIATION-LOCAL",
+    "M05-LEGACY-MOCKS-LOCAL",
+    "M05-NSCT-PART-B-LOCAL",
+    "M05-EXAM-UI-LOCAL",
+    "M05-CONTENT-LOCAL",
+    "M05-DIAGNOSTIC-LOCAL",
+    "M05-SECURITY-TESTS-LOCAL",
+    "M05-PUBLISH"
   ],
-  "inProgressTaskIds": [],
+  "inProgressTaskIds": [
+    "M05-CLOSE"
+  ],
   "pendingTaskIds": [
     "M04-PROVIDER-EVALUATION",
-    "M04-CLOSE"
+    "M04-CLOSE",
+    "M05-GRADING-CALIBRATION"
   ],
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M04_MENTOR_CHECKS.md",
-    "scope": "Dev startup repair: full isolated 184 unit + 107 real Firebase integration + 13 Chromium = 304 unique functional cases passed again; startup/duplicate/conflict/shutdown checks passed; coverage unchanged at lines 99.42%, branches 97.05%; live-provider/release gates pending",
+    "report": "docs/test-reports/M05_FINAL_ENGINE_CHECKS.md",
+    "scope": "665 unique passing cases:649 backend plus16 Chromium; final affected M05 browser reruns pass. Global lines98.96%, branches96.33%; all new security/business modules exceed90% branches. Build, strict test typing, lint/format, foundation/guards/artifacts, secrets and high-severity audit pass. Live provider/human calibration remain unexecuted.",
     "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "e37f4a905a127267fc30ec0b7702ab3e015fc26e",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47522259306"
+    "commit": "3f9f7ab1abf545c91ee3274a1d28ae24e19454ac",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47700283033"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "Evaluation preparation e37f4a9 exact remote and push CI 47522254962 / PR CI 47522259306 verified passed. Subsequent owner-direction ADR-010 checkpoint needs exact remote/CI proof before protected develop integration. M04 remains unverified for live models with no completion tag; owner authorizes M05 progression.",
+  "githubSynchronizationStatus": "Implementation3f9f7ab published; exact remote tree c8a5efc2a856f0f86e34a95c8ecd48c6608e7f32 and push/PR CI47700277669/47700283033 verified (649 backend +16 browser). Inspect current PR16 head/merge/develop CI for subsequent documentation integration. Main/develop protections unchanged; main/tags remain M03.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -90,9 +115,10 @@
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/10",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/11",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/12",
-    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/15"
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/15",
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/16"
   ],
-  "latestMilestoneReportPath": "docs/milestone-reports/M04_MENTOR_REPORT.md",
+  "latestMilestoneReportPath": "docs/milestone-reports/M05_ASSESSMENT_REPORT.md",
   "knownIssueReferences": [
     "KI-003",
     "KI-004",
@@ -104,8 +130,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Apply ADR-010: protected-merge the verified M04 implementation checkpoint into develop, verify exact develop CI, start M05 assessments from it. Keep M04 live-provider verification/closure deferred; do not ask for keys now.",
-  "lastUpdateTimestamp": "2026-12-05T12:59:24.476019+00:00",
+  "recommendedNextAction": "Inspect PR16 current head/checks/protected merge/develop CI and finish integration if still open. All local M05 implementation is published and CI-verified; resume live provider/source human calibration only when the owner is ready. No M04/M05 completion tag or M06 start.",
+  "lastUpdateTimestamp": "2026-12-06T20:58:11.967678+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -120,10 +146,11 @@
     "Historical 149-topic runtime adapter and optional 53-day subject windows, separate from the active NSCT 2027 framework",
     "Selected-provider AI/hybrid roadmap advice with explicit consent, minimized context, strict allowed course IDs, atomic quotas/idempotency and stale-configuration rejection; synthetic local HTTP verification only",
     "M03 versioned memory maps, trusted evidence projection, publisher-controlled policy, editable personal memory, graph/list/export and dashboard; 230-case acceptance, protected merges, exact main CI/tree and annotated remote tag verified",
-    "M04 mentor local acceptance: owner-bound staged lessons, minimized consented context, conservative atomic usage/cache/lease controls, safe lesson UI and formative checkpoints; 304 cases pass; live selected-provider evaluation and release gates pending"
+    "M04 mentor local acceptance: owner-bound staged lessons, minimized consented context, conservative atomic usage/cache/lease controls, safe lesson UI and formative checkpoints; 304 cases pass; live selected-provider evaluation and release gates pending",
+    "M05 complete local assessment/mock workflows: reviewed banks, timed private snapshots, deterministic objective grades, practical/AI/human rubric evaluation, atomic M03 evidence with stricter gates and scored repeat revision, corrective mentor/approval-based roadmap proposals, diagnostic preferences, historical100 weighted mocks/configured practice penalties, active NSCT separate prompt writing/AI locks/two observations/private moderation queue, question proposals/reports and exam/history/feedback UI.665-case local acceptance passed; live semantic/human calibration and milestone closure remain unverified."
   ],
   "repositoryPolicySnapshot": {
-    "checkedAt": "2026-12-04T21:52:34.831073+00:00",
+    "checkedAt": "2026-12-06T20:47:57.436106+00:00",
     "mainProtected": true,
     "developProtected": true,
     "requiredApprovals": 0,
@@ -160,6 +187,13 @@
       "status": "owner-deferred; unverified",
       "releaseImpact": "Required before production readiness; M04 completion tag/closure deferred",
       "resumeTrigger": "Owner configures a connection and authorizes bounded evaluation"
+    },
+    {
+      "id": "M05-GRADING-CALIBRATION",
+      "decision": "ADR-010 defers live provider setup; source calibration requirement is not waived",
+      "status": "unexecuted; live semantic quality and30\u201350-script/two-human pilot unverified",
+      "releaseImpact": "No M05 completion tag or production-readiness claim while required closure proof is absent",
+      "resumeTrigger": "Owner configures a supported connection and authorizes bounded live evaluation; actual independent human pilot labels are available"
     }
   ]
 }

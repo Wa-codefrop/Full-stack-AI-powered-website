@@ -126,3 +126,73 @@ Memory graphRevision now increments on trusted graded/advice writes as well as p
 edits, so a different prerequisite topic's evidence invalidates a concurrent mentor context.
 Immutable receipt idempotency still avoids duplicate effects. Cloud/index/TTL/backup and
 full-account erasure gates remain future verification, with no cloud changes deployed.
+
+
+## Actual M05 publication storage
+
+questionVersions and answerKeys are now separate immutable transactional records, joined
+only inside the API. assessmentRubricVersions and assessmentBankVersions hold reviewed
+immutable scope-bound definitions/manifests. assessmentPromptClaims enforces normalized
+stem ownership; assessmentPublicationRequests binds actor/UUID/content for safe replay.
+Publication creates a content-free auditEvents record in the same transaction. All are
+client-denied; only safe bank metadata and publisher-only publication metadata have APIs.
+See ASSESSMENT_PUBLICATION.md for exact payloads, integrity and source-only index exemptions.
+The earlier entity table is the full design baseline; actual timed-practice storage is
+documented below. Trusted checkpoint/Part B storage remains future work.
+
+
+## Actual M05 practice attempt storage
+
+users/{uid}/assessmentAttempts now holds owner paper/state and server-only integrity
+bindings, with separate assessmentAttemptKeys and immutable assessmentAttemptResults.
+Nested operations/events keep content-free UUID/lifecycle metadata; private/assessmentAttemptQuota
+coordinates one active/100 saved records atomically. No mastery writes occur. All direct
+client access remains denied; source-only payload index exemptions were added, not deployed.
+ASSESSMENT_ATTEMPTS.md distinguishes actual practice storage from planned checkpoint,
+Part B, legacy profiles and later retention/erasure behavior in the design inventory above.
+
+
+Actual checkpointDefinitionVersions now stores immutable canonical definition, hashes, safe metadata and private approval binding. checkpointDefinitionRequests binds actor/lowercase UUID to resource/content. Both and one auditEvents entry are transactional; direct client access denied. CHECKPOINT_PUBLICATION.md distinguishes implemented approval storage from future owner sessions/evaluations/receipts. Definition index exemption is source-only, not deployed.
+
+
+Actual users/{uid}/checkpointSessions, checkpointSessionMaterial and checkpointSessionSubmissions now persist immutable issued paper/private source and objective submission. Nested operations/events plus private/checkpointSessionQuota coordinate UUID/revision/time races, one active/100 saved sessions. All client reads/writes remain denied. State/material/result bindings are backend-only. Source index exemptions are not deployed; M03 evidence writes remain future integration. See CHECKPOINT_SESSIONS.md.
+
+
+## M05 evaluation, writing and diagnostic storage — 2026-12-07
+
+ASSESSMENT_EVALUATION.md and NSCT_PROMPT_EXAMS.md supersede earlier statements above
+that these integrations are future work. These are Admin SDK-only collections; deny-all
+client rules continue to apply. No schema/index configuration has been deployed.
+
+| Runtime record | Purpose and query boundary |
+|---|---|
+| users/{uid}/checkpointEvaluations/{sessionId} | Immutable final practical provenance/grades, submission/result/evaluation hashes, memory receipts; owner point read and explicit audited assessor review |
+| users/{uid}/practiceEvaluations/{attemptId} | Labelled written-practice feedback; owner point read, no mastery |
+| users/{uid}/assessmentAiJobs/{digest} | Owner/namespace/UUID request hash, lease/tries, validated cached result; no credentials or prompts in operational logs |
+| users/{uid}/private/assessmentAiUsage | UTC-day job count and conservative token reservations |
+| assessmentAiUsage/{UTC-day} | Global job/token reservations, no student text |
+| users/{uid}/private/aiAccess | Shared active-writing deadline and bounded outbound leases; transactional point access |
+| promptTaskVersions/{reference-digest} | Immutable reviewed task/descriptors/rubric/hash/approval; bounded approvedAt-desc metadata list |
+| promptTaskRequests/{actor-UUID-digest} | Immutable publisher request/content binding |
+| users/{uid}/promptAttempts/{attemptId} | Owned pinned task, exact writing/times/revisions/state hash, private server moderation draw; own start-desc history |
+| promptAttempts/{id}/operations/{UUID} | Save/submit content hashes for retry/race handling |
+| promptAttempts/{id}/results/evaluation | Two independent immutable runs, code-computed marks/flags and response/result binding |
+| promptAttempts/{id}/results/moderation | Distinct authorized human observation/decision; original AI runs retained |
+| users/{uid}/private/promptQuota | Maximum100 retained prompt attempts |
+| users/{uid}/promptPartAClaims/{PartA-id} | One writing phase per own submitted NSCT Part A; original150-minute cap |
+| promptModerationQueue/{owner-attempt-digest} | Private pending/reviewed references and flags; assessment:grade bounded queue |
+| assessmentReports/{owner-UUID-digest} | Issued question/version, bounded report, immutable request hash, revisioned publisher resolution; own lookup or publisher recent queue |
+| users/{uid}/private/assessmentReportQuota | Maximum100 retained content reports |
+| users/{uid}/diagnosticReceipts/{attemptId} | Idempotent trusted objective diagnostic summary |
+| users/{uid}/private/learningPreferences | Existing preferences plus protected optional diagnostic summary; user replacements preserve it |
+| memoryMaps/{mapId}/topics/{topicId}/evidence/{sourceUUID} | Actual checkpoint component percentages and optional gateSatisfied; atomic with final evaluation/topic/history/graph writes |
+
+Paths abbreviated in nested rows remain within the same users/{uid} subtree. Existing
+assessmentAttempts/private keys/results support distinct legacy100, active NSCT Part A,
+generic practice and diagnostic modes. New optional result summaries preserve older stored
+records/hashes. A roadmap corrective proposal uses existing proposal/history storage,
+requires a matching own source/topic and never applies itself without normal approval.
+
+Retention/account erasure and production index/IAM verification remain later release gates;
+local limits are not a complete retention policy. An audit record identifies actions and
+opaque references without answers, private documents, conversations or credentials.

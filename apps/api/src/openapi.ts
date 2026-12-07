@@ -1,8 +1,13 @@
+import { evaluationOpenapiPaths } from './assessments/evaluation-openapi.js';
 import { aiOpenapiPaths } from './ai/openapi.js';
 import { learningOpenapiPaths } from './learning/openapi.js';
 import { roadmapOpenapiPaths, roadmapOpenapiSchemas } from './roadmaps/openapi.js';
 import { mentorOpenapiPaths } from './mentor/openapi.js';
 import { memoryOpenapiPaths } from './memory/openapi.js';
+import { assessmentBankOpenapiPaths } from './assessments/bank-openapi.js';
+import { attemptOpenapiPaths } from './assessments/attempt-openapi.js';
+import { checkpointOpenapiPaths } from './assessments/checkpoint-openapi.js';
+import { checkpointSessionOpenapiPaths } from './assessments/checkpoint-session-openapi.js';
 const error = {
   description: 'Sanitized error envelope with error.code, error.message and requestId.',
 };
@@ -50,6 +55,11 @@ export const openapi = {
     ...roadmapOpenapiPaths,
     ...memoryOpenapiPaths,
     ...mentorOpenapiPaths,
+    ...assessmentBankOpenapiPaths,
+    ...attemptOpenapiPaths,
+    ...checkpointOpenapiPaths,
+    ...checkpointSessionOpenapiPaths,
+    ...evaluationOpenapiPaths,
     '/health': {
       get: {
         security: [],

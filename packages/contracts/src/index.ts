@@ -24,3 +24,8 @@ export type ProfilePatch = z.infer<typeof profilePatchSchema>;
 export type ApiEnvelope<T> = { data: T; requestId: string };
 
 export * from './mentor.js';
+export * from './assessment.js';
+export * from './assessment-attempt.js';
+export * from './checkpoint.js';
+export * from './checkpoint-session.js';
+export * from './prompt-exam.js';

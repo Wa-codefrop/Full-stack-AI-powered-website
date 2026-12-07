@@ -1,3 +1,10 @@
+import { assessmentRemediationService } from './assessments/remediation.js';
+import { practiceEvaluationService } from './assessments/practice-evaluation.js';
+import { assessmentContentService } from './assessments/content-service.js';
+import { aiJobs } from './ai/jobs.js';
+import { checkpointEvaluationService } from './assessments/checkpoint-evaluation.js';
+import { promptExamService } from './assessments/prompt-exam.js';
+import { aiAccess } from './ai/access.js';
 import { createHash } from 'node:crypto';
 import { getApps, initializeApp } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
@@ -22,6 +29,14 @@ import { memoryService } from './memory/service.js';
 
 import { mentorRepository } from './mentor/repository.js';
 import { mentorService } from './mentor/service.js';
+import { assessmentBankRepository } from './assessments/bank-repository.js';
+import { assessmentBankService } from './assessments/bank-service.js';
+import { attemptRepository } from './assessments/attempt-repository.js';
+import { assessmentAttemptService } from './assessments/attempt-service.js';
+import { checkpointRepository } from './assessments/checkpoint-repository.js';
+import { checkpointService } from './assessments/checkpoint-service.js';
+import { checkpointSessionRepository } from './assessments/checkpoint-session-repository.js';
+import { checkpointSessionService } from './assessments/checkpoint-session-service.js';
 
 export function firebaseServices(config: AppConfig) {
   if (config.local) {
@@ -118,19 +133,58 @@ export function firebaseServices(config: AppConfig) {
   const credentials = integrationRepository(db);
   const vault = key ? credentialVault(key) : undefined;
   const transport = providerTransport();
+  const access = aiAccess(db);
   const aiIntegrations = aiIntegrationService({
     providers,
     repository: credentials,
     vault,
     transport,
+    access,
   });
+  const jobs = aiJobs({ db, providers, credentials, vault, transport, access });
   const catalogue = curriculumCatalogue(db);
+  const assessmentBankStore = assessmentBankRepository(db);
+  const assessmentBanks = assessmentBankService(assessmentBankStore, catalogue);
+  const checkpointDefinitions = checkpointRepository(db);
+  const checkpoints = checkpointService(checkpointDefinitions, assessmentBankStore, catalogue);
+  const assessmentAttempts = assessmentAttemptService(
+    attemptRepository(db),
+    assessmentBankStore,
+    catalogue,
+  );
   const memory = memoryService(memoryRepository(db), catalogue);
+  const checkpointSessions = checkpointSessionService(
+    checkpointSessionRepository(db),
+    checkpointDefinitions,
+    assessmentBankStore,
+    catalogue,
+    memory,
+  );
+  const checkpointEvaluations = checkpointEvaluationService(
+    db,
+    checkpointSessionRepository(db),
+    catalogue,
+    jobs,
+  );
+  const assessmentContent = assessmentContentService(
+    db,
+    assessmentAttempts,
+    checkpointSessions,
+    catalogue,
+    jobs,
+  );
+  const practiceEvaluations = practiceEvaluationService(db, assessmentAttempts, jobs);
+  const promptExams = promptExamService(db, access, jobs, assessmentAttempts);
   const preferences = preferencesRepository(db);
   const roadmaps = roadmapService(
     roadmapRepository(db),
     catalogue,
-    roadmapRecommendations({ db, providers, credentials, vault, transport }),
+    roadmapRecommendations({ db, providers, credentials, vault, transport, access }),
+  );
+  const assessmentRemediation = assessmentRemediationService(
+    checkpointEvaluations,
+    checkpointSessions,
+    roadmaps,
   );
   const mentor = mentorService({
     repository: mentorRepository(db, () => new Date(), {
@@ -146,6 +200,7 @@ export function firebaseServices(config: AppConfig) {
     providers,
     vault,
     transport,
+    access,
     enabled:
       config.AI_MENTOR_ENABLED === undefined ? config.local : config.AI_MENTOR_ENABLED === 'true',
   });
@@ -158,5 +213,15 @@ export function firebaseServices(config: AppConfig) {
     memory,
     roadmaps,
     mentor,
+    assessmentBanks,
+    assessmentAttempts,
+    checkpoints,
+    checkpointSessions,
+    checkpointEvaluations,
+    promptExams,
+    assessmentContent,
+    practiceEvaluations,
+    assessmentRemediation,
+    aiAccess: access,
   };
 }

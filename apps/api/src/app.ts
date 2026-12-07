@@ -1,3 +1,21 @@
+import {
+  assessmentRemediationRoutes,
+  type assessmentRemediationService,
+} from './assessments/remediation.js';
+import {
+  practiceEvaluationRoutes,
+  type practiceEvaluationService,
+} from './assessments/practice-evaluation.js';
+import {
+  assessmentContentRoutes,
+  type assessmentContentService,
+} from './assessments/content-service.js';
+import {
+  checkpointEvaluationRoutes,
+  type checkpointEvaluationService,
+} from './assessments/checkpoint-evaluation.js';
+import { promptExamRoutes, type promptExamService } from './assessments/prompt-exam.js';
+import type { AiAccess } from './ai/access.js';
 import { randomUUID } from 'node:crypto';
 import express, { type Request, type Response, type NextFunction } from 'express';
 import cors from 'cors';
@@ -26,6 +44,14 @@ import type { MemoryService } from './memory/service.js';
 
 import { mentorRoutes } from './mentor/routes.js';
 import type { MentorService } from './mentor/service.js';
+import { assessmentBankRoutes } from './assessments/bank-routes.js';
+import type { AssessmentBankService } from './assessments/bank-service.js';
+import { assessmentAttemptRoutes } from './assessments/attempt-routes.js';
+import type { AssessmentAttemptService } from './assessments/attempt-service.js';
+import { checkpointRoutes } from './assessments/checkpoint-routes.js';
+import type { CheckpointService } from './assessments/checkpoint-service.js';
+import { checkpointSessionRoutes } from './assessments/checkpoint-session-routes.js';
+import type { CheckpointSessionService } from './assessments/checkpoint-session-service.js';
 
 type Dependencies = {
   config: AppConfig;
@@ -38,6 +64,16 @@ type Dependencies = {
   roadmaps?: RoadmapService;
   memory?: MemoryService;
   mentor?: MentorService;
+  assessmentBanks?: AssessmentBankService;
+  assessmentAttempts?: AssessmentAttemptService;
+  checkpoints?: CheckpointService;
+  checkpointSessions?: CheckpointSessionService;
+  checkpointEvaluations?: ReturnType<typeof checkpointEvaluationService>;
+  promptExams?: ReturnType<typeof promptExamService>;
+  aiAccess?: AiAccess;
+  assessmentContent?: ReturnType<typeof assessmentContentService>;
+  practiceEvaluations?: ReturnType<typeof practiceEvaluationService>;
+  assessmentRemediation?: ReturnType<typeof assessmentRemediationService>;
 };
 export function createApp({
   config,
@@ -49,6 +85,16 @@ export function createApp({
   roadmaps,
   memory,
   mentor,
+  assessmentBanks,
+  assessmentAttempts,
+  checkpoints,
+  checkpointSessions,
+  checkpointEvaluations,
+  promptExams,
+  aiAccess,
+  assessmentContent,
+  practiceEvaluations,
+  assessmentRemediation,
   logger = pino({ level: 'info' }),
 }: Dependencies) {
   const app = express();
@@ -141,11 +187,30 @@ export function createApp({
     }
     send(res, { status: 'ok' });
   });
+  if (aiAccess)
+    protectedApi.use(async (req, res, next) => {
+      if (
+        req.path.startsWith('/mentor') ||
+        req.path === '/me/ai-integration/test' ||
+        (req.method === 'POST' && req.path.startsWith('/roadmaps') && req.body?.aiConsent === true)
+      )
+        await aiAccess.assertAllowed((res.locals.identity as Identity).uid);
+      next();
+    });
+  if (assessmentRemediation) protectedApi.use(assessmentRemediationRoutes(assessmentRemediation));
+  if (practiceEvaluations) protectedApi.use(practiceEvaluationRoutes(practiceEvaluations));
+  if (assessmentContent) protectedApi.use(assessmentContentRoutes(assessmentContent));
+  if (checkpointEvaluations) protectedApi.use(checkpointEvaluationRoutes(checkpointEvaluations));
+  if (promptExams) protectedApi.use(promptExamRoutes(promptExams));
   if (aiIntegrations) protectedApi.use(aiIntegrationRoutes(aiIntegrations));
   if (preferences) protectedApi.use(learningRoutes(preferences, catalogue));
   if (roadmaps) protectedApi.use(roadmapRoutes(roadmaps));
   if (memory) protectedApi.use(memoryRoutes(memory));
   if (mentor) protectedApi.use(mentorRoutes(mentor));
+  if (assessmentBanks) protectedApi.use(assessmentBankRoutes(assessmentBanks));
+  if (assessmentAttempts) protectedApi.use(assessmentAttemptRoutes(assessmentAttempts));
+  if (checkpoints) protectedApi.use(checkpointRoutes(checkpoints));
+  if (checkpointSessions) protectedApi.use(checkpointSessionRoutes(checkpointSessions));
   app.use('/api/v1', protectedApi);
   app.use((_req, _res, next) => next(new ApiError(404, 'NOT_FOUND', 'Resource not found.')));
   app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {
