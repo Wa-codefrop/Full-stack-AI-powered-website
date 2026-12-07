@@ -659,3 +659,19 @@ PR16 was rewritten around the complete local implementation and marked ready. Cu
 PR refs/checks, protected merge and develop CI are authoritative for this documentation
 follow-up. Main/tags remain M03; M04 live proof and M05 source human/semantic calibration
 remain unexecuted. Do not repeat completed modules or request keys before owner readiness.
+
+
+## M05 offline calibration preparation — 2026-12-07
+
+Rechecked protected PR16 merge48c2bf7ac8926faf7b501636a1ec698745016fd9 and exact
+develop CI47881634695 (649 backend+16 browser); tree885045fc8e05ec3938a1ec691105353de2e4f2bc
+matches the tested PR. Started milestone/05-calibration from this verified develop.
+Source PDF page21 was reread as specification data. Added the anonymous offline pilot
+level calculator, operator worksheet and17 synthetic regression cases to CI. It compares
+four separate AI/human pairs and the human baseline against source70%/95% targets, rejects
+duplicate/private/malformed/configuration-mixed inputs, binds observations/framework by
+digest and never authenticates labels or authorizes closure. Standard-library trace shows
+99.3% statement lines; branch coverage is not measured for Python. CLI works outside the
+repo with an empty environment. No app runtime, dependency, provider call, real human
+labels or deployment changed. Tool publication/exact CI/protected integration must be
+verified through current GitHub refs; M04/M05 external closure and release tags stay open.

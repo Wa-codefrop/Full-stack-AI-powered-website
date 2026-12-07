@@ -14,7 +14,7 @@ flowchart TB
   Roadmap --> Graph[COMPLETE M03: evidence memory / graph / accessible list]
   Data --> Context[IN PROGRESS M04: private context / consent / quota / mentor]
   Context --> Gemini[LOCAL connections, roadmap advice, mentor/private cache; PENDING real-model evaluation]
-  Graph --> Grade[IN PROGRESS M05: LOCAL implementation published / full CI passed; external calibration pending]
+  Graph --> Grade[IN PROGRESS M05: LOCAL implementation merged / full CI passed / offline calibration tool; actual pilot pending]
   Grade --> Revision[PENDING M06: revision / placement / personal analytics]
   Policy --> Files[PENDING M07: private quarantine / Storage / metadata]
   Files --> Worker[PENDING M08: queue / supervisor / restricted converter]
@@ -47,3 +47,8 @@ No deployment claim.
 2026-12-07: remaining local M05 workflows accepted across665 unique cases. See
 ASSESSMENT_EVALUATION, NSCT_PROMPT_EXAMS and M05_FINAL_ENGINE_CHECKS. No M05 completion
 tag or M06 start while required source/live closure proof remains unexecuted.
+
+Offline calibration preparation: ASSESSMENT_CALIBRATION and M05_CALIBRATION_TOOL_CHECKS
+map the anonymous score calculator and17 synthetic regressions. PR16/develop48c2bf7 and
+CI47881634695 are verified; current GitHub refs/checks describe the later tool integration.
+Arithmetic reports never authenticate human scorers, live requests or release readiness.

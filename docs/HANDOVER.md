@@ -1,7 +1,7 @@
 # Active M05 handover — 2026-12-07
 
 Read AGENTS, ADR-010, state, CURRENT_STATUS, NEXT_ACTIONS, ASSESSMENT_EVALUATION,
-NSCT_PROMPT_EXAMS and M05_FINAL_ENGINE_CHECKS. Owner requested full M05. Remaining
+NSCT_PROMPT_EXAMS, ASSESSMENT_CALIBRATION and M05_CALIBRATION_TOOL_CHECKS. Owner requested full M05. Remaining
 local workflows are implemented and accepted:665 unique cases (649 backend +16 Chromium),
 lines98.96% /branches96.33%; all new security/business modules exceed90% branches. Full
 build/strict typing/lint/format/foundation/guards/artifact/secrets/high-severity audit pass.
@@ -21,9 +21,16 @@ UI separates immutable objective submission from subsequent rubric/human feedbac
 Published implementation3f9f7ab1abf545c91ee3274a1d28ae24e19454ac matches remote tree
 c8a5efc2a856f0f86e34a95c8ecd48c6608e7f32. Push CI47700277669 and PR CI47700283033
 passed, rerunning all649 backend cases and16 browser journeys at the implementation head.
-Inspect current PR16 refs/merge state and develop CI; finish protected integration if
-still open. Main/develop protections still enforce administrators/foundation with0 external
-approvals. GitHub remains authoritative for subsequent documentation/merge commits.
+PR16 is merged as48c2bf7ac8926faf7b501636a1ec698745016fd9; develop CI47881634695
+passed665 cases, with tree885045fc8e05ec3938a1ec691105353de2e4f2bc matching the PR head.
+The milestone/05-calibration follow-up adds scripts/assessment_calibration.py, an offline
+anonymous worksheet and17 passing regression cases. No app runtime or dependency changes.
+It reads source targets, separates four AI/human comparisons and the human baseline,
+rejects malformed/private-content records and never authorizes closure. Python trace
+measures99.3% statement lines, not branch coverage. CI includes its regression suite.
+Inspect current tool PR/head/checks/develop integration and finish publication if open.
+Main/develop still enforce administrators/foundation with0 external approvals. Current
+GitHub metadata remains authoritative for follow-up commits and protected integration.
 
 M04 live verification and M05 source human calibration/semantic-quality proof remain
 unexecuted; no completion tag, main release, paid activation/deployment or M06 start.

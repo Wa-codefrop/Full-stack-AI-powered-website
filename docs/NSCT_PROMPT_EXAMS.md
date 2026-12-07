@@ -69,3 +69,8 @@ Source calibration calls for two human scorers,30–50 pilot scripts and measure
 not that agreement or semantic quality. Live Claude/Gemini evaluation and this human pilot
 remain unexecuted under ADR-010. No fabricated human labels, official locked examination
 certification, production-readiness claim or milestone-completion tag substitutes for them.
+
+ASSESSMENT_CALIBRATION.md and scripts/assessment_calibration.py provide an offline,
+anonymous score-comparison worksheet. It reports all four AI/human pairs and the human
+baseline without authenticating labels or authorizing release. Synthetic tool tests are
+not the required pilot; inputs/reports stay private and no provider call is made.

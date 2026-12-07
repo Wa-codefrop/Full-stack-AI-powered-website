@@ -29,6 +29,7 @@ jobs:
           python3 scripts/test_foundation_guards.py
           python3 scripts/test_tracked_artifacts.py
           python3 scripts/check_tracked_artifacts.py
+          python3 scripts/test_assessment_calibration.py
       - name: Verify whitespace
         run: git diff --check
       - name: Set up Node 24

@@ -854,11 +854,16 @@
       "implementation": "apps/api/src/assessments/prompt-exam.ts",
       "requiredTest": "ADR-008 versioned NSCT Part A approximate50–70/core-domain/cognitive-GA blueprint plus separate timed prompt rubric; deterministic scoring, owner isolation, immutable submissions and quote/human-review safeguards at M05",
       "testEvidence": "docs/test-reports/M05_FINAL_ENGINE_CHECKS.md",
-      "status": "Local M05 implementation accepted: trusted rubric/atomic memory gates/corrective proposals, historical100 and active NSCT two-part practice, reports and exam UI;665-case local acceptance. Live semantic/human calibration and release closure remain unverified under ADR-010.",
+      "status": "Local M05 implementation accepted: trusted rubric/atomic memory gates/corrective proposals, historical100 and active NSCT two-part practice, reports and exam UI;665-case local acceptance. Live semantic/human calibration and release closure remain unverified under ADR-010. Offline calibration calculator has17 additional synthetic tool cases; actual pilot remains unexecuted.",
       "ownerSourceOverride": {
         "decision": "ADR-008",
         "sourceManifest": "docs/source/nsct-2027-framework.json",
         "scope": "Current NSCT pattern supersedes fixed100; preserve historical topics and all unrelated scope"
+      },
+      "calibrationPreparation": {
+        "implementation": "scripts/assessment_calibration.py",
+        "testEvidence": "docs/test-reports/M05_CALIBRATION_TOOL_CHECKS.md",
+        "status": "17 synthetic tool cases pass; actual30-50-script/two-human/live-judge calibration remains unexecuted."
       }
     },
     {
