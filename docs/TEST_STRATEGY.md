@@ -49,3 +49,10 @@ course lists, rational 25/3 domain shares, part-scoped GA numbering, separate sc
 reporting and no invented overall pass mark. Read-only pattern reference tests are not
 M05 exam assembly/grading/security completion evidence. Unknown final paper count,
 rounding/combined scoring arrangements remain explicit until supported.
+
+The dependency-free offline M05 calibration calculator has its own synthetic regression
+suite: python3 scripts/test_assessment_calibration.py. CI runs it with the foundation
+guards. It tests exact threshold arithmetic, fixed denominators, private-content and
+malformed-input rejection, stable configuration identity and explicit non-certification.
+Its cases are separate from the existing649 backend/16 browser journeys. Actual30–50
+script/two-human/live-judge quality evidence remains unexecuted; see ASSESSMENT_CALIBRATION.

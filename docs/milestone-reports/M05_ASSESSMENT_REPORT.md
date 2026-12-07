@@ -33,6 +33,13 @@ remains unverified, and must not be replaced by a completion tag or synthetic ob
 ASSESSMENT_EVALUATION, NSCT_PROMPT_EXAMS and ASSESSMENT_AUTHORING define actual APIs/storage/
 roles/limits and operating steps. Historical checkpoint evidence follows for audit context.
 
+Offline calibration preparation: ASSESSMENT_CALIBRATION describes a dependency-free
+calculator for the source's30–50-script/two-faculty pilot. M05_CALIBRATION_TOOL_CHECKS
+records17 passing synthetic tool cases; actual human/live observations remain unexecuted.
+This follow-up starts from verified PR16/develop48c2bf7 with passing CI47881634695 and
+matching tree. Inspect current tool branch/PR/head/checks for its protected integration.
+No app runtime, dependency, production setting, milestone closure or release tag changes.
+
 ## Historical checkpoint reports (superseded by current scope above)
 
 # M05 assessment report — core, publication and timed practice checkpoints
