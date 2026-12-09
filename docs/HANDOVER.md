@@ -1,3 +1,38 @@
+# Active M06 objective-mistake handover — 2026-12-10
+
+Read AGENTS/ADR-011, state/CURRENT_STATUS/NEXT_ACTIONS, M06_IMPLEMENTATION_PLAN,
+MISTAKE_NOTEBOOK and M06_MISTAKE_NOTEBOOK_CHECKS. The original M06 revision checkpoint
+3d3a39d exact remote/tree and push/PR CI48395778724/48395894606 are verified in draft
+PR18; same milestone branch continues. Do not ask for progression approval or keys.
+
+New actual modules: revision/mistake-policy/sources/repository/service/routes plus shared
+contracts/mistakes and revision notebook/practice/import UI. Source adapters use original
+validated owner services, exact pinned curriculum and real submitted objective outcomes.
+Original grades/evidence stay immutable; personal annotations and new practice results
+are separate, never M03 mastery. Only practice/checkpoint objective imports are supported;
+mentor formative/written feedback is not misrepresented as objective errors.
+
+Final local acceptance:710 app cases (691 backend across37 files +19 browser journeys),
+plus17 separate retained offline calibration tests. Global lines99%/branches96.56%;
+new mistake policy/sources/service/routes/contracts100%, repository98.59% branches.
+Build/type/lint/format/strict test typing/foundation/negative/artifact/secrets/high audit
+pass;14 existing moderate tooling advisories and known build warnings remain. No deps.
+
+Logs:/tmp/m06-mistakes-acceptance3.log (691 backend+18 browser regression passes),
+/tmp/m06-mistakes-browser4.log (final affected notebook pass,14.4s). Test role-based
+textbox selection fixes getByLabel failing when a reloaded textarea contains saved
+text. Draft persistence/stale-save rejection/reload are asserted; no timeout/assertion
+weakening. Screenshot .local/diagnostics/screenshots/m06-mistakes-mobile-dark.png was
+viewed; all synthetic/ignored. No app/package source changed during Chromium QA.
+
+Finish reviewed staged/secrets/commit/push/exact remote SHA/tree and required push/PR
+CI on existing draft PR18. Inspect current GitHub refs/checks before redoing publication.
+Then remaining generated/formative/written/rapid-fire/placement/analytics work. QA ports
+9299/8280/9399 and5183/3101/8181 remain isolated; preserve dev services/data. M04/M05
+external sign-off stays deferred; no M06 completion tag, deployment or M07 start.
+
+## Earlier checkpoint handover (superseded by active status above)
+
 # Active M06 handover — 2026-12-10
 
 Read AGENTS, ADR-011, state, CURRENT_STATUS/NEXT_ACTIONS, M06_IMPLEMENTATION_PLAN,

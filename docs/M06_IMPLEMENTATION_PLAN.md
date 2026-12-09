@@ -33,3 +33,9 @@ treeac7e210b060c016d73b0a0034558a9126788a8b8, exact CI47898177760 passed17 offli
 
 Deliver items1–2 as an end-to-end checkpoint first; items3–6 remain explicit subsequent
 work. No empty production modules or fake interview/generated/analytics results.
+
+
+First checkpoint3d3a39d is locally/remote CI verified in draft PR18. Objective mistake
+imports, separate retries and recorded-miss priorities are now locally accepted across710 app cases under
+item3 (MISTAKE_NOTEBOOK). All remaining generated/formative/written/rapid-fire/placement/
+analytics scope stays explicit; notebook counts are not full mastery/readiness estimates.

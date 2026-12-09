@@ -30,3 +30,4 @@ export * from './checkpoint.js';
 export * from './checkpoint-session.js';
 export * from './prompt-exam.js';
 export * from './revision.js';
+export * from './mistakes.js';

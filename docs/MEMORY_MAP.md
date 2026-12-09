@@ -15,7 +15,7 @@ flowchart TB
   Data --> Context[IN PROGRESS M04: private context / consent / quota / mentor]
   Context --> Gemini[LOCAL connections, roadmap advice, mentor/private cache; PENDING real-model evaluation]
   Graph --> Grade[IN PROGRESS M05: LOCAL implementation merged / full CI passed / offline calibration tool; actual pilot pending]
-  Grade --> Revision[IN PROGRESS M06: LOCAL private revision accepted / placement and analytics pending; ADR-011]
+  Grade --> Revision[IN PROGRESS M06: LOCAL private revision accepted / LOCAL objective mistakes accepted / placement and analytics pending; ADR-011]
   Policy --> Files[PENDING M07: private quarantine / Storage / metadata]
   Files --> Worker[PENDING M08: queue / supervisor / restricted converter]
   Policy --> Events[PENDING M09: consented traffic / daily aggregates]
@@ -62,3 +62,11 @@ and superseded only by ADR-011. M04/M05 external sign-off and release tags stay 
 First M06 revision local acceptance:687 app cases (669 backend+18 browser);17 separate
 offline calibration cases retained. Source/endpoint/coverage evidence:M06_REVISION_CHECKS.
 Current GitHub refs/checks are authoritative for this checkpoint publication.
+
+Objective-mistake source adapters/notebook/retries/priorities passed710 app cases on
+PR18. MISTAKE_NOTEBOOK/M06_MISTAKE_NOTEBOOK_CHECKS map actual scope and results; original
+assessment/M03 evidence is unchanged. Formative/written/generated/later M06 modules remain.
+
+Current M06 source acceptance:691 backend/19 browser, global branches96.56%; notebook
+policy/sources/service/routes/contracts100% branches, repository98.59%. Exact remote
+publication/CI for the new head stays external in draft PR18; full M06 remains In Progress.

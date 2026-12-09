@@ -12,6 +12,8 @@ export default defineConfig({
         'apps/api/src/{app,config,firebase}.ts',
         'apps/api/src/serial.ts',
         'apps/api/src/revision/{policy,repository,service,routes}.ts',
+        'apps/api/src/revision/mistake-{policy,sources,repository,service,routes}.ts',
+        'packages/contracts/src/mistakes.ts',
         'packages/contracts/src/revision.ts',
         'apps/api/src/assessments/{questions,blueprint,assembler,publication-policy,bank-service,bank-repository,bank-routes}.ts',
         'packages/contracts/src/assessment.ts',

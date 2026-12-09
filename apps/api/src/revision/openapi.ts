@@ -1,5 +1,12 @@
 import { z } from 'zod';
 import {
+  mistakeImportSchema,
+  mistakeAnnotationPatchSchema,
+  mistakePracticeStartSchema,
+  mistakePracticeSubmitSchema,
+  mistakePracticeCancelSchema,
+} from '@competencyprep/contracts';
+import {
   studyMaterialInputSchema,
   materialPatchSchema,
   revisionReviewInputSchema,
@@ -33,6 +40,76 @@ const operation = (summary: string, schema?: z.ZodType, parameters: unknown[] = 
   responses: { '200': response, ...errors },
 });
 export const revisionOpenapiPaths = {
+  '/mistake-imports': {
+    post: operation(
+      'Import objective misses only from own authoritative submitted practice/checkpoint results; atomic source/question dedup; no client keys or scores',
+      mistakeImportSchema,
+      [key],
+    ),
+  },
+  '/mistakes': {
+    get: operation(
+      'Own assessment-recorded misses;30/page, bounded1000; q/topicId/courseId/sourceKind/bookmarked/practiceStatus/cursor filters',
+    ),
+  },
+  '/mistakes/{id}': {
+    get: operation(
+      'Own immutable source question/answer/explanation and separate personal notes/retry statistics',
+      undefined,
+      [id],
+    ),
+    patch: operation(
+      'Edit note/bookmark only, revision-fenced and idempotent; source history is immutable',
+      mistakeAnnotationPatchSchema,
+      [id, key],
+    ),
+  },
+  '/mistake-priorities': {
+    get: operation(
+      'Top20 topic practice priorities from recorded misses and latest retry, not all-question accuracy/mastery',
+    ),
+  },
+  '/mistake-practice': {
+    post: {
+      ...operation(
+        'Create separate question retry, one active/owner; no key before submission',
+        mistakePracticeStartSchema,
+        [key],
+      ),
+      responses: { '201': response, ...errors },
+    },
+  },
+  '/mistake-practice/active': {
+    get: operation(
+      'Resume own active retry or null; no correct options/explanations before submission',
+    ),
+  },
+  '/mistake-practice/history': {
+    get: operation(
+      'Own saved retry/cancellation metadata,30/page in document-ID order, optional UUID cursor',
+    ),
+  },
+  '/mistake-practice/{id}': {
+    get: operation(
+      'Own retry view; immutable result only after submission; no mastery',
+      undefined,
+      [id],
+    ),
+  },
+  '/mistake-practice/{id}/submit': {
+    post: operation(
+      'Backend exact-set grading of issued options; immutable new practice result; original grades stay unchanged',
+      mistakePracticeSubmitSchema,
+      [id, key],
+    ),
+  },
+  '/mistake-practice/{id}/cancel': {
+    post: operation(
+      'Cancel own active retry and release active slot without a result/history grade',
+      mistakePracticeCancelSchema,
+      [id, key],
+    ),
+  },
   '/study-materials': {
     get: operation(
       'List own materials; bounded300 records,30/page; filters kind/subject/folder/bookmarked/q, UUID cursor',

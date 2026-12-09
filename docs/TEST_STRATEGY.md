@@ -64,3 +64,12 @@ owner isolation and direct-rule denial, bounded pagination and reminder dedup/co
 frequency/retention. Chromium journeys cover persistence, plain-text export, edit/delete,
 sign-out isolation, keyboard recall, opt-in reminders, mobile/dark layout and axe. Exact
 executed status belongs in M06_REVISION_CHECKS, not in a claim that all M06 is complete.
+
+
+M06 assessment-recorded mistake checks cover real saved practice/checkpoint sources,
+submission/deadline/owner integrity, dedup and quota transactions, immutable originals,
+private annotation search, exact multi-option grading, distinct-key races/cancellation,
+public retry-state invariants, version-separated priority denominators/ordering/caps and
+client-rule denials. Browser acceptance exercises import/reimport, note/bookmark/search,
+resume/new result versus unchanged original, keyboard/mobile/dark/axe/account isolation.
+M06_MISTAKE_NOTEBOOK_CHECKS records executed results and real remaining limitations.

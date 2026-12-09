@@ -1,15 +1,15 @@
-# Next actions — M06 revision checkpoint
+# Next actions — M06 assessment mistake notebook
 
-1. Finish the first revision checkpoint's final acceptance/report/staged review, then
-   commit/push and verify exact remote SHA/tree/required push+PR CI/protected integration.
-   Use M06_REVISION_CHECKS for actual run status. Do not label a partial M06 complete.
-2. Continue M06_IMPLEMENTATION_PLAN: trusted assessment mistakes/reattempts, generated
-   summaries/cards with origin/consent/AI writing fence, weak-topic/rapid-fire practice,
-   reviewed interview bank/mock feedback and full documented personal analytics.
-3. Verify realistic-volume/history/privacy and accessible responsive journeys for the
-   remaining modules. Source/live-provider quality and M04/M05 calibration remain deferred
-   until the owner is ready; do not repeatedly request keys or fabricate pilot labels.
+1. Local mistake notebook acceptance passed710 app cases (691 backend+19 browser),
+   with high coverage/static/security gates. Review staged source/whitespace/artifacts/
+   secrets, commit/push to existing milestone/06-revision-placement and draft PR18.
+2. Verify exact remote SHA/tree and required push/PR CI. PR18 stays draft for remaining
+   M06 modules. Inspect current GitHub state first; do not redo accepted implementation.
+3. Continue M06_IMPLEMENTATION_PLAN: consented generated cards/summaries, remaining
+   formative/written-source and weak-topic/rapid-fire integration, reviewed placement
+   bank/mock feedback and full documented personal analytics. Preserve original evidence.
 
-ADR-011 explicitly authorizes M06 progression from verified develop39da9cf/CI47898177760.
-PR16/17 are already merged; do not repeat their integration. Main/tags remain M03. No
-paid activation, public deployment, main promotion, student code execution or M07 start.
+The previous revision checkpoint3d3a39d remote/tree and CI48395778724/48395894606 are
+verified; do not redo its implementation or PR. M04/M05 external calibration/sign-off
+remain deferred; no key requests, fabricated labels, paid calls/activation or deployment.
+ADR-011 authorizes M06 only. Main/tags stay M03; no partial M06 tag or M07 start.

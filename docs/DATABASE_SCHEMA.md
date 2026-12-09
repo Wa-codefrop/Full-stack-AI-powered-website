@@ -214,3 +214,20 @@ overflow. No new composite index or cloud application was performed. Delete remo
 current note/card text and releases its active slot; history/receipts contain no copies
 of text and remain immutable. Account erasure/cloud retention is not implemented here.
 Full field/transaction/limit rules are in REVISION_CENTER.md.
+
+
+## Actual M06 mistake notebook storage
+
+Below users/{encodedUid}: assessmentMistakes stores the immutable pinned original
+source/question/selected/correct/explanation snapshot with its canonical digest, plus
+separate personal annotation/revision and backend retry statistics. Source occurrence
+UUIDs bind source kind/ID/question/version and deduplicate imports. Original assessment
+collections and M03 evidence are never written by this service.
+
+private/mistakeWorkspace atomically bounds1,000 imported occurrences,5,000 saved retries,
+20,000 successful content-free operation receipts and one active retry. mistakePractice
+stores pinned issued questions and immutable submitted results or cancellation metadata;
+mistakeOperations stores only digest/acknowledgement, never source/note text. Lists use
+document-ID pages with30 records; bounded search reads at most1,001 and rejects overflow.
+No cloud index application, account erasure or historical notebook deletion was enabled.
+Full schema/provenance/lifecycle/retention limits:MISTAKE_NOTEBOOK.md.

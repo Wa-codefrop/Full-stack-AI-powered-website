@@ -272,3 +272,13 @@ mutations require UUID Idempotency-Key plus expectedRevision for changes, and re
 content-free acknowledgements; GET reads current text. Ratings remain self-report and
 never write mastery. Original design-only /flashcards and /notes paths are not exposed;
 the implemented combined material API includes kind filters. Broader M06 remains open.
+
+
+## Actual M06 assessment-recorded mistakes
+
+MISTAKE_NOTEBOOK and runtime revision/openapi.ts document /mistake-imports, /mistakes,
+/mistake-priorities and /mistake-practice start/active/history/detail/submit/cancel.
+Imports accept only an owned saved source reference; no client question/key/grade.
+Each mutation requires a UUID key; annotation/submit/cancel also fence expectedRevision.
+Retries are separate known-question practice, not new official exams or mastery receipts.
+Source scores/keys/evaluations remain immutable; source IDs are preserved exactly.

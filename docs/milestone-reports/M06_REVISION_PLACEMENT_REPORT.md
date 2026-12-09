@@ -24,3 +24,16 @@ analytics. Other reminder kinds/background/email/push remain pending integration
 New current head/required CI/protected PR integration must be verified externally.
 No dependency change, key request, live provider call, paid activation, student execution,
 public deployment, main promotion, completion tag or M07 progression.
+
+
+Second checkpoint locally accepted: MISTAKE_NOTEBOOK and M06_MISTAKE_NOTEBOOK_CHECKS
+map owned objective imports, immutable source provenance, personal notes and separate
+saved/cancellable retries/priorities.710 app cases pass (691 backend+19 browser);17
+offline calibration cases remain separate. Global lines99%/branches96.56%; new business/
+source/public contract modules100% branches, repository98.59%. Build/type/lint/format/
+strict test typing/foundation/guards/secrets/high audit pass, with14 existing moderate
+tooling advisories and no dependencies. Final browser rerun verifies the textarea-role
+fix and stale draft safety; no app/package edits during Chromium QA. Exact current head/
+required push+PR CI must be verified on existing draft PR18. Original assessment/M03
+evidence stays immutable; broader generated/formative/written/placement/analytics scope
+and M06 release closure remain open. No partial completion tag or deployment.

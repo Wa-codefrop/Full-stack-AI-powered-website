@@ -1,4 +1,6 @@
 import { useState, type FormEvent } from 'react';
+import { useSearchParams } from 'react-router-dom';
+import { MistakeNotebook } from './mistakes';
 import { Button } from '../../components/ui/button';
 import { Materials } from './materials';
 import {
@@ -237,7 +239,12 @@ function Reminders() {
   );
 }
 export function RevisionPage() {
-  const [tab, setTab] = useState<'queue' | 'materials' | 'reminders'>('queue');
+  const [params, setParams] = useSearchParams(),
+    requested = params.get('section'),
+    tab =
+      requested === 'materials' || requested === 'reminders' || requested === 'mistakes'
+        ? requested
+        : 'queue';
   return (
     <>
       <p className="eyebrow">BUILD LASTING RECALL</p>
@@ -247,22 +254,32 @@ export function RevisionPage() {
         stays separate from assessed mastery.
       </p>
       <nav className="stack-actions revision-tabs" aria-label="Revision sections">
-        {(['queue', 'materials', 'reminders'] as const).map((value) => (
+        {(['queue', 'materials', 'mistakes', 'reminders'] as const).map((value) => (
           <Button
             key={value}
             variant={tab === value ? 'default' : 'outline'}
             aria-pressed={tab === value}
-            onClick={() => setTab(value)}
+            onClick={() => setParams({ section: value })}
           >
             {value === 'queue'
               ? 'Daily queue'
               : value === 'materials'
                 ? 'Study materials'
-                : 'Reminders'}
+                : value === 'mistakes'
+                  ? 'Mistake notebook'
+                  : 'Reminders'}
           </Button>
         ))}
       </nav>
-      {tab === 'queue' ? <Queue /> : tab === 'materials' ? <Materials /> : <Reminders />}
+      {tab === 'queue' ? (
+        <Queue />
+      ) : tab === 'materials' ? (
+        <Materials />
+      ) : tab === 'mistakes' ? (
+        <MistakeNotebook />
+      ) : (
+        <Reminders />
+      )}
     </>
   );
 }

@@ -1,5 +1,36 @@
 # Current status — 2026-12-10
 
+M06 is In Progress under ADR-011 on milestone/06-revision-placement. Its first private
+manual revision/reminder checkpoint3d3a39d is published in draft PR18 with exact remote
+tree6984cbe872f02d097b2a7960b43f42bd4153e27c and successful push/PR
+CI48395778724/48395894606 (669 backend+18 browser,687 app cases). Main/tags remain M03;
+M04/M05 live/genuine human calibration and release sign-off remain deferred.
+
+Now locally accepted: objective misses imported from owned submitted practice/mock/
+diagnostic and approved checkpoint results, immutable source/answer provenance, separate
+correction notes/bookmarks/search, saved/cancellable single-question retries with backend
+exact-set grading and recorded-miss topic priorities. Source grades/evaluation and M03
+mastery are unchanged. MISTAKE_NOTEBOOK defines actual APIs/storage/bounds.
+
+710 unique app cases passed:691 backend across37 files and19 browser journeys. Full
+backend and18 earlier browser regressions passed, then the new notebook journey passed
+its final rerun including stale-draft safety and textbox-locator correction. Global lines
+99%/branches96.56%; new policy/source/service/routes/contracts100% branches, repository
+98.59%. Build/type/lint/format/strict test typing, foundation/guards/secrets/high audit
+pass;14 existing moderate tooling advisories remain. No dependencies changed. See
+M06_MISTAKE_NOTEBOOK_CHECKS for exact execution/coverage/limitations. Current GitHub refs/
+required CI remain authoritative for publication of this checkpoint to existing draft PR18.
+
+Generated cards/summaries, mentor formative/written-result integration, broader rapid-fire/
+weak-topic recommendations, placement/interviews and personal analytics remain M06 work.
+Only on-demand revision reminders exist; no background/email/push or other categories.
+No live provider call, paid activation, student execution, deployment, main promotion,
+M06 completion tag or M07 progression is authorized.
+
+## Earlier revision checkpoint evidence
+
+# Current status — 2026-12-10
+
 M06 is In Progress on milestone/06-revision-placement. Owner approved progression
 with M04/M05 external calibration/sign-off deferred (ADR-011). M00–M03 remain verified
 Complete; main/completion tags stay M03. No paid call/activation, deployment or M07 start.

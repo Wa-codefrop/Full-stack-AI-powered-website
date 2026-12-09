@@ -43,6 +43,8 @@ import { memoryRoutes } from './memory/routes.js';
 import type { MemoryService } from './memory/service.js';
 import { revisionRoutes } from './revision/routes.js';
 import type { revisionService } from './revision/service.js';
+import { mistakeRoutes } from './revision/mistake-routes.js';
+import type { mistakeService } from './revision/mistake-service.js';
 
 import { mentorRoutes } from './mentor/routes.js';
 import type { MentorService } from './mentor/service.js';
@@ -66,6 +68,7 @@ type Dependencies = {
   roadmaps?: RoadmapService;
   memory?: MemoryService;
   revision?: ReturnType<typeof revisionService>;
+  mistakes?: ReturnType<typeof mistakeService>;
   mentor?: MentorService;
   assessmentBanks?: AssessmentBankService;
   assessmentAttempts?: AssessmentAttemptService;
@@ -88,6 +91,7 @@ export function createApp({
   roadmaps,
   memory,
   revision,
+  mistakes,
   mentor,
   assessmentBanks,
   assessmentAttempts,
@@ -211,6 +215,7 @@ export function createApp({
   if (roadmaps) protectedApi.use(roadmapRoutes(roadmaps));
   if (memory) protectedApi.use(memoryRoutes(memory));
   if (revision) protectedApi.use(revisionRoutes(revision));
+  if (mistakes) protectedApi.use(mistakeRoutes(mistakes));
   if (mentor) protectedApi.use(mentorRoutes(mentor));
   if (assessmentBanks) protectedApi.use(assessmentBankRoutes(assessmentBanks));
   if (assessmentAttempts) protectedApi.use(assessmentAttemptRoutes(assessmentAttempts));

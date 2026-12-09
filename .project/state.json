@@ -84,38 +84,43 @@
     "M06-PLAN",
     "M06-REVISION-LOCAL",
     "M06-REMINDERS-LOCAL",
-    "M06-REVISION-SECURITY-TESTS"
+    "M06-REVISION-SECURITY-TESTS",
+    "M06-REVISION-CHECKPOINT-PUBLISH",
+    "M06-OBJECTIVE-MISTAKES-LOCAL",
+    "M06-OBJECTIVE-RETRIES-LOCAL",
+    "M06-MISTAKE-PRIORITIES-LOCAL",
+    "M06-MISTAKE-SECURITY-TESTS"
   ],
   "inProgressTaskIds": [
-    "M06-REVISION-CHECKPOINT-PUBLISH"
+    "M06-MISTAKE-CHECKPOINT-PUBLISH"
   ],
   "pendingTaskIds": [
     "M04-PROVIDER-EVALUATION",
     "M04-CLOSE",
     "M05-GRADING-CALIBRATION",
     "M05-CLOSE",
-    "M06-TRUSTED-MISTAKES",
     "M06-GENERATED-MATERIALS",
     "M06-PLACEMENT",
     "M06-PERSONAL-ANALYTICS",
     "M06-REMAINING-REMINDERS",
-    "M06-CLOSE"
+    "M06-CLOSE",
+    "M06-FORMATIVE-WRITTEN-INTEGRATION"
   ],
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M06_REVISION_CHECKS.md",
-    "scope": "687 unique app cases:669 unit/API/Firebase across35 files and18 browser journeys (16 prior regression+both final M06 reruns);17 separate offline calibration-tool tests retained. Global lines98.97%, branches96.42%; new policy100/repository98.14/service95 branch coverage. Builds/type/lint/format/strict test typing/foundation guards/secrets/high audit pass.14 existing moderate tooling advisories; no dependencies/live provider/deployment.",
+    "report": "docs/test-reports/M06_MISTAKE_NOTEBOOK_CHECKS.md",
+    "scope": "710 unique app cases:691 unit/API/Firebase across37 files and19 browser journeys (18 full regression passes plus final affected notebook rerun);17 separate offline calibration cases retained. Global lines99%, branches96.56%, statements98.76%, functions98.41%; new mistake policy/source/service/routes/contracts100% branches, repository98.59%. Build/type/lint/format/strict test typing/foundation/guards/artifacts/secrets/high audit pass;14 existing moderate tooling advisories. No dependency/live-provider/deployment changes.",
     "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "39da9cfdb1dceee61c8082331659bc398031348d",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47898177760"
+    "commit": "3d3a39d8b5c23fc103bb5949187079f97a9d0866",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/48395894606"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "PR17 merged as39da9cf with matching tested treeac7e210b060c016d73b0a0034558a9126788a8b8; exact develop CI47898177760 passed17 offline/649 backend/16 browser cases. M06 starts from this verified develop under owner-approved ADR-011. Current M06 branch publication/CI remains to verify; main/tags stay M03.",
+  "githubSynchronizationStatus": "First M06 revision checkpoint3d3a39d exact remote tree6984cbe872f02d097b2a7960b43f42bd4153e27c and push/PR CI48395778724/48395894606 verified; draft PR18 targets verified develop39da9cf. Objective mistake imports/retries/priorities are being accepted on the same branch; new exact head/CI remains a gate. Main/tags stay M03.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -131,7 +136,8 @@
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/12",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/15",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/16",
-    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/17"
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/17",
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/18"
   ],
   "latestMilestoneReportPath": "docs/milestone-reports/M06_REVISION_PLACEMENT_REPORT.md",
   "knownIssueReferences": [
@@ -145,8 +151,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Verify current M06 revision checkpoint head/required CI/protected publication and finish if open, then continue trusted assessment mistakes/reattempts, generated material, placement and personal analytics per M06_IMPLEMENTATION_PLAN. ADR-011 permits M06 only; M04/M05 external closure stays deferred. No key request, paid call, deployment, completion tag or M07 start.",
-  "lastUpdateTimestamp": "2026-12-09T20:16:02.294660+00:00",
+  "recommendedNextAction": "Verify the current mistake-notebook checkpoint exact remote SHA/tree and required push/PR CI on draft PR18, finishing publication if open. Then implement consented generated cards/summaries and remaining formative/written/rapid-fire/weak-topic integration, placement and personal analytics per M06 plan. No new key request, paid call, deployment, completion tags or M07 start.",
+  "lastUpdateTimestamp": "2026-12-09T21:35:53.930781+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -164,7 +170,8 @@
     "M04 mentor local acceptance: owner-bound staged lessons, minimized consented context, conservative atomic usage/cache/lease controls, safe lesson UI and formative checkpoints; 304 cases pass; live selected-provider evaluation and release gates pending",
     "M05 complete local assessment/mock workflows: reviewed banks, timed private snapshots, deterministic objective grades, practical/AI/human rubric evaluation, atomic M03 evidence with stricter gates and scored repeat revision, corrective mentor/approval-based roadmap proposals, diagnostic preferences, historical100 weighted mocks/configured practice penalties, active NSCT separate prompt writing/AI locks/two observations/private moderation queue, question proposals/reports and exam/history/feedback UI.665-case local acceptance passed; live semantic/human calibration and milestone closure remain unverified.",
     "Offline anonymous NSCT pilot-level comparison calculator: separate AI/human pairs and source thresholds, bounded strict JSON, stable model/judge/run provenance and explicit non-certification.17 synthetic tool cases pass; actual human/live calibration remains unexecuted.",
-    "M06 first local revision checkpoint: owner-private manual flashcards/notes/personal misconceptions, organization/search/bookmarks/plain-text export/edit/delete, daily civil-date adaptive self-review with content-free history and opt-in on-demand deduplicated revision reminders.687 app cases pass; generated/trusted-mistake/placement/analytics remainder stays pending."
+    "M06 first local revision checkpoint: owner-private manual flashcards/notes/personal misconceptions, organization/search/bookmarks/plain-text export/edit/delete, daily civil-date adaptive self-review with content-free history and opt-in on-demand deduplicated revision reminders.687 app cases pass; generated/trusted-mistake/placement/analytics remainder stays pending.",
+    "M06 objective assessment-recorded notebook: own submitted practice/mock/diagnostic/checkpoint imports, immutable original source/version/answer history, private correction notes/bookmarks/search, saved cancellable retries with backend exact-set grading and limited recorded-miss priorities.710 app cases pass; original assessment/M03 evidence unchanged; remaining M06 scope stays pending."
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-06T20:47:57.436106+00:00",

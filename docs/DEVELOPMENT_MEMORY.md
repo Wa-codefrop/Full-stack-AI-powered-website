@@ -710,3 +710,39 @@ tooling advisories remain, no packages changed. App/package source stayed unchan
 during browser QA; subsequent route/test edits are formatting only. Publish current
 checkpoint via normal reviewed commit/push/exact CI/protected PR, then remaining M06
 modules. No completion tag/main promotion/M07 progression or external closure claim.
+
+
+## M06 assessment-recorded mistakes — 2026-12-10
+
+Rechecked clean branch/remote and first M06 head3d3a39d8b5c23fc103bb5949187079f97a9d0866
+with tree6984cbe872f02d097b2a7960b43f42bd4153e27c and passing push/PR
+CI48395778724/48395894606. Continue the same draft PR18/milestone branch, no new exception.
+Implemented objective source adapters/import dedup, immutable source/answer snapshots,
+private notes/bookmarks/search, separate retry start/resume/cancel/backend grading/history
+and recorded-miss topic priorities. Wrong/unanswered objective items only; pending written
+feedback and mentor formative questions remain explicit later integrations. Exact source
+IDs survive case; pinned curriculum membership/names/version are checked. Annotation
+drafts retain their base revision over background practice changes. No original evidence
+or mastery setter, key/provider call, dependency install, code execution or deployment.
+
+Initial688 backend run687 passed; import validation threw synchronously while a test
+expected promise rejection. Import is now consistently asynchronous. Added exact source
+curriculum-version regression and reran full backend; final acceptance/coverage/browser
+evidence must be recorded, not inferred. Unit-only first run also hit sandbox EPERM on
+existing Supertest sockets; loopback-permitted/full emulator regression is authoritative.
+
+
+Final M06 objective-mistake local acceptance:691 backend/37 files and19 unique browser
+journeys pass (710 app cases;17 offline-calibration tool regressions separate). Global
+lines99%/branches96.56%; new policy/sources/service/routes/contracts100% branches and
+repository98.59%. Real source/counter corruption, foreign owners, key omission, dedup/
+quota/UUID/revision/races, immutable original results and version-separated priorities
+are verified. The notebook journey also checks reload/resume, exact new grading without
+changing source result, private search/account switches, mobile/dark/keyboard/axe and
+unsaved-draft persistence/stale-save rejection. A role-based textbox locator corrects
+getByLabel failing after reload despite the saved value being present; no assertions/
+timeouts were relaxed. No app/package edits during browser QA. Screenshot was viewed.
+Build/type/lint/format/strict test typing/static/guards/artifact/secrets/high audit pass;
+14 moderate tooling advisories remain, no dependencies changed. Publish current accepted
+checkpoint on existing draft PR18 with exact remote/required CI, then remaining M06
+modules. No live provider/human calibration, paid activation, deployment or completion tag.

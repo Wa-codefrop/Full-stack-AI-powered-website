@@ -204,3 +204,22 @@ Reminder consent defaults off. A transactional civil-date key plus20 elapsed hou
 prevents duplicates across races and timezone changes. Notifications contain due counts,
 not material text. No worker/background/email/push delivery or new provider egress exists.
 Runtime policies/retention/bounds and unimplemented lifecycle gates: REVISION_CENTER.md.
+
+
+## Actual M06 mistake-import and retry boundary
+
+Static source adapters use existing validated owner attempt/checkpoint services and
+exact curriculum membership/version. Active-before-deadline sources and foreign sources
+fail before any key disclosure; elapsed source deadlines use existing authoritative
+finalization. Client input cannot supply question snapshots, correct options, scores or
+owner identity. Original objective outcomes are validated against saved selections/keys.
+
+Notebook provenance is immutable/digested; only note/bookmark fields are editable under
+revision/UUID fences. Dedicated retry records omit correct options/explanations while
+active; submitted exact-set results are immutable and practiceOnly, with no M03 writer.
+Transactions coordinate dedup/quota/active slot/cancel/submit/revision/statistics. Direct
+client notebook/retry/receipt/counter reads/writes remain denied. Data corruption fails
+closed; private text is absent from receipts/errors/logs. MISTAKE_NOTEBOOK defines limits
+and explains that original answers may already be known: this is recall practice, not
+locked/unseen examination certification. Existing assessment-report review remains
+available for questionable original keys; the notebook cannot silently revise them.
