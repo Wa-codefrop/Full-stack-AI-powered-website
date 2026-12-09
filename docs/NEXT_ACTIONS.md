@@ -1,19 +1,15 @@
-# Next actions — M05 external closure
+# Next actions — M06 revision checkpoint
 
-1. Inspect the calibration-tools branch/PR's current head/checks and protected develop
-   integration, finishing publication if still open. Baseline PR16 is already merged as
-   48c2bf7 with matching tested tree and passing develop CI47881634695 (665 app cases).
-   The offline calculator/worksheet and17 tool cases are in M05_CALIBRATION_TOOL_CHECKS.
-   Current GitHub refs/checks are authoritative; do not repeat PR16 or completed modules.
-2. Resume bounded real-provider quality/compatibility and source human calibration only
-   when the owner configures a connection/authorizes evaluation and genuine independent
-   labels are available. Use ASSESSMENT_CALIBRATION for anonymous inputs and pairwise
-   measurements. M04/M05 completion tags and production readiness remain open.
-3. Record genuine calibration outcomes and resolve failures before release closure.
-   Required foundation/admin enforcement/solo-maintainer policy remain unchanged.
+1. Finish the first revision checkpoint's final acceptance/report/staged review, then
+   commit/push and verify exact remote SHA/tree/required push+PR CI/protected integration.
+   Use M06_REVISION_CHECKS for actual run status. Do not label a partial M06 complete.
+2. Continue M06_IMPLEMENTATION_PLAN: trusted assessment mistakes/reattempts, generated
+   summaries/cards with origin/consent/AI writing fence, weak-topic/rapid-fire practice,
+   reviewed interview bank/mock feedback and full documented personal analytics.
+3. Verify realistic-volume/history/privacy and accessible responsive journeys for the
+   remaining modules. Source/live-provider quality and M04/M05 calibration remain deferred
+   until the owner is ready; do not repeatedly request keys or fabricate pilot labels.
 
-The full remaining local M05 workflows are implemented; do not repeat completed modules
-or ask for API keys to continue ordinary code/documentation work. Local acceptance is665
-unique cases (649 backend +16 Chromium), global branches96.33%. See M05_FINAL_ENGINE_CHECKS.
-Do not begin M06 while M05 gates remain open without new explicit owner direction. No
-student code execution, paid activation, public deployment or main promotion is authorized.
+ADR-011 explicitly authorizes M06 progression from verified develop39da9cf/CI47898177760.
+PR16/17 are already merged; do not repeat their integration. Main/tags remain M03. No
+paid activation, public deployment, main promotion, student code execution or M07 start.

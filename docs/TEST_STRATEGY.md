@@ -56,3 +56,11 @@ guards. It tests exact threshold arithmetic, fixed denominators, private-content
 malformed-input rejection, stable configuration identity and explicit non-certification.
 Its cases are separate from the existing649 backend/16 browser journeys. Actual30–50
 script/two-human/live-judge quality evidence remains unexecuted; see ASSESSMENT_CALIBRATION.
+
+
+M06 revision checkpoint tests cover civil-date/leap/DST adaptation, overdue/early/repeat
+reviews, exact self-report/mastery separation, transactional UUID/revision/quota races,
+owner isolation and direct-rule denial, bounded pagination and reminder dedup/consent/
+frequency/retention. Chromium journeys cover persistence, plain-text export, edit/delete,
+sign-out isolation, keyboard recall, opt-in reminders, mobile/dark layout and axe. Exact
+executed status belongs in M06_REVISION_CHECKS, not in a claim that all M06 is complete.

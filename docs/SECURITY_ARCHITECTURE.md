@@ -188,3 +188,19 @@ preferences are backend-derived and preserved across editable preference replace
 All new collections retain denied direct client reads/writes and safe no-content logging.
 Local test evidence is M05_FINAL_ENGINE_CHECKS; live quality/human calibration, cloud IAM,
 account erasure/retention and locked-examination certification remain external gates.
+
+
+## Actual M06 revision boundary
+
+The protected API derives owner uid exclusively from verified identity. Strict material/
+review/settings schemas reject owner/origin/schedule/score/mastery assignment. Revision
+ratings are explicitly self-reported practice and have no M03 evidence or mastery adapter.
+Transactions fence UUID content, resource/settings revisions, active count and retained
+operation limits; concurrent reviews cannot duplicate history. Receipts/history omit
+note/card text, so deleting current material does not leave text snapshots. All direct
+client database access remains denied. UI renders plain text and exports text files.
+
+Reminder consent defaults off. A transactional civil-date key plus20 elapsed hours
+prevents duplicates across races and timezone changes. Notifications contain due counts,
+not material text. No worker/background/email/push delivery or new provider egress exists.
+Runtime policies/retention/bounds and unimplemented lifecycle gates: REVISION_CENTER.md.

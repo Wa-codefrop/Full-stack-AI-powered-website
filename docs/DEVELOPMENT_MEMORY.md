@@ -675,3 +675,38 @@ digest and never authenticates labels or authorizes closure. Standard-library tr
 repo with an empty environment. No app runtime, dependency, provider call, real human
 labels or deployment changed. Tool publication/exact CI/protected integration must be
 verified through current GitHub refs; M04/M05 external closure and release tags stay open.
+
+
+## M06 revision checkpoint implementation — 2026-12-10
+
+Owner replied “ok continue” to the explicit M06-with-M04/M05-sign-off-deferred question;
+ADR-011/AGENTS record that scoped progression authorization. Verified PR17/develop39da9cf
+and exact CI47898177760/treeac7e210b060c016d73b0a0034558a9126788a8b8, then created
+milestone/06-revision-placement from that develop. No completion gate was waived.
+
+Implemented private manual material CRUD/search/folders/subjects/bookmarks/export, daily
+flashcard queue, versioned self-reported civil-date adaptation, immutable content-free
+review metadata and opt-in on-demand in-app reminders with transactional dedup/frequency
+fences. No M03 grade/evidence adapter exists for self-ratings. Added strict contracts,
+protected runtime OpenAPI and app wiring, React route/nav and synthetic unit/Firebase/
+browser journeys. Initial667 backend pass, branches96.39%; final added review-race/rules
+checks and affected browser rerun are underway. Initial18-browser run17 passed/one material
+selector timeout; role-based locator fixes it without product/security/assertion weakening.
+Build/type/lint pass; explicit test-helper typing was corrected. No dependency install,
+real provider, student execution, paid activation/deployment or private dev record access.
+Full M06 remainder stays in M06_IMPLEMENTATION_PLAN; source/live closure stays deferred.
+
+
+Final first M06 local acceptance:669 backend cases across35 files and both affected
+M06 browser journeys pass; with the earlier16 browser regressions this is687 unique
+app cases.17 existing offline-calibration tests remain separate. Global lines98.97%/
+branches96.42%; new policy100/repository98.14/service95% branches. Added a real competing
+review-key race and direct client read/write denials. Exact note-flow combobox locator
+fix passed persistence/export/edit/delete/account-isolation checks; no timeouts/assertions
+were weakened. Mobile/dark/keyboard/axe and reminder consent/dedup/read persistence pass.
+Screenshot was visually inspected. Build/type/lint/format/strict test typing/static/
+secret gates pass. High audit passed after sandbox DNS failure/network retry;14 moderate
+tooling advisories remain, no packages changed. App/package source stayed unchanged
+during browser QA; subsequent route/test edits are formatting only. Publish current
+checkpoint via normal reviewed commit/push/exact CI/protected PR, then remaining M06
+modules. No completion tag/main promotion/M07 progression or external closure claim.

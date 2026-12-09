@@ -1,39 +1,31 @@
-# Current status — 2026-12-07
+# Current status — 2026-12-10
 
-M05 local implementation and acceptance are complete and merged into develop. Its
-release closure remains In Progress: ADR-010 defers live Claude/Gemini verification and
-M04 closure, and the source human calibration pilot remains unexecuted. M00–M03 remain
-verified Complete. Main/completion tags stay M03; no paid activation/deployment or M06 start.
+M06 is In Progress on milestone/06-revision-placement. Owner approved progression
+with M04/M05 external calibration/sign-off deferred (ADR-011). M00–M03 remain verified
+Complete; main/completion tags stay M03. No paid call/activation, deployment or M07 start.
 
-Implemented: trusted practical/human evaluations; atomic M03 objective/practical/repeat-
-revision receipts with stricter checkpoint gates; corrective mentor and approval-based
-roadmap proposals; historical100 mocks with configurable practice penalties; diagnostics
-and written-practice feedback; separate NSCT Part B writing/AI locks/two evaluations/private
-moderation sampling/assessor review; question proposals/reports and accessible exam/history
-UI. Code/evidence formatting is preserved. Publishers supply reviewed content; no synthetic
-production bank is fabricated. ASSESSMENT_EVALUATION and NSCT_PROMPT_EXAMS define limits.
+The first M06 checkpoint implements private manual flashcards, notes and personal
+misconception/mistake entries; subject/folder/bookmark/search/edit/plain-text export/
+delete; daily due queue and adaptive1/3/7/14/30-day self-reported review history; opt-in,
+on-demand deduplicated in-app revision reminders with owner timezone and frequency fences.
+Ratings cannot grant mastery. Current content deletion retains only content-free review/
+operation metadata. See REVISION_CENTER and M06_IMPLEMENTATION_PLAN for exact scope/bounds.
 
-665 unique local cases passed:649 unit/API/Firebase cases and16 Chromium journeys. The
-full16-journey regression passed; the final affected M05 journeys passed again after the
-last UI changes. Global lines98.96% /branches96.33%; every new security/business module
-exceeds90% branches. Builds, strict test typing, lint/format, foundation/guards/artifacts,
-secrets and high-severity audit pass. Existing14 moderate tooling advisories and known
-bundle/compiler warnings remain. Read M05_FINAL_ENGINE_CHECKS for exact run scope.
+687 unique app cases passed:669 unit/API/Firebase across35 files and18 browser journeys
+(the full prior16 regression plus both final M06 reruns). The initial note-selector
+timeout was corrected to use the accessible combobox role; both final journeys passed.
+Global lines98.97% /branches96.42%; new policy100%, repository98.14%, service95% branches.
+Build/type/lint/format/strict test typing, foundation/negative/artifact guards, secrets and
+high-severity audit pass. Existing14 moderate tooling advisories and known bundle/compiler
+warnings remain; no dependency/lockfile change. See M06_REVISION_CHECKS for exact run scope.
 
-New canonical map-order digests apply only to new M05 records; existing attempt hashes
-and opaque M03 map identifiers remain intact. Screenshots/logs use ignored synthetic QA
-artifacts. No app/package edits during browser QA; private dev records/services preserved.
+Baseline PR17 is merged as39da9cfdb1dceee61c8082331659bc398031348d, tree
+ac7e210b060c016d73b0a0034558a9126788a8b8; exact develop CI47898177760 passed17 offline,
+649 backend and16 browser cases, rechecked on resume. Current M06 head/push/PR/develop
+CI and protected integration must be verified externally; GitHub remains authoritative.
 
-Implementation checkpoint3f9f7ab1abf545c91ee3274a1d28ae24e19454ac is published with
-matching remote tree c8a5efc2a856f0f86e34a95c8ecd48c6608e7f32. Push CI47700277669
-and PR CI47700283033 passed; CI reran all649 backend cases and16 browser journeys.
-PR16 merged as48c2bf7ac8926faf7b501636a1ec698745016fd9; matching tested tree
-885045fc8e05ec3938a1ec691105353de2e4f2bc and develop CI47881634695 passed all665 cases.
-The milestone/05-calibration follow-up adds a dependency-free offline comparison tool,
-anonymous worksheet and17 passing tool tests. It compares each judge/human pair against
-source targets, rejects malformed/private-content input and never certifies authenticity
-or closure. See ASSESSMENT_CALIBRATION and M05_CALIBRATION_TOOL_CHECKS. Inspect current
-GitHub head/checks for this follow-up's protected integration; GitHub is authoritative.
-Main/develop retain zero external approvals, admin enforcement and required foundation.
-No M05 completion tag substitutes for live quality/human calibration or locked-client,
-cloud/privacy/restore/load proof. Continue without requesting keys until the owner is ready.
+Generated cards/summaries, trusted incorrect-answer imports/reattempts, rapid-fire practice,
+weak-topic recommendations, placement/interviews and personal analytics remain M06 work.
+Only on-demand revision reminders exist in this checkpoint; no worker/email/push or other
+reminder categories. Live provider and genuine30–50-script/two-human calibration remain
+unexecuted under ADR-010/011. No M04/M05/M06 completion tag or production-readiness claim.

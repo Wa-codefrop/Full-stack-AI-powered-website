@@ -80,3 +80,11 @@ exam UI, corrective roadmap proposals and separate Part B phase/evaluation/moder
 The original reference-only statements above are historical. Source-backed definitions
 and server policies remain authoritative. M04 live proof and source human calibration
 are unexecuted; no deployment, next-milestone start or completed release is implied.
+
+
+M06 first checkpoint (ADR-011): revision/policy/repository/service/routes back the private
+manual flashcard/note/personal-mistake editor, daily recall queue, immutable self-reported
+history and opt-in on-demand in-app revision reminders. Civil-date scheduling is separate
+from trusted M03 policy/evidence; ratings cannot grant mastery. REVISION_CENTER describes
+actual endpoints/storage/bounds. Placement, personal analytics, generated material and
+trusted assessment-mistake imports remain unimplemented M06 scope.

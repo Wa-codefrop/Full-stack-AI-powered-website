@@ -196,3 +196,21 @@ requires a matching own source/topic and never applies itself without normal app
 Retention/account erasure and production index/IAM verification remain later release gates;
 local limits are not a complete retention policy. An audit record identifies actions and
 opaque references without answers, private documents, conversations or credentials.
+
+
+## Actual M06 revision storage
+
+Below users/{encodedUid}: studyMaterials holds current private student-authored content
+(300 active bound); private/revisionWorkspace holds validated counters/settings/timezone/
+consent/reminder state. revisionOperations stores content-free UUID acknowledgments/input
+digests (20,000 successful retained operations/account). revisionHistory stores immutable
+self-reported dates/ratings/policy and resource revision (1,000 reviews/card), never text
+or mastery evidence. revisionNotifications retains the newest30 due-date/count/read
+records; dedup is one civil date with a20-hour global owner frequency fence.
+
+Materials/history use document-ID pagination; notification createdAt descending is a
+single-field index. The bounded material query intentionally caps301 reads and rejects
+overflow. No new composite index or cloud application was performed. Delete removes
+current note/card text and releases its active slot; history/receipts contain no copies
+of text and remain immutable. Account erasure/cloud retention is not implemented here.
+Full field/transaction/limit rules are in REVISION_CENTER.md.
