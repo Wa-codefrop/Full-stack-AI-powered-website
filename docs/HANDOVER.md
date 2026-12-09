@@ -1,3 +1,72 @@
+# Active M06 objective-mistake handover — 2026-12-10
+
+Read AGENTS/ADR-011, state/CURRENT_STATUS/NEXT_ACTIONS, M06_IMPLEMENTATION_PLAN,
+MISTAKE_NOTEBOOK and M06_MISTAKE_NOTEBOOK_CHECKS. The original M06 revision checkpoint
+3d3a39d exact remote/tree and push/PR CI48395778724/48395894606 are verified in draft
+PR18; same milestone branch continues. Do not ask for progression approval or keys.
+
+New actual modules: revision/mistake-policy/sources/repository/service/routes plus shared
+contracts/mistakes and revision notebook/practice/import UI. Source adapters use original
+validated owner services, exact pinned curriculum and real submitted objective outcomes.
+Original grades/evidence stay immutable; personal annotations and new practice results
+are separate, never M03 mastery. Only practice/checkpoint objective imports are supported;
+mentor formative/written feedback is not misrepresented as objective errors.
+
+Final local acceptance:710 app cases (691 backend across37 files +19 browser journeys),
+plus17 separate retained offline calibration tests. Global lines99%/branches96.56%;
+new mistake policy/sources/service/routes/contracts100%, repository98.59% branches.
+Build/type/lint/format/strict test typing/foundation/negative/artifact/secrets/high audit
+pass;14 existing moderate tooling advisories and known build warnings remain. No deps.
+
+Logs:/tmp/m06-mistakes-acceptance3.log (691 backend+18 browser regression passes),
+/tmp/m06-mistakes-browser4.log (final affected notebook pass,14.4s). Test role-based
+textbox selection fixes getByLabel failing when a reloaded textarea contains saved
+text. Draft persistence/stale-save rejection/reload are asserted; no timeout/assertion
+weakening. Screenshot .local/diagnostics/screenshots/m06-mistakes-mobile-dark.png was
+viewed; all synthetic/ignored. No app/package source changed during Chromium QA.
+
+Finish reviewed staged/secrets/commit/push/exact remote SHA/tree and required push/PR
+CI on existing draft PR18. Inspect current GitHub refs/checks before redoing publication.
+Then remaining generated/formative/written/rapid-fire/placement/analytics work. QA ports
+9299/8280/9399 and5183/3101/8181 remain isolated; preserve dev services/data. M04/M05
+external sign-off stays deferred; no M06 completion tag, deployment or M07 start.
+
+## Earlier checkpoint handover (superseded by active status above)
+
+# Active M06 handover — 2026-12-10
+
+Read AGENTS, ADR-011, state, CURRENT_STATUS/NEXT_ACTIONS, M06_IMPLEMENTATION_PLAN,
+REVISION_CENTER and M06_REVISION_CHECKS before continuing. Owner approved starting M06
+while M04/M05 external sign-off remains deferred. Do not request that exception again.
+
+Baseline verified develop39da9cfdb1dceee61c8082331659bc398031348d, tree
+ac7e210b060c016d73b0a0034558a9126788a8b8; PR17 merged and exact CI47898177760 passed.
+M06 first checkpoint now has actual service/API/UI for private manual materials, daily
+civil-date self-reported recall and opt-in on-demand revision reminders. Strict schemas,
+owner/revision/UUID/quota fences and content-free history preserve assessed M03 authority.
+No generated/interview/analytics module is implied. Remaining scope is in the plan.
+
+Local acceptance passed687 app cases:669 backend/18 browser, with final M06 reruns;
+17 offline calibration regressions also pass. Global lines98.97%/branches96.42%; new
+policy100/repository98.14/service95% branches. Build/type/lint/format/strict test typing/
+foundation/negative/artifact/secrets/high audit pass;14 existing moderate tooling
+advisories and bundle warnings remain. No new dependencies. Initial note test dropdown
+timeout was a getByLabel locator issue; role-based combobox selection fixed it, and both
+M06 journeys pass. No app/package edits during browser QA. Read final M06_REVISION_CHECKS.
+
+QA ports9299/8280/9399 and5183/3101/8181; never stop dev services. Logs:
+/tmp/m06-acceptance2.log (669 backend+final2 browser); /tmp/m06-browser1.log (prior16
+regression+one M06 pass/one locator timeout). Browser screenshot is ignored under
+.local/diagnostics/screenshots/m06-revision-reminders-mobile-dark.png and was visually
+inspected. Current M06 head/tree/required push+PR CI/protected integration remain a
+publication gate; inspect GitHub state and finish if open, without redoing completed code.
+
+Main/tags remain M03; M04/M05 real quality/human calibration and M06 closure remain open.
+ADR-011 permits M06 only; no M07 progression, paid calls/activation, code execution or
+deployment. No production data or private dev records were used.
+
+## Historical handover (superseded by active M06 status above)
+
 # Active M05 handover — 2026-12-07
 
 Read AGENTS, ADR-010, state, CURRENT_STATUS, NEXT_ACTIONS, ASSESSMENT_EVALUATION,

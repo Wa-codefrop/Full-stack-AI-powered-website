@@ -5,6 +5,11 @@ import { aiJobs } from './ai/jobs.js';
 import { checkpointEvaluationService } from './assessments/checkpoint-evaluation.js';
 import { promptExamService } from './assessments/prompt-exam.js';
 import { aiAccess } from './ai/access.js';
+import { revisionRepository } from './revision/repository.js';
+import { revisionService } from './revision/service.js';
+import { mistakeRepository } from './revision/mistake-repository.js';
+import { mistakeService } from './revision/mistake-service.js';
+import { mistakeSources } from './revision/mistake-sources.js';
 import { createHash } from 'node:crypto';
 import { getApps, initializeApp } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
@@ -213,6 +218,11 @@ export function firebaseServices(config: AppConfig) {
     memory,
     roadmaps,
     mentor,
+    revision: revisionService(revisionRepository(db)),
+    mistakes: mistakeService(
+      mistakeRepository(db),
+      mistakeSources(assessmentAttempts, checkpointSessions, catalogue),
+    ),
     assessmentBanks,
     assessmentAttempts,
     checkpoints,

@@ -15,6 +15,7 @@ import { RoadmapsPage, RoadmapPage } from './pages/roadmaps';
 import { NewRoadmapPage, EditRoadmapPage } from './pages/roadmaps/editor';
 import { MemoryMapsPage, MemoryMapPage } from './pages/memory';
 import { MentorPage, MentorLessonPage } from './pages/mentor';
+import { RevisionPage } from './pages/revision';
 import './styles.css';
 
 document.documentElement.dataset.theme =
@@ -56,6 +57,7 @@ createRoot(document.getElementById('root')!).render(
                 <Route path="/roadmaps/:id" element={<RoadmapPage />} />
                 <Route path="/roadmaps/:id/edit" element={<EditRoadmapPage />} />
                 <Route path="/mentor" element={<MentorPage />} />
+                <Route path="/revision" element={<RevisionPage />} />
                 <Route path="/mentor/:id" element={<MentorLessonPage />} />
                 <Route path="/memory-maps" element={<MemoryMapsPage />} />
                 <Route path="/memory-maps/:id" element={<MemoryMapPage />} />

@@ -1,19 +1,15 @@
-# Next actions — M05 external closure
+# Next actions — M06 assessment mistake notebook
 
-1. Inspect the calibration-tools branch/PR's current head/checks and protected develop
-   integration, finishing publication if still open. Baseline PR16 is already merged as
-   48c2bf7 with matching tested tree and passing develop CI47881634695 (665 app cases).
-   The offline calculator/worksheet and17 tool cases are in M05_CALIBRATION_TOOL_CHECKS.
-   Current GitHub refs/checks are authoritative; do not repeat PR16 or completed modules.
-2. Resume bounded real-provider quality/compatibility and source human calibration only
-   when the owner configures a connection/authorizes evaluation and genuine independent
-   labels are available. Use ASSESSMENT_CALIBRATION for anonymous inputs and pairwise
-   measurements. M04/M05 completion tags and production readiness remain open.
-3. Record genuine calibration outcomes and resolve failures before release closure.
-   Required foundation/admin enforcement/solo-maintainer policy remain unchanged.
+1. Local mistake notebook acceptance passed710 app cases (691 backend+19 browser),
+   with high coverage/static/security gates. Review staged source/whitespace/artifacts/
+   secrets, commit/push to existing milestone/06-revision-placement and draft PR18.
+2. Verify exact remote SHA/tree and required push/PR CI. PR18 stays draft for remaining
+   M06 modules. Inspect current GitHub state first; do not redo accepted implementation.
+3. Continue M06_IMPLEMENTATION_PLAN: consented generated cards/summaries, remaining
+   formative/written-source and weak-topic/rapid-fire integration, reviewed placement
+   bank/mock feedback and full documented personal analytics. Preserve original evidence.
 
-The full remaining local M05 workflows are implemented; do not repeat completed modules
-or ask for API keys to continue ordinary code/documentation work. Local acceptance is665
-unique cases (649 backend +16 Chromium), global branches96.33%. See M05_FINAL_ENGINE_CHECKS.
-Do not begin M06 while M05 gates remain open without new explicit owner direction. No
-student code execution, paid activation, public deployment or main promotion is authorized.
+The previous revision checkpoint3d3a39d remote/tree and CI48395778724/48395894606 are
+verified; do not redo its implementation or PR. M04/M05 external calibration/sign-off
+remain deferred; no key requests, fabricated labels, paid calls/activation or deployment.
+ADR-011 authorizes M06 only. Main/tags stay M03; no partial M06 tag or M07 start.

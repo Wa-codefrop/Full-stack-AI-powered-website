@@ -15,7 +15,7 @@ flowchart TB
   Data --> Context[IN PROGRESS M04: private context / consent / quota / mentor]
   Context --> Gemini[LOCAL connections, roadmap advice, mentor/private cache; PENDING real-model evaluation]
   Graph --> Grade[IN PROGRESS M05: LOCAL implementation merged / full CI passed / offline calibration tool; actual pilot pending]
-  Grade --> Revision[PENDING M06: revision / placement / personal analytics]
+  Grade --> Revision[IN PROGRESS M06: LOCAL private revision accepted / LOCAL objective mistakes accepted / placement and analytics pending; ADR-011]
   Policy --> Files[PENDING M07: private quarantine / Storage / metadata]
   Files --> Worker[PENDING M08: queue / supervisor / restricted converter]
   Policy --> Events[PENDING M09: consented traffic / daily aggregates]
@@ -52,3 +52,21 @@ Offline calibration preparation: ASSESSMENT_CALIBRATION and M05_CALIBRATION_TOOL
 map the anonymous score calculator and17 synthetic regressions. PR16/develop48c2bf7 and
 CI47881634695 are verified; current GitHub refs/checks describe the later tool integration.
 Arithmetic reports never authenticate human scorers, live requests or release readiness.
+
+
+2026-12-10 owner-approved ADR-011 starts M06 from verified PR17/develop39da9cf and
+CI47898177760. REVISION_CENTER maps actual manual materials/civil-date practice/reminder
+modules; M06_REVISION_CHECKS maps acceptance. The earlier no-M06-start notes are historical
+and superseded only by ADR-011. M04/M05 external sign-off and release tags stay open.
+
+First M06 revision local acceptance:687 app cases (669 backend+18 browser);17 separate
+offline calibration cases retained. Source/endpoint/coverage evidence:M06_REVISION_CHECKS.
+Current GitHub refs/checks are authoritative for this checkpoint publication.
+
+Objective-mistake source adapters/notebook/retries/priorities passed710 app cases on
+PR18. MISTAKE_NOTEBOOK/M06_MISTAKE_NOTEBOOK_CHECKS map actual scope and results; original
+assessment/M03 evidence is unchanged. Formative/written/generated/later M06 modules remain.
+
+Current M06 source acceptance:691 backend/19 browser, global branches96.56%; notebook
+policy/sources/service/routes/contracts100% branches, repository98.59%. Exact remote
+publication/CI for the new head stays external in draft PR18; full M06 remains In Progress.

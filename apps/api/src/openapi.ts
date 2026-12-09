@@ -1,4 +1,5 @@
 import { evaluationOpenapiPaths } from './assessments/evaluation-openapi.js';
+import { revisionOpenapiPaths } from './revision/openapi.js';
 import { aiOpenapiPaths } from './ai/openapi.js';
 import { learningOpenapiPaths } from './learning/openapi.js';
 import { roadmapOpenapiPaths, roadmapOpenapiSchemas } from './roadmaps/openapi.js';
@@ -60,6 +61,7 @@ export const openapi = {
     ...checkpointOpenapiPaths,
     ...checkpointSessionOpenapiPaths,
     ...evaluationOpenapiPaths,
+    ...revisionOpenapiPaths,
     '/health': {
       get: {
         security: [],

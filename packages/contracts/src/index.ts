@@ -29,3 +29,5 @@ export * from './assessment-attempt.js';
 export * from './checkpoint.js';
 export * from './checkpoint-session.js';
 export * from './prompt-exam.js';
+export * from './revision.js';
+export * from './mistakes.js';

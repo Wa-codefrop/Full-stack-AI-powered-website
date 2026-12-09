@@ -3,8 +3,8 @@
   "projectVersion": "0.1.0",
   "projectName": "CompetencyPrep AI",
   "repositoryUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website",
-  "currentBranch": "milestone/05-calibration",
-  "currentMilestone": 5,
+  "currentBranch": "milestone/06-revision-placement",
+  "currentMilestone": 6,
   "milestoneStatus": "In Progress",
   "lastVerifiedMilestone": 3,
   "completedTaskIds": [
@@ -79,32 +79,48 @@
     "M05-SECURITY-TESTS-LOCAL",
     "M05-PUBLISH",
     "M05-INTEGRATE",
-    "M05-CALIBRATION-TOOLS-LOCAL"
+    "M05-CALIBRATION-TOOLS-LOCAL",
+    "M05-CALIBRATION-TOOLS-PUBLISH",
+    "M06-PLAN",
+    "M06-REVISION-LOCAL",
+    "M06-REMINDERS-LOCAL",
+    "M06-REVISION-SECURITY-TESTS",
+    "M06-REVISION-CHECKPOINT-PUBLISH",
+    "M06-OBJECTIVE-MISTAKES-LOCAL",
+    "M06-OBJECTIVE-RETRIES-LOCAL",
+    "M06-MISTAKE-PRIORITIES-LOCAL",
+    "M06-MISTAKE-SECURITY-TESTS"
   ],
   "inProgressTaskIds": [
-    "M05-CLOSE",
-    "M05-CALIBRATION-TOOLS-PUBLISH"
+    "M06-MISTAKE-CHECKPOINT-PUBLISH"
   ],
   "pendingTaskIds": [
     "M04-PROVIDER-EVALUATION",
     "M04-CLOSE",
-    "M05-GRADING-CALIBRATION"
+    "M05-GRADING-CALIBRATION",
+    "M05-CLOSE",
+    "M06-GENERATED-MATERIALS",
+    "M06-PLACEMENT",
+    "M06-PERSONAL-ANALYTICS",
+    "M06-REMAINING-REMINDERS",
+    "M06-CLOSE",
+    "M06-FORMATIVE-WRITTEN-INTEGRATION"
   ],
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M05_CALIBRATION_TOOL_CHECKS.md",
-    "scope": "17 offline Python calibration-tool cases pass, including arithmetic/privacy/malformed-input/CLI checks;99.3% statement-line trace (not branch coverage). Existing649 backend+16 browser cases passed exact baseline develop CI47881634695. No app runtime/dependency change; actual human/live calibration remains unexecuted.",
+    "report": "docs/test-reports/M06_MISTAKE_NOTEBOOK_CHECKS.md",
+    "scope": "710 unique app cases:691 unit/API/Firebase across37 files and19 browser journeys (18 full regression passes plus final affected notebook rerun);17 separate offline calibration cases retained. Global lines99%, branches96.56%, statements98.76%, functions98.41%; new mistake policy/source/service/routes/contracts100% branches, repository98.59%. Build/type/lint/format/strict test typing/foundation/guards/artifacts/secrets/high audit pass;14 existing moderate tooling advisories. No dependency/live-provider/deployment changes.",
     "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "48c2bf7ac8926faf7b501636a1ec698745016fd9",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/47881634695"
+    "commit": "3d3a39d8b5c23fc103bb5949187079f97a9d0866",
+    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/48395894606"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "PR16 merged as48c2bf7 with matching tested tree885045fc8e05ec3938a1ec691105353de2e4f2bc; exact develop CI47881634695 passed665 cases. Offline calibration tools branch starts there; inspect its current head/required CI/protected integration for the follow-up. Main/tags remain M03.",
+  "githubSynchronizationStatus": "First M06 revision checkpoint3d3a39d exact remote tree6984cbe872f02d097b2a7960b43f42bd4153e27c and push/PR CI48395778724/48395894606 verified; draft PR18 targets verified develop39da9cf. Objective mistake imports/retries/priorities are being accepted on the same branch; new exact head/CI remains a gate. Main/tags stay M03.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -119,9 +135,11 @@
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/11",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/12",
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/15",
-    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/16"
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/16",
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/17",
+    "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/pull/18"
   ],
-  "latestMilestoneReportPath": "docs/milestone-reports/M05_ASSESSMENT_REPORT.md",
+  "latestMilestoneReportPath": "docs/milestone-reports/M06_REVISION_PLACEMENT_REPORT.md",
   "knownIssueReferences": [
     "KI-003",
     "KI-004",
@@ -133,8 +151,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Verify the current offline-calibration tool PR/head/required CI and finish protected integration if open. Use its anonymous worksheet when genuine two-human/live-model pilot evidence is available; no key request or live call now. M04/M05 closure remains unverified; no completion tags or M06 start without explicit owner direction.",
-  "lastUpdateTimestamp": "2026-12-07T18:57:04.943362+00:00",
+  "recommendedNextAction": "Verify the current mistake-notebook checkpoint exact remote SHA/tree and required push/PR CI on draft PR18, finishing publication if open. Then implement consented generated cards/summaries and remaining formative/written/rapid-fire/weak-topic integration, placement and personal analytics per M06 plan. No new key request, paid call, deployment, completion tags or M07 start.",
+  "lastUpdateTimestamp": "2026-12-09T21:35:53.930781+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -151,7 +169,9 @@
     "M03 versioned memory maps, trusted evidence projection, publisher-controlled policy, editable personal memory, graph/list/export and dashboard; 230-case acceptance, protected merges, exact main CI/tree and annotated remote tag verified",
     "M04 mentor local acceptance: owner-bound staged lessons, minimized consented context, conservative atomic usage/cache/lease controls, safe lesson UI and formative checkpoints; 304 cases pass; live selected-provider evaluation and release gates pending",
     "M05 complete local assessment/mock workflows: reviewed banks, timed private snapshots, deterministic objective grades, practical/AI/human rubric evaluation, atomic M03 evidence with stricter gates and scored repeat revision, corrective mentor/approval-based roadmap proposals, diagnostic preferences, historical100 weighted mocks/configured practice penalties, active NSCT separate prompt writing/AI locks/two observations/private moderation queue, question proposals/reports and exam/history/feedback UI.665-case local acceptance passed; live semantic/human calibration and milestone closure remain unverified.",
-    "Offline anonymous NSCT pilot-level comparison calculator: separate AI/human pairs and source thresholds, bounded strict JSON, stable model/judge/run provenance and explicit non-certification.17 synthetic tool cases pass; actual human/live calibration remains unexecuted."
+    "Offline anonymous NSCT pilot-level comparison calculator: separate AI/human pairs and source thresholds, bounded strict JSON, stable model/judge/run provenance and explicit non-certification.17 synthetic tool cases pass; actual human/live calibration remains unexecuted.",
+    "M06 first local revision checkpoint: owner-private manual flashcards/notes/personal misconceptions, organization/search/bookmarks/plain-text export/edit/delete, daily civil-date adaptive self-review with content-free history and opt-in on-demand deduplicated revision reminders.687 app cases pass; generated/trusted-mistake/placement/analytics remainder stays pending.",
+    "M06 objective assessment-recorded notebook: own submitted practice/mock/diagnostic/checkpoint imports, immutable original source/version/answer history, private correction notes/bookmarks/search, saved cancellable retries with backend exact-set grading and limited recorded-miss priorities.710 app cases pass; original assessment/M03 evidence unchanged; remaining M06 scope stays pending."
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-06T20:47:57.436106+00:00",
@@ -195,9 +215,29 @@
     {
       "id": "M05-GRADING-CALIBRATION",
       "decision": "ADR-010 defers live provider setup; source calibration requirement is not waived",
-      "status": "unexecuted; live semantic quality and30\u201350-script/two-human pilot unverified",
+      "status": "unexecuted; live semantic quality and30–50-script/two-human pilot unverified",
       "releaseImpact": "No M05 completion tag or production-readiness claim while required closure proof is absent",
       "resumeTrigger": "Owner configures a supported connection and authorizes bounded live evaluation; actual independent human pilot labels are available"
+    }
+  ],
+  "progressionExceptions": [
+    {
+      "decision": "ADR-010",
+      "milestone": 5,
+      "deferredGates": [
+        "M04-PROVIDER-EVALUATION",
+        "M04-CLOSE"
+      ]
+    },
+    {
+      "decision": "ADR-011",
+      "milestone": 6,
+      "deferredGates": [
+        "M04-PROVIDER-EVALUATION",
+        "M04-CLOSE",
+        "M05-GRADING-CALIBRATION",
+        "M05-CLOSE"
+      ]
     }
   ]
 }
