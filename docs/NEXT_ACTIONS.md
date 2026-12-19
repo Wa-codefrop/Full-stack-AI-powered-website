@@ -1,15 +1,18 @@
-# Next actions — M06 assessment mistake notebook
+# Next actions — M06 generated revision materials
 
-1. Local mistake notebook acceptance passed710 app cases (691 backend+19 browser),
-   with high coverage/static/security gates. Review staged source/whitespace/artifacts/
-   secrets, commit/push to existing milestone/06-revision-placement and draft PR18.
-2. Verify exact remote SHA/tree and required push/PR CI. PR18 stays draft for remaining
-   M06 modules. Inspect current GitHub state first; do not redo accepted implementation.
-3. Continue M06_IMPLEMENTATION_PLAN: consented generated cards/summaries, remaining
-   formative/written-source and weak-topic/rapid-fire integration, reviewed placement
-   bank/mock feedback and full documented personal analytics. Preserve original evidence.
+1. Generated saved-source cards/summaries pass726 app cases (706 backend+20 browser),
+   with recorded coverage/static/security evidence in M06_GENERATION_CHECKS. Review staged
+   diff/artifacts/secrets; preserve accepted source and all original assessment evidence.
+2. Commit/push the reviewed generated-material checkpoint to
+   existing milestone/06-revision-placement and draft PR18. Verify exact remote SHA/tree
+   and required push/PR CI. Keep PR18 draft while M06 modules remain incomplete.
+3. Continue M06_IMPLEMENTATION_PLAN: remaining formative/written-source and broader
+   weak-topic/rapid-fire integration, reviewed placement bank/mock feedback, documented
+   personal analytics and remaining reminder integrations. Preserve full brief scope.
 
-The previous revision checkpoint3d3a39d remote/tree and CI48395778724/48395894606 are
-verified; do not redo its implementation or PR. M04/M05 external calibration/sign-off
-remain deferred; no key requests, fabricated labels, paid calls/activation or deployment.
-ADR-011 authorizes M06 only. Main/tags stay M03; no partial M06 tag or M07 start.
+Previous notebook checkpoint5acb1a4 exact treef6cdcf5 and CI48411120535/48411131108 are
+verified; do not repeat its implementation or publication. The owner renamed the GitHub
+repository to Wa-codefrop/competencyprep-ai; old URLs redirect. Connector works with the
+canonical name. M04/M05 external sign-off stays deferred; no repeated key requests,
+fabricated labels, live paid calls/activation, deployment or M07. Main/tags remain M03;
+no partial M06 completion tag. ADR-011 permits M06 development only.

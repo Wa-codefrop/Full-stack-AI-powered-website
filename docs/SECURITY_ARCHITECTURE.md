@@ -223,3 +223,12 @@ closed; private text is absent from receipts/errors/logs. MISTAKE_NOTEBOOK defin
 and explains that original answers may already be known: this is recall practice, not
 locked/unseen examination certification. Existing assessment-report review remains
 available for questionable original keys; the notebook cannot silently revise them.
+
+
+M06 generated-material update (2026-12-19): GENERATED_REVISION_MATERIALS.md describes the implemented saved-source card/summary workflow,
+selected-provider consent/quotas/Part B fence, strict bounded output, private retained
+drafts and atomic owner review into new AI-assisted materials. Source revisions, origin
+and server provider/model/prompt provenance are preserved; no scores or M03 evidence
+are written. Deleting a material does not erase retained drafts/job output. Direct
+curriculum/assessment/mentor/file generation sources and full lifecycle erasure remain
+pending. This supersedes earlier statements that all generation is unimplemented.

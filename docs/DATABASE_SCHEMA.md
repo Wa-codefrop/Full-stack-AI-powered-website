@@ -231,3 +231,12 @@ mistakeOperations stores only digest/acknowledgement, never source/note text. Li
 document-ID pages with30 records; bounded search reads at most1,001 and rejects overflow.
 No cloud index application, account erasure or historical notebook deletion was enabled.
 Full schema/provenance/lifecycle/retention limits:MISTAKE_NOTEBOOK.md.
+
+
+M06 generated-material update (2026-12-19): GENERATED_REVISION_MATERIALS.md describes the implemented saved-source card/summary workflow,
+selected-provider consent/quotas/Part B fence, strict bounded output, private retained
+drafts and atomic owner review into new AI-assisted materials. Source revisions, origin
+and server provider/model/prompt provenance are preserved; no scores or M03 evidence
+are written. Deleting a material does not erase retained drafts/job output. Direct
+curriculum/assessment/mentor/file generation sources and full lifecycle erasure remain
+pending. This supersedes earlier statements that all generation is unimplemented.

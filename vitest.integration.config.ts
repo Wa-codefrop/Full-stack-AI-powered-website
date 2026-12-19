@@ -15,6 +15,8 @@ export default defineConfig({
         'apps/api/src/revision/mistake-{policy,sources,repository,service,routes}.ts',
         'packages/contracts/src/mistakes.ts',
         'packages/contracts/src/revision.ts',
+        'packages/contracts/src/revision-generation.ts',
+        'apps/api/src/revision/generation-{service,routes}.ts',
         'apps/api/src/assessments/{questions,blueprint,assembler,publication-policy,bank-service,bank-repository,bank-routes}.ts',
         'packages/contracts/src/assessment.ts',
         'packages/contracts/src/assessment-attempt.ts',

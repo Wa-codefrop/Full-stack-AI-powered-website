@@ -1,3 +1,32 @@
+# Active M06 generation handover — 2026-12-19
+
+Prior notebook implementation5acb1a4 exact remote treef6cdcf5 and required push/PR
+CI48411120535/48411131108 are verified. The owner-renamed canonical repository is
+Wa-codefrop/competencyprep-ai; old URLs/origin redirect. Existing draft PR18 remains open
+on milestone/06-revision-placement against develop39da9cf. Main code/release tags stay M03. Remote main36cf96c adds an owner README-only PR19
+above55b20cf; preserve it. Develop remains39da9cf. No README change is part of this PR.
+
+Read GENERATED_REVISION_MATERIALS, M06_IMPLEMENTATION_PLAN and state/CURRENT_STATUS.
+New contracts, revision generation-service/routes and Generations UI support saved-owner
+source cards/summaries, explicit consent, shared aiJobs/Part B gate, retained proposals
+and one-time atomic selected application into AI-assisted materials. Source changes fail
+closed; origin/provenance survive edits/exports; no assessed evidence writes. Draft/cache
+retention is explicit before consent; deletion is not whole-account erasure. Direct
+curriculum/assessment/mentor/file sources remain future integration.
+
+Final local acceptance passes726 unique app cases (706 backend across39 files +20
+Chromium), including full regressions and generated-material mobile/dark/axe/safe text/
+selected review/retention/origin/export. Global branches96.57%; new generation service/
+routes/contracts100%, combined revision repository97.59%. Read M06_GENERATION_CHECKS.
+Build/type/lint/format/strict typing/foundation/guards/secrets/high audit pass;14 existing
+moderate tooling advisories remain. Finish staged/publication/exact new-head CI gates. No app/package edits during browser runs. QA ports9299/8280/9399,
+5183/3101/8181; preserve user dev services. Logs under /tmp/m06-gen-*. Never print raw
+Firebase logs, credentials or private dev data. New browser journeys use synthetic local
+provider/credentials only. ADR-010/011 defer live evaluation; do not ask for keys again.
+No deployment, partial tag, merge of draft PR18, M07 start or main promotion.
+
+## Earlier checkpoint handover (historical; inspect current GitHub metadata)
+
 # Active M06 objective-mistake handover — 2026-12-10
 
 Read AGENTS/ADR-011, state/CURRENT_STATUS/NEXT_ACTIONS, M06_IMPLEMENTATION_PLAN,

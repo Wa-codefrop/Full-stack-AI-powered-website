@@ -39,3 +39,11 @@ First checkpoint3d3a39d is locally/remote CI verified in draft PR18. Objective m
 imports, separate retries and recorded-miss priorities are now locally accepted across710 app cases under
 item3 (MISTAKE_NOTEBOOK). All remaining generated/formative/written/rapid-fire/placement/
 analytics scope stays explicit; notebook counts are not full mastery/readiness estimates.
+
+
+2026-12-19 generated-material checkpoint implements item4 for one saved owner material:
+consented selected-provider cards/summaries, explicit source/provider/model/prompt version,
+retained draft review and atomic selected application. GENERATED_REVISION_MATERIALS maps
+actual scope; M06_GENERATION_CHECKS records verification. Broader sources do not implicitly
+exist, and live semantic quality remains deferred. Items3/5/6 and other reminders retain
+their incomplete scope; full M06 release gates are unchanged.

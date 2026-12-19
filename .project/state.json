@@ -89,17 +89,19 @@
     "M06-OBJECTIVE-MISTAKES-LOCAL",
     "M06-OBJECTIVE-RETRIES-LOCAL",
     "M06-MISTAKE-PRIORITIES-LOCAL",
-    "M06-MISTAKE-SECURITY-TESTS"
+    "M06-MISTAKE-SECURITY-TESTS",
+    "M06-MISTAKE-CHECKPOINT-PUBLISH",
+    "M06-GENERATED-MATERIALS-LOCAL",
+    "M06-GENERATION-SECURITY-TESTS"
   ],
   "inProgressTaskIds": [
-    "M06-MISTAKE-CHECKPOINT-PUBLISH"
+    "M06-GENERATION-CHECKPOINT-PUBLISH"
   ],
   "pendingTaskIds": [
     "M04-PROVIDER-EVALUATION",
     "M04-CLOSE",
     "M05-GRADING-CALIBRATION",
     "M05-CLOSE",
-    "M06-GENERATED-MATERIALS",
     "M06-PLACEMENT",
     "M06-PERSONAL-ANALYTICS",
     "M06-REMAINING-REMINDERS",
@@ -109,18 +111,18 @@
   "blockedTaskIds": [],
   "latestLocalTestStatus": {
     "status": "passed",
-    "report": "docs/test-reports/M06_MISTAKE_NOTEBOOK_CHECKS.md",
-    "scope": "710 unique app cases:691 unit/API/Firebase across37 files and19 browser journeys (18 full regression passes plus final affected notebook rerun);17 separate offline calibration cases retained. Global lines99%, branches96.56%, statements98.76%, functions98.41%; new mistake policy/source/service/routes/contracts100% branches, repository98.59%. Build/type/lint/format/strict test typing/foundation/guards/artifacts/secrets/high audit pass;14 existing moderate tooling advisories. No dependency/live-provider/deployment changes.",
+    "report": "docs/test-reports/M06_GENERATION_CHECKS.md",
+    "scope": "726 unique app cases:706 unit/API/Firebase across39 files and20 Chromium journeys, all in one full run;17 separate offline-calibration cases. Global lines99%, branches96.57%, statements98.76%, functions98.44%; new generation service/routes/contracts100% branches, combined revision repository97.59%. Build/type/lint/format/strict test typing/foundation/guards/secrets/high audit pass;14 existing moderate tooling advisories. No dependencies, live calls or deployment.",
     "negativeTestsPassed": 30
   },
   "latestAvailableCiStatus": {
     "status": "passed",
-    "commit": "3d3a39d8b5c23fc103bb5949187079f97a9d0866",
-    "runUrl": "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/actions/runs/48395894606"
+    "commit": "5acb1a4cd60d7e0650976682e03657a270d3a5f5",
+    "runUrl": "https://github.com/Wa-codefrop/competencyprep-ai/actions/runs/48411131108"
   },
   "previousVerifiedCommit": "b36c355244faba977eb032310a5cbb4181170e85",
   "latestVerifiedMilestoneTag": "milestone-03-complete",
-  "githubSynchronizationStatus": "First M06 revision checkpoint3d3a39d exact remote tree6984cbe872f02d097b2a7960b43f42bd4153e27c and push/PR CI48395778724/48395894606 verified; draft PR18 targets verified develop39da9cf. Objective mistake imports/retries/priorities are being accepted on the same branch; new exact head/CI remains a gate. Main/tags stay M03.",
+  "githubSynchronizationStatus": "Objective-mistake checkpoint5acb1a4 exact remote treef6cdcf5e017be77524604e2cb43b4b72ab09dc35 and push/PR CI48411120535/48411131108 verified. Existing draft PR18 now resolves under Wa-codefrop/competencyprep-ai (owner repository rename); old origin redirects. Saved-source generated cards/summaries are locally accepted across726 app cases on the same branch. Exact new-head CI remains required; main/tags stay M03.",
   "issueReferences": [
     "https://github.com/Wa-codefrop/Full-stack-AI-powered-website/issues/1"
   ],
@@ -151,8 +153,8 @@
     "KI-013",
     "KI-014"
   ],
-  "recommendedNextAction": "Verify the current mistake-notebook checkpoint exact remote SHA/tree and required push/PR CI on draft PR18, finishing publication if open. Then implement consented generated cards/summaries and remaining formative/written/rapid-fire/weak-topic integration, placement and personal analytics per M06 plan. No new key request, paid call, deployment, completion tags or M07 start.",
-  "lastUpdateTimestamp": "2026-12-09T21:35:53.930781+00:00",
+  "recommendedNextAction": "Finish reviewed commit/push and verify exact generated-material checkpoint remote SHA/tree and required push/PR CI on existing draft PR18; inspect current GitHub metadata first. Then continue remaining M06 formative/written/rapid-fire/placement/analytics per plan. No key requests/live paid calls/deployment/partial tags/M07.",
+  "lastUpdateTimestamp": "2026-12-19T15:51:45.500701+00:00",
   "featuresImplemented": [
     "Local Firebase registration/login/Google-provider emulation/email verification/password recovery/logout",
     "Owner-scoped persistent profile and recent-auth session revocation",
@@ -171,7 +173,8 @@
     "M05 complete local assessment/mock workflows: reviewed banks, timed private snapshots, deterministic objective grades, practical/AI/human rubric evaluation, atomic M03 evidence with stricter gates and scored repeat revision, corrective mentor/approval-based roadmap proposals, diagnostic preferences, historical100 weighted mocks/configured practice penalties, active NSCT separate prompt writing/AI locks/two observations/private moderation queue, question proposals/reports and exam/history/feedback UI.665-case local acceptance passed; live semantic/human calibration and milestone closure remain unverified.",
     "Offline anonymous NSCT pilot-level comparison calculator: separate AI/human pairs and source thresholds, bounded strict JSON, stable model/judge/run provenance and explicit non-certification.17 synthetic tool cases pass; actual human/live calibration remains unexecuted.",
     "M06 first local revision checkpoint: owner-private manual flashcards/notes/personal misconceptions, organization/search/bookmarks/plain-text export/edit/delete, daily civil-date adaptive self-review with content-free history and opt-in on-demand deduplicated revision reminders.687 app cases pass; generated/trusted-mistake/placement/analytics remainder stays pending.",
-    "M06 objective assessment-recorded notebook: own submitted practice/mock/diagnostic/checkpoint imports, immutable original source/version/answer history, private correction notes/bookmarks/search, saved cancellable retries with backend exact-set grading and limited recorded-miss priorities.710 app cases pass; original assessment/M03 evidence unchanged; remaining M06 scope stays pending."
+    "M06 objective assessment-recorded notebook: own submitted practice/mock/diagnostic/checkpoint imports, immutable original source/version/answer history, private correction notes/bookmarks/search, saved cancellable retries with backend exact-set grading and limited recorded-miss priorities.710 app cases pass; original assessment/M03 evidence unchanged; remaining M06 scope stays pending.",
+    "M06 generated saved-source cards/topic summaries: explicit selected-provider consent, minimized context, shared AI jobs/Part B fence, strict bounded drafts with server source/provider/model/prompt provenance and atomic selected owner review into new editable AI-assisted materials.726 app cases pass; draft/cache retention is explicit. Live model quality and remaining M06 scope remain unverified."
   ],
   "repositoryPolicySnapshot": {
     "checkedAt": "2026-12-06T20:47:57.436106+00:00",

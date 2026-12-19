@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { revisionGenerationProvenanceSchema } from './revision-generation.js';
 import { civilDateSchema, timeZoneSchema } from './learning.js';
 
 export const studyMaterialInputSchema = z
@@ -26,12 +27,17 @@ export const studyMaterialSchema = studyMaterialInputSchema
   .extend({
     id: z.string().uuid(),
     revision: z.number().int().min(0),
-    origin: z.literal('student-authored'),
+    origin: z.enum(['student-authored', 'ai-assisted']),
+    generation: revisionGenerationProvenanceSchema.optional(),
     createdAt: z.string().datetime(),
     updatedAt: z.string().datetime(),
     schedule: revisionScheduleSchema.nullable(),
   })
-  .strict();
+  .strict()
+  .refine((v) => (v.origin === 'ai-assisted') === (v.generation !== undefined), {
+    message: 'AI-assisted material requires server provenance; manual material has none.',
+    path: ['generation'],
+  });
 export type StudyMaterial = z.infer<typeof studyMaterialSchema>;
 export const materialPatchSchema = z
   .object({

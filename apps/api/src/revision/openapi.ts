@@ -1,5 +1,7 @@
 import { z } from 'zod';
 import {
+  revisionGenerationInputSchema,
+  revisionGenerationApplySchema,
   mistakeImportSchema,
   mistakeAnnotationPatchSchema,
   mistakePracticeStartSchema,
@@ -17,7 +19,7 @@ const response = {
     'Owner-scoped data envelope. Material mutations return content-free id/revision acknowledgments; GET retrieves current content.',
 };
 const errors = Object.fromEntries(
-  ['400', '401', '404', '409', '422', '429', '500', '503'].map((code) => [
+  ['400', '401', '403', '404', '409', '422', '423', '429', '500', '502', '503'].map((code) => [
     code,
     { description: 'Sanitized error envelope' },
   ]),
@@ -40,6 +42,30 @@ const operation = (summary: string, schema?: z.ZodType, parameters: unknown[] = 
   responses: { '200': response, ...errors },
 });
 export const revisionOpenapiPaths = {
+  '/revision-generations': {
+    get: operation(
+      'Own retained AI drafts,30/page, UUID cursor;100 requests/account; private cached output is retained',
+    ),
+    post: operation(
+      'Generate bounded cards or one summary from a saved owner material with explicit AI consent, source revision and shared AI jobs/Part B gate',
+      revisionGenerationInputSchema,
+      [key],
+    ),
+  },
+  '/revision-generations/{id}': {
+    get: operation(
+      'Read own retained draft and server provider/model/source provenance',
+      undefined,
+      [id],
+    ),
+  },
+  '/revision-generations/{id}/apply': {
+    post: operation(
+      'Explicitly save selected drafts as new AI-assisted study materials, atomically once, source-revision fenced; no mastery',
+      revisionGenerationApplySchema,
+      [id, key],
+    ),
+  },
   '/mistake-imports': {
     post: operation(
       'Import objective misses only from own authoritative submitted practice/checkpoint results; atomic source/question dedup; no client keys or scores',

@@ -6,6 +6,7 @@ import { checkpointEvaluationService } from './assessments/checkpoint-evaluation
 import { promptExamService } from './assessments/prompt-exam.js';
 import { aiAccess } from './ai/access.js';
 import { revisionRepository } from './revision/repository.js';
+import { revisionGenerationService } from './revision/generation-service.js';
 import { revisionService } from './revision/service.js';
 import { mistakeRepository } from './revision/mistake-repository.js';
 import { mistakeService } from './revision/mistake-service.js';
@@ -219,6 +220,7 @@ export function firebaseServices(config: AppConfig) {
     roadmaps,
     mentor,
     revision: revisionService(revisionRepository(db)),
+    revisionGenerations: revisionGenerationService(revisionRepository(db), jobs),
     mistakes: mistakeService(
       mistakeRepository(db),
       mistakeSources(assessmentAttempts, checkpointSessions, catalogue),

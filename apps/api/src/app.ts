@@ -41,6 +41,8 @@ import type { RoadmapService } from './roadmaps/service.js';
 import { roadmapRoutes } from './roadmaps/routes.js';
 import { memoryRoutes } from './memory/routes.js';
 import type { MemoryService } from './memory/service.js';
+import { revisionGenerationRoutes } from './revision/generation-routes.js';
+import type { revisionGenerationService } from './revision/generation-service.js';
 import { revisionRoutes } from './revision/routes.js';
 import type { revisionService } from './revision/service.js';
 import { mistakeRoutes } from './revision/mistake-routes.js';
@@ -67,6 +69,7 @@ type Dependencies = {
   catalogue?: CurriculumCatalogue;
   roadmaps?: RoadmapService;
   memory?: MemoryService;
+  revisionGenerations?: ReturnType<typeof revisionGenerationService>;
   revision?: ReturnType<typeof revisionService>;
   mistakes?: ReturnType<typeof mistakeService>;
   mentor?: MentorService;
@@ -91,6 +94,7 @@ export function createApp({
   roadmaps,
   memory,
   revision,
+  revisionGenerations,
   mistakes,
   mentor,
   assessmentBanks,
@@ -214,6 +218,7 @@ export function createApp({
   if (preferences) protectedApi.use(learningRoutes(preferences, catalogue));
   if (roadmaps) protectedApi.use(roadmapRoutes(roadmaps));
   if (memory) protectedApi.use(memoryRoutes(memory));
+  if (revisionGenerations) protectedApi.use(revisionGenerationRoutes(revisionGenerations));
   if (revision) protectedApi.use(revisionRoutes(revision));
   if (mistakes) protectedApi.use(mistakeRoutes(mistakes));
   if (mentor) protectedApi.use(mentorRoutes(mentor));

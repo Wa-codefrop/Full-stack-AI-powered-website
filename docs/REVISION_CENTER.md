@@ -112,3 +112,12 @@ notification read (idempotent) and on-demand reminder creation (deterministic de
 Evidence belongs in M06_REVISION_CHECKS and the M06 milestone report. Synthetic backend/
 browser tests never become live model, human calibration, screen-reader, cloud or
 performance evidence. New M06 functionality does not close M04/M05 gates.
+
+
+M06 generated-material update (2026-12-19): GENERATED_REVISION_MATERIALS.md describes the implemented saved-source card/summary workflow,
+selected-provider consent/quotas/Part B fence, strict bounded output, private retained
+drafts and atomic owner review into new AI-assisted materials. Source revisions, origin
+and server provider/model/prompt provenance are preserved; no scores or M03 evidence
+are written. Deleting a material does not erase retained drafts/job output. Direct
+curriculum/assessment/mentor/file generation sources and full lifecycle erasure remain
+pending. This supersedes earlier statements that all generation is unimplemented.

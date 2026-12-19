@@ -15,7 +15,7 @@ flowchart TB
   Data --> Context[IN PROGRESS M04: private context / consent / quota / mentor]
   Context --> Gemini[LOCAL connections, roadmap advice, mentor/private cache; PENDING real-model evaluation]
   Graph --> Grade[IN PROGRESS M05: LOCAL implementation merged / full CI passed / offline calibration tool; actual pilot pending]
-  Grade --> Revision[IN PROGRESS M06: LOCAL private revision accepted / LOCAL objective mistakes accepted / placement and analytics pending; ADR-011]
+  Grade --> Revision[IN PROGRESS M06: LOCAL private revision accepted / LOCAL objective mistakes and generated materials accepted / placement and analytics pending; ADR-011]
   Policy --> Files[PENDING M07: private quarantine / Storage / metadata]
   Files --> Worker[PENDING M08: queue / supervisor / restricted converter]
   Policy --> Events[PENDING M09: consented traffic / daily aggregates]
@@ -70,3 +70,27 @@ assessment/M03 evidence is unchanged. Formative/written/generated/later M06 modu
 Current M06 source acceptance:691 backend/19 browser, global branches96.56%; notebook
 policy/sources/service/routes/contracts100% branches, repository98.59%. Exact remote
 publication/CI for the new head stays external in draft PR18; full M06 remains In Progress.
+
+
+2026-12-19: saved-source generated flashcards/topic summaries are locally accepted under
+M06 (GENERATED_REVISION_MATERIALS; M06_GENERATION_CHECKS). Explicit selected-provider
+consent and minimized context reuse shared AI jobs/quotas/Part B egress fencing. Private
+retained drafts require selected owner review into new AI-assisted materials, with source
+revision/provider/model/prompt provenance and transactional duplicate/quota/stale fences.
+Original sources, scores and M03 evidence are unchanged. Deletion/cache retention is
+explained before consent. No direct curriculum/assessment/mentor/file generation source
+selection or live quality claim.726 app cases pass (706 backend across39 files+20 browser),
+plus17 separate offline-calibration cases. Global branches96.57%, new generation service/
+routes/contracts100%, combined revision repository97.59%. Build/type/lint/format/strict
+typing/foundation/guards/secrets/high audit pass;14 moderate tooling advisories remain.
+Full new browser workflow/mobile/dark/axe/safe text/export and all regressions pass; screenshot
+was visually inspected; no app/package source changed during browser QA. No dependencies.
+
+Earlier notebook checkpoint5acb1a4 exact remotetreef6cdcf5 and CI48411120535/48411131108
+are verified. Existing draft PR18 now resolves under owner-renamed Wa-codefrop/competencyprep-ai;
+old origin redirects. Main36cf96c contains an external owner README-only PR19 above the
+M03 code; it was preserved. Develop39da9cf remains the verified M06 base. Review/publish
+this checkpoint to PR18 and verify exact new-head tree/required push+PR CI externally.
+M06 remains In Progress for formative/written/rapid-fire/placement/analytics/other reminders
+and release gates. M04/M05 real-provider/human calibration stay deferred under ADR-010/011;
+no key request, paid/live call, deployment, main promotion, partial completion tag or M07.

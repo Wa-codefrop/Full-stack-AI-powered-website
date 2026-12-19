@@ -874,11 +874,11 @@
       "milestones": [
         6
       ],
-      "designArtifact": "docs/MISTAKE_NOTEBOOK.md",
-      "implementation": "apps/api/src/revision/mistake-service.ts",
+      "designArtifact": "docs/GENERATED_REVISION_MATERIALS.md",
+      "implementation": "apps/api/src/revision/generation-service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §13; see TEST_STRATEGY and milestone gate",
-      "testEvidence": "docs/test-reports/M06_MISTAKE_NOTEBOOK_CHECKS.md",
-      "status": "Partial M06: manual revision/reminders verified; objective assessment-recorded imports, immutable source/annotation/retry histories and limited topic priorities locally accepted across710 app cases; exact new-head remote/CI remains a publication gate. Generated/formative/written/rapid-fire/broader weak-topic/placement/analytics scope remains open."
+      "testEvidence": "docs/test-reports/M06_GENERATION_CHECKS.md",
+      "status": "Partial M06: manual revision/reminders and objective mistake imports/retries verified; saved-source generated cards/summaries with consent/provenance/atomic review pass726 app cases. Exact new-head publication/CI remains a gate; formative/written/rapid-fire/broader weak-topic/placement/analytics/other reminders remain open. Live semantic quality stays deferred."
     },
     {
       "id": "SR-14",
@@ -3131,11 +3131,11 @@
       "milestones": [
         6
       ],
-      "designArtifact": "docs/MISTAKE_NOTEBOOK.md",
-      "implementation": "apps/api/src/revision/mistake-service.ts",
+      "designArtifact": "docs/GENERATED_REVISION_MATERIALS.md",
+      "implementation": "apps/api/src/revision/generation-service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for revision flashcards notes and mistake notebook",
-      "testEvidence": "docs/test-reports/M06_MISTAKE_NOTEBOOK_CHECKS.md",
-      "status": "Partial M06: manual revision/reminders verified; objective assessment-recorded imports, immutable source/annotation/retry histories and limited topic priorities locally accepted across710 app cases; exact new-head remote/CI remains a publication gate. Generated/formative/written/rapid-fire/broader weak-topic/placement/analytics scope remains open."
+      "testEvidence": "docs/test-reports/M06_GENERATION_CHECKS.md",
+      "status": "Partial M06: manual revision/reminders and objective mistake imports/retries verified; saved-source generated cards/summaries with consent/provenance/atomic review pass726 app cases. Exact new-head publication/CI remains a gate; formative/written/rapid-fire/broader weak-topic/placement/analytics/other reminders remain open. Live semantic quality stays deferred."
     },
     {
       "id": "FR-012",

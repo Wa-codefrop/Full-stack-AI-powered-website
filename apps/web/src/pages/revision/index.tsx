@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { useSearchParams } from 'react-router-dom';
+import { Generations } from './generations';
 import { MistakeNotebook } from './mistakes';
 import { Button } from '../../components/ui/button';
 import { Materials } from './materials';
@@ -242,7 +243,10 @@ export function RevisionPage() {
   const [params, setParams] = useSearchParams(),
     requested = params.get('section'),
     tab =
-      requested === 'materials' || requested === 'reminders' || requested === 'mistakes'
+      requested === 'materials' ||
+      requested === 'reminders' ||
+      requested === 'mistakes' ||
+      requested === 'generate'
         ? requested
         : 'queue';
   return (
@@ -254,7 +258,7 @@ export function RevisionPage() {
         stays separate from assessed mastery.
       </p>
       <nav className="stack-actions revision-tabs" aria-label="Revision sections">
-        {(['queue', 'materials', 'mistakes', 'reminders'] as const).map((value) => (
+        {(['queue', 'materials', 'mistakes', 'generate', 'reminders'] as const).map((value) => (
           <Button
             key={value}
             variant={tab === value ? 'default' : 'outline'}
@@ -267,7 +271,9 @@ export function RevisionPage() {
                 ? 'Study materials'
                 : value === 'mistakes'
                   ? 'Mistake notebook'
-                  : 'Reminders'}
+                  : value === 'generate'
+                    ? 'Generate materials'
+                    : 'Reminders'}
           </Button>
         ))}
       </nav>
@@ -275,6 +281,8 @@ export function RevisionPage() {
         <Queue />
       ) : tab === 'materials' ? (
         <Materials />
+      ) : tab === 'generate' ? (
+        <Generations />
       ) : tab === 'mistakes' ? (
         <MistakeNotebook />
       ) : (

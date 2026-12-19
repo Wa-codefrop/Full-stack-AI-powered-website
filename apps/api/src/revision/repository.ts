@@ -1,4 +1,4 @@
-import { createHash } from 'node:crypto';
+import { createHash, randomUUID } from 'node:crypto';
 import {
   FieldPath,
   type Firestore,
@@ -8,6 +8,8 @@ import {
 import { z } from 'zod';
 import {
   studyMaterialSchema,
+  revisionGenerationSchema,
+  type RevisionGeneration,
   revisionSettingsSchema,
   revisionHistorySchema,
   revisionNotificationSchema,
@@ -23,6 +25,7 @@ import { initialSchedule, revisionDay, reviewSchedule } from './policy.js';
 const controlSchema = z
   .object({
     count: z.number().int().min(0).max(300),
+    generations: z.number().int().min(0).max(100).default(0),
     operations: z.number().int().min(0).max(20000),
     settings: revisionSettingsSchema,
     lastReminderAt: z.string().datetime().nullable(),
@@ -81,7 +84,119 @@ export function revisionRepository(db: Firestore, now = () => new Date()) {
       return result;
     });
   }
+  const generations = (uid: string) => owner(uid).collection('revisionGenerations');
+  const readGeneration = (value: unknown) => {
+    if (!value) throw new ApiError(404, 'NOT_FOUND', 'Generation not found.');
+    return revisionGenerationSchema.parse(value);
+  };
   return {
+    async generationSlot(uid: string, id: string) {
+      const [saved, workspace] = await db.getAll(generations(uid).doc(id), control(uid));
+      const state = readControl(workspace!.data());
+      if (!saved!.exists && (state.generations >= 100 || state.operations >= 20000))
+        throw new ApiError(
+          429,
+          'GENERATION_LIMIT',
+          'The retained generation or operation limit has been reached.',
+        );
+    },
+    async generation(uid: string, id: string) {
+      return readGeneration((await generations(uid).doc(id).get()).data());
+    },
+    async generations(uid: string, cursor?: string) {
+      let query = generations(uid).orderBy(FieldPath.documentId()).limit(31);
+      if (cursor) query = query.startAfter(cursor);
+      const docs = (await query.get()).docs;
+      const items = docs.slice(0, 30).map((d) => readGeneration(d.data()));
+      return { items, nextCursor: docs.length > 30 ? items[29]!.id : null };
+    },
+    saveGeneration(uid: string, value: RevisionGeneration) {
+      return mutate(uid, value.id, { operation: 'generation', value }, async (tx, state) => {
+        if (state.generations >= 100)
+          throw new ApiError(
+            429,
+            'GENERATION_LIMIT',
+            'An account may retain 100 generated drafts.',
+          );
+        const source = readMaterial((await tx.get(materials(uid).doc(value.sourceId))).data());
+        if (source.revision !== value.sourceRevision)
+          throw new ApiError(409, 'REVISION_CONFLICT', 'The source changed during generation.');
+        tx.create(generations(uid).doc(value.id), revisionGenerationSchema.parse(value));
+        state.generations++;
+        return { id: value.id, revision: 0 };
+      });
+    },
+    applyGeneration(uid: string, id: string, key: string, selected: number[]) {
+      return mutate(
+        uid,
+        key,
+        { operation: 'apply-generation', id, selected },
+        async (tx, state, at) => {
+          const target = generations(uid).doc(id),
+            draft = readGeneration((await tx.get(target)).data()),
+            source = readMaterial((await tx.get(materials(uid).doc(draft.sourceId))).data());
+          if (draft.status !== 'draft' || draft.revision !== 0)
+            throw new ApiError(
+              409,
+              'GENERATION_APPLIED',
+              'These drafts have already been reviewed and saved.',
+            );
+          if (source.revision !== draft.sourceRevision)
+            throw new ApiError(
+              409,
+              'REVISION_CONFLICT',
+              'The source changed. Generate a fresh draft.',
+            );
+          if (selected.some((i) => !draft.items[i]))
+            throw new ApiError(422, 'DRAFT_SELECTION_INVALID', 'Choose existing drafts.');
+          if (state.count + selected.length > 300)
+            throw new ApiError(
+              429,
+              'STUDY_MATERIAL_LIMIT',
+              'An account may retain 300 study materials.',
+            );
+          const ids = selected.map(() => randomUUID());
+          selected.forEach((index, i) => {
+            const material = studyMaterialSchema.parse({
+              ...draft.items[index],
+              id: ids[i],
+              kind: draft.format === 'summary' ? 'note' : 'flashcard',
+              subject: draft.subject,
+              folder: draft.folder,
+              bookmarked: false,
+              origin: 'ai-assisted',
+              generation: {
+                generationId: id,
+                sourceId: source.id,
+                sourceRevision: source.revision,
+                providerId: draft.providerId,
+                model: draft.model,
+                promptVersion: draft.promptVersion,
+              },
+              revision: 0,
+              createdAt: at,
+              updatedAt: at,
+              schedule:
+                draft.format === 'summary'
+                  ? null
+                  : initialSchedule(revisionDay(new Date(at), state.settings.timeZone)),
+            });
+            tx.create(materials(uid).doc(ids[i]!), material);
+          });
+          state.count += ids.length;
+          tx.set(
+            target,
+            revisionGenerationSchema.parse({
+              ...draft,
+              status: 'applied',
+              revision: 1,
+              appliedIds: ids,
+            }),
+          );
+          return { id, revision: 1, appliedIds: ids };
+        },
+      );
+    },
     async settings(uid: string): Promise<RevisionSettings> {
       return readControl((await control(uid).get()).data()).settings;
     },

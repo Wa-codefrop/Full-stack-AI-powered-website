@@ -134,10 +134,14 @@ function Editor({ material, saved }: { material: StudyMaterial | null; saved: ()
   );
 }
 function MaterialRow({ material, edit }: { material: StudyMaterial; edit: () => void }) {
+  const origin = material.origin === 'ai-assisted' ? 'AI-assisted' : 'Student-authored';
+  const provenance = material.generation
+    ? ` · ${material.generation.providerId} / ${material.generation.model} · ${material.generation.promptVersion} · Source revision ${material.generation.sourceRevision}`
+    : '';
   const action = useRevisionAction(),
     [confirm, setConfirm] = useState(false);
   function download() {
-    const text = `${material.title}\nStudent-authored ${material.kind}\nSubject: ${material.subject}\nFolder: ${material.folder}\n\n${material.body}\n`,
+    const text = `${material.title}\n${origin} ${material.kind}${provenance}\nSubject: ${material.subject}\nFolder: ${material.folder}\n\n${material.body}\n`,
       url = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' })),
       a = document.createElement('a');
     a.href = url;
@@ -149,8 +153,8 @@ function MaterialRow({ material, edit }: { material: StudyMaterial; edit: () => 
     <article className="card revision-material">
       <h3 className="exam-text">{material.title}</h3>
       <p className="muted">
-        Student-authored {material.kind} · {material.subject || 'No subject'} ·{' '}
-        {material.folder || 'No folder'}
+        {origin} {material.kind}
+        {provenance} · {material.subject || 'No subject'} · {material.folder || 'No folder'}
         {material.bookmarked ? ' · Bookmarked' : ''}
       </p>
       <p className="exam-text">{material.body}</p>
