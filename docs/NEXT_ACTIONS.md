@@ -1,19 +1,14 @@
-# Next actions — M05 external closure
+# Next actions for M06
 
-1. Inspect the calibration-tools branch/PR's current head/checks and protected develop
-   integration, finishing publication if still open. Baseline PR16 is already merged as
-   48c2bf7 with matching tested tree and passing develop CI47881634695 (665 app cases).
-   The offline calculator/worksheet and17 tool cases are in M05_CALIBRATION_TOOL_CHECKS.
-   Current GitHub refs/checks are authoritative; do not repeat PR16 or completed modules.
-2. Resume bounded real-provider quality/compatibility and source human calibration only
-   when the owner configures a connection/authorizes evaluation and genuine independent
-   labels are available. Use ASSESSMENT_CALIBRATION for anonymous inputs and pairwise
-   measurements. M04/M05 completion tags and production readiness remain open.
-3. Record genuine calibration outcomes and resolve failures before release closure.
-   Required foundation/admin enforcement/solo-maintainer policy remain unchanged.
+1. Verify the current review checkpoint on draft PR18. It covers formative mistake
+   imports, written feedback notes and reviewed rapid-fire papers.
+2. Implement the placement bank and text interview workflow with role, experience,
+   stack, language, difficulty and type settings. Verify consented structured feedback
+   with synthetic providers.
+3. Complete personal analytics and the remaining applicable reminder integrations.
+4. Run the full M06 closure checks and continue the milestone workflow described in
+   AGENTS and ADR-012.
 
-The full remaining local M05 workflows are implemented; do not repeat completed modules
-or ask for API keys to continue ordinary code/documentation work. Local acceptance is665
-unique cases (649 backend +16 Chromium), global branches96.33%. See M05_FINAL_ENGINE_CHECKS.
-Do not begin M06 while M05 gates remain open without new explicit owner direction. No
-student code execution, paid activation, public deployment or main promotion is authorized.
+The owner authorized automatic continuation through stages. Record any unexecuted
+external verification in the milestone reports and complete independent implementation
+work. M04 and M05 live and human calibration requirements remain in ADR-010 and ADR-011.
