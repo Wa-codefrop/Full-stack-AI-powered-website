@@ -8,8 +8,9 @@ export function MistakeImport({ source }: { source: MistakeSourceRef }) {
     <section className="card">
       <h2>Revisit missed questions</h2>
       <p>
-        Add incorrect and unanswered objective questions to your private notebook. New practice
-        retries keep this assessment result unchanged.
+        {source.kind === 'mentor'
+          ? 'Copy missed questions from your submitted formative checkpoints into your private notebook. The copies remain there if you delete the lesson.'
+          : 'Add incorrect and unanswered objective questions to your private notebook. New practice retries keep this assessment result unchanged.'}
       </p>
       <div className="stack-actions">
         <Button

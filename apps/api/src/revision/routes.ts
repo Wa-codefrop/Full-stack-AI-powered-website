@@ -7,6 +7,16 @@ export function revisionRoutes(service: ReturnType<typeof revisionService>) {
     res.locals.revisionOwner = (res.locals.identity as Identity).uid;
     next();
   });
+  r.post('/revision-feedback', async (req, res) =>
+    res.status(201).json({
+      data: await service.saveFeedback(
+        res.locals.revisionOwner,
+        req.header('Idempotency-Key'),
+        req.body,
+      ),
+      requestId: res.locals.requestId,
+    }),
+  );
   r.get('/study-materials', async (req, res) =>
     res.json({
       data: await service.list(res.locals.revisionOwner, req.query),

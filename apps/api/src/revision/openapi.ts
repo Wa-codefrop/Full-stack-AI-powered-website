@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import {
   revisionGenerationInputSchema,
+  revisionFeedbackInputSchema,
   revisionGenerationApplySchema,
   mistakeImportSchema,
   mistakeAnnotationPatchSchema,
@@ -42,6 +43,16 @@ const operation = (summary: string, schema?: z.ZodType, parameters: unknown[] = 
   responses: { '200': response, ...errors },
 });
 export const revisionOpenapiPaths = {
+  '/revision-feedback': {
+    post: {
+      ...operation(
+        'Copy authorized saved criterion explanations into an editable private revision note',
+        revisionFeedbackInputSchema,
+        [key],
+      ),
+      responses: { '201': response, ...errors },
+    },
+  },
   '/revision-generations': {
     get: operation(
       'Own retained AI drafts,30/page, UUID cursor;100 requests/account; private cached output is retained',
@@ -68,7 +79,7 @@ export const revisionOpenapiPaths = {
   },
   '/mistake-imports': {
     post: operation(
-      'Import objective misses only from own authoritative submitted practice/checkpoint results; atomic source/question dedup; no client keys or scores',
+      'Import objective misses only from own submitted practice/checkpoint results or mentor formative results; atomic source/question dedup; no client keys or scores',
       mistakeImportSchema,
       [key],
     ),

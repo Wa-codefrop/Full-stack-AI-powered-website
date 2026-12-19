@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useState, type FormEvent } from 'react';
 import { Button } from '../../components/ui/button';
 import {
@@ -134,10 +135,17 @@ function Editor({ material, saved }: { material: StudyMaterial | null; saved: ()
   );
 }
 function MaterialRow({ material, edit }: { material: StudyMaterial; edit: () => void }) {
-  const origin = material.origin === 'ai-assisted' ? 'AI-assisted' : 'Student-authored';
+  const feedback = material.feedback;
+  const origin = feedback
+    ? 'Assessment feedback'
+    : material.origin === 'ai-assisted'
+      ? 'AI-assisted'
+      : 'Student-authored';
   const provenance = material.generation
     ? ` · ${material.generation.providerId} / ${material.generation.model} · ${material.generation.promptVersion} · Source revision ${material.generation.sourceRevision}`
-    : '';
+    : feedback
+      ? ` · ${feedback.assistance}${feedback.model ? ` · ${feedback.providerId} / ${feedback.model}` : ''}`
+      : '';
   const action = useRevisionAction(),
     [confirm, setConfirm] = useState(false);
   function download() {
@@ -158,6 +166,11 @@ function MaterialRow({ material, edit }: { material: StudyMaterial; edit: () => 
         {material.bookmarked ? ' · Bookmarked' : ''}
       </p>
       <p className="exam-text">{material.body}</p>
+      {feedback && (
+        <Link to={`/assessments/${feedback.source.kind}/${feedback.source.id}`}>
+          View original feedback
+        </Link>
+      )}
       {material.schedule && (
         <p>
           Next review: <time>{material.schedule.dueOn}</time> · {material.schedule.reviews}{' '}

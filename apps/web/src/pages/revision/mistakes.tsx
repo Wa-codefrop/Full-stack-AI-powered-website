@@ -3,11 +3,13 @@ import { Link } from 'react-router-dom';
 import { Button } from '../../components/ui/button';
 import { useRevisionAction, useRevisionQuery } from './hooks';
 import { MistakeImport } from './mistake-import';
+import { RapidFire } from './rapid-fire';
+import type { RapidFireTopic } from '@competencyprep/contracts';
 import { MistakePracticePanel } from './mistake-practice';
 import type { ImportedMistake, MistakePractice, MistakeSourceRef } from '@competencyprep/contracts';
 
 function ImportSource() {
-  const [kind, setKind] = useState<MistakeSourceRef['kind']>('practice'),
+  const [kind, setKind] = useState<Exclude<MistakeSourceRef['kind'], 'mentor'>>('practice'),
     [id, setId] = useState(''),
     [cursor, setCursor] = useState(''),
     endpoint = kind === 'practice' ? '/assessment-attempts' : '/checkpoint-sessions',
@@ -20,7 +22,7 @@ function ImportSource() {
       <h2>Import assessment mistakes</h2>
       <p>
         Choose one of your submitted papers. This imports recorded objective misses only. Practical
-        feedback and mentor formative questions are separate.
+        feedback can be saved from its evaluation. Import formative misses from your mentor lesson.
       </p>
       <div className="revision-form">
         <label>
@@ -28,7 +30,7 @@ function ImportSource() {
           <select
             value={kind}
             onChange={(e) => {
-              setKind(e.target.value as MistakeSourceRef['kind']);
+              setKind(e.target.value as typeof kind);
               setId('');
               setCursor('');
             }}
@@ -102,7 +104,17 @@ function Entry({ value, started }: { value: ImportedMistake; started: () => void
         Original result: {s.original.outcome} · {s.source.submittedAt.slice(0, 10)}
       </p>
       <p>
-        <Link to={`/assessments/${s.source.kind}/${s.source.id}`}>Review original assessment</Link>
+        <Link
+          to={
+            s.source.kind === 'mentor'
+              ? `/mentor/${s.source.id}`
+              : `/assessments/${s.source.kind}/${s.source.id}`
+          }
+        >
+          {s.source.kind === 'mentor'
+            ? 'Review original mentor lesson'
+            : 'Review original assessment'}
+        </Link>
       </p>
       <details>
         <summary>Original answer and explanation</summary>
@@ -181,7 +193,7 @@ function Entry({ value, started }: { value: ImportedMistake; started: () => void
     </article>
   );
 }
-function Priorities() {
+function Priorities({ focus }: { focus: (topic: RapidFireTopic, label: string) => void }) {
   const query = useRevisionQuery<{
     items: {
       curriculum: { id: string; version: string };
@@ -200,10 +212,23 @@ function Priorities() {
       <p>{query.data?.basis}</p>
       {query.error && <p role="alert">{query.error.message}</p>}
       {query.data?.items.map((row) => (
-        <p className="exam-text" key={JSON.stringify([row.curriculum, row.courseId, row.topicId])}>
-          {row.courseTitle} · {row.topicTitle} · {row.awaitingCorrectRetry} recorded misses awaiting
-          a correct retry of {row.recordedMisses} imported
-        </p>
+        <div key={JSON.stringify([row.curriculum, row.courseId, row.topicId])}>
+          <p className="exam-text">
+            {row.courseTitle} · {row.topicTitle} · {row.awaitingCorrectRetry} recorded misses
+            awaiting a correct retry of {row.recordedMisses} imported
+          </p>
+          <Button
+            variant="outline"
+            onClick={() =>
+              focus(
+                { curriculum: row.curriculum, courseId: row.courseId, topicId: row.topicId },
+                row.topicTitle,
+              )
+            }
+          >
+            Focus rapid-fire on this topic
+          </Button>
+        </div>
       ))}
       {query.data?.items.length === 0 && <p>No imported misses to prioritize yet.</p>}
     </section>
@@ -249,6 +274,7 @@ export function MistakeNotebook() {
     [bookmarked, setBookmarked] = useState(false),
     [cursor, setCursor] = useState(''),
     [selected, setSelected] = useState<string | null>(null),
+    [focus, setFocus] = useState<{ topic: RapidFireTopic; label: string } | null>(null),
     active = useRevisionQuery<MistakePractice | null>('/mistake-practice/active'),
     params = new URLSearchParams({
       ...(q ? { q } : {}),
@@ -342,7 +368,13 @@ export function MistakeNotebook() {
       {query.data?.items.map((row) => (
         <Entry key={row.id} value={row} started={() => setSelected(null)} />
       ))}
-      <Priorities />
+      <Priorities focus={(topic, label) => setFocus({ topic, label })} />
+      {focus && (
+        <Button variant="ghost" onClick={() => setFocus(null)}>
+          Clear rapid-fire topic
+        </Button>
+      )}
+      <RapidFire key={JSON.stringify(focus?.topic)} topic={focus?.topic} label={focus?.label} />
       <PracticeHistory select={setSelected} />
     </>
   );

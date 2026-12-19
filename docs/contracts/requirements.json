@@ -874,11 +874,11 @@
       "milestones": [
         6
       ],
-      "designArtifact": "docs/GENERATED_REVISION_MATERIALS.md",
-      "implementation": "apps/api/src/revision/generation-service.ts",
+      "designArtifact": "docs/REVISION_SOURCE_INTEGRATION.md",
+      "implementation": "apps/api/src/revision/service.ts",
       "requiredTest": "Scenario coverage of every clause in brief §13; see TEST_STRATEGY and milestone gate",
-      "testEvidence": "docs/test-reports/M06_GENERATION_CHECKS.md",
-      "status": "Partial M06: manual revision/reminders and objective mistake imports/retries verified; saved-source generated cards/summaries with consent/provenance/atomic review pass726 app cases. Exact new-head publication/CI remains a gate; formative/written/rapid-fire/broader weak-topic/placement/analytics/other reminders remain open. Live semantic quality stays deferred."
+      "testEvidence": "docs/test-reports/M06_REVISION_SOURCE_CHECKS.md",
+      "status": "Partial M06: manual and generated materials, objective and formative mistake imports, written feedback notes and topic-focused rapid-fire are implemented and locally verified. Formula-based weak-topic analytics and remaining reminder integrations are pending."
     },
     {
       "id": "SR-14",
@@ -3131,11 +3131,11 @@
       "milestones": [
         6
       ],
-      "designArtifact": "docs/GENERATED_REVISION_MATERIALS.md",
-      "implementation": "apps/api/src/revision/generation-service.ts",
+      "designArtifact": "docs/REVISION_SOURCE_INTEGRATION.md",
+      "implementation": "apps/api/src/revision/service.ts",
       "requiredTest": "Positive, boundary, failure and owner-isolation tests for revision flashcards notes and mistake notebook",
-      "testEvidence": "docs/test-reports/M06_GENERATION_CHECKS.md",
-      "status": "Partial M06: manual revision/reminders and objective mistake imports/retries verified; saved-source generated cards/summaries with consent/provenance/atomic review pass726 app cases. Exact new-head publication/CI remains a gate; formative/written/rapid-fire/broader weak-topic/placement/analytics/other reminders remain open. Live semantic quality stays deferred."
+      "testEvidence": "docs/test-reports/M06_REVISION_SOURCE_CHECKS.md",
+      "status": "Partial M06: manual and generated materials, objective and formative mistake imports, written feedback notes and topic-focused rapid-fire are implemented and locally verified. Formula-based weak-topic analytics and remaining reminder integrations are pending."
     },
     {
       "id": "FR-012",

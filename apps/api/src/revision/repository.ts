@@ -15,6 +15,7 @@ import {
   revisionNotificationSchema,
   type StudyMaterial,
   type StudyMaterialInput,
+  type RevisionFeedbackSource,
   type RevisionRating,
   type RevisionSettings,
 } from '@competencyprep/contracts';
@@ -238,8 +239,11 @@ export function revisionRepository(db: Firestore, now = () => new Date()) {
     async get(uid: string, id: string) {
       return readMaterial((await materials(uid).doc(id).get()).data());
     },
-    create(uid: string, key: string, input: StudyMaterialInput) {
-      return mutate(uid, key, { operation: 'create', input }, async (tx, state, at) => {
+    create(uid: string, key: string, input: StudyMaterialInput, feedback?: RevisionFeedbackSource) {
+      const request = feedback
+        ? { operation: 'copy-feedback', source: feedback.source }
+        : { operation: 'create', input };
+      return mutate(uid, key, request, async (tx, state, at) => {
         if (state.count >= 300)
           throw new ApiError(
             429,
@@ -250,7 +254,9 @@ export function revisionRepository(db: Firestore, now = () => new Date()) {
           ...input,
           id: key,
           revision: 0,
-          origin: 'student-authored',
+          ...(feedback
+            ? { origin: 'assessment-feedback', feedback }
+            : { origin: 'student-authored' }),
           createdAt: at,
           updatedAt: at,
           schedule:

@@ -3,13 +3,34 @@ import {
   assessmentCurriculumRefSchema,
   assessmentIdSchema,
   objectiveQuestionSchema,
+  normalizedAssessmentText,
 } from './assessment.js';
 const uuid = z.string().uuid();
 export const mistakeSourceRefSchema = z
-  .object({ kind: z.enum(['practice', 'checkpoint']), id: uuid })
+  .object({ kind: z.enum(['practice', 'checkpoint', 'mentor']), id: uuid })
   .strict();
 export type MistakeSourceRef = z.infer<typeof mistakeSourceRefSchema>;
 export const mistakeImportSchema = z.object({ source: mistakeSourceRefSchema }).strict();
+const formativeQuestionSchema = z
+  .object({
+    id: assessmentIdSchema,
+    version: assessmentIdSchema,
+    courseId: assessmentIdSchema,
+    topicId: assessmentIdSchema,
+    kind: z.literal('single'),
+    prompt: z.string().trim().min(1).max(1200),
+    options: objectiveQuestionSchema.shape.options.length(4),
+    provenance: z.literal('mentor-formative'),
+  })
+  .strict()
+  .refine(
+    (q) =>
+      new Set(q.options.map((o) => o.id)).size === 4 &&
+      new Set(q.options.map((o) => normalizedAssessmentText(o.text))).size === 4,
+    'Formative options must be distinct.',
+  );
+export const mistakeQuestionSchema = z.union([objectiveQuestionSchema, formativeQuestionSchema]);
+export type MistakeQuestion = z.infer<typeof mistakeQuestionSchema>;
 export const mistakeSnapshotSchema = z
   .object({
     courseTitle: z.string().min(1).max(1000),
@@ -21,7 +42,7 @@ export const mistakeSnapshotSchema = z
         curriculum: assessmentCurriculumRefSchema,
       })
       .strict(),
-    question: objectiveQuestionSchema,
+    question: mistakeQuestionSchema,
     original: z
       .object({
         outcome: z.enum(['incorrect', 'unanswered']),
@@ -71,7 +92,7 @@ export const mistakePracticeSchema = z
   .object({
     id: uuid,
     mistakeId: uuid,
-    question: objectiveQuestionSchema,
+    question: mistakeQuestionSchema,
     startedAt: z.string().datetime(),
     status: z.enum(['active', 'submitted', 'cancelled']),
     revision: z.number().int().min(0).max(1),
@@ -102,7 +123,7 @@ export const mistakeQuerySchema = z
     q: z.string().trim().max(120).optional(),
     topicId: assessmentIdSchema.optional(),
     courseId: assessmentIdSchema.optional(),
-    sourceKind: z.enum(['practice', 'checkpoint']).optional(),
+    sourceKind: z.enum(['practice', 'checkpoint', 'mentor']).optional(),
     bookmarked: z.enum(['true', 'false']).optional(),
     practiceStatus: z.enum(['unpracticed', 'needs-practice', 'answered-correctly']).optional(),
     cursor: uuid.optional(),

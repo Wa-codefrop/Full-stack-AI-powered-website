@@ -109,9 +109,9 @@ describe('trusted objective mistake policy and source adapters', () => {
       { correctOptionIds: ['a'] },
     ])
       expect(mistakeImportSchema.safeParse({ source, ...extra }).success).toBe(false);
-    expect(mistakeImportSchema.safeParse({ source: { ...source, kind: 'mentor' } }).success).toBe(
-      false,
-    );
+    expect(
+      mistakeImportSchema.safeParse({ source: { ...source, kind: 'unrecognized-source' } }).success,
+    ).toBe(false);
     expect(
       mistakePracticeSubmitSchema.safeParse({
         expectedRevision: 0,

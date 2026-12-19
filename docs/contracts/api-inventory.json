@@ -3168,6 +3168,29 @@
       "audit": "private content-free operation receipt for mutations",
       "idempotency": true,
       "status": "design-only"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/revision-feedback",
+      "authentication": "student",
+      "authorization": "self",
+      "requestSchema": "RevisionFeedbackInput",
+      "responseSchema": "RevisionMaterialAcknowledgement",
+      "validation": "Strict owner result source kind, UUID and evaluated item. UUID idempotency. Backend assigns provenance and copies criterion explanations only.",
+      "errors": [
+        400,
+        401,
+        404,
+        409,
+        413,
+        422,
+        429,
+        503
+      ],
+      "rateLimit": "global per uid limit",
+      "audit": "private content-free operation receipt for mutations",
+      "idempotency": true,
+      "status": "design-only"
     }
   ]
 }

@@ -7,6 +7,8 @@ updates take precedence for provider choice and the active NSCT test pattern. AD
 records the owner instruction to defer live provider tests and continue M05.
 ADR-011 records the subsequent owner approval to start M06 while M04/M05 external
 calibration and release sign-off remain deferred; no completion gates are waived.
+ADR-012 records the owner's instruction to proceed through authorized stages and
+milestones without pausing for routine confirmation.
 
 ## Resume and inspect
 

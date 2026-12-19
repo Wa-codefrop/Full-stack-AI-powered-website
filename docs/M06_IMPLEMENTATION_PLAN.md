@@ -47,3 +47,6 @@ retained draft review and atomic selected application. GENERATED_REVISION_MATERI
 actual scope; M06_GENERATION_CHECKS records verification. Broader sources do not implicitly
 exist, and live semantic quality remains deferred. Items3/5/6 and other reminders retain
 their incomplete scope; full M06 release gates are unchanged.
+
+
+The revision source checkpoint extends item 3 with mentor formative imports, written feedback notes and topic-focused rapid-fire from reviewed banks. See REVISION_SOURCE_INTEGRATION. Items 5 and 6 and remaining reminder integrations still require implementation.

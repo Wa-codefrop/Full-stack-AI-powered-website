@@ -149,6 +149,29 @@ test('submitted misses import without duplicates, preserve original grades and s
     path: '.local/diagnostics/screenshots/m06-mistakes-mobile-dark.png',
     fullPage: true,
   });
+  await page
+    .getByRole('button', { name: 'Focus rapid-fire on this topic', exact: true })
+    .first()
+    .click();
+  await page
+    .getByRole('combobox', { name: 'Rapid-fire question bank', exact: true })
+    .selectOption(`${f.bank.id}/v1`);
+  await page.getByRole('spinbutton', { name: 'Rapid-fire question count', exact: true }).fill('1');
+  const issued = page.waitForResponse(
+    (r) => r.url().endsWith('/assessment-attempts') && r.request().method() === 'POST',
+  );
+  await page.getByRole('button', { name: 'Start rapid-fire', exact: true }).click();
+  const rapid = (await (await issued).json()).data;
+  expect(rapid).toMatchObject({
+    mode: 'rapid-fire',
+    durationSeconds: 60,
+    practiceOnly: true,
+    masteryEligible: false,
+  });
+  expect(rapid.questions).toHaveLength(1);
+  expect(rapid.questions[0].options.length).toBeGreaterThan(1);
+  expect(rapid.questions[0]).not.toHaveProperty('correctOptionIds');
+  await expect(page.getByRole('heading', { name: /^Rapid-fire ·/ })).toBeVisible();
   await page.getByRole('button', { name: 'Sign out', exact: true }).click();
   await register(page, request);
   await page.goto('/revision?section=mistakes');

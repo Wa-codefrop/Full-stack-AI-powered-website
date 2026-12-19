@@ -1,28 +1,15 @@
-# Current status — 2026-12-19
+# Current status
 
-M06 remains In Progress under ADR-011 on milestone/06-revision-placement. The objective
-mistake checkpoint5acb1a4cd60d7e0650976682e03657a270d3a5f5 is published with exact remote
-treef6cdcf5e017be77524604e2cb43b4b72ab09dc35 and passing push/PR CI48411120535/48411131108
-(691 backend+19 Chromium=710 app cases). Existing draft PR18 now resolves under the
-owner-renamed Wa-codefrop/competencyprep-ai; the original repository URL redirects.
-Main/tags remain M03; M04/M05 live and genuine-human calibration/sign-off stay deferred.
+M06 development continues under ADR-011 and ADR-012. Draft PR18 targets develop. The
+generated-material checkpoint cf7bf4c passed push CI 50507427067 and PR CI 50507431781
+at remote tree 7569a7c632026a72172e225ecb740c61ebfd5fb7. The last verified release is M03.
+M04 and M05 still need their live provider and independent human calibration evidence.
 
-This checkpoint adds generated cards/topic summaries from one saved owner material,
-explicit selected-provider consent, minimized context, bounded validated output and
-private retained drafts with source/provider/model/prompt provenance. Owner review
-selects which drafts become new AI-assisted materials. Transactions reject changed
-sources, duplicate application and exceeded quotas; original sources/M03 evidence
-remain unchanged. GENERATED_REVISION_MATERIALS describes exact implementation/retention.
+The current revision checkpoint adds submitted mentor mistake imports, source-linked
+written feedback notes and objective rapid-fire papers from reviewed banks. Weak-topic
+practice priorities can start a round tied to the same curriculum version. The existing
+grading and evidence stores remain authoritative. See REVISION_SOURCE_INTEGRATION
+and M06_REVISION_SOURCE_CHECKS for scope and verification.
 
-Local acceptance passes726 unique app cases:706 unit/API/Firebase across39 files plus20
-Chromium journeys, including the new generation workflow, mobile/dark/axe and prior
-regressions. Global lines99%/branches96.57%; new generation service/routes/contracts100%
-branches and combined revision repository97.59%. Build/type/lint/format/strict test typing,
-foundation/guards/secrets/high audit pass;14 existing moderate tooling advisories remain.
-See M06_GENERATION_CHECKS. Exact new-head publication/required CI remains a gate.
-
-Remaining M06 work includes formative/written-result integration, broader rapid-fire/
-weak-topic recommendations, placement/interviews, personal analytics and other reminder
-kinds/background/email/push. Direct curriculum/assessment/mentor/file generation source
-selection is not implemented. No live paid call, activation, deployment, main promotion,
-M06 completion tag or M07 progression is authorized. Keys remain owner-deferred.
+Placement interviews, personal analytics and the remaining reminder categories are
+the next M06 work. Full milestone completion requires the documented verification gates.

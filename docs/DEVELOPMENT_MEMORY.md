@@ -770,3 +770,10 @@ this checkpoint to PR18 and verify exact new-head tree/required push+PR CI exter
 M06 remains In Progress for formative/written/rapid-fire/placement/analytics/other reminders
 and release gates. M04/M05 real-provider/human calibration stay deferred under ADR-010/011;
 no key request, paid/live call, deployment, main promotion, partial completion tag or M07.
+
+
+The revision source checkpoint adds mentor formative imports, saved written feedback
+notes and topic-focused rapid-fire. See REVISION_SOURCE_INTEGRATION and
+M06_REVISION_SOURCE_CHECKS. The generation checkpoint cf7bf4c passed both push and PR CI.
+ADR-012 records autonomous continuation through milestones with verification gates.
+Placement interviews, personal analytics and remaining reminders stay in M06 scope.

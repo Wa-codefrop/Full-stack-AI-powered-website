@@ -1,6 +1,5 @@
-import { z } from 'zod';
 import {
-  objectiveQuestionSchema,
+  type MistakeQuestion,
   mistakeSnapshotSchema,
   type MistakeSnapshot,
 } from '@competencyprep/contracts';
@@ -15,11 +14,7 @@ export function mistakeId(snapshot: MistakeSnapshot): string {
   ]);
   return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-4${hex.slice(13, 16)}-8${hex.slice(17, 20)}-${hex.slice(20, 32)}`;
 }
-export function objectiveSelection(
-  question: z.infer<typeof objectiveQuestionSchema>,
-  key: string[],
-  selected: string[],
-) {
+export function objectiveSelection(question: MistakeQuestion, key: string[], selected: string[]) {
   const ids = new Set(question.options.map((o) => o.id));
   if (
     new Set(selected).size !== selected.length ||
@@ -38,6 +33,7 @@ export function validateMistakeSnapshot(input: unknown): MistakeSnapshot {
     const value = mistakeSnapshotSchema.parse(input),
       { question, original } = value;
     if (
+      (value.source.kind === 'mentor') !== (question.provenance === 'mentor-formative') ||
       new Set(original.correctOptionIds).size !== original.correctOptionIds.length ||
       original.correctOptionIds.some((id) => !question.options.some((o) => o.id === id)) ||
       (question.kind !== 'multiple' && original.correctOptionIds.length !== 1) ||

@@ -126,3 +126,6 @@ submit and cancel also require expectedRevision. Errors are content-free API env
 
 M06_MISTAKE_NOTEBOOK_CHECKS records actual execution. New code does not waive M04/M05
 external calibration or the remaining M06 functional/security/performance/release gates.
+
+
+The mentor and rapid-fire extension is documented in REVISION_SOURCE_INTEGRATION. The notebook can also import submitted formative misses. An imported mentor question uses formative provenance without assigned examination attributes.

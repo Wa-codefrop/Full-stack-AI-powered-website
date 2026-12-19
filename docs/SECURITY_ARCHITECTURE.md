@@ -232,3 +232,6 @@ and server provider/model/prompt provenance are preserved; no scores or M03 evid
 are written. Deleting a material does not erase retained drafts/job output. Direct
 curriculum/assessment/mentor/file generation sources and full lifecycle erasure remain
 pending. This supersedes earlier statements that all generation is unimplemented.
+
+
+REVISION_SOURCE_INTEGRATION covers fixed owner-scoped mentor and written feedback readers, the existing revision transaction for copied notes, and objective-only rapid-fire attempt assembly with server-side keys.

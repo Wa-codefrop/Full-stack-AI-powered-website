@@ -1,18 +1,14 @@
-# Next actions — M06 generated revision materials
+# Next actions for M06
 
-1. Generated saved-source cards/summaries pass726 app cases (706 backend+20 browser),
-   with recorded coverage/static/security evidence in M06_GENERATION_CHECKS. Review staged
-   diff/artifacts/secrets; preserve accepted source and all original assessment evidence.
-2. Commit/push the reviewed generated-material checkpoint to
-   existing milestone/06-revision-placement and draft PR18. Verify exact remote SHA/tree
-   and required push/PR CI. Keep PR18 draft while M06 modules remain incomplete.
-3. Continue M06_IMPLEMENTATION_PLAN: remaining formative/written-source and broader
-   weak-topic/rapid-fire integration, reviewed placement bank/mock feedback, documented
-   personal analytics and remaining reminder integrations. Preserve full brief scope.
+1. Verify the current review checkpoint on draft PR18. It covers formative mistake
+   imports, written feedback notes and reviewed rapid-fire papers.
+2. Implement the placement bank and text interview workflow with role, experience,
+   stack, language, difficulty and type settings. Verify consented structured feedback
+   with synthetic providers.
+3. Complete personal analytics and the remaining applicable reminder integrations.
+4. Run the full M06 closure checks and continue the milestone workflow described in
+   AGENTS and ADR-012.
 
-Previous notebook checkpoint5acb1a4 exact treef6cdcf5 and CI48411120535/48411131108 are
-verified; do not repeat its implementation or publication. The owner renamed the GitHub
-repository to Wa-codefrop/competencyprep-ai; old URLs redirect. Connector works with the
-canonical name. M04/M05 external sign-off stays deferred; no repeated key requests,
-fabricated labels, live paid calls/activation, deployment or M07. Main/tags remain M03;
-no partial M06 completion tag. ADR-011 permits M06 development only.
+The owner authorized automatic continuation through stages. Record any unexecuted
+external verification in the milestone reports and complete independent implementation
+work. M04 and M05 live and human calibration requirements remain in ADR-010 and ADR-011.

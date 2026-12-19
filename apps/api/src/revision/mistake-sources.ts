@@ -14,12 +14,17 @@ export function mistakeSources(
   attempts: Pick<AssessmentAttemptService, 'get'>,
   checkpoints: Pick<CheckpointSessionService, 'get'>,
   catalogue: Pick<CurriculumCatalogue, 'get'>,
+  formative?: (uid: string, id: string) => Promise<MistakeSnapshot[]>,
 ) {
   return async (
     uid: string,
     input: MistakeSourceRef,
   ): Promise<{ source: MistakeSourceRef; items: MistakeSnapshot[] }> => {
     const source = { ...input };
+    if (source.kind === 'mentor') {
+      if (!formative) throw new ApiError(404, 'NOT_FOUND', 'Mentor lesson not found.');
+      return { source, items: await formative(uid, source.id) };
+    }
     const parsed =
       source.kind === 'practice'
         ? attemptViewSchema.safeParse(await attempts.get(uid, source.id))

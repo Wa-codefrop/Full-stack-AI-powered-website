@@ -1,3 +1,17 @@
+# Active M06 revision source handover
+
+Read AGENTS and ADR-012 for the owner's continuous progression instruction. The draft
+PR18 generation checkpoint cf7bf4c was verified by CI 50507427067 and 50507431781.
+Current scope and retention are in REVISION_SOURCE_INTEGRATION. M06_REVISION_SOURCE_CHECKS
+records the full emulator and Chromium results and focused verification.
+
+Resume with current PR and required CI status. Next implementation work is the placement
+question bank and text interview workflow, followed by analytics and reminder categories.
+Keep the original full brief and external calibration gates in view. Existing user
+development services and data remain independent from isolated synthetic QA.
+
+## Previous checkpoint
+
 # Active M06 generation handover — 2026-12-19
 
 Prior notebook implementation5acb1a4 exact remote treef6cdcf5 and required push/PR

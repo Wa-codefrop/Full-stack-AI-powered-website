@@ -7,9 +7,11 @@ import { promptExamService } from './assessments/prompt-exam.js';
 import { aiAccess } from './ai/access.js';
 import { revisionRepository } from './revision/repository.js';
 import { revisionGenerationService } from './revision/generation-service.js';
+import { feedbackSource } from './revision/feedback-source.js';
 import { revisionService } from './revision/service.js';
 import { mistakeRepository } from './revision/mistake-repository.js';
 import { mistakeService } from './revision/mistake-service.js';
+import { formativeSource } from './revision/formative-source.js';
 import { mistakeSources } from './revision/mistake-sources.js';
 import { createHash } from 'node:crypto';
 import { getApps, initializeApp } from 'firebase-admin/app';
@@ -219,11 +221,25 @@ export function firebaseServices(config: AppConfig) {
     memory,
     roadmaps,
     mentor,
-    revision: revisionService(revisionRepository(db)),
+    revision: revisionService(
+      revisionRepository(db),
+      undefined,
+      feedbackSource({
+        practice: practiceEvaluations.get,
+        checkpoint: checkpointEvaluations.get,
+        prompt: promptExams.result,
+        moderation: promptExams.moderation,
+      }),
+    ),
     revisionGenerations: revisionGenerationService(revisionRepository(db), jobs),
     mistakes: mistakeService(
       mistakeRepository(db),
-      mistakeSources(assessmentAttempts, checkpointSessions, catalogue),
+      mistakeSources(
+        assessmentAttempts,
+        checkpointSessions,
+        catalogue,
+        formativeSource(mentor, memory),
+      ),
     ),
     assessmentBanks,
     assessmentAttempts,

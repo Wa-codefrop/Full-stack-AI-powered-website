@@ -1,12 +1,15 @@
 import { z } from 'zod';
 import {
   studyMaterialInputSchema,
+  revisionFeedbackInputSchema,
   materialPatchSchema,
   revisionReviewInputSchema,
   revisionSettingsPatchSchema,
   materialQuerySchema,
 } from '@competencyprep/contracts';
 import type { revisionRepository } from './repository.js';
+import type { feedbackSource } from './feedback-source.js';
+import { ApiError } from '../domain.js';
 import { revisionDay } from './policy.js';
 
 const uuid = z
@@ -17,8 +20,21 @@ const revision = z.object({ expectedRevision: z.number().int().min(0) }).strict(
 export function revisionService(
   repo: ReturnType<typeof revisionRepository>,
   now = () => new Date(),
+  feedback?: ReturnType<typeof feedbackSource>,
 ) {
   return {
+    async saveFeedback(uid: string, key: unknown, body: unknown) {
+      const source = revisionFeedbackInputSchema.parse(body),
+        operation = uuid.parse(key);
+      if (!feedback)
+        throw new ApiError(
+          503,
+          'FEEDBACK_UNAVAILABLE',
+          'Revision feedback copying is unavailable.',
+        );
+      const saved = await feedback(uid, source);
+      return repo.create(uid, operation, saved.content, saved.feedback);
+    },
     settings: (uid: string) => repo.settings(uid),
     updateSettings(uid: string, key: unknown, input: unknown) {
       const p = revisionSettingsPatchSchema.parse(input);

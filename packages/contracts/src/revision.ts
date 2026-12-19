@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { revisionFeedbackSourceSchema } from './revision-feedback.js';
 import { revisionGenerationProvenanceSchema } from './revision-generation.js';
 import { civilDateSchema, timeZoneSchema } from './learning.js';
 
@@ -27,17 +28,24 @@ export const studyMaterialSchema = studyMaterialInputSchema
   .extend({
     id: z.string().uuid(),
     revision: z.number().int().min(0),
-    origin: z.enum(['student-authored', 'ai-assisted']),
+    origin: z.enum(['student-authored', 'ai-assisted', 'assessment-feedback']),
     generation: revisionGenerationProvenanceSchema.optional(),
+    feedback: revisionFeedbackSourceSchema.optional(),
     createdAt: z.string().datetime(),
     updatedAt: z.string().datetime(),
     schedule: revisionScheduleSchema.nullable(),
   })
   .strict()
-  .refine((v) => (v.origin === 'ai-assisted') === (v.generation !== undefined), {
-    message: 'AI-assisted material requires server provenance; manual material has none.',
-    path: ['generation'],
-  });
+  .refine(
+    (v) =>
+      (v.origin === 'ai-assisted') === (v.generation !== undefined) &&
+      (v.origin === 'assessment-feedback') === (v.feedback !== undefined) &&
+      (v.origin !== 'assessment-feedback' || v.kind === 'note'),
+    {
+      message: 'Material origin must match its server provenance.',
+      path: ['generation'],
+    },
+  );
 export type StudyMaterial = z.infer<typeof studyMaterialSchema>;
 export const materialPatchSchema = z
   .object({
